@@ -1,0 +1,111 @@
+/*
+ * File       : intro.css
+ * Author     : SMART GEO
+ * Guideline  : -
+ * Update : 2021-11-08
+ *
+ * Dependency : 자가진단 및 장비소개 스타일
+ *
+ * SUMMARY:
+ * 01) 전역 스타일
+ */
+
+/* **************************************** *
+ * 01) 전역 스타일
+ * **************************************** */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@font-face { font-family: 'Pretendard-Regular'; src: url("font/Pretendard-Regular.woff") format('woff'); font-style: normal; font-weight: 400; }
+@keyframes bounceInDown { 0%, 60%, 75%, 90%, to { animation-timing-function: cubic-bezier(.215, .61, .355, 1) } 0% { opacity: 0; transform: translate3d(0, -3000px, 0) scaleY(3) } 60% { opacity: 1; transform: translate3d(0, 25px, 0) scaleY(.9) } 75% { transform: translate3d(0, -10px, 0) scaleY(.95) } 90% { transform: translate3d(0, 5px, 0) scaleY(.985) } to { transform: translateZ(0); opacity: 1; } }
+@keyframes fadeIn { 0% { opacity: 0; } to { opacity: 1; } }
+@keyframes flash { 0%, 20%, 40% { opacity: 0 } 10%, 30%, 50%, 60%, 70%, 80%, 90%, 100% { opacity: 1 } }
+
+header { position: fixed; top: 0; left: 0; padding: 52px 80px; width: 100%; z-index: 5; }
+header a { display: inline-block; width: 192px; }
+.wrap { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; font-family: 'Pretendard-Regular'; text-align: center; letter-spacing: -0.02em; background: url("https://cheongmac.blob.core.windows.net/common/bg_intro.png") no-repeat center center/cover; overflow: hidden; }
+.wrap .container { position: relative; padding: 0 100px; max-width: 1520px; max-height: 67%; width: 100%; }
+.wrap .container .item { display: flex; flex-direction: column; align-items: center; margin-top: -28px; }
+.wrap .container .item .title_sub { margin-bottom: 24px; padding: 10px 24px; height: 49px; border-radius: 50px; background-color: #1A7CB6; color: #ffffff; font-size: 24px; }
+.wrap .container .item .title_main { opacity: 0; margin-bottom: 72px; color: #1A7CB6; font-weight: bold; font-size: 52px; animation: bounceInDown .8s forwards; animation-delay: .9s; }
+.wrap .container .item .content { position: relative; width: 76%; background-color: #ffffff; border: 3px solid #1A7CB6; box-shadow: 20px 20px 1px #1A7CB6; opacity: 0; animation: fadeIn .8s forwards; animation-delay: 2.0s; }
+.wrap .container .item .content .mute_off_btn { position: absolute; top: -10px; right: -112px; font-size: 60px; color: #1a7cb6; cursor: pointer; }
+.wrap .container .item .content .menu_bar {  padding: 10px 20px; border-bottom: 3px solid #1A7CB6; display: flex; justify-content: space-between; color: #1A7CB6; }
+.wrap .container .item .content .menu_bar i { position: relative; top: 2px; font-size: 20px; font-weight: bold; -webkit-user-drag: none; }
+.wrap .container .item .content .menu_bar i.xi-close { top: 1px; }
+.wrap .container .item .content .video_box { padding: 50px 60px; }
+.wrap .container .item .content video { width: 100%; }
+.wrap .container .item .folder { position: absolute; top: 0; left: -320px; display: flex; flex-direction: column; }
+.wrap .container .item .folder svg { cursor: not-allowed; }
+.wrap .container .item .folder svg:first-child { margin-bottom: 72px; }
+.wrap .container .item .warning { position: absolute; bottom: 160px; right: -400px; display: flex; flex-direction: column; background-color: #ffffff; border: 3px solid #1A7CB6; cursor: not-allowed; opacity: 0; animation: flash 5s linear forwards; animation-delay: 3.5s; }
+.wrap .container .item .warning .notice { display: flex; padding: 30px; white-space: pre-line; text-align: left; }
+.wrap .container .item .warning h2 { margin-left: 16px; padding-top: 12px; font-weight: normal; }
+
+.notice_wrap { position: fixed; z-index: 10000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .6); display: none; font-family: 'Pretendard-Regular'; }
+.notice_container { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; flex-wrap: nowrap; min-width: 300px; background-color: #ffffff; border: 3px solid #1A7CB6; }
+.notice_container .menu_bar { width: 100%; height: 32px; border-bottom: 3px solid #1A7CB6; }
+.notice_container .notice_content { padding: 32px 80px 24px; white-space: pre-line; text-align: center; font-size: 21px; line-height: 1.7; color: #000000; }
+.notice_container .notice_btn_list { display: flex; padding: 0 80px 32px; justify-content: center; }
+.notice_container .notice_btn_list button { padding: 10px 60px; border-radius: 8px; font-size: 18px; border: 1px solid #dedede; outline: none; cursor: pointer; }
+.notice_container .notice_btn_list button:first-child { margin-right: 12px; font-weight: bold; border: 1px solid #1A7CB6; background-color: #ffffff; color: #1A7CB6; }
+.notice_container .notice_btn_list button:last-child { background-color: #dedede; }
+
+@media screen and (max-width: 1800px) {
+    .wrap .container .item .content { width: 60%; }
+}
+
+@media screen and (max-width: 1600px) {
+    .wrap .container .item .title_sub { font-size: 20px; height: 44px; margin-bottom: 16px; }
+    .wrap .container .item .title_main { font-size: 44px; margin-bottom: 52px; }
+    .wrap .container .item .content { width: 55%; }
+    .wrap .container .item .content .mute_off_btn { right: -100px; font-size: 52px; }
+    .wrap .container .item .folder { left: -260px; transform: scale(0.8); }
+    .wrap .container .item .warning { bottom: 80px; right: -352px; transform: scale(0.8); }
+}
+
+@media screen and (max-width: 1140px) {
+    header { padding: 0; height: 10%; text-align: center; order: 2; }
+    header a { width: 160px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+    .wrap .container { max-height: unset; height: 100%; padding: 160px 60px 40px; }
+    .wrap .container .item { margin-top: 0; }
+    .wrap .container .item .title_sub { font-size: 18px; height: 42px; }
+    .wrap .container .item .title_main { font-size: 30px; margin-bottom: 28px; }
+    .wrap .container .item .content { width: 100%; box-shadow: 4px 4px 1px #1A7CB6; }
+    .wrap .container .item .content .mute_off_btn { top: -42px; right: 0; font-size: 30px; }
+    .wrap .container .item .content .menu_bar { padding: 6px 16px; }
+    .wrap .container .item .content .menu_bar i { font-size: 14px; top: 1px; }
+    .wrap .container .item .content .menu_bar i.xi-close { top: 3px; }
+    .wrap .container .item .content .video_box { padding: 20px; }
+    .wrap .container .item .folder { top: unset; left: -28px; bottom: -330px; transform: scale(0.6); }
+    .wrap .container .item .warning { bottom: -230px; right: -50px; transform: scale(0.8); }
+}
+
+@media screen and (max-width: 767px) {
+    header a { width: 130px; top: 60%; }
+    .wrap .container { padding: 100px 52px 40px; }
+    .wrap .container .item .folder { left: -40px; bottom: -280px; transform: scale(0.5); }
+    .wrap .container .item .warning { bottom: -192px; right: -90px; transform: scale(0.6); }
+
+    .notice_container { width: 90%; }
+    .notice_container .notice_content { padding: 32px 0 24px; font-size: 17px; }
+    .notice_container .notice_btn_list { padding: 0 0 32px; }
+    .notice_container .notice_btn_list button { padding: 8px 28px; font-size: 17px; }
+}
+
+@media screen and (max-width: 420px) {
+    .wrap .container { padding: 92px 20px 40px; }
+    .wrap .container .item .title_sub { padding: 8px 20px; font-size: 17px; height: 37px; }
+    .wrap .container .item .title_main { margin-bottom: 20px; font-size: 26px; }
+    .wrap .container .item .folder { top: unset; left: -32px; bottom: -300px; }
+    .wrap .container .item .warning { bottom: -184px; right: -79px; transform: scale(0.65); }
+    .wrap .container .item .warning .notice { padding: 20px; }
+}
+
+@media screen and (max-width: 360px) {
+    .wrap .container { padding: 80px 20px 40px; }
+    .wrap .container .item .title_sub { font-size: 15px; height: 33px; margin-bottom: 12px; }
+    .wrap .container .item .title_main { margin-bottom: 20px; font-size: 23px; }
+    .wrap .container .item .content .mute_off_btn { top: -34px; right: -4px; font-size: 24px; }
+    .wrap .container .item .folder { bottom: -260px; left: -40px; transform: scale(0.35); }
+    .wrap .container .item .warning { bottom: -172px; right: -104px; transform: scale(0.5); }
+}

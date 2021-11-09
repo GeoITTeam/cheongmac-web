@@ -1,0 +1,443 @@
+@charset "utf-8";
+
+/*
+ * File       : pass.css
+ * Author     : SMART GEO
+ * Guideline  : -
+ * Update : 2021-10-21
+ *
+ * Dependency :  인증관련 스타일
+ *
+ * SUMMARY:
+ * 01) 인증창 스타일
+ */
+
+/* **************************************** *
+ * 01) 인증창 스타일
+ * **************************************** */
+@keyframes opacity_rotale1 {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0;
+        transform: rotate(-325deg);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(0);
+    }
+}
+
+#pass_modal_wrap {
+    display: none;
+    position: fixed;
+    z-index: 50001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    font-family: 'NanumSquare', 'Noto Sans KR', sans-serif;
+    color: #414144;
+    background: rgba(0, 0, 0, 0.5);
+
+}
+#pass_modal_wrap .pass_modal_inner {
+    position: absolute;
+    background-color: white;
+    border: none;
+    width: 80%;
+    height: 80%;
+    max-width: 1140px;
+    max-height: 780px;
+    top: 50%;
+    left: 50%;
+    border-radius: 40px;
+    filter: drop-shadow(2px 2px 5px rgba(209, 209, 209, 0.35));
+    overflow: hidden;
+    transform: translate(-1320px, -50%);
+    transition: transform 0.3s ease-out;
+}
+#pass_modal_wrap.on .pass_modal_inner {
+    transform: translate(-50%, -50%);
+}
+#pass_modal_wrap .pass_close {
+    position: absolute;
+    top: 50px;
+    right: 70px;
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 100;
+    color: black;
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+#pass_modal_wrap.on .pass_close {
+    opacity: 1;
+    animation: opacity_rotale1 1.4s;
+}
+#pass_modal_wrap .pass_close:before {
+    content: '';
+    width: 24px;
+    height: 2px;
+    background: #333333;
+    transform: rotate(
+            225deg
+    );
+    top: 12px;
+    left: 2px;
+    position: absolute;
+    transition: transform 2s;
+}
+#pass_modal_wrap .pass_close:hover:before{
+    transform: rotate(
+            540deg
+    );
+    transition: transform 2s;
+}
+#pass_modal_wrap .pass_close:after {
+    content: '';
+    width: 24px;
+    height: 2px;
+    background: #333333;
+    transform: rotate(
+            -225deg
+    );
+    top: 12px;
+    left: 2px;
+    position: absolute;
+    transition: transform 2s;
+}
+#pass_modal_wrap .pass_close:hover:after{
+    transform: rotate(
+            90deg
+    );
+    transition: transform 2s;
+}
+#pass_modal_wrap #pass_view{
+    position: relative;
+    overflow: hidden;
+    background: white;
+    width: 100%;
+    height: 100%;
+}
+#pass_modal_wrap .view_bar{
+    position: relative;
+    height: 102px;
+}
+#pass_modal_wrap .bar_menu {
+    width: 100%;
+    padding: 42px 70px 32px;
+}
+#pass_modal_wrap .view_text{
+    position: relative;
+    overflow-y: scroll;
+    opacity: 0;
+    margin: 20px 70px;
+    background: white;
+    border-radius: 15px;
+    height: calc(100% - 180px);
+}
+#pass_modal_wrap.on .view_text {
+    opacity: 1;
+    animation: opacity_delay1 0.8s;
+}
+#pass_modal_wrap .menu_title{
+    font-family: "Noto Sans KR";
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 30px;
+    color: #333333;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+#pass_modal_wrap .menu_title span{
+    margin-right: 14px;
+}
+#pass_modal_wrap .menu_title span:before{
+    content: '';
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 28px;
+    height: 40px;
+    display: inline-block;
+}
+#pass_modal_wrap .menu_title .ic_color7_1:before{
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_pass_top7_1.png') center center/cover no-repeat;
+    mix-blend-mode: multiply;
+}
+#pass_modal_wrap .contents_doc::-webkit-scrollbar { display: none;}
+#pass_modal_wrap .contents_doc::-webkit-scrollbar-track { display: none; }
+#pass_modal_wrap .contents_doc::-webkit-scrollbar-thumb {
+    display: none;
+}
+#pass_modal_wrap .contents_doc::-webkit-scrollbar-button { display: none; }
+#pass_modal_wrap .contents_doc {
+    position: relative;
+    overflow: scroll;
+    margin: 0 auto;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#pass_modal_wrap .document_box {
+    padding: 30px 25px 150px;
+    background: #F5F5F5;
+    border: 1px solid #E0E0E0;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+#pass_modal_wrap .info_box_type6 {
+    position: relative;
+    overflow: hidden;
+    display: block;
+    min-height: 60px;
+    margin-top: 10px;
+    padding: 22px 26px;
+}
+#pass_modal_wrap .box_bullet01 {
+    margin: 10px 0 5px 0;
+    display: block;
+    overflow: hidden;
+    font-size: 12px;
+    font-family: 'Noto Sans KR';
+    color: #727272;
+}
+#pass_modal_wrap .box_bullet01 li {
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 140%;
+    text-align: center;
+    color: #444444;
+}
+#pass_modal_wrap .box_bullet01 li:before {
+    content: '';
+    position: relative;
+    display: inline-block;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 14px;
+    margin-right: 6px;
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_root10_alert.png') center center/cover no-repeat;
+}
+#pass_modal_wrap .box_bullet01 li:nth-child(2):before {
+    display: none;
+}
+
+#pass_modal_wrap .text-dark_naver {
+    color: #40A761;
+}
+#pass_modal_wrap .text-dark_kakao {
+    color: #ecc129;
+}
+#pass_modal_wrap .joins_box_di {
+    clear: both;
+    overflow: hidden;
+    max-width: 840px;
+    margin: 30px auto;
+}
+#pass_modal_wrap .joins_box_di li {
+    display: inline-block;
+    float: left;
+    width: 50%;
+    padding: 0 7px;
+}
+#pass_modal_wrap .joins_box_di li .join_area {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid #D5D5D5;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-width: 390px;
+    padding-top: 68px;
+}
+#pass_modal_wrap .joins_box_di li .join_area > .jon_imgall,
+#pass_modal_wrap .joins_box li .join_area > .jon_imgall:before {
+    display: inline-block;
+    width: 108px;
+    height: 108px;
+    position: relative;
+
+}
+#pass_modal_wrap .joins_box_di li .join_area > .naver {
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_pass_naver.png') center center/cover no-repeat;
+    top: 20px;
+
+}
+#pass_modal_wrap .joins_box_di li .join_area > .kakao {
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_pass_kakao.png') center center/cover no-repeat;
+    top: 20px;
+}
+#pass_modal_wrap .joins_box_di li .join_area > .sTit {
+    position: relative;
+    margin: 32px 0 22px;
+    letter-spacing: -0.05em;
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 26px;
+    text-align: center;
+    color: #000000;
+}
+#pass_modal_wrap .joins_box_di li .join_area > span {
+    display: block;
+    text-align: center;
+}
+#pass_modal_wrap .joins_box_di li .join_area > .cont {
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 19px;
+    text-align: center;
+    color: #000000;
+    padding: 15px 5px 5px;
+}
+#pass_modal_wrap .joins_box_di li .join_area > .link_tab {
+    padding: 10px 0 56px;
+}
+#pass_modal_wrap .btn_s_box_01 {
+    width: 80%;
+    height: 40px;
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 19px;
+    text-align: center;
+    cursor: pointer;
+    max-width: 240px;
+    border-radius: 50px;
+}
+#pass_modal_wrap .naver_type {
+    color: white;
+    background: #4DAA5F;
+}
+#pass_modal_wrap .kakao_type {
+    color: #060707;
+    background: #F7E000;
+}
+#pass_modal_wrap #pass_view{
+    background: transparent;
+}
+.display_m {
+    display: none !important;
+}
+
+@media screen and (max-width: 1140px){
+    #pass_modal_wrap .pass_modal_inner {
+        width: 0;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        transform: none;
+        top: 0;
+        left: 0;
+        border-radius: 0;
+        transition: width 0.3s ease-out;
+    }
+    #pass_modal_wrap.on .pass_modal_inner {
+        width: 100%;
+        height: 100%;
+        transform: none;
+    }
+    #pass_modal_wrap .pass_close {
+        top: 22px;
+        right: 20px;
+    }
+    #pass_modal_wrap .pass_close:before,
+    #pass_modal_wrap .pass_close:after{
+        width: 20px;
+    }
+    #pass_modal_wrap .view_bar{
+        height: 70px;
+    }
+    #pass_modal_wrap .bar_menu {
+        padding: 0;
+        background: #FFFFFF;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    #pass_modal_wrap .menu_title{
+        padding: 20px;
+        font-size: 20px;
+    }
+    #care_modal_wrap .menu_title span{
+        width: 30px;
+        height: 26px;
+        margin-right: 4px;
+    }
+    #pass_modal_wrap .menu_title span:before{
+        width: 20px;
+        height: 30px;
+    }
+    #pass_modal_wrap .info_box_type6{
+        padding: 22px 0;
+    }
+    #pass_modal_wrap .joins_box_di{
+        overflow: scroll;
+    }
+    #pass_modal_wrap .joins_box_di::-webkit-scrollbar { display: none;}
+    #pass_modal_wrap .joins_box_di::-webkit-scrollbar-track { display: none; }
+    #pass_modal_wrap .joins_box_di::-webkit-scrollbar-thumb {
+        display: none;
+    }
+    #pass_modal_wrap .joins_box_di::-webkit-scrollbar-button { display: none; }
+    #pass_modal_wrap .joins_box_di li{
+        padding: 0;
+        height: 100%;
+    }
+    #pass_modal_wrap .joins_box_di li:nth-child(1){
+        padding-right: 6px;
+    }
+    #pass_modal_wrap .joins_box_di li .join_area > .jon_imgall,
+    #pass_modal_wrap .joins_box li .join_area > .jon_imgall:before{
+        width: 78px;
+        height: 78px;
+        top: 50px;
+    }
+    #pass_modal_wrap .joins_box_di li .join_area > .sTit{
+        font-size: 16px;
+        margin: 62px 0 0;
+    }
+    #pass_modal_wrap .joins_box_di li .join_area > .cont{
+        font-size: 12px;
+        line-height: 16px;
+    }
+    #pass_modal_wrap .btn_s_box_01{
+        font-size: 12px;
+        height: 35px;
+    }
+    #pass_modal_wrap .box_bullet01 li {
+        font-size: 16px;
+    }
+    #pass_modal_wrap .joins_box_di li .join_area{
+        padding-top: 0;
+        border-radius: 8px;
+    }
+    #pass_modal_wrap .joins_box_di li .join_area > .link_tab{
+        padding: 26px 0 40px;
+    }
+    #pass_modal_wrap .document_box {
+        padding: 20px 15px 150px;
+        height: 100vh;
+    }
+}

@@ -1,0 +1,280 @@
+<?php
+// 모바일 체크
+$mAgent = array("iPhone","iPod","Android","Blackberry",
+    "Opera Mini", "Windows ce", "Nokia", "sony" );
+$chkMobile = false;
+for($i=0; $i<sizeof($mAgent); $i++){
+    if(stripos( $_SERVER['HTTP_USER_AGENT'], $mAgent[$i] )){
+        $chkMobile = true;
+        break;
+    }
+}
+
+// 하단 페이징 블록 갯수
+$list_range = 8;
+$page_range = 10;
+
+if($chkMobile){
+    $list_range = 4;
+    $page_range = 5;
+}
+
+// 로그인 유무 확인
+$ss_id = $_SESSION['ss_id'];
+$session_check = false;
+if(empty($ss_id)){
+    $session_check = true;
+}
+
+// 추가설정
+include_once('modal_reserve.php');
+include_once('modal_reserve_write.php');
+include_once('module_reserve.php');
+?>
+<link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+/>
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/reserve.css"/>
+<div id="chk_modal" class="chk_wrap" style="display:none;">
+    <div class="chk_content">
+        <span id="chk_close" class="chk_close">&times;</span>
+        <div class="chk_title">비밀번호 확인</div>
+        <div class="chk_input">
+            <input type="text" id="uid_input">
+            <input type="password" id="pw_password" name="pw" class="input_id"
+                   placeholder="게시글 비밀번호를 입력해 주세요."
+                   onkeyup="if(window.event.keyCode==13){pw_chk()}"/>
+        </div>
+        <button type="submit" id="chk_result" class="btn_normal" onclick="pw_chk()">확인</button>
+    </div>
+</div>
+<div class="w_wrap counseling">
+    <div id="reserve_search_list" class="content">
+        <div id="counseling" class="modal_div">
+            <span class="close" onclick="goMobileClose()">&times;</span>
+            <div class="modal_new_title_wrap">
+                <div class="modal_new_title"><div class="ic_color6_1"></div>의료진 상담 문의</div>
+                <span class="modal_new_content">
+                            청맥 의료진 7인이 직접 답변을 드립니다.<br>
+                        </span>
+            </div>
+            <div class="counselprocess">
+                <div class="full">
+                    <input type="text" id="counsel_text" class="counsel_text" name="post_title"
+                           autocomplete="off"
+                           placeholder="클릭시 직접 문의가능"
+                    />
+                    <div id="counsel_select" class="counsel_select select_wrap">
+                        <ul class="select_ul">
+                            <li>
+                                <div class="option type1 value1">
+                                    <div class="icon"></div>
+                                    <p>하지정맥류 진료 문의</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="option type1 value2">
+                                    <div class="icon"></div>
+                                    <p>하지정맥류 수술 문의</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="option type1 value3">
+                                    <div class="icon"></div>
+                                    <p>수술비용 문의</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="option type1 value4">
+                                    <div class="icon"></div>
+                                    <p>자궁근종색전술 문의</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="select_arrow"></div>
+                </div>
+                <div class="full">
+                    <label><input type="radio" id="post_id1" class="counsel_radio" name="post_id"
+                                  value="1"
+                                  checked="checked">
+                        <div class="customRadio">
+                        </div>
+                        공개글
+                    </label>
+                    <label><input type="radio" id="post_id2" class="counsel_radio" name="post_id"
+                                  value="2">
+                        <div class="customRadio">
+                        </div>
+                        비공개글
+                    </label>
+                    <input type="password" id="counsel_passwd" class="counsel_passwd"
+                           name="post_passwd"
+                           placeholder="비번">
+                </div>
+                <div class="full">
+                    <input type="text" class="counsel_input" name="post_username"
+                           placeholder="성함">
+                    <input type="text" class="counsel_input" name="post_usertel"
+                           onkeyup="inputPhoneNumber(this)"
+                           placeholder="연락처">
+                </div>
+                <div class="full">
+                        <textarea rows="3" id="counsel_content"
+                                  class="counsel_content" name="post_content"
+                                  placeholder="내용"></textarea>
+                </div>
+                <button class="counsel_save" onclick="goCounselSave(1)">
+                    상담하기
+                </button>
+                <p id="privacy_chk">
+                    <input type="checkbox" id="privacy_checkbox" name="privacy_chk">
+                    개인정보 수집 및 이용동의
+                    <a href="<?= URL_MENU_10 ?>/10.php" target="_blank">[보기]</a>
+                </p>
+            </div>
+        </div>
+        <div id="counselingLine"></div>
+        <div class="search_bar">
+                <select id="ex_select" name="s_scroll">
+                    <option value="both" selected>통합</option>
+                    <option value="subject">제목</option>
+                    <option value="contents">내용</option>
+                    <option value="name">성함</option>
+                </select>
+                <span class="division_line"></span>
+                <input type="text" id="br_search" name="s_key" value="" class="search_word"/>
+                <button class="search_btn" onclick="reserveList(1)"/>
+        </div>
+        <p id="counsel_btn" class="counsel_btn" onclick="reserve_write_modal_open('reserve_write_view');">
+            <a>
+                상담하기
+            </a>
+        </p>
+        <div class="search_check_result">
+            총&nbsp;<strong id="row_num"></strong>개의 글이 검색되었습니다.
+        </div>
+        <ul class="div_th">
+            <li class="cont">내용</li>
+            <li class="answer">답변여부</li>
+            <li class="writer">작성자</li>
+            <li class="date">날짜</li>
+            <li class="hit">조회수</li>
+        </ul>
+        <div id="reserve_list" class="section_list">
+        </div>
+        <p id="paging_list" class="paging">
+        </p>
+    </div>
+</div>
+<form name="form3" method="post">
+    <input type="hidden" name="idx" value="">
+    <input type="hidden" name="s_scroll" value="">
+    <input type="hidden" name="s_key" value="">
+    <input type="hidden" name="reserve_num" value="">
+    <input type="hidden" name="page" value="<?= $board_page ?>">
+</form>
+<script>
+    window.onload = function () {
+        let s_scroll = '';
+
+        if ( s_scroll == 'contents' ) {
+            $("label[for='ex_select']").text("내용");
+            $("#ex_select").val("contents").prop("selected", true);
+        } else if ( s_scroll == 'subject' ) {
+            $("label[for='ex_select']").text("제목");
+            $("#ex_select").val("subject").prop("selected", true);
+        } else if ( s_scroll == 'name' ) {
+            $("label[for='ex_select']").text("성함");
+            $("#ex_select").val("name").prop("selected", true);
+        } else {
+            $("label[for='ex_select']").text("통합");
+            $("#ex_select").val("both").prop("selected", true);
+        }
+    }
+
+    // 내부값 변동시 작동 확인
+    $(document).ready(function (){
+
+        // 전처리
+        reserveList(1);
+
+        // 검색 확인
+        $('#br_search').on('keyup',function(key){
+            if(key.keyCode==13) {
+                $('.search_btn').trigger('click');
+                $('.search_check_result').addClass('on');
+
+                setTimeout(function() {
+                    $('.search_check_result').removeClass('on');
+                }, 500);
+            }
+        });
+
+        $('.search_btn').on('click',function(){
+            $('.search_check_result').addClass('on');
+            setTimeout(function() {
+                $('.search_check_result').removeClass('on');
+            }, 500);
+        });
+
+        // 모바일 변화용
+        // 1. resize 버그 방지를 위한  reload 처리
+        $(window).on('resize',resize_reload);
+
+        // 2. radio 값 변동 적용
+        $('#counsel_passwd').hide();
+        $('.counsel_radio').on('change',function(e){
+            switch(e.target.value){
+                case "1":
+                    $('#counsel_passwd').val('');
+                    $('#counsel_passwd').hide();
+                    break;
+                case "2":
+                    $('#counsel_passwd').show();
+                    break;
+            }
+        });
+
+        // 3. customSelect script
+        let checkFocus = false;
+
+        $('#counsel_text').on('focus',function(){
+            $('#counsel_select').addClass('on');
+            checkFocus = true;
+        });
+
+        $('#counsel_text').on('blur',function(){
+            $('#counsel_select').removeClass('on');
+        });
+
+        $(".select_ul li").click(function(){
+            let currentele = $(this).children('div').children('p').text();
+
+            $("#counsel_text").val(currentele.trim());
+
+            $('#counsel_select').removeClass('on');
+
+        });
+
+        $('.select_arrow').on('click',function(e){
+
+            if(checkFocus){
+
+                checkFocus = false;
+
+            }else{
+
+                if($('#counsel_select').hasClass('on')){
+
+                    $('#counsel_select').removeClass('on');
+
+                }else{
+                    $('#counsel_select').addClass('on');
+                }
+            }
+
+        });
+    });
+</script>

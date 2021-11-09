@@ -1,0 +1,327 @@
+<?php
+include_once('../head.php');
+include_once('../page_chk.php');
+?>
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/sub.css"/>
+<div class="history_wrap">
+    <div class="history_container">
+        <?php
+        include_once('../page_top.php');
+        ?>
+        <div class="layout">
+            <!-- 2021 -->
+            <div class="item full_width">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_9.png">
+                    </div>
+                </div>
+                <div class="content now">
+                    <h1 class="txt-ani"><span class="point">2021</span></h1>
+                    <h2 class="txt-ani">하지정맥류 수술 <span class="point">33,333례</span> 달성!</h2>
+                    <ul>
+                        <div class="month">11월</div>
+                        <div class="list">
+                            <li class="point">41회 대한정맥학회 발표</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">07월</div>
+                        <div class="list">
+                            <li class="point">하지정맥류 라스트수술 3,000례 달성
+                                (Laser Assisted Sclero Therapy)
+                            </li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">05월</div>
+                        <div class="list">
+                            <li class="point">하지정맥류 수술 33,333례 달성</li>
+                            <li>클라리베인 부산교육센터</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>대한혈관외과학회 춘계학술대회 ‘우수상’수상</li>
+                            <li>73회 혈관외과 학회 발표 " L A S T "</li>
+                            <li>40회 대한정맥학회 발표 </li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2020 -->
+            <div class="item mt-260">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_8.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani"><span class="point">2020</span></h1>
+                    <h2 class="txt-ani">하지정맥류 수술
+                        <span class="point">30,000례</span> 돌파!</h2>
+                    <ul>
+                        <div class="month">10월</div>
+                        <div class="list">
+                            <li class="point">하지정맥류 수술건수 30,000례</li>
+                            <li class="point">ASVS 아시아혈관외과학회(Korea) - LAST(라스트)
+                                : laser assisted sclero therapy
+                                '열화학적 복재정맥폐쇄술' 발표. 은상 수상
+                            </li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>스타메드에서 선정한 고주파 정맥내막 폐쇄술
+                                VENISTAR 100례 달성 및
+                                “부산, 경남지역 최우수센터”</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">02월</div>
+                        <div class="list">
+                            <li>대구청맥병원 오픈</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2019 -->
+            <div class="item align_left">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_7.png">
+                    </div>
+                </div>
+
+                <div class="content">
+                    <h1 class="txt-ani">2019</h1>
+                    <ul class="mt40">
+                        <div class="list">
+                            <li>메드트로닉 코리아에서 선정한 베나실 수술
+                                2,000례 달성 및 “베나실 수술 최우수 기관”
+                            </li>
+                            <li>유펙스메드에서 선정한 정맥폐쇄술
+                                클라리베인 200례 달성 및 클라리베인 전문 의료기관
+                            </li>
+                            <li>메드트로닉 코리아에서 선정한
+                                베나실 수술 500례 달성 및 “최우수 의료기관”
+                            </li>
+                            <li>혈관전용 CT기 도입</li>
+                            <li>혈관조영기 Canon Angiography System 도입</li>
+                            <li>초음파 진단장비 PHILIPS 사의 System 도입</li>
+                            <li>분당 서울대병원, 강남성모병원 출장교육</li>
+                            <li>대한혈관외과 학회 라이브 수술 3례</li>
+                            <li>아시아 혈관외과 학회 공식 초청 라이브 수술 2례</li>
+                            <li>대한정맥학회(베나실) 초청 라이브 수술</li>
+                            <li>고위결찰술, 새로운 MOCA 학회 발표</li>
+                            <li>동정맥루, 말초삽입형 중심정맥관 진료과목 확장</li>
+                            <li>케모포트, 자궁근종 색전술 진료과목 확장</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2018 -->
+            <div class="item mt-600">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container align_right">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_6.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani"><span class="point">2018</span></h1>
+                    <h2 class="txt-ani">하지정맥류 수술
+                        <span class="point">20,000례</span> 돌파!</h2>
+                    <ul>
+                        <div class="month">07월</div>
+                        <div class="list">
+                            <li class="point">하지정맥류 수술건수 20,000례</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>청맥병원 부산점 확장이전
+                                (서면역 2번 출구)</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2015 -->
+            <div class="item align_left">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_5.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani">2015</h1>
+                    <ul class="mt40">
+                        <div class="month">07월</div>
+                        <div class="list">
+                            <li class="point">청맥외과 부산점
+                                (전문의 3인 진료 시스템)</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>청맥외과 울산점
+                                (전문의 2인 시스템)</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2014 -->
+            <div class="item mt-520">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container align_right">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_4.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani"><span class="point">2014</span></h1>
+                    <h2 class="txt-ani">하지정맥류 수술
+                        <span class="point">10,000례</span> 돌파!</h2>
+                    <ul>
+                        <div class="month">11월</div>
+                        <div class="list">
+                            <li class="point">하지정맥류 수술건수 10,000례</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2012 -->
+            <div class="item align_left">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_3.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani">2012</h1>
+                    <ul class="mt40">
+                        <div class="month">05월</div>
+                        <div class="list">
+                            <li>청맥외과 울산점 개원</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2011 -->
+            <div class="item mt-400">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container align_right">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_2.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani">2011</h1>
+                    <ul class="mt40">
+                        <div class="month">11월</div>
+                        <div class="list">
+                            <li>청맥외과 부산점 확장이전
+                                (전문의 2인 진료 시스템)</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <!-- 2010 -->
+            <div class="item align_left mb_0">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_1.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani">2010</h1>
+                    <ul class="mt40">
+                        <div class="month">12월</div>
+                        <div class="list">
+                            <li>녹산 이주민노동자
+                                일요일 무료진료소 개원</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>부산 청맥의원 오픈</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="history_ending">
+    <div class="anime_img_wrap">
+        <div class="anime_img_container">
+            <img src="<?=ST_CONTENTS_URL?>/page_1_4_0.png">
+        </div>
+    </div>
+</div>
+<script>
+    $(window).ready(function () {
+        anime_txt();
+
+        img_body_maker();
+        anime_img();
+
+        $(window).scroll(function (e) {
+            let s = $(window).scrollTop();	// 현재 window scrollTop
+            if (s > 50) {
+                anime_txt();
+            }
+            if (s > 200) {
+                anime_img();
+            }
+        });
+
+        function anime_txt() {
+            $(".history_wrap .history_container .txt-ani").each(function () {
+                let w_t = $(window).scrollTop() + $(window).height();
+                let i_t = $(this).offset().top;
+                if (w_t > i_t + 200) {
+                    $(this).addClass("txt-aniload");
+                }
+            })
+        }
+
+        function img_body_maker() {
+            $(".history_wrap .history_container .anime_img_wrap").not(".history_wrap .history_container .anime_img_wrap.avia_animated_image").each(function () {
+                $(this).find("img").wrap("<div class='img_body'>");
+                let overlap_html = "<div class='img_overlap'></div>";
+                $(this).find(".img_body").append(overlap_html);
+            });
+        }
+
+        function anime_img() {
+            $(".history_wrap .history_container .anime_img_container .img_body").each(function () {
+                let check = $(this).data("check");
+                if (check != "yes") {
+                    let $this = $(this);
+                    let time = $this.parent(".anime_img_container").data("time");
+                    let w_t = $(window).scrollTop() + $(window).height();
+                    let i_t = $this.offset().top;
+
+                    if (w_t > i_t + 200) {
+                        $(this).data("check", "yes");
+                        if (time) {
+                            setTimeout(function () {
+                                $this.addClass("active");
+                            }, time)
+                        }
+                        else {
+                            $this.addClass("active");
+                        }
+                    }
+                }
+            })
+        }
+
+    });
+</script>
+<?php
+include_once('../footer.php');
+?>
