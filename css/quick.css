@@ -151,6 +151,13 @@
     text-align: center;
     padding: 2px 26px;
 }
+.new_modal_popup .info_ref:before{
+    content:'*';
+    position: relative;
+    display: inline-block;
+    top: 4px;
+    margin-right: 2px;
+}
 .new_modal_popup .contant_tel{
     width: 70%;
     display: inline-flex;

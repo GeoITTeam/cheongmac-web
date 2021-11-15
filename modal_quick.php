@@ -30,7 +30,7 @@
                         <span class="info_contant">오전 9시 ~ 오후 1시</span>
                         <span class="info_title">점심시간</span>
                         <span class="info_contant">오후 1시 ~ 오후 2시</span>
-                        <span class="info_ref">* 일요일 및 공휴일은 휴진</span>
+                        <span class="info_ref">일요일 및 공휴일은 휴진</span>
                     </div>
                 </div>
             </div>
