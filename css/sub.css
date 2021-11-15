@@ -515,6 +515,7 @@
 .information_wrap .information_container .m_layout .outer .info_box #m_map{width: 100%; height: 150px; border-top-left-radius: 8px; border-top-right-radius: 8px;}
 .information_wrap .information_container .m_layout .outer .info_box .icon.p_20{padding: 20px 0 20px 20px;}
 .information_wrap .information_container .m_layout .outer .info_box .desc.p_20{padding: 20px 20px 20px 0;}
+.information_wrap .information_container .m_layout .outer .info_box .desc.p_20 p span.bold{font-size: 16px;    letter-spacing: -0.5;}
 .information_wrap .information_container .m_layout .outer .info_box .desc p .bold{position: relative; font-weight: 700;color: #333333;}
 
 @media screen and (max-width: 2040px) {
@@ -939,12 +940,12 @@
     .information_wrap .information_container .m_layout .outer .inner { padding: 32px 24px; }
     .information_wrap .information_container .m_layout .outer .inner .title { text-align: left; font-size: 21px; font-weight: bold; line-height: 1; margin-bottom: 24px; }
     .information_wrap .information_container .m_layout .outer .inner .icon_asterisk { position: relative; top: -1px; width: 6px; margin-right: 2px; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 { text-align: left; color: #232120; font-size: 24px; line-height: 1.4; font-weight: bold; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 { text-align: center; color: #232120; font-size: 24px; line-height: 1.4; font-weight: bold; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk { position: relative; display: inline-block; margin-right: 2px; color: #5577CE; width: 64px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk.active:before { right: 0; width: 0; transition: width 1.1s ease-in-out; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk.active:after { animation: typo01-after 1s ease-in-out; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h3 { text-align: left; font-size: 14px; color: #666666; margin-top: 8px; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 52px; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h3 { text-align: center; font-size: 14px; color: #666666; margin-top: 8px; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 0; margin-bottom: 6px;}
     .information_wrap .information_container .m_layout .outer.process { margin-top: -8px; }
     .information_wrap .information_container .m_layout .outer.process .inner .content .process_step { position: relative; display: flex; justify-content: space-between; flex-wrap: wrap; }
     .information_wrap .information_container .m_layout .outer.process .inner .content .process_step .item { position: relative; width: 18%; padding-bottom: 18%; margin-right: 2%; border-radius: 50%; background-color: #E9E9E9; transition: all .4s; }
@@ -1303,7 +1304,7 @@
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item.active svg { width: 46%; height: 24px; }
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item .subject { font-size: 10px; }
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item.active .subject { font-size: 11px; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 38px; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 0; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 { font-size: 17px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk { width: 45px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1.notice { margin-bottom: 0; }

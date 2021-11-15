@@ -51,7 +51,7 @@
                 <div class="m_info">
                     <p class="naver" onclick="location.href='https://map.naver.com/v5/search/%EB%B6%80%EC%82%B0%EC%B2%AD%EB%A7%A5%EB%B3%91%EC%9B%90/place/13350806?c=14366796.8940400,4185213.3403052,16,0,0,0,dh'"><span></span>네이버 길찾기</p>
                     <p class="location" onclick="modal_open('new_modal_location')"><span></span>오시는길 안내</p>
-                    <p class="time" onclick="modal_open('new_modal_information')"><span></span>진료시간 안내</p>
+                    <p class="time" onclick="modal_open('new_modal_information')"><span></span>청맥 진료 안내</p>
                 </div>
             </div>
         </div>

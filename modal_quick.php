@@ -1,7 +1,7 @@
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/quick.css"/>
 <div id="modal_wrap" class="modal">
     <div class="modal_inner">
-        <span class="close">&times;</span>
+        <span class="close"></span>
         <div id="new_modal_information" class="modal_div">
             <div class="div_wrap">
                 <div class="wrap_title">
@@ -75,7 +75,7 @@
                         </div>
                         <div class="icon_card" onclick="sns_select(1)">
                             <div class="card_img"></div>
-                            <span class="card_title">유튜브 채널</span>
+                            <span class="card_title">유튜브</span>
                         </div>
                     </div>
                 </div>

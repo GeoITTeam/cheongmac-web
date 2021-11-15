@@ -36,8 +36,8 @@ $save_url = $_GET["save_url"];
         }
 
         // 그래도 없으면 최상위 페이지로 이동
-        $save_url = 'https://yeshazi.com/index.php';
-        /*$save_url = 'http://localhost/index.php';*/
+        /*$save_url = 'https://yeshazi.com/index.php';*/
+        $save_url = 'http://localhost/index.php';
 
     }
 
