@@ -279,6 +279,19 @@
                 ?>
                 let checkUrl = '<?=$check_type[0]?>';
 
+                // patientName 가공하기
+                let fixPatientName = dataActive.patientName;
+                let checkPatientName = true;
+
+                if(fixPatientName){
+                    fixPatientName =
+                        fixPatientName.substr(0, 1)
+                        + "<span class=\"ic_hidden small\"></span>"
+                        + fixPatientName.substr(2, fixPatientName.length - 1);
+                }else{
+                    checkPatientName = false;
+                }
+
                 // 랜더링
                 insertData += "" +
                     "<span id=\"view_bar\" class=\"view_bar\">" +
@@ -355,15 +368,7 @@
                     "       </div>" +
                     "   </div>" +
                     "</span>" +
-                    "<div class=\"view_text\">" +
-                    "   <div id=\"text_img_mobile\" class=\"text_img\">";
-                if(dataActive.detailUrl != ''){
-                    insertData += "" +
-                        "       <img class=\"img_thumbnail\" src=\"" + dataActive.detailUrl + "\">";
-                }
-                insertData += "" +
-                    "   </div>" +
-                    "   <div class=\"wrap_text\">" +
+                    "<div class=\"view_title\">" +
                     "      <h3 class=\"text_title\">" + titleSplit[1] +
                     "     </h3>" +
                     "       <div class=\"text_line\"></div>" +
@@ -372,10 +377,28 @@
                     "           <span class=\"data_bar\"></span>"+
                     "           <span class=\"data_hit\">조회수 "+ dataActive.ref +"</span>" +
                     "       </p>" +
+                    "</div>" +
+                    "<div class=\"view_text\">" +
+                    "   <div id=\"text_img_mobile\" class=\"text_img\">";
+                if(dataActive.detailUrl != ''){
+                    insertData += "" +
+                        "       <img class=\"img_thumbnail\" src=\"" + dataActive.detailUrl + "\">";
+                }
+                if(checkPatientName){
+                    insertData += "" +
+                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                }
+                insertData += "" +
+                    "   </div>" +
+                    "   <div class=\"wrap_text\">" +
                      "       <div id=\"text_img_pc\" class=\"text_img \">" ;
                 if(dataActive.detailUrl != ''){
                     insertData += "" +
                         "       <img class=\"img_thumbnail\" src=\"" + dataActive.detailUrl + "\">";
+                }
+                if(checkPatientName){
+                    insertData += "" +
+                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
                 }
                 insertData += "" +
                     "       </div>" +
