@@ -285,9 +285,7 @@
 
                 if(fixPatientName){
                     fixPatientName =
-                        fixPatientName.substr(0, 1)
-                        + "<span class=\"ic_hidden small\"></span>"
-                        + fixPatientName.substr(2, fixPatientName.length - 1);
+                        fixPatientName;
                 }else{
                     checkPatientName = false;
                 }
