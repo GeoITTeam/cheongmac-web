@@ -69,10 +69,10 @@
     .wrap {
         background: #FAFAFA;
     }
-    .text_img_pc .text_patientName{
+    #text_img_pc .text_patientName{
         display: none;
     }
-    .text_img_mobile .text_patientName{
+    #text_img_mobile .text_patientName{
         display: block;
         position: relative;
         top: 0;
