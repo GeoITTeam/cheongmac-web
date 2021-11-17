@@ -346,7 +346,7 @@ function slide4_episode_view() {
     let maskWidth  = window.document.body.clientWidth;
 
     // 1. 모바일 헤더 숨김 및 나타나게 하기
-    $('.swiper-slide, .episode_view').on('click',function(){
+    $('.sct4 .swiper-slide, .episode_view').on('click',function(){
         $('#care_modal_wrap').css('position','relative');
 
         // 1. 사이즈별 간격 조절
