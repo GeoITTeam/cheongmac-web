@@ -945,7 +945,7 @@
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk.active:before { right: 0; width: 0; transition: width 1.1s ease-in-out; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk.active:after { animation: typo01-after 1s ease-in-out; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h3 { text-align: center; font-size: 14px; color: #666666; margin-top: 8px; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 0; margin-bottom: 6px;}
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 24px; margin-bottom: 6px; text-align: left;}
     .information_wrap .information_container .m_layout .outer.process { margin-top: -8px; }
     .information_wrap .information_container .m_layout .outer.process .inner .content .process_step { position: relative; display: flex; justify-content: space-between; flex-wrap: wrap; }
     .information_wrap .information_container .m_layout .outer.process .inner .content .process_step .item { position: relative; width: 18%; padding-bottom: 18%; margin-right: 2%; border-radius: 50%; background-color: #E9E9E9; transition: all .4s; }
@@ -1304,7 +1304,7 @@
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item.active svg { width: 46%; height: 24px; }
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item .subject { font-size: 10px; }
     .information_wrap .information_container .m_layout .outer.process.view .inner .content .process_step .item.active .subject { font-size: 11px; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 0; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet .notice { padding-left: 24px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 { font-size: 17px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1 .holiday_chk { width: 45px; }
     .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1.notice { margin-bottom: 0; }
