@@ -11,9 +11,8 @@ include_once('module_member.php');
 $mode = $_GET['mode'];
 
 // 이전페이지 기능 저장 및 이동
-$check_type = explode("/", $_SERVER['HTTP_HOST']);
-$check_domain = $check_type[0];
-$request_url = "http://$check_domain/10/01_01.php";
+$check_domain = AUTH_PAGE;
+$request_url = "$check_domain/10/01_01.php";
 $save_url = $_GET['save_url'];
 
 if(empty($save_url)){

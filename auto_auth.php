@@ -28,7 +28,7 @@ switch($state) {
     case $naver_check:
 
         // 전처리
-        $redirectURI = 'https://yeshazi.com/auto_auth.php';
+        $redirectURI = AUTH_PAGE.'/auto_auth.php';
 
         // 변수 정리
         $client_id = naver_id;
@@ -182,7 +182,7 @@ switch($state) {
     case $kakao_check:
 
         // 전처리
-        $redirectURI = 'https://yeshazi.com/auto_auth.php';
+        $redirectURI = AUTH_PAGE.'/auto_auth.php';
 
         // 변수정리
         $returnCode = $get_data["code"];

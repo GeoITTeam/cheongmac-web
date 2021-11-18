@@ -2,7 +2,7 @@
 include_once ('../config.php');
 
 $save_url = $_GET['save_url'];
-$auth_url = 'https://yeshazi.com/auto_auth.php';
+$auth_url = AUTH_PAGE.'/auto_auth.php';
 $client_id = kakao_id;
 $redirectURI = urlencode(
     $auth_url
