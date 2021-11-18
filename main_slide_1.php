@@ -27,9 +27,9 @@
     <div class="sub_popup_wrap">
         <div class="sub_popup_container">
             <span class="sub_title pc">
-                대한정맥학회 <span class="white_bold">우수상</span> 수상
+                <span class="white_bold">대한정맥학회 '우수상' 수상</span>
             <br>
-                <span class="white_bold">‘ 베나실 수술 후 부작용 사례 ’</span>
+                - 베나실 수술 후 부작용 사례 -
             </span>
             <img class="sub_img pc" src="<?=ST_MAIN_URL?>/img_main_winner.png">
             <img class="sub_img mobile" src="<?=ST_MAIN_URL?>/img_main_winner_m.png">
