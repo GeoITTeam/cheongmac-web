@@ -17,6 +17,9 @@
         <?php
     }
     ?>
+    <?php
+    if ( $_COOKIE['main_popup'] != 'close' ) {
+    ?>
     <div class="sub_popup_wrap">
         <div class="sub_popup_container">
             <span class="sub_title pc">
@@ -28,6 +31,9 @@
             <img class="sub_img mobile" src="<?=ST_MAIN_URL?>/img_main_winner_m.png">
         </div>
     </div>
+        <?php
+    }
+    ?>
     <div class="video_slide">
         <video autoplay data-keepplaying muted loop playsinline>
             <source src="<?=ST_VIDEO_URL?>/main_slide_1_bg_video.mp4" type="video/mp4"/>
