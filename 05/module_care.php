@@ -13,17 +13,17 @@
         $('.care_prev_next').removeClass('preview');
         $('html, body').css({'overflow': '', 'height': ''});
         window.scrollTo(0,checkCareScroll);
-        if(checkCareScroll != 0){
-            $("#header").removeClass("transparent");
-            $("#header").removeClass("type2");
-        }else{
-            $("#header").addClass("transparent");
-            $("#header").addClass("type2");
-        }
 
         setTimeout(function() {
             modal_wrap.style.display = 'none';
             modal_obj.style.display = 'none';
+            if(checkCareScroll != 0){
+                $("#header").removeClass("transparent");
+                $("#header").removeClass("type2");
+            }else{
+                $("#header").addClass("transparent");
+                $("#header").addClass("type2");
+            }
         }, 300);
     }
 
