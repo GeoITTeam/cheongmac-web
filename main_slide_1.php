@@ -1,5 +1,9 @@
 <div class="slide sct1" data-anchor="청맥은">
     <?php
+    include_once('./05/modal_story.php');
+    include_once('./05/module_story.php');
+    ?>
+    <?php
     if ( $_COOKIE['main_popup'] != 'close' ) {
         ?>
         <div class="main_popup_slide_wrap">
@@ -88,10 +92,23 @@
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
+                    let checkHref = false;
+                    if(popupActive[i].attfileLink != ''){
+                        checkHref = true;
+                    }
+
                     insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + slidetime[i]+ "\">\n" +
                         "                            <div class=\"popup_list\">\n" +
-                        "                                <img src=\" "+ popupActive[i].imageUrl+ "\">\n" +
-                        "                                <div class=\"desc\"><span class=\"point\">"+ titleSplit[0]  +"</span><br class=\"m_br\"><span>" + titleSplit[1]  +"</span>\n" +
+                        "                                <img ";
+                    if(checkHref){
+                        insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
+                    }
+                    insertData += " src=\" "+ popupActive[i].imageUrl+ "\">\n" +
+                        "                                <div ";
+                    if(checkHref){
+                        insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
+                    }
+                    insertData += "class=\"desc\"><span class=\"point\">"+ titleSplit[0]  +"</span><br class=\"m_br\"><span>" + titleSplit[1]  +"</span>\n" +
                         "                                </div>\n" +
                         "                            </div>\n" +
                         "                        </div>";

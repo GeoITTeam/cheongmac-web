@@ -87,3 +87,20 @@ include_once('module_story.php');
 
     });
 </script>
+<?php
+// GET에서 특정 정보 발견시 값 오픈하기
+$ss_open = $_GET['open'];
+$ss_cate = $_GET['cate'];
+
+if(empty($ss_cate)){
+    $ss_cate = 0;
+}
+if(!empty($ss_open)){
+    echo "
+        <script>
+            story_modal_open('story_view', $ss_open, $ss_cate);
+        </script>
+    ";
+}
+?>
+
