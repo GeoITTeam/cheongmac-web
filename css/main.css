@@ -141,6 +141,42 @@
 #fullpage .sct1.active .inner .pc_slogan span:nth-child(1) { animation-delay: 0.7s; }
 #fullpage .sct1.active .inner .pc_slogan span:nth-child(2) { animation-delay: 1.4s; }
 #fullpage .sct1.active .inner .pc_slogan span:nth-child(3) { animation-delay: 2.0s; }
+#fullpage .sct1 .pc{
+    display: block;
+}
+#fullpage .sct1 .mobile{
+    display: none;
+}
+#fullpage .sct1 .sub_popup_wrap {
+    position: absolute;
+    z-index: 1;
+    right: 116px;
+    bottom: 150px;
+    width: 290px;
+    height: auto;
+}
+#fullpage .sct1 .sub_popup_wrap .sub_title{
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+#fullpage .sct1 .sub_popup_wrap .sub_title .white_bold{
+    font-weight: 700;
+}
+#fullpage .sct1 .sub_popup_wrap .sub_title:before{
+    content: '';
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_root05_top2_2.png') center center/cover no-repeat;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    position: relative;
+    opacity: 0.9;
+}
 
 /* **************************************** *
  * 05) SLIDE 2 (무엇을)
@@ -434,6 +470,20 @@
     #fullpage .sct1 .inner .btn_list button i { padding-left: 20px; }
     #fullpage .sct1 .inner .main_title { margin-top: 60px; }
     #fullpage .sct1 .inner .main_title h1 { font-size: 40px; margin-bottom: 36px; }
+    #fullpage .sct1 .pc{
+        display: none;
+    }
+    #fullpage .sct1 .mobile{
+        display: block;
+    }
+    #fullpage .sct1 .sub_popup_wrap {
+        position: absolute;
+        z-index: 1;
+        right: 16px;
+        bottom: 96px;
+        width: 42px;
+        height: auto;
+    }
 
     /* **************************************** *
      * 05) SLIDE 2 (무엇을)
