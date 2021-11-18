@@ -175,6 +175,7 @@
     height: 20px;
     display: inline-block;
     position: relative;
+    opacity: 0.9;
 }
 
 /* **************************************** *
