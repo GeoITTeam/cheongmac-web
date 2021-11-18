@@ -36,8 +36,7 @@ $save_url = $_GET["save_url"];
         }
 
         // 그래도 없으면 최상위 페이지로 이동
-        $save_url = 'https://yeshazi.com/index.php';
-        /*$save_url = 'http://localhost/index.php';*/
+        $save_url = AUTH_PAGE.'/index.php';
 
     }
 
@@ -48,7 +47,7 @@ switch($state) {
     case $naver_check:
 
         // 전처리
-        $redirectURI = 'https://yeshazi.com/auto_login.php';
+        $redirectURI = AUTH_PAGE.'/auto_login.php';
 
         // 변수정리
         $client_id = naver_id;
@@ -357,7 +356,7 @@ switch($state) {
     case $kakao_check:
 
         // 전처리
-        $redirectURI = 'https://yeshazi.com/auto_login.php';
+        $redirectURI = 'auto_login.php';
 
         // 변수정리
         $returnCode = $get_data["code"];

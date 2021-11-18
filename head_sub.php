@@ -23,11 +23,11 @@ include_once ('config.php');
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=0a5bddc209655b3871860327e96c67b9&libraries=services,clusterer,drawing"></script>
-<script type="text/javascript">
+<!--<script type="text/javascript">
     if (window.location.protocol != "https:"){
         window.location.href = "https:" + window.location.href.substring(window.location.protocol.length);
     }
-</script>
+</script>-->
 
 <!-- s: 2021/04/20 네이버 분석 스크립트-->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
@@ -55,9 +55,61 @@ include_once ('config.php');
     gtag('config', 'G-KP5E1HXFLT');
 </script>
 <!-- e: 2021/07/26 구글 분석 스크립트 추가-->
+<!-- s: 2021/08/26 lbj: 무효클릭 메인 전용 함수 설정-->
 <?php
-include_once('index_keyword.php');
+$platform = $_SERVER['HTTP_USER_AGENT'];
+if(empty($platform)){
+    $platform = "";
+}
 ?>
+<script>
+    function getUrlVars() {
+        const currentUrl = decodeURIComponent(window.location.href);
+        var vars = [], hash;
+        var hashes = currentUrl.slice(currentUrl.indexOf('?') + 1).split('&');
+        for(var i = 0; i < hashes.length; i++)
+        {
+            hash = hashes[i].split('=');
+            vars.push(hash[0]);
+            vars[hash[0]] = hash[1];
+        }
+
+        return vars;
+    }
+
+
+    const keyword = getUrlVars()["n_query"];
+    <?php
+    if($_SERVER['REQUEST_URI'] != '/'
+    and $_SERVER['REQUEST_URI'] != '/index.php'
+    and $_SERVER['REQUEST_URI'] != ''){
+    ?>
+    const blackList = ['1.252.60.66'];
+    if (keyword && window.performance && window.performance.navigation.type !== performance.navigation.TYPE_RELOAD) {
+        $.ajax({
+            url: "https://geolocation-db.com/jsonp",
+            jsonpCallback: "callback",
+            dataType: "jsonp",
+            success: function(location) {
+                const v4Ip = location.IPv4;
+                if (blackList.includes(v4Ip)) {
+                    return;
+                }
+
+                const input = {
+                    keyword: keyword,
+                    userIp: v4Ip,
+                    platform: '<?=$platform?>'
+                };
+                axios.post('https://cheongmacbackend.azurewebsites.net/Analytics/entrance/powerLink', input);
+            }
+        });
+    }
+    <?php
+    }
+    ?>
+</script>
+<!-- e: 2021/07/26 lbj: 무효클릭 메인 전용 함수 설정-->
 <!-- s: 2021/08/02 user 확인 분석 스크립트-->
 <script>
     (function(h,o,t,j,a,r){
@@ -149,4 +201,3 @@ include_once('index_keyword.php');
     }
 </script>
 <!-- e: 2021/08/10 사이트 연관채널 추가 -->
-

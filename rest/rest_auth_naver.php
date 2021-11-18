@@ -2,7 +2,7 @@
 include_once ('../config.php');
 
 $save_url = $_GET['save_url'];
-$auth_url = 'https://yeshazi.com/auto_auth.php?save_url='.$save_url.'';
+$auth_url = AUTH_PAGE.'/auto_auth.php?save_url='.$save_url.'';
 $client_id = naver_id;
 $redirectURI = urlencode(
     $auth_url

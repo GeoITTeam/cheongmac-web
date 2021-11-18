@@ -5,7 +5,7 @@ include_once('../page_chk.php');
 <style>
     body { background-color: #F7F7F7; }
     .information_wrap .information_container .pc_layout .outer.information .inner .content .greet h1.notice { background: url("<?=ST_CONTENTS_URL?>/page_6_3_calendar_<?php echo date('j')?>.svg") no-repeat left center/contain; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1.notice { padding-top: 7px; padding-bottom: 5px; background: url("<?=ST_CONTENTS_URL?>/page_6_3_calendar_<?php echo date('j')?>.svg") no-repeat left center/contain; }
+    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1.notice:before {content:''; width: 44px; height: 44px; display: inline-block; margin-right: 6px; position:relative; top: 12px; background: url("<?=ST_CONTENTS_URL?>/page_6_3_calendar_<?php echo date('j')?>.svg") no-repeat left center/contain; }
 </style>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/sub.css"/>
 <div class="information_wrap">

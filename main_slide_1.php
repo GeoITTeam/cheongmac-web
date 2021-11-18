@@ -1,5 +1,9 @@
 <div class="slide sct1" data-anchor="청맥은">
     <?php
+    include_once('./05/modal_story.php');
+    include_once('./05/module_story.php');
+    ?>
+    <?php
     if ( $_COOKIE['main_popup'] != 'close' ) {
         ?>
         <div class="main_popup_slide_wrap">
@@ -14,6 +18,23 @@
                 <button class="popup_close_btn" onclick="gb_alert_open('main_popup_close')"><span>닫기</span><i class="xi-close-thin"></i></button>
             </div>
         </div>
+        <?php
+    }
+    ?>
+    <?php
+    if ( $_COOKIE['main_popup'] != 'close' ) {
+    ?>
+    <div class="sub_popup_wrap">
+        <div class="sub_popup_container">
+            <span class="sub_title pc">
+                대한정맥학회 <span class="white_bold">우수상</span> 수상
+            <br>
+                <span class="white_bold">‘ 베나실 수술 후 부작용 사례 ’</span>
+            </span>
+            <img class="sub_img pc" src="<?=ST_MAIN_URL?>/img_main_winner.png">
+            <img class="sub_img mobile" src="<?=ST_MAIN_URL?>/img_main_winner_m.png">
+        </div>
+    </div>
         <?php
     }
     ?>
@@ -71,10 +92,23 @@
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
+                    let checkHref = false;
+                    if(popupActive[i].attfileLink != ''){
+                        checkHref = true;
+                    }
+
                     insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + slidetime[i]+ "\">\n" +
                         "                            <div class=\"popup_list\">\n" +
-                        "                                <img src=\" "+ popupActive[i].imageUrl+ "\">\n" +
-                        "                                <div class=\"desc\"><span class=\"point\">"+ titleSplit[0]  +"</span><br class=\"m_br\"><span>" + titleSplit[1]  +"</span>\n" +
+                        "                                <img ";
+                    if(checkHref){
+                        insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
+                    }
+                    insertData += " src=\" "+ popupActive[i].imageUrl+ "\">\n" +
+                        "                                <div ";
+                    if(checkHref){
+                        insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
+                    }
+                    insertData += "class=\"desc\"><span class=\"point\">"+ titleSplit[0]  +"</span><br class=\"m_br\"><span>" + titleSplit[1]  +"</span>\n" +
                         "                                </div>\n" +
                         "                            </div>\n" +
                         "                        </div>";
