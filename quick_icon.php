@@ -201,6 +201,10 @@
 <script>
     $(document).ready(function(){
         var tmp = Math.floor(Math.random() * 5) + 1;
+        // 홍신호 원장님 아이콘 뜨지 않게 하기
+        if(tmp == 4){
+            tmp == 1;
+        }
         $('.doctor_img').attr('src','<?=ST_BTN_URL?>/btn_quick_img_' + tmp + '.png');
 
         let splitUrl = window.location.href.split('/');
