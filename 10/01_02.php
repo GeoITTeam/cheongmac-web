@@ -19,8 +19,8 @@ $save_url = $_POST['save_url'];
 
 // 루트페이지 체크
 $check_type = explode("/", $_SERVER['HTTP_HOST']);
-
-$make_url = 'https://yeshazi.com/10/01_02.php';
+$check_domain = AUTH_PAGE;
+$make_url = $check_domain.'/10/01_02.php';
 if($save_url){
     $make_url = $make_url.'?save_url='.$save_url;
     if($mode){

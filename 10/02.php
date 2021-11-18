@@ -10,9 +10,8 @@ include_once('module_member.php');
 // 변수 처리
 $error = $_GET['error'];
 $save_url = $_GET['save_url'];
-$check_domain = 'localhost';
-/*$check_domain = AUTH_PAGE;*/
-$request_url = "http://$check_domain/10/02.php";
+$check_domain = AUTH_PAGE;
+$request_url = "$check_domain/10/02.php";
 
 
 // 이전페이지 기능 저장 및 이동

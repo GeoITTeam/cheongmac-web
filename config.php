@@ -47,6 +47,7 @@ define('ST_UPLOAD_URL', STORAGE_URL.'/upload');
 define('ST_VIDEO_URL', STORAGE_URL.'/video');
 
 // 인증 페이지 설정
-define('AUTH_PAGE', 'yeshazi.com');
+define('AUTH_PAGE', 'https://yeshazi.com');
+
 
 ?>
