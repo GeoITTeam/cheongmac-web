@@ -152,7 +152,7 @@
     z-index: 1;
     right: 116px;
     bottom: 150px;
-    width: 290px;
+    width: 360px;
     height: auto;
 }
 #fullpage .sct1 .sub_popup_wrap .sub_title{
@@ -170,7 +170,7 @@
 }
 #fullpage .sct1 .sub_popup_wrap .sub_title:before{
     content: '';
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root05_top2_2.png') center center/cover no-repeat;
+    background: url('https://cheongmac.blob.core.windows.net/main/ic_main_winner.png') center center/cover no-repeat;
     width: 20px;
     height: 20px;
     display: inline-block;
