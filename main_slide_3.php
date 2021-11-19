@@ -51,7 +51,7 @@
                         <span class="num">153</span>년
                     </p>
                     <p class="desc">
-                        7인 전문의 총경력
+                        6인 전문의 총경력
                     </p>
                 </div>
             </div>
