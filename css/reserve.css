@@ -1851,6 +1851,18 @@ body{
 }
 #chk_modal1 p{
     word-break: break-word;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #000000;
+    justify-content: center;
+    flex-direction: column;
+    align-content: center;
 }
 #chk_modal1 .chk_wrap .chk_content{
     padding-bottom: 0;
