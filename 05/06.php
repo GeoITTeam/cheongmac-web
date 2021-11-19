@@ -45,6 +45,14 @@ include_once('../modal_alert.php');
             $("#header").removeClass("type2");
         }
 
+        $('#header').on('mouseover',function(){
+            $("#header").removeClass("type2");
+        });
+
+        $('#header').mouseleave(function(){
+            $("#header").addClass("type2");
+        });
+
     });
 </script>
 <?php
