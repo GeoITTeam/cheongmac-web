@@ -48,7 +48,7 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num">153</span>년
+                        <span class="num">149</span>년
                     </p>
                     <p class="desc">
                         6인 전문의 총경력
