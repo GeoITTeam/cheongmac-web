@@ -56,7 +56,7 @@ include_once('module_reserve.php');
             <div class="modal_new_title_wrap">
                 <div class="modal_new_title"><div class="ic_color6_1"></div>의료진 상담 문의</div>
                 <span class="modal_new_content">
-                            청맥 의료진 7인이 직접 답변을 드립니다.<br>
+                            청맥 의료진 6인이 직접 답변을 드립니다.<br>
                         </span>
             </div>
             <div class="counselprocess">

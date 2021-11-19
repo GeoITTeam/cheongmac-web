@@ -40,7 +40,7 @@ include_once('../page_chk.php');
                         <div class="item theme_wh" data-cont=".item_2">
                             <h1 class="title">의료진 소개</h1>
                             <p class="desc">환자의 삶을 재건하는 청맥병원의
-                                전문의 7인을 소개합니다.
+                                전문의 6인을 소개합니다.
                             </p>
                             <ul class="hashtag">
                                 <li onclick="doctor_direct('random')">#외과전문의</li>
