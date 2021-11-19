@@ -108,14 +108,6 @@ include_once('../page_chk.php');
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
-                                            <div class="doctor_item hong" onclick="doctor_detail('pc', 'hong')">
-                                                <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_hong.png" />
-                                                <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_hong_c.png" />
-                                                <div class="profile">
-                                                    <p>홍신호<span>원장 /외과전문의</span></p>
-                                                    <button><i class="xi-plus-thin"></i></button>
-                                                </div>
-                                            </div>
                                             <div class="doctor_item jeon" onclick="doctor_detail('pc', 'jeon')">
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png" />
@@ -188,12 +180,6 @@ include_once('../page_chk.php');
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png" />
                                                     <p>원장 <strong>김대중</strong></p>
-                                                    <span>외과 전문의</span>
-                                                </div>
-                                                <div class="bottom_thumbnail hong" onclick="doctor_detail('pc', 'hong')">
-                                                    <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_hong.png">
-                                                    <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_hong_c.png" />
-                                                    <p>원장 <strong>홍신호</strong></p>
                                                     <span>외과 전문의</span>
                                                 </div>
                                                 <div class="bottom_thumbnail jeon" onclick="doctor_detail('pc', 'jeon')">
@@ -354,7 +340,7 @@ include_once('../page_chk.php');
     <div class="outer intro">
         <div class="bg">
             <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_0.png" class="intro_bg active_0">
-            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_1.png" class="intro_bg active_1">
+            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_3.png" class="intro_bg active_1">
             <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_2.png" class="intro_bg active_2">
         </div>
         <div class="inner">
@@ -450,7 +436,6 @@ include_once('../page_chk.php');
                             <div class="swiper-slide flexible_img park" onclick="doctor_detail('m', 'park')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_park_c.png"><div class="name"><b>박용범</b> 원장</div></div>
                             <div class="swiper-slide flexible_img jang" onclick="doctor_detail('m', 'jang')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png"><div class="name"><b>장지란</b> 원장</div></div>
                             <div class="swiper-slide flexible_img kim" onclick="doctor_detail('m', 'kim')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png"><div class="name"><b>김대중</b> 원장</div></div>
-                            <div class="swiper-slide flexible_img hong" onclick="doctor_detail('m', 'hong')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_hong_c.png"><div class="name"><b>홍신호</b> 원장</div></div>
                             <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'jeon')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png"><div class="name"><b>전진원</b> 원장</div></div>
                             <div class="swiper-slide flexible_img lee" onclick="doctor_detail('m', 'lee')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png"><div class="name"><b>이희경</b> 원장</div></div>
                             <div class="swiper-slide flexible_img bae" onclick="doctor_detail('m', 'bae')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png"><div class="name"><b>배병호</b> 원장</div></div>
@@ -669,16 +654,6 @@ include_once('../page_chk.php');
             hashtag.push('#핵심콕콕설명');
             hashtag.push('#운동매니아');
         }
-        if ( doctor == 'hong' ) {
-            name = '홍신호';
-            career.push('인하대학교 의과대학 졸업');
-            career.push('인하대학교 외과 전공의 수료');
-            career.push('대한혈관외과 정회원');
-            say = '"환자분께 최선의 진료로 최고의 치료를 해드리겠습니다."';
-            hashtag.push('#동맥전문의');
-            hashtag.push('#쉬운설명');
-            hashtag.push('#섬세한수술');
-        }
         if ( doctor == 'jeon' ) {
             name = '전진원';
             career.push('부산대학교 외과');
@@ -782,7 +757,7 @@ include_once('../page_chk.php');
             if ( tmp == '1' ) { e = 'park'; }
             if ( tmp == '2' ) { e = 'jang'; }
             if ( tmp == '3' ) { e = 'kim'; }
-            if ( tmp == '4' ) { e = 'hong'; }
+            if ( tmp == '4' ) { e = 'park'; }
             if ( tmp == '5' ) { e = 'jeon'; }
         }
         doctor_detail('pc', e);
