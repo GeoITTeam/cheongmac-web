@@ -168,6 +168,7 @@
 #fullpage .sct1 .sub_popup_wrap .sub_title .white_bold{
     font-weight: 600;
     font-size: 20px;
+    margin-right: 20px;
 }
 #fullpage .sct1 .sub_popup_wrap .sub_title:before{
     content: '';
