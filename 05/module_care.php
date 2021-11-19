@@ -17,6 +17,13 @@
         setTimeout(function() {
             modal_wrap.style.display = 'none';
             modal_obj.style.display = 'none';
+            if(checkCareScroll != 0){
+                $("#header").removeClass("transparent");
+                $("#header").removeClass("type2");
+            }else{
+                $("#header").addClass("transparent");
+                $("#header").addClass("type2");
+            }
         }, 300);
     }
 
