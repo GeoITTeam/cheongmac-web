@@ -16,6 +16,7 @@ $state = $_GET["state"];
 // 카카오
 $get_data = $_GET;
 
+
 // 인증상태
 $naver_check = md5('naverLogin');
 $kakao_check = md5('kakaoLogin');
@@ -672,33 +673,53 @@ switch($state) {
                     .then((res) => {
                         // 2. 아이디가 있다면, 필수값 비교후 회원 수정 또는 로그인 처리
                         
-                        let dataActive = res.data; 
+                        let dataActive = res.data;
                         
-                        // 3. 로그인 처리 완료
-                        frm.action = '$save_url';
-                        frm.ss_seq.value = res.data.seq;
-                        frm.ss_id.value = res.data.id;
-                        frm.user_type.value = res.data.userType;
-                        frm.user_name.value = res.data.name;
-
-                        // 4. 로그인 카운팅 증가
-                        let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
-                        const data1 = {
-                            seq: res.data.seq,
-                        };
-
-                        axios
-                            .put(dataURL1, data1,{
-                                headers: {
-                                    accept: 'application/json',
-                                }
-                            })
-                            .then((res) => {
-                                frm.submit();
-                            })
-                            .catch((err) => {
-                                console.log(err);
-                            });
+                        // 3. 연령 유무 확인
+                        if(dataActive.birthday.substring(0,10) == '' || dataActive.birthday.substring(0,10) == '1900-01-01' ){
+                            
+                            alt_title.innerText='로그인확인';
+                            alt_msg[1].innerHTML = '14세미만 로그인방지를 위해 이름, 생일, 탄생년도 체크가 필요합니다.<br>재동의 페이지로 이동합니다!';   
+                            
+                            alt_modal.style.display = 'block';
+                            
+                            alt_check.onclick = function() {
+                                alt_modal.style.display = 'none';
+                                location.href = '/10/01_01.php?mode=update';
+                            };
+                            alt_close.onclick = function() {
+                                alt_modal.style.display = 'none';
+                                location.href = '/10/01_01.php?mode=update';
+                            };
+                        
+                        }else{
+                            // 4. 로그인 처리 완료
+                            frm.action = '$save_url';
+                            frm.ss_seq.value = res.data.seq;
+                            frm.ss_id.value = res.data.id;
+                            frm.user_type.value = res.data.userType;
+                            frm.user_name.value = res.data.name;
+    
+                            // 5. 로그인 카운팅 증가
+                            let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                            const data1 = {
+                                seq: res.data.seq,
+                            };
+    
+                            axios
+                                .put(dataURL1, data1,{
+                                    headers: {
+                                        accept: 'application/json',
+                                    }
+                                })
+                                .then((res) => {
+                                    frm.submit();
+                                })
+                                .catch((err) => {
+                                    console.log(err);
+                                });
+                            
+                        }
                     })
                     .catch((err) => {
                         console.log(err);
