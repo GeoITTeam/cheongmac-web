@@ -38,6 +38,9 @@ if(empty($save_url)){
 
     // 인자값 만들기
     $request_url = $request_url."?save_url=$save_url";
+    if($mode){
+        $request_url = $request_url."&mode=update";
+    }
 
     echo
     "<script>
