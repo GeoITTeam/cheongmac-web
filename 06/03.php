@@ -26,9 +26,9 @@ include_once('../page_chk.php');
                         <div class="info time">
                             <h1><img src="<?=ST_CONTENTS_URL?>/page_6_3_icon_time.svg">진료 시간 안내</h1>
                             <div class="schedule">
-                                <p><span class="date weekday">월~금</span>AM 09:00 ~ PM 06:00</p>
-                                <p><span class="date saturday">토요일</span>AM 09:00 ~ PM 01:00</p>
-                                <p>( 점심시간  PM 01:00 ~ 02:00 )</p>
+                                <p><span class="date weekday">월~금</span>09:00 ~ 18:00</p>
+                                <p><span class="date saturday">토요일</span>09:00 ~ 13:00</p>
+                                <p>( 점심시간: 12:30 ~ 13:30 )</p>
                                 <p><span class="date visit">면회시간</span>저녁 9시까지</p>
                                 <p class="caution"><span><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk_c.svg"> 일요일 및 공휴일은 휴진</span>입니다.</p>
                             </div>
@@ -204,9 +204,9 @@ include_once('../page_chk.php');
                                 </svg>
                             </div>
                             <div class="desc">
-                                <p><span class="date weekday">월~금</span>AM 09:00 ~ PM 06:00</p>
-                                <p><span class="date saturday">토요일</span>AM 09:00 ~ PM 01:00</p>
-                                <p>( 점심시간  PM 01:00 ~ 02:00 )</p>
+                                <p><span class="date weekday">월~금</span>09:00 ~ 18:00</p>
+                                <p><span class="date saturday">토요일</span>09:00 ~ 13:00</p>
+                                <p>( 점심시간: 12:30 ~ 13:30 )</p>
                                 <p class="caution"><span><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk_c.svg"> 일요일 및 공휴일은 휴진</span>입니다.</p>
                             </div>
                         </div>
