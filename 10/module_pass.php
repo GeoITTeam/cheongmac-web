@@ -527,8 +527,6 @@
         if(code.length == 6){
             let frm = document.join_form;
             let hp = $('#hphone1').val() + '-' + $('#hphone2').val() + '-' + $('#hphone3').val();
-            console.log(hp);
-            console.log(code);
             dataURL = 'https://cheongmacbackend.azurewebsites.net/Verifications/check/hp';
             data = {
                 toHP: hp,

@@ -59,7 +59,7 @@
 
         dataURL = 'https://cheongmacbackend.azurewebsites.net/Members';
 
-        //SNS 아이디 유무 판변
+        //SNS 아이디 유무 판별
         if (id.substring(0, 6) == 'kakao_' ||
             id.substring(0, 6) == 'naver_'
         ) {
@@ -617,11 +617,6 @@
             alt_modal.style.display = 'block';
             myform.hphone3.focus();
             check = false;
-        }else if (myform.hphone3.value.length < 4){
-            alt_msg[1].innerHTML = "휴대폰 번호 자릿수를 확인하세요";
-            alt_modal.style.display = 'block';
-            myform.hphone3.focus();
-            check = false;
         }else if (myform.tel_check_ok.value == "N") {
             alt_msg[1].innerHTML = "휴대폰 코드 인증을 완료해주세요!";
             alt_modal.style.display = 'block';
@@ -681,6 +676,155 @@
         }
 
         return false;
+
+    }
+    function sendUpdate() {
+        let myform = document.join_form;
+        let check = true;
+
+        alt_title.innerText="정보입력";
+
+        if(myform.user_id.value == ""){
+            alt_msg[1].innerHTML = "아이디를 입력해주세요";
+            alt_modal.style.display = 'block';
+            myform.user_id.focus();
+            check = false;
+        }else if(myform.user_id.value.length < 4 || myform.user_id.value.length > 13){
+            alt_msg[1].innerHTML = "아이디는 4자리 이상 12자리 이하로 입력해주세요";
+            alt_modal.style.display = 'block';
+            myform.user_id.focus();
+            check = false;
+        }else if (myform.id_check_ok.value !== "Y") {
+            alt_msg[1].innerHTML = "아이디 중복 확인을 하세요.";
+            alt_modal.style.display = 'block';
+            myform.user_id.focus();
+            check = false;
+        }else if (myform.user_nm.value == ""){
+            alt_msg[1].innerHTML = "이름을 입력하세요";
+            alt_modal.style.display = 'block';
+            myform.user_nm.focus();
+            check = false;
+        }else if (myform.hphone1.value == "" || myform.hphone2.value == "" || myform.hphone3.value == ""){
+            alt_msg[1].innerHTML = "휴대폰 번호를 입력하세요";
+            alt_modal.style.display = 'block';
+            myform.hphone1.focus();
+            check = false;
+        }else if (myform.hphone1.value.length < 3){
+            alt_msg[1].innerHTML = "휴대폰 번호 자릿수를 확인하세요";
+            alt_modal.style.display = 'block';
+            myform.hphone1.focus();
+            check = false;
+        }else if (myform.hphone1.value.substr(0, 2) != '01'){
+            alt_msg[1].innerHTML = "휴대폰 번호는 '01' 으로 시작하여야합니다.";
+            alt_modal.style.display = 'block';
+            myform.hphone1.focus();
+            check = false;
+        }else if (myform.hphone2.value.length < 4){
+            alt_msg[1].innerHTML = "휴대폰 번호 자릿수를 확인하세요";
+            alt_modal.style.display = 'block';
+            myform.hphone2.focus();
+            check = false;
+        }else if (myform.hphone3.value.length < 4){
+            alt_msg[1].innerHTML = "휴대폰 번호 자릿수를 확인하세요";
+            alt_modal.style.display = 'block';
+            myform.hphone3.focus();
+            check = false;
+        }else if (myform.tel_check_ok.value == "N") {
+            alt_msg[1].innerHTML = "휴대폰 코드 인증을 완료해주세요!";
+            alt_modal.style.display = 'block';
+            check = false;
+        }else if (myform.email2.value == "") {
+            alt_msg[1].innerHTML = "이메일 도메인을 입력하세요";
+            alt_modal.style.display = 'block';
+            myform.email2.focus();
+            check = false;
+        }
+
+        if(check) {
+            alt_complate.style.display = 'block';
+            alt_fail.style.display = 'none';
+            alt_button.style.display = 'none';
+            alt_confirm.style.display = 'block';
+            alt_msg[0].innerHTML = "입력된 정보로 수정하시겠습니까?<br><br>";
+            alt_modal.style.display = 'block';
+
+            alt_ok.onclick = function() {
+                alt_modal.style.display = 'none';
+
+                signUpdate(
+                    myform.user_id.value,
+                    'user',
+                    null,
+                    myform.user_nm.value,
+                    myform.idnum2_ck.value,
+                    myform.hphone1.value + '-' + myform.hphone2.value + '-' + myform.hphone3.value,
+                    myform.email1.value + '@' + myform.email2.value,
+                    myform.user_birthday.value,
+                    myform.is_email_receive.value == 'On' ? true : false,
+                    myform.is_sms_receive.value == 'On' ? true : false
+                );
+                
+            };
+
+            alt_close.onclick = function() {
+                alt_modal.style.display = 'none';
+            };
+
+            alt_cancel.onclick = function() {
+                alt_modal.style.display = 'none';
+            };
+        }
+
+        return false;
+
+    }
+    function signUpdate(seq, userType, newPassword, name, sex, hp, email, birthday,
+                        allowNotificationsSMS, allowNotificationsEmail){
+
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/';
+        data = {
+            'seq': seq,
+            'userType': userType,
+            'newPassword': newPassword,
+            'name': name,
+            'sex': sex,
+            'hp': hp,
+            'email': email,
+            'birthday': birthday,
+            'allowNotificationsSMS': allowNotificationsSMS,
+            'allowNotificationsEmail': allowNotificationsEmail,
+        };
+
+        // 결과
+        axios
+            .put(dataURL, data,{
+                headers: {
+                    accept: 'application/json',
+                }
+            })
+            .then(() => {
+                let frm = document.join_form;
+                frm.submit();
+            })
+            .catch((err) => {
+                console.log(err);
+                alt_complate.style.display = 'none';
+                alt_fail.style.display = 'block';
+                alt_title.innerText="회원수정 실패";
+                switch(err.response.status){
+                    default:
+                        alt_msg[1].innerHTML = "서버에 문제가 있습니다.<br>다시 한번 확인해 주세요.";
+                }
+
+                alt_modal.style.display = 'block';
+
+                alt_check.onclick = function() {
+                    alt_modal.style.display = 'none';
+                };
+                alt_close.onclick = function() {
+                    alt_modal.style.display = 'none';
+                };
+            });
 
     }
     <!-- e: /10/01_03.php -->
