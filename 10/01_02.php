@@ -13,14 +13,19 @@ include_once('module_pass.php');
 
 // 수정모드 확인
 $mode = $_POST['mode'];
+if(empty($mode)){
+    $mode = $_GET['mode'];
+}
 
 // 이전페이지 저장
 $save_url = $_POST['save_url'];
+if(empty($save_url)){
+    $save_url = $_GET['save_url'];
+}
 
-// 루트페이지 체크
+// 루트페이지 체크 (허가된 페이지 이동을 위해 고정url으로 강제이동)
 $check_type = explode("/", $_SERVER['HTTP_HOST']);
-$check_domain = AUTH_PAGE;
-$make_url = $check_domain.'/10/01_02.php';
+$make_url = 'https://yeshazi.com/10/01_02.php';
 if($save_url){
     $make_url = $make_url.'?save_url='.$save_url;
     if($mode){
