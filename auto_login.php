@@ -16,7 +16,6 @@ $state = $_GET["state"];
 // 카카오
 $get_data = $_GET;
 
-
 // 인증상태
 $naver_check = md5('naverLogin');
 $kakao_check = md5('kakaoLogin');
@@ -357,7 +356,7 @@ switch($state) {
     case $kakao_check:
 
         // 전처리
-        $redirectURI = 'auto_login.php';
+        $redirectURI = AUTH_PAGE.'/auto_login.php';
 
         // 변수정리
         $returnCode = $get_data["code"];
