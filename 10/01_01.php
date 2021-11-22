@@ -36,6 +36,9 @@ if(empty($save_url)){
         $save_url = str_replace('01_04.php','index.php',$save_url);
         $save_url = str_replace('/10/','/',$save_url);
     }
+    if($save_url_filter_2[count($save_url_filter_2) - 1] == 'auto_login.php'){
+        $save_url = str_replace('auto_login.php','index.php',$save_url);
+    }
 
     // 인자값 만들기
     $request_url = $request_url."?save_url=$save_url";

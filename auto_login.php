@@ -684,11 +684,11 @@ switch($state) {
                             
                             alt_check.onclick = function() {
                                 alt_modal.style.display = 'none';
-                                location.href = '/10/01_01.php?mode=update';
+                                location.href = '/10/01_01.php?mode=update&save_url=$save_url';
                             };
                             alt_close.onclick = function() {
                                 alt_modal.style.display = 'none';
-                                location.href = '/10/01_01.php?mode=update';
+                                location.href = '/10/01_01.php?mode=update&save_url=$save_url';
                             };
                         
                         }else{
