@@ -10,9 +10,9 @@ include_once('module_member.php');
 // 변수 처리
 $error = $_GET['error'];
 $save_url = $_GET['save_url'];
-$check_domain = AUTH_PAGE;
-$request_url = "$check_domain/10/02.php";
-
+$main_domain = explode('/',AUTH_PAGE);
+$check_domain = $main_domain[count($main_domain) - 1];
+$request_url = AUTH_PAGE."/10/02.php";
 
 // 이전페이지 기능 저장 및 이동
 if(empty($save_url)){
@@ -152,7 +152,7 @@ switch($error){
                                                     <span> | </span>
                                                     <a href="<?=URL_MENU_10?>/05.php" class="txt">비밀번호찾기</a>
                                                     <span> | </span>
-                                                    <a href="<?=URL_MENU_10?>/01_01.php" class="txt">회원가입</a>
+                                                    <a href="<?=URL_MENU_10?>/01_01.php?save_url=<?=$save_url?>" class="txt">회원가입</a>
                                                 </li>
                                             </ul>
                                         </div>

@@ -36,7 +36,9 @@ $save_url = $_GET["save_url"];
         }
 
         // 그래도 없으면 최상위 페이지로 이동
-        $save_url = AUTH_PAGE.'/index.php';
+        if(empty($save_url)) {
+            $save_url = AUTH_PAGE . '/index.php';
+        }
 
     }
 
@@ -173,7 +175,6 @@ switch($state) {
                                             frm.ss_id.value = res.data.id;
                                             frm.user_type.value = res.data.userType;
                                             frm.user_name.value = res.data.name;
-                    
                                             // 4. 로그인 카운팅 증가
                                             let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
                                             const data1 = {
@@ -407,7 +408,6 @@ switch($state) {
             $data['mb_email'] = $_kakao['kakao_account']['email'];
             $data['mb_birthday'] = $_kakao['kakao_account']['birthday'];
             $data['mb_birthyear'] = $_kakao['kakao_account']['birthyear'];
-
 
 
             // 값 확인 및 재인증처리
