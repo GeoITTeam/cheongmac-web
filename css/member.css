@@ -658,6 +658,22 @@
     cursor: pointer;
     width: 150px;
 }
+#contents_10_06 .content_box .btn_auth_save{
+    display: inline-block;
+    padding: 12px 30px;
+    margin-left: 30px;
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #FFFFFF;
+    background: #B2B2B2;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 150px;
+}
+
 #contents_10_06 .content_box .switch_value{
     width: 70px;
     color: #999999;

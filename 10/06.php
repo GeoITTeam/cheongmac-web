@@ -11,6 +11,10 @@ include_once('modal_pass.php');
 // 의존 코드
 include_once('module_member.php');
 include_once('module_pass.php');
+
+// url 저장
+$save_url = $_SERVER['HTTP_REFERER'];
+
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/member.css"/>
 <div class="wrap">
@@ -154,6 +158,7 @@ include_once('module_pass.php');
                     </div>
                     <div class="box_button">
                         <a class="btn_prevate_save" onclick="">저장하기</a>
+                        <a class="btn_auth_save" href="/10/01_01.php?mode=update">보안수정</a>
                     </div>
                 </form>
             </div>
