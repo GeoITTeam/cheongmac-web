@@ -135,10 +135,10 @@
     font-size: 18px;
     line-height: 26px;
     color: #000000;
-    text-align: right;
+    text-align: center;
 }
 .new_modal_popup .info_ref{
-    width: 100%;
+    width: 92%;
     font-family: 'Noto Sans KR';
     font-style: normal;
     font-weight: 300;
@@ -468,6 +468,7 @@
     }
     .new_modal_popup .info_ref{
         font-size: 12px;
+        padding: 2px 0;
     }
     .new_modal_popup .close {
         width: 20px;
