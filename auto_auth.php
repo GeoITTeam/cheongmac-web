@@ -227,7 +227,7 @@ switch($state) {
                     $data['mb_gender'] = 1;
             }
 
-                                    //인증 기본
+            //인증 기본
             $data['mb_name'] = $_kakao['properties']['nickname'];
             $data['mb_phone'] = str_replace('+82 10', '010', $_kakao['kakao_account']['phone_number']);
             $data['mb_email'] = $_kakao['kakao_account']['email'];
