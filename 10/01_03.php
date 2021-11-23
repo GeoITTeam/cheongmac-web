@@ -225,7 +225,7 @@ switch($mode){
                     <h2 class="title"><span>03.</span> <?=$MENU_NAME_10_1_3?></h2>
                 </div>
                 <form name="join_form" method="post" action="/10/01_04.php">
-                    <input type="hidden" id="tel_check_ok" name="tel_check_ok" value="Y"/>
+                    <input type="hidden" id="tel_check_ok" name="tel_check_ok" value="N"/>
                     <input type="hidden" id="id_check_ok" name="id_check_ok" value="N">
                     <input type="hidden" id="save_url" name="save_url" value="<?=$save_url?>">
                     <input type="hidden" id="mode" name="mode" value="<?=$mode?>">
