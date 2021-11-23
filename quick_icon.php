@@ -10,7 +10,7 @@
                     <div class="item">
                         <div class="year">2021</div>
                         <div class="career">
-                            <p><b>11월 41회 대한정맥학회 추계 학술대회</b>
+                            <p><b>11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상</b>
                                 : 베나실 수술 후 부작용 사례</p>
                             <p><b>4월 대한혈관외과학회 춘계학술대회 - 우수상 수상</b>
                                 : Laser Ablation Sclero Therapy - LAST(라스트)
