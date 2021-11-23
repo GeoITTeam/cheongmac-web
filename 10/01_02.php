@@ -39,6 +39,13 @@ if($check_type[0] != 'yeshazi.com'){
         document.location.href='$make_url';
     </script>";
 }
+
+// 비로그인시 id값 체크
+$id = $_POST['id'];
+if(empty($id)){
+    $id = $_GET['id'];
+}
+
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/member.css"/>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/pass.css"/>
@@ -82,6 +89,7 @@ if($check_type[0] != 'yeshazi.com'){
 <form id='inputform' name='inputform' method='post' action='/10/01_03.php'>
     <input type='hidden' id='mode' name='mode' value='<?=$mode?>'>
     <input type='hidden' id='save_url' name='save_url' value='<?=$save_url?>'>
+    <input type='hidden' id='id' name='id' value='<?=$id?>'>
     <input type='hidden' id='mb_name' name='mb_name' value=''>
     <input type='hidden' id='mb_phone' name='mb_phone' value=''>
     <input type='hidden' id='mb_email' name='mb_email' value=''>
