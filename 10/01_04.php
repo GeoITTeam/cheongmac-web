@@ -17,6 +17,13 @@ if(empty($mode)){
 }
 switch($mode){
     case 'update':
+        if(!empty($mode)){
+            echo"
+            <script>
+                gtag('event', 'update_verification_4');
+            </script>
+            ";
+        }
         $MENU_NAME_10_1_4 = '회원수정';
         $ment = '청맥병원 회원정보가 수정되었습니다.';
         break;
