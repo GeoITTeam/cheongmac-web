@@ -18,6 +18,12 @@ include_once('head_layout.php');
 include_once('modal_alert.php');
 include_once('modal_quick.php');
 include_once('quick_icon.php');
+
+// ss_id값이 있을 경우 임시 temp 값 삭제
+if(!empty($_SESSION['ss_id'])){
+    $_SESSION['ss_temp'] = '';
+}
+
 ?>
 <div class="quick_bar_m">
     <ul>
