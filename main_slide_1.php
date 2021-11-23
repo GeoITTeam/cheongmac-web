@@ -1,9 +1,5 @@
 <div class="slide sct1" data-anchor="청맥은">
     <?php
-    include_once('./05/modal_story.php');
-    include_once('./05/module_story.php');
-    ?>
-    <?php
     if ( $_COOKIE['main_popup'] != 'close' ) {
         ?>
         <div class="main_popup_slide_wrap">

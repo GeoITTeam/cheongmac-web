@@ -13,6 +13,7 @@ for($i=0; $i<sizeof($mAgent); $i++){
 // 하단 페이징 블록 갯수
 $list_range = 8;
 $page_range = 10;
+
 if($chkMobile){
     $list_range = 4;
     $page_range = 5;
@@ -224,4 +225,15 @@ include_once('module_care.php');
 
     });
 </script>
-<!-- e: 리스트 스크립트 -->
+<?php
+// GET에서 특정 정보 발견시 값 오픈하기
+$ss_open = $_GET['open'];
+
+if(!empty($ss_open)){
+    echo "
+        <script>
+            care_modal_open('care_view', $ss_open);
+        </script>
+    ";
+}
+?>
