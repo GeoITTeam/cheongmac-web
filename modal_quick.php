@@ -25,11 +25,11 @@
                     </div>
                     <div class="contant_info">
                         <span class="info_title">평일</span>
-                        <span class="info_contant">오전 9시 ~ 오후 6시</span>
+                        <span class="info_contant">09:00 ~ 18:00</span>
                         <span class="info_title">토요일</span>
-                        <span class="info_contant">오전 9시 ~ 오후 1시</span>
+                        <span class="info_contant">09:00 ~ 13:00</span>
                         <span class="info_title">점심시간</span>
-                        <span class="info_contant">오후 1시 ~ 오후 2시</span>
+                        <span class="info_contant">12:30 ~ 13:30</span>
                         <span class="info_ref">일요일 및 공휴일은 휴진</span>
                     </div>
                 </div>
