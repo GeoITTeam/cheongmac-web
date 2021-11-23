@@ -9,6 +9,9 @@ include_once('module_start.php');
 $id = trim($_POST['user_id']);
 $pw = md5(trim($_POST['user_pass']));
 
+// 세션 체크
+$_SESSION['ss_temp'] = $id;
+
 // 네이버
 $code = $_GET["code"];
 $state = $_GET["state"];

@@ -15,6 +15,12 @@ $mb_email = $_POST['mb_email'];
 $mb_birthday = $_POST['mb_birthday'];
 $mb_gender = $_POST['mb_gender'];
 
+// 아이디값 체크 (비로그인시 임시값 필수 확인)
+$id = $_SESSION['ss_id'];
+if(empty($id)){
+    $id = $_SESSION['ss_temp'];
+}
+
 // 전화번호 확인
 $arrayTel = explode('-',$mb_phone);
 
@@ -66,58 +72,91 @@ switch($mode){
     case 'update':
         echo"
         <script>
-            // 인증체크
-            dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/seq/' + seq;
-            data = {
-                'seq': seq
-            };
-            
-            // 결과
-            axios
+            // seq 확인
+                let frm = document.formSession;     
+                dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/single/id/$id';
+                
+                 // 결과
+                axios
                 .get(dataURL, data,{
                     headers: {
                         accept: 'application/json',
                     }
                 })
                 .then((res) => {
-                     let dataActive = res.data;
-                     
-                     // 아이디 보정
-                     $('#id').val(dataActive.id);
-                     $('#id').attr('readonly',true);
-                     $('#id').addClass('read_only');
-                     $('#idse_check').hide();
-                     $('#id_check_ok').val('Y');
-                     $('.update_hide').hide();
-                     
-                     // 기타 보정
-                     $('#user_name').val(dataActive.name);
-                     $('#user_birthday').val('$mb_birthday');
-                     $('#hphone1').val('$arrayTel[0]');
-                     $('#hphone2').val('$arrayTel[1]');
-                     $('#hphone3').val('$arrayTel[2]');
-                     $('#mailID').val('$mb_mailID');
-                     $('#mailAddress').val('$mb_mailAddress');
-                     $('#address').val('$mb_mailAddress');
-                     if(dataActive.allowNotificationsEmail){
-                         $('#yes2').attr('checked',true);
-                     }else{
-                         $('#no2').attr('checked',true);
-                     }
-                     if(dataActive.allowNotificationsSMS){
-                         $('#yes3').attr('checked',true);
-                     }else{
-                         $('#no3').attr('checked',true);
-                     }
-                     
-                     // 기능변경
-                     $('#btn_next').attr('onclick','sendUpdate();');
-                  
+                    
+                    // seq 및 type값 확인
+                    let checkSeq = res.data.seq;
+                    let checkType = res.data.userType;
+                
+                    // 인증체크
+                    dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/seq/' + checkSeq;
+                    data = {
+                        'seq': checkSeq
+                    };
+                    
+                    // 결과
+                    axios
+                        .get(dataURL, data,{
+                            headers: {
+                                accept: 'application/json',
+                            }
+                        })
+                        .then((res) => {
+                             let dataActive = res.data;
+                             
+                             // 아이디 보정
+                             $('#id').val(dataActive.id);
+                             $('#id').attr('readonly',true);
+                             $('#id').addClass('read_only');
+                             $('#idse_check').hide();
+                             $('#id_check_ok').val('Y');
+                             $('.update_hide').hide();
+                             
+                             // 기타 보정
+                             $('#seq').val(checkSeq);
+                             $('#type').val(checkType);
+                             $('#user_name').val(dataActive.name);
+                             $('#user_birthday').val('$mb_birthday');
+                             $('#hphone1').val('$arrayTel[0]');
+                             $('#hphone2').val('$arrayTel[1]');
+                             $('#hphone3').val('$arrayTel[2]');
+                             $('#mailID').val('$mb_mailID');
+                             $('#mailAddress').val('$mb_mailAddress');
+                             $('#address').val('$mb_mailAddress');
+                             if(dataActive.allowNotificationsEmail){
+                                 $('#yes2').attr('checked',true);
+                             }else{
+                                 $('#no2').attr('checked',true);
+                             }
+                             if(dataActive.allowNotificationsSMS){
+                                 $('#yes3').attr('checked',true);
+                             }else{
+                                 $('#no3').attr('checked',true);
+                             }
+                             
+                             // 기능변경
+                             $('#btn_next').attr('onclick','sendUpdate();');
+                          
+                        })
+                        .catch((err) => {
+                           console.log(err);
+                           alt_title.innerText='회원정보수정';
+                           alt_msg[1].innerHTML = '비정상적인 접근이 발견되어 회원정보를 수정할 수 없습니다.<br>잠시후 다시 한번 확인해 주세요.';
+        
+                            alt_modal.style.display = 'block';
+                            alt_check.onclick = function() {
+                                alt_modal.style.display = 'none';
+                            };
+                            alt_close.onclick = function() {
+                                alt_modal.style.display = 'none';
+                            };
+                        });
                 })
                 .catch((err) => {
-                   console.log(err);
+                    console.log(err);
                    alt_title.innerText='회원정보수정';
-                   alt_msg[1].innerHTML = '비정상적인 접근이 발견되어 회원정보를 수정할 수 없습니다.<br>잠시후 다시 한번 확인해 주세요.';
+                   alt_msg[1].innerHTML = '수정할 회원정보를 찾지못했습니다. 없습니다.<br>잠시후 다시 한번 확인해 주세요.';
 
                     alt_modal.style.display = 'block';
                     alt_check.onclick = function() {
@@ -183,10 +222,12 @@ switch($mode){
                     <h2 class="title"><span>03.</span> <?=$MENU_NAME_10_1_3?></h2>
                 </div>
                 <form name="join_form" method="post" action="/10/01_04.php">
-                    <input type="hidden" id="tel_check_ok" name="tel_check_ok" value="N"/>
+                    <input type="hidden" id="tel_check_ok" name="tel_check_ok" value="Y"/>
                     <input type="hidden" id="id_check_ok" name="id_check_ok" value="N">
                     <input type="hidden" id="save_url" name="save_url" value="<?=$save_url?>">
                     <input type="hidden" id="mode" name="mode" value="<?=$mode?>">
+                    <input type="hidden" id="seq" name="seq" value="<?=$seq?>">
+                    <input type="hidden" id="type" name="type" value="<?=$type?>">
                     <fieldset>
                         <table class="revise table_space join">
                             <colgroup>
