@@ -1,5 +1,30 @@
 <?php
 include_once('../head.php');
+
+// url 저장하기
+$save_url = $_POST['save_url'];
+if(empty($save_url)){
+    $save_url = $_GET['save_url'];
+}
+if(empty($save_url)){
+    $save_url = AUTH_PAGE.'/index.php';
+}
+
+// 모드변환
+$mode = $_POST['mode'];
+if(empty($mode)){
+    $mode = $_GET['mode'];
+}
+switch($mode){
+    case 'update':
+        $MENU_NAME_10_1_4 = '회원수정';
+        $ment = '청맥병원 회원정보가 수정되었습니다.';
+        $back_url = '/10/02.php';
+        break;
+    default:
+        $ment = '청맥병원 회원이 되신 것을 축하드립니다.';
+        $back_url = '/10/02.php';
+}
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/member.css"/>
 <div class="wrap">
@@ -24,10 +49,10 @@ include_once('../head.php');
                         <div class="member_wrap finish_wrap">
                             <div class="member_cnt">
                                 <p class="finish_txt">
-                                    <span class="lg-bigfont">청맥병원 회원이 되신 것을 축하드립니다.</span><br>
+                                    <span id="bigfont" class="lg-bigfont"><?=$ment?></span><br>
                                     최상의 의료서비스를 최우선으로 생각하는 청맥이 되겠습니다.
                                 </p>
-                                <p><a href="<?=URL_MENU_10?>/02.php" class="btn_normal1 yg_color">로그인</a></p>
+                                <p><a id='btn_back' href="<?=$back_url?>" class="btn_normal1 yg_color">이전으로</a></p>
                             </div>
                         </div>
                     </fieldset>
