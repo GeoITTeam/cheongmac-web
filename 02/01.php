@@ -219,9 +219,9 @@ include_once('../page_chk.php');
                                     </div>
                                     <div class="row">
                                         <h1 class="year">2021</h1>
-                                        <p class="career_list">11월 41회 대한정맥학회 추계 학술대회
+                                        <p class="career_list">11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상
                                             : 베나실 수술 후 부작용 사례</p>
-                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 -우수상 수상
+                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 - 우수상 수상
                                             : Laser Ablation Sclero Therapy - LAST(라스트)
                                             New method of TOCA (ThermOchemical Ablation) for varicose vein</p>
                                         <p class="career_list">4월 대한혈관외과학회 춘계학술대회
@@ -477,7 +477,7 @@ include_once('../page_chk.php');
                         <h1>2021<span>(최근 발표 이력)</span></h1>
                     </div>
                     <div class="career_list">
-                        <p><b>11월 41회 대한정맥학회 추계 학술대회</b>
+                        <p><b>11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상</b>
                             : 베나실 수술 후 부작용 사례</p>
                         <p><b>4월 대한혈관외과학회 춘계학술대회 - 우수상 수상</b>
                             : Laser Ablation Sclero Therapy - LAST(라스트)
