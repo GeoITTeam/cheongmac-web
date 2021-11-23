@@ -54,7 +54,7 @@ include_once('../head.php');
                         </span>
                     </li>
                 </a>
-                <a href="<?=URL_MENU_06?>/06.php" class="mb_0">
+                <a href="<?=URL_MENU_06?>/06.php?category=01" class="mb_0">
                     <li>
                         <span></span>
                         <br>
