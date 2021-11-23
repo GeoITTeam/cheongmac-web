@@ -16,6 +16,13 @@ $mode = $_POST['mode'];
 if(empty($mode)){
     $mode = $_GET['mode'];
 }
+if(!empty($mode)){
+    echo"
+        <script>
+            gtag('event', 'update_verification_2');
+        </script>
+    ";
+}
 
 // 이전페이지 저장
 $save_url = $_POST['save_url'];

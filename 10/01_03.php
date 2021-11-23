@@ -73,6 +73,13 @@ if(empty($mode)){
 }
 switch($mode){
     case 'update':
+        if(!empty($mode)){
+            echo"
+            <script>
+                gtag('event', 'update_verification_3');
+            </script>
+            ";
+        }
         echo"
         <script>
             // seq 확인

@@ -9,6 +9,13 @@ include_once('module_member.php');
 
 // 수정모드 확인
 $mode = $_GET['mode'];
+if(!empty($mode)){
+    echo"
+        <script>
+            gtag('event', 'update_verification_1');
+        </script>
+    ";
+}
 
 // 이전페이지 기능 저장 및 이동
 $main_domain = explode('/',AUTH_PAGE);
