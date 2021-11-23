@@ -84,7 +84,7 @@ switch($mode){
         <script>
             // seq 확인
                 let frm = document.formSession;     
-                dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/single/id/$id';
+                dataURL = '".BACKEND_PAGE."/Members/single/id/$id';
                 
                  // 결과
                 axios
@@ -100,7 +100,7 @@ switch($mode){
                     let checkType = res.data.userType;
                 
                     // 인증체크
-                    dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/seq/' + checkSeq;
+                    dataURL = '".BACKEND_PAGE."/Members/seq/' + checkSeq;
                     data = {
                         'seq': checkSeq
                     };

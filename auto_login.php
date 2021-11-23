@@ -146,7 +146,7 @@ switch($state) {
                             // 폼 확인
                             let frm = document.formSession;     
                             
-                            dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/signIn';
+                            dataURL = '".BACKEND_PAGE."/Members/signIn';
                                 data = {
                                     id: '$mb_id',
                                     password: '$mb_pass',
@@ -176,7 +176,7 @@ switch($state) {
                                             frm.user_type.value = res.data.userType;
                                             frm.user_name.value = res.data.name;
                                             // 4. 로그인 카운팅 증가
-                                            let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                            let dataURL1 = '".BACKEND_PAGE."/Members/visit';
                                             const data1 = {
                                                 seq: res.data.seq,
                                             };
@@ -196,7 +196,7 @@ switch($state) {
                                         }else{
                                         
                                           // 3. 데이터 수정
-                                            let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members';
+                                            let dataURL1 = '".BACKEND_PAGE."/Members';
                                             const data1 = {
                                                 seq: dataActive.seq,
                                                 email: '$mb_email',
@@ -222,7 +222,7 @@ switch($state) {
                                                     frm.user_name.value = res.data.name;
                                                 
                                                     // 5. 로그인 카운팅 증가
-                                                    let dataURL2 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                                    let dataURL2 = '".BACKEND_PAGE."/Members/visit';
                                                     const data2 = {
                                                         seq: res.data.seq,
                                                     };
@@ -248,7 +248,7 @@ switch($state) {
                                     .catch((err) => {
                                         console.log(err);
                                         // 3. 아이디가 없어서 아이디 가입
-                                        let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/signUp';
+                                        let dataURL1 = '".BACKEND_PAGE."/Members/signUp';
                                         const data1 = {
                                             id: '$mb_id',
                                             userType: 'user',
@@ -269,7 +269,7 @@ switch($state) {
                                             })
                                             .then((res) => {
                                                 // 4. 아이디 가입후 로그인 처리
-                                                let dataURL2 = 'https://cheongmacbackend.azurewebsites.net/Members/signIn';
+                                                let dataURL2 = '".BACKEND_PAGE."/Members/signIn';
                                                 const data2 = {
                                                     id: '$mb_id',
                                                     password: '$mb_pass',
@@ -290,7 +290,7 @@ switch($state) {
                                                         frm.user_name.value = res.data.name;
                                                         
                                                         // 로그인 체크
-                                                        let dataURL3 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                                        let dataURL3 = '".BACKEND_PAGE."/Members/visit';
                                                         const data3 = {
                                                             seq: res.data.seq,
                                                         };
@@ -438,7 +438,7 @@ switch($state) {
                         // 폼 확인
                         let frm = document.formSession;     
                         
-                        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/signIn';
+                        dataURL = '".BACKEND_PAGE."/Members/signIn';
                             data = {
                                 id: '$mb_id',
                                 password: '$mb_pass',
@@ -469,7 +469,7 @@ switch($state) {
                                         frm.user_name.value = res.data.name;
                 
                                         // 4. 로그인 카운팅 증가
-                                        let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                        let dataURL1 = '".BACKEND_PAGE."/Members/visit';
                                         const data1 = {
                                             seq: res.data.seq,
                                         };
@@ -489,7 +489,7 @@ switch($state) {
                                     }else{
                                     
                                       // 3. 데이터 수정
-                                        let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members';
+                                        let dataURL1 = '".BACKEND_PAGE."/Members';
                                         const data1 = {
                                             seq: dataActive.seq,
                                             email: '$mb_email',
@@ -515,7 +515,7 @@ switch($state) {
                                                 frm.user_name.value = res.data.name;
                                             
                                                 // 5. 로그인 카운팅 증가
-                                                let dataURL2 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                                let dataURL2 = '".BACKEND_PAGE."/Members/visit';
                                                 const data2 = {
                                                     seq: res.data.seq,
                                                 };
@@ -541,7 +541,7 @@ switch($state) {
                                 .catch((err) => {
                                     console.log(err);
                                     // 3. 아이디가 없어서 아이디 가입
-                                    let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/signUp';
+                                    let dataURL1 = '".BACKEND_PAGE."/Members/signUp';
                                     const data1 = {
                                         id: '$mb_id',
                                         userType: 'user',
@@ -562,7 +562,7 @@ switch($state) {
                                         })
                                         .then((res) => {
                                             // 4. 아이디 가입후 로그인 처리
-                                            let dataURL2 = 'https://cheongmacbackend.azurewebsites.net/Members/signIn';
+                                            let dataURL2 = '".BACKEND_PAGE."/Members/signIn';
                                             const data2 = {
                                                 id: '$mb_id',
                                                 password: '$mb_pass',
@@ -583,7 +583,7 @@ switch($state) {
                                                     frm.user_name.value = res.data.name;
                                                     
                                                     // 로그인 체크
-                                                    let dataURL3 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                                                    let dataURL3 = '".BACKEND_PAGE."/Members/visit';
                                                     const data3 = {
                                                         seq: res.data.seq,
                                                     };
@@ -656,7 +656,7 @@ switch($state) {
                 // 폼 확인
                 let frm = document.formSession;     
                 
-                dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/signIn';
+                dataURL = '".BACKEND_PAGE."/Members/signIn';
                 data = {
                     id: '$id',
                     password: '$pw',
@@ -700,7 +700,7 @@ switch($state) {
                             frm.user_name.value = res.data.name;
     
                             // 5. 로그인 카운팅 증가
-                            let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Members/visit';
+                            let dataURL1 = '".BACKEND_PAGE."/Members/visit';
                             const data1 = {
                                 seq: res.data.seq,
                             };

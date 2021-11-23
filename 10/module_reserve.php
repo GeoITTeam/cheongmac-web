@@ -34,7 +34,7 @@
         // 리스트용
         let dataActive = "";
         let dataListID = $('#reserve_list');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Reservations/paginated?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
+        let dataURL = '<?=BACKEND_PAGE?>/Reservations/paginated?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
 
         // 페이징용
         let pagingListID = $('#paging_list');
@@ -42,7 +42,7 @@
         // 검색내용이 있을 경우
 
         if($('#br_search').val()){
-            dataURL = 'https://cheongmacbackend.azurewebsites.net/Reservations/contains/' +
+            dataURL = '<?=BACKEND_PAGE?>/Reservations/contains/' +
                 $('#ex_select').val() + '/type/online?query=' + $('#br_search').val() +
                 '&pageSize=' + + list_range + '&pageIndex='+ (board_page - 1);
 
@@ -221,11 +221,11 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#reserve_view');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Reservations/with/counsel/seq/' + seq;
+        let dataURL = '<?=BACKEND_PAGE?>/Reservations/with/counsel/seq/' + seq;
         let insertData = "";
 
         if(data){
-            dataURL = 'https://cheongmacbackend.azurewebsites.net/Reservations/with/counsel/seq/' + seq + '/hashedPass/' + data;
+            dataURL = '<?=BACKEND_PAGE?>/Reservations/with/counsel/seq/' + seq + '/hashedPass/' + data;
         }
 
         // 초기화
@@ -371,7 +371,7 @@
                 ?>
 
                 // 조회수 올리기
-                dataURL = "https://cheongmacbackend.azurewebsites.net/Reservations/increase/hit";
+                dataURL = "<?=BACKEND_PAGE?>/Reservations/increase/hit";
                 const data = {
                     seq: seq,
                 };
@@ -435,7 +435,7 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#reserve_book_view');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/' + forum_id + '?pageSize=4&pageIndex=0';
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/' + forum_id + '?pageSize=4&pageIndex=0';
         let insertData = "";
 
         // 초기화
@@ -589,7 +589,7 @@
                 };
 
                 axios
-                    .post('https://cheongmacbackend.azurewebsites.net/Reservations', target, {
+                    .post('<?=BACKEND_PAGE?>/Reservations', target, {
                         headers: {
                             accept: 'application/json',
                         },
@@ -659,7 +659,7 @@
                 };
 
                 axios
-                    .post('https://cheongmacbackend.azurewebsites.net/Reservations', target, {
+                    .post('<?=BACKEND_PAGE?>/Reservations', target, {
                         headers: {
                             accept: 'application/json',
                         },
@@ -708,7 +708,7 @@
         };
 
         axios
-            .delete('https://cheongmacbackend.azurewebsites.net/Reservations', {
+            .delete('<?=BACKEND_PAGE?>/Reservations', {
                 headers: {
                     accept: 'application/json',
                     'Content-Type': 'application/json',
@@ -768,7 +768,7 @@
         };
 
         axios
-            .delete('https://cheongmacbackend.azurewebsites.net/Counsels', {
+            .delete('<?=BACKEND_PAGE?>/Counsels', {
                 headers: {
                     accept: 'application/json',
                     'Content-Type': 'application/json',
@@ -828,7 +828,7 @@
         };
 
         axios
-            .post('https://cheongmacbackend.azurewebsites.net/Counsels', target, {
+            .post('<?=BACKEND_PAGE?>/Counsels', target, {
                 headers: {
                     accept: 'application/json',
                 },
@@ -884,7 +884,7 @@
         };
 
         axios
-            .put('https://cheongmacbackend.azurewebsites.net/Counsels', target, {
+            .put('<?=BACKEND_PAGE?>/Counsels', target, {
                 headers: {
                     accept: 'application/json',
                 },

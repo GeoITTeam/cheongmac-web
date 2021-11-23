@@ -21,7 +21,7 @@ include_once ('gb_alert.php');
                     userIp: v4Ip,
                     platform: '<?=$platform?>'
                 };
-                axios.post('https://cheongmacbackend.azurewebsites.net/Analytics/entrance', input);
+                axios.post('<?=BACKEND_PAGE?>/Analytics/entrance', input);
             }
         });
     }

@@ -95,6 +95,7 @@ switch($error){
                 
             </script>
         ";
+        break;
     case "agefail":
         echo "
             <script>
