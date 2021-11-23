@@ -19,11 +19,9 @@ switch($mode){
     case 'update':
         $MENU_NAME_10_1_4 = '회원수정';
         $ment = '청맥병원 회원정보가 수정되었습니다.';
-        $back_url = '/10/02.php';
         break;
     default:
         $ment = '청맥병원 회원이 되신 것을 축하드립니다.';
-        $back_url = '/10/02.php';
 }
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/member.css"/>
@@ -52,7 +50,7 @@ switch($mode){
                                     <span id="bigfont" class="lg-bigfont"><?=$ment?></span><br>
                                     최상의 의료서비스를 최우선으로 생각하는 청맥이 되겠습니다.
                                 </p>
-                                <p><a id='btn_back' href="<?=$back_url?>" class="btn_normal1 yg_color">이전으로</a></p>
+                                <p><a id='btn_back' href="<?=$save_url?>" class="btn_normal1 yg_color">이전으로</a></p>
                             </div>
                         </div>
                     </fieldset>
