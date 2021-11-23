@@ -51,6 +51,13 @@ if(empty($save_url)){
         document.location.href='$request_url';
     </script>";
 }
+
+// 비로그인시 id값 체크
+$id = $_POST['id'];
+if(empty($id)){
+    $id = $_GET['id'];
+}
+
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/member.css"/>
 <div class="wrap">
@@ -71,6 +78,7 @@ if(empty($save_url)){
                 <form name="frm" class="provision_form" method="post" action="/10/01_02.php">
                     <input type="hidden" name="save_url" value="<?=$save_url?>">
                     <input type="hidden" name="mode" value="<?=$mode?>">
+                    <input type="hidden" name="id" value="<?=$id?>">
                     <fieldset>
                         <div class="check_box ckeck_space" id="chk5">
                             <label for="check5">

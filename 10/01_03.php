@@ -18,7 +18,10 @@ $mb_gender = $_POST['mb_gender'];
 // 아이디값 체크 (비로그인시 임시값 필수 확인)
 $id = $_SESSION['ss_id'];
 if(empty($id)){
-    $id = $_SESSION['ss_temp'];
+    $id = $_POST['id'];
+    if(empty($id)){
+        $id = $_GET['id'];
+    }
 }
 
 // 전화번호 확인

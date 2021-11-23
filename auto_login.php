@@ -9,9 +9,6 @@ include_once('module_start.php');
 $id = trim($_POST['user_id']);
 $pw = md5(trim($_POST['user_pass']));
 
-// 세션 체크
-$_SESSION['ss_temp'] = $id;
-
 // 네이버
 $code = $_GET["code"];
 $state = $_GET["state"];
@@ -687,11 +684,11 @@ switch($state) {
                             
                             alt_check.onclick = function() {
                                 alt_modal.style.display = 'none';
-                                location.href = '/10/01_01.php?mode=update&save_url=$save_url';
+                                location.href = '/10/01_01.php?mode=update&save_url=$save_url&id=$id';
                             };
                             alt_close.onclick = function() {
                                 alt_modal.style.display = 'none';
-                                location.href = '/10/01_01.php?mode=update&save_url=$save_url';
+                                location.href = '/10/01_01.php?mode=update&save_url=$save_url&id=$id';
                             };
                         
                         }else{
