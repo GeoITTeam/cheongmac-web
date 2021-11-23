@@ -752,8 +752,8 @@
                 alt_modal.style.display = 'none';
 
                 signUpdate(
-                    myform.user_id.value,
-                    'user',
+                    myform.seq.value,
+                    myform.type.value,
                     null,
                     myform.user_nm.value,
                     myform.idnum2_ck.value,
@@ -781,7 +781,7 @@
     function signUpdate(seq, userType, newPassword, name, sex, hp, email, birthday,
                         allowNotificationsSMS, allowNotificationsEmail){
 
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members';
         data = {
             'seq': seq,
             'userType': userType,
