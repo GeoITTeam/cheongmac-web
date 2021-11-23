@@ -70,7 +70,7 @@
         let popupActive = "";
         let popupID = $('#swiper-popup');
         axios
-            .get('https://cheongmacbackend.azurewebsites.net/Popups/active', {
+            .get('<?=BACKEND_PAGE?>/Popups/active', {
                 headers: {
                     accept: 'application/json'
                 }

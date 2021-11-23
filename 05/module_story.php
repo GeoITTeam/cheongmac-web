@@ -17,7 +17,7 @@
         // 리스트용
         let dataActive = "";
         let dataListID = $('#story_list');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/' + forum_id + '?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/' + forum_id + '?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
 
         // 페이징용
         let pagingListID = $('#paging_list');
@@ -230,7 +230,7 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#story_view');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/prev/next/seq/' + seq;
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/prev/next/seq/' + seq;
         let insertData = "";
 
 
@@ -536,7 +536,7 @@
                 dataListID.html(insertData);
 
                 // 조회수 추가
-                let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/increase/hit';
+                let dataURL = '<?=BACKEND_PAGE?>/Boards/increase/hit';
                 const data = {
                     seq: seq
                 };
@@ -568,7 +568,7 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#story_book_view');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/' + forum_id + '?pageSize=4&pageIndex=0';
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/' + forum_id + '?pageSize=4&pageIndex=0';
         let insertData = "";
 
         // 초기화

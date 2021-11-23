@@ -171,7 +171,7 @@
 
         // 치료후기 히어로 가져오기
         let heroId = $('#swiper-hero');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/careReview/hero';
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/careReview/hero';
 
         axios
             .get(dataURL, {
@@ -360,7 +360,7 @@
         let dataActive = "";
         let dataListID = $('#care_list');
         let dataTotalCountID = $('#row_num');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/careReview?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/careReview?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
 
         // 페이징용
         let pagingListID = $('#paging_list');
@@ -574,7 +574,7 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#care_view');
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/prev/next/seq/' + seq;
+        dataURL = '<?=BACKEND_PAGE?>/Boards/prev/next/seq/' + seq;
         let insertData = "";
 
         // 초기화
@@ -889,7 +889,7 @@
                 }
 
                 // 조회수 추가
-                let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/increase/hit';
+                let dataURL = '<?=BACKEND_PAGE?>/Boards/increase/hit';
                 const data = {
                     seq: seq
                 };
@@ -920,7 +920,7 @@
     }
 
     function likesIncrease(seq){
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/likes';
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/likes';
         const data = {
             type: 'increase',
             memberSeq: '<?=$_SESSION['ss_seq']?>',
@@ -937,7 +937,7 @@
             .then(() => {
                 $('#like_num_' + seq).addClass('on');
 
-                let dataURL1 = 'https://cheongmacbackend.azurewebsites.net/Boards/seq/' + seq;
+                let dataURL1 = '<?=BACKEND_PAGE?>/Boards/seq/' + seq;
 
                 axios
                     .get(dataURL1, {
@@ -1078,7 +1078,7 @@
         let dataActive = "";
         let dataListID = $('#care_list');
         let dataTotalCountID = $('#row_num');
-        let dataURL = 'https://cheongmacbackend.azurewebsites.net/Boards/likes/member/<?=$_SESSION['ss_seq']?>';
+        let dataURL = '<?=BACKEND_PAGE?>/Boards/likes/member/<?=$_SESSION['ss_seq']?>';
 
         // 페이징용
         let pagingListID = $('#paging_list');

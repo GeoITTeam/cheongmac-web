@@ -221,7 +221,7 @@
     }
     function passCheckDelete(seq, currentPassword, checkSns = false){
         // 인증체크
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/check/password';
+        dataURL = '<?=BACKEND_PAGE?>/Members/check/password';
         data = {
             "seq": seq,
             "currentPassword": currentPassword
@@ -306,7 +306,7 @@
     function passCheckSave(valueEmail, checkSms, checkEmail, newPassword, currentPassword){
 
         // 인증체크
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/check/password';
+        dataURL = '<?=BACKEND_PAGE?>/Members/check/password';
         data = {
             "seq": seq,
             "currentPassword": currentPassword
@@ -368,7 +368,7 @@
     function passSearch(id, name, hp){
         let frm = document.pass_form;
         let authCheck = false;
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/find/password';
+        dataURL = '<?=BACKEND_PAGE?>/Members/find/password';
         data = {
             id: id,
             name: name,
@@ -417,7 +417,7 @@
 
     function idSearch(name, hp){
         let frm = document.pass_form;
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/find/id';
+        dataURL = '<?=BACKEND_PAGE?>/Members/find/id';
         data = {
             name: name,
             hp: hp,
@@ -465,7 +465,7 @@
 
     function idCheck(user_id){
         let frm = document.join_form;
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/Members/single/id/' + user_id;
+        dataURL = '<?=BACKEND_PAGE?>/Members/single/id/' + user_id;
         data = {
             id: user_id,
         };
@@ -527,7 +527,7 @@
         if(code.length == 6){
             let frm = document.join_form;
             let hp = $('#hphone1').val() + '-' + $('#hphone2').val() + '-' + $('#hphone3').val();
-            dataURL = 'https://cheongmacbackend.azurewebsites.net/Verifications/check/hp';
+            dataURL = '<?=BACKEND_PAGE?>/Verifications/check/hp';
             data = {
                 toHP: hp,
                 code: code
@@ -601,10 +601,10 @@
     function joinCode(type = 0){
         switch(type){
             case 0:
-                dataURL = 'https://cheongmacbackend.azurewebsites.net/Verifications/hp';
+                dataURL = '<?=BACKEND_PAGE?>/Verifications/hp';
                 break;
             case 1:
-                dataURL = 'https://cheongmacbackend.azurewebsites.net/Verifications/hp/signUp';
+                dataURL = '<?=BACKEND_PAGE?>/Verifications/hp/signUp';
         }
         let hp = $('#hphone1').val() + '-' + $('#hphone2').val() + '-' + $('#hphone3').val();
 

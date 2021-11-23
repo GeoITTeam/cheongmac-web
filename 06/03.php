@@ -284,7 +284,7 @@ include_once('../page_chk.php');
 
         $.ajax({
             type : "GET",
-            url : "https://cheongmacbackend.azurewebsites.net/Base/check/holiday",
+            url : "<?=BACKEND_PAGE?>/Base/check/holiday",
             dataType : "text",
             success : function(data){
                 if ( data == 'true' ) {
