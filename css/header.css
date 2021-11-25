@@ -293,9 +293,7 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     right: -14px;
 }
 
-#header #menu > li > ul > li{
-    position: relative;
-}
+
 #header:hover .navi > a span:after{
     display: none;
 }
@@ -309,7 +307,8 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     border-radius: 100%;
     position: absolute;
     top: 34px;
-    right: 12px;
+    left: calc(50% + 40px);
+    transform: translateX(-50%);
 }
 
 @media screen and (max-width: 1140px) {
