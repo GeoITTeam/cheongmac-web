@@ -4,7 +4,7 @@
  * File       : header.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-11-08
+ * Update : 2021-11-26
  *
  * Dependency : 헤더레이아웃 스타일
  *
@@ -12,6 +12,7 @@
  * 01) 전역 스타일
  * 02) 기본 스타일
  * 03) 햄버거 등 기타 스타일
+ * 04) 청맥 알리미 스타일
  */
 
 /* **************************************** *
@@ -281,7 +282,9 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header #small_menu::before { display: none; }
 }
 
-/*청맥 알리미 기능 추가*/
+/* **************************************** *
+ * 04) 청맥 알리미 스타일
+ * **************************************** */
 #header .navi > a span:after{
     content:'';
     display: inline-block;
@@ -292,12 +295,9 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     top: 0px;
     right: -14px;
 }
-
-
 #header:hover .navi > a span:after{
     display: none;
 }
-
 #header:hover .navi .point > a span:after{
     content:'';
     display: inline-block;
@@ -335,11 +335,9 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
         top: -4px;
         right: -8px;
     }
-
     #header:hover .navi > a span:after{
         display: inline-block;
     }
-
     #header .navi > a span:after{
         content:'';
         display: inline-block;
@@ -351,7 +349,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
         top: 22px;
         right: -10px;
     }
-
     #header .navi.open > a span:before,
     #header:hover .navi.open > a span:before{
         display: none;
@@ -360,7 +357,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header:hover .navi.open > a span{
         animation-name: none;
     }
-
     #header:hover .point > a span:after,
     #header .point > a span:after{
         content: '';
