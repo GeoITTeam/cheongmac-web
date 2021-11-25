@@ -46,10 +46,30 @@
                             <li style="letter-spacing: 1.6px"><a href="<?=URL_MENU_04?>/06.php"><span><?=$MENU_NAME_4_6?></span></a></li>
                         </ul>
                     </li>
-                    <li id="menu-item-5">
+                    <?php
+                    if($_COOKIE['checkNavi']){
+                        ?>
+                        <li id="menu-item-5">
+                    <?php
+                    }else{
+                        ?>
+                        <li id="menu-item-5" class="navi">
+                    <?php
+                    }
+                    ?>
                         <a href="<?=URL_MENU_05?>/01.php"><span><?=$MENU_NAME_5_1?></span></a>
                         <ul class="sub-menu">
-                            <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
+                            <?php
+                            if($_COOKIE['checkNavi']){
+                            ?>
+                                <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
+                            <?php
+                            }else{
+                            ?>
+                                <li class="point" onclick="checkNaviClick();"><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
+                            <?php
+                            }
+                            ?>
                             <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/04.php"><span><?=$MENU_NAME_5_4?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/05.php"><span><?=$MENU_NAME_5_5?></span></a></li>
@@ -91,7 +111,17 @@
                 </ul>
             </div>
         </div>
-        <div id="small_menu_btn"><i class="xi-bars"></i></div>
+        <?php
+        if($_COOKIE['checkNavi']){
+        ?>
+            <div id="small_menu_btn"><i class="xi-bars"></i></div>
+        <?php
+        }else{
+        ?>
+            <div id="small_menu_btn" class="navi"><i class="xi-bars"></i></div>
+        <?php
+        }
+        ?>
         <div id="small_sns_btn" onclick="modal_open('new_modal_sns')"><span class="sns_icon"></span></div>
         <div id="small_menu_overlay"></div>
         <div id="small_menu_container" class="small_menu_container">
@@ -535,6 +565,22 @@
             $('#small_menu_container').css('display','none');
         });
 
+        let checkNavi = getCookie('checkNavi');
+        if(checkNavi == ''){
+            checkNavi = false;
+        }
+
+        if(checkNavi){
+            $('#header li').removeClass('navi');
+            $('#header li').removeClass('point');
+            $('#small_menu_btn').removeClass('navi');
+        }
+
     });
+
+    // 1회성 기능 추가
+    function checkNaviClick(){
+        setCookie('checkNavi', true, 30);
+    }
 
 </script>
