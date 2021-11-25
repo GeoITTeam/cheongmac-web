@@ -282,114 +282,62 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 }
 
 /*청맥 알리미 기능 추가*/
-#header .navi > a span:before{
+#header .navi > a span:after{
     content:'';
     display: inline-block;
-    width: 24px;
-    height: 20px;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_hidden.svg') center center/cover no-repeat;
+    width: 13px;
+    height: 12px;
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_header_navi.png') center center/cover no-repeat;
+    position: absolute;
+    top: 0px;
+    right: -14px;
+}
+
+#header #menu > li > ul > li{
     position: relative;
-    top: -4px;
-    transform: rotate(-30deg);
 }
-
-#header .navi > a span{
-    animation-name: flesh-color;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-    animation-duration: 4s;
-    animation-delay: 0.2s;
-}
-
-@keyframes flesh-color {
-    0% {
-        color: white;
-    }
-    50% {
-        color: #F26F3D;
-    }
-    100% {
-        color: white;
-    }
-}
-
-#header:hover .navi > a span:before{
+#header:hover .navi > a span:after{
     display: none;
 }
 
-#header:hover .navi > a span{
-    animation-name: none;
-}
-
-#header:hover .navi .point > a span:before{
+#header:hover .navi .point > a span:after{
     content:'';
     display: inline-block;
-    width: 24px;
-    height: 20px;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_hidden.svg') center center/cover no-repeat;
-    position: relative;
-    top: -4px;
-    transform: rotate(-30deg);
-}
-
-#header:hover .navi .point > a span{
-    animation-name: flesh-color;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-    animation-duration: 4s;
-    animation-delay: 0.2s;
+    width: 6px;
+    height: 6px;
+    background: #ff0000;
+    border-radius: 100%;
+    position: absolute;
+    top: 34px;
+    right: 12px;
 }
 
 @media screen and (max-width: 1140px) {
     #header #small_menu_btn.navi:after{
         content:'';
         display: inline-block;
-        width: 16px;
+        width: 13px;
         height: 12px;
-        background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_hidden.svg') center center/cover no-repeat;
+        background: url('https://cheongmac.blob.core.windows.net/common/ic_header_navi.png') center center/cover no-repeat;
         position: absolute;
         top: -4px;
-        left: -16px;
-        transform: rotate(-30deg);
-        animation-name: flesh-opacity;
-        animation-timing-function: linear;
-        animation-iteration-count: infinite;
-        animation-duration: 4s;
-        animation-delay: 0.2s;
-    }
-    @keyframes flesh-opacity {
-        0% {
-            opacity: 1;
-        }
-        50% {
-            opacity: 0;
-        }
-        100% {
-            opacity: 1;
-        }
+        right: -8px;
     }
 
-    #header:hover .navi > a span{
-        animation-name: flesh-color;
-        animation-timing-function: linear;
-        animation-iteration-count: infinite;
-        animation-duration: 4s;
-        animation-delay: 0.2s;
-    }
-    #header:hover .navi > a span:before{
+    #header:hover .navi > a span:after{
         display: inline-block;
     }
 
-    #header .navi > a span:before{
+    #header .navi > a span:after{
         content:'';
         display: inline-block;
-        width: 16px;
-        height: 12px;
-        background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_hidden.svg') center center/cover no-repeat;
+        width: 6px;
+        height: 6px;
+        background: #ff0000;
+        border-radius: 100%;
         position: absolute;
-        top: 2px;
+        top: 22px;
         right: -10px;
-        transform: rotate(30deg);
     }
 
     #header .navi.open > a span:before,
@@ -405,20 +353,12 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header .point > a span:after{
         content: '';
         display: inline-block;
-        width: 16px;
-        height: 12px;
+        width: 6px;
+        height: 6px;
+        background: #ff0000;
+        border-radius: 100%;
         position: relative;
-        top: -14px;
-        right: 0;
-        background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_hidden.svg') center center/cover no-repeat;
-        transform: rotate(30deg);
-    }
-
-    #header .point > a span{
-        animation-name: flesh-color;
-        animation-timing-function: linear;
-        animation-iteration-count: infinite;
-        animation-duration: 4s;
-        animation-delay: 0.2s;
+        top: -2px;
+        right: -6px;
     }
 }
