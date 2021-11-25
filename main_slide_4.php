@@ -1,8 +1,4 @@
 <div class="slide sct4" data-anchor="어떻게">
-    <?php
-    include_once('./05/modal_care.php');
-    include_once('./05/module_care.php');
-    ?>
     <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/care.css"/>
     <div class="thumbnail_bg">
         <div class="thumbnail_bg_1 thumbnail_bg_wrap" id="thumbnail_bg_1"></div>
@@ -67,7 +63,7 @@
                                     break;
                             }
                             ?>
-                                <div class="swiper-slide slide_<?=$i?>" onclick="care_modal_open('care_view','<?=$row['seq']?>');">
+                                <div class="swiper-slide slide_<?=$i?>" onclick="location.href='/05/06.php?open=<?=$row['seq']?>'">
                                     <div class="thumbnail">
                                         <img src="<?=ST_MAIN_URL?>/img_main_slide4_pc_slide<?=$i?>_thumbnail.png"/>
                                         <div class="title">
