@@ -280,3 +280,85 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header .small_menu_container { padding: 0; }
     #header #small_menu::before { display: none; }
 }
+
+/*청맥 알리미 기능 추가*/
+#header .navi > a span:after{
+    content:'';
+    display: inline-block;
+    width: 13px;
+    height: 12px;
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_header_navi.png') center center/cover no-repeat;
+    position: absolute;
+    top: 0px;
+    right: -14px;
+}
+
+#header #menu > li > ul > li{
+    position: relative;
+}
+#header:hover .navi > a span:after{
+    display: none;
+}
+
+#header:hover .navi .point > a span:after{
+    content:'';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #ff0000;
+    border-radius: 100%;
+    position: absolute;
+    top: 34px;
+    right: 12px;
+}
+
+@media screen and (max-width: 1140px) {
+    #header #small_menu_btn.navi:after{
+        content:'';
+        display: inline-block;
+        width: 13px;
+        height: 12px;
+        background: url('https://cheongmac.blob.core.windows.net/common/ic_header_navi.png') center center/cover no-repeat;
+        position: absolute;
+        top: -4px;
+        right: -8px;
+    }
+
+    #header:hover .navi > a span:after{
+        display: inline-block;
+    }
+
+    #header .navi > a span:after{
+        content:'';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        background: #ff0000;
+        border-radius: 100%;
+        position: absolute;
+        top: 22px;
+        right: -10px;
+    }
+
+    #header .navi.open > a span:before,
+    #header:hover .navi.open > a span:before{
+        display: none;
+    }
+    #header .navi.open > a span,
+    #header:hover .navi.open > a span{
+        animation-name: none;
+    }
+
+    #header:hover .point > a span:after,
+    #header .point > a span:after{
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        background: #ff0000;
+        border-radius: 100%;
+        position: relative;
+        top: -2px;
+        right: -6px;
+    }
+}

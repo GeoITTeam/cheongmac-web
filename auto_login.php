@@ -675,7 +675,7 @@ switch($state) {
                         let dataActive = res.data;
                         
                         // 3. 연령 유무 확인
-                        if(dataActive.birthday.substring(0,10) == '' || dataActive.birthday.substring(0,10) == '1900-01-01' ){
+                        if(dataActive.birthday.substring(0,10) == '' || dataActive.birthday.substring(0,10) == '1000-01-01' ){
                             
                             alt_title.innerText='로그인확인';
                             alt_msg[1].innerHTML = '14세미만 로그인방지를 위해 이름, 생일, 탄생년도 체크가 필요합니다.<br>재동의 페이지로 이동합니다!';   
