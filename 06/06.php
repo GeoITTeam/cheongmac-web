@@ -776,13 +776,6 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2019.06.01</td>
                                         </tr>
-                                        <tr>
-                                            <td>650800260</td>
-                                            <td>존슨앤드존슨스폰고스탄(젤라틴)<br>(스탠다드필름스페셜덴탈아날)</td>
-                                            <td>15,000</td>
-                                            <td></td>
-                                            <td>2020.03.01</td>
-                                        </tr>
                                         </tbody>
                                     </table>
                                 </div>
