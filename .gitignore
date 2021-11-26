@@ -18,6 +18,6 @@
 *.pem
 
 #gallery
-/gallery
+/gallery/*
 /js/gallery.js
 /css/gallery.css
