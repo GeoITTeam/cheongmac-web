@@ -130,8 +130,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                         works_slide_length = 1;
                     }
 
-                    console.log(works_slide_length);
-
                     $('#_artist_activeNum').text(this.realIndex + 1);
                     $('#_artist_length').text(works_slide_length);
                 },
