@@ -111,7 +111,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .introduce  .distance { margin-bottom: 100px; }
 .gallery.pc .detail .more { text-align: center; }
 .gallery.pc .detail .more_btn { position: relative; display: inline-block; width: 90px; height: 90px; border-radius: 50%; background-color: #ffffff; border: 1px solid #000000; margin-bottom: 12px; cursor: pointer; }
-.gallery.pc .detail .more_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("/images/gallery/detail_more_btn.svg") no-repeat center center/cover; }
+.gallery.pc .detail .more_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("https://cheongmac.blob.core.windows.net/gallery/detail_more_btn.svg") no-repeat center center/cover; }
 .gallery.pc .detail .more_btn:hover .arrow { animation: arrow_motion_right 1.3s infinite; }
 .gallery.pc .detail .more p { font-size: 16px; }
 .gallery.pc .detail .option_box { display: flex; flex-direction: column; align-items: center; flex-wrap: nowrap; font-size: 20px; }
