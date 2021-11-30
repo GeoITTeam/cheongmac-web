@@ -16,8 +16,3 @@
 # misc
 .DS_Store
 *.pem
-
-#gallery
-/gallery/*
-/js/gallery.js
-/css/gallery.css
