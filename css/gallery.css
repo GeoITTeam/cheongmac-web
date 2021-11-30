@@ -79,7 +79,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery .bg_obj { position: absolute; top: 0; left: 0; width: 100%; height: 100vh; object-fit: cover; }
 
 .gallery.pc .cover { position: absolute; top: 0; left: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-wrap: nowrap; width: 100%; height: 100vh; overflow: hidden; z-index: 100; }
-.gallery.pc .cover .bg { position: absolute; display: inline-block; width: 100%; height: 100%; -webkit-mask: url('../images/gallery/mask.png'); mask: url('../images/gallery/mask.png'); -webkit-mask-size: 7100% 100%; mask-size: 7100% 100%; }
+.gallery.pc .cover .bg { position: absolute; display: inline-block; width: 100%; height: 100%; -webkit-mask: url('https://cheongmac.blob.core.windows.net/gallery/mask.png'); mask: url('https://cheongmac.blob.core.windows.net/gallery/mask.png'); -webkit-mask-size: 7100% 100%; mask-size: 7100% 100%; }
 .gallery.pc .cover.artist .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_artist.png") no-repeat center center/cover; }
 .gallery.pc .cover.works .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_works.png") no-repeat center center/cover; }
 .gallery.pc .cover.artist .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_artist.png") no-repeat center center/cover; }
@@ -130,7 +130,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .menu div h1, .gallery.pc .menu div p { position: relative; z-index: 1; opacity: 0; }
 .gallery.pc .menu div h1 { font-size: 48px; margin-bottom: 28px; transition: all .5s ease; }
 .gallery.pc .menu div p { font-size: 20px; white-space: pre-line; line-height: 1.5; }
-.gallery.pc .menu div .more_btn { position: relative; top: 22px; z-index: 1; width: 92px; height: 29px; background: url("../images/gallery/intro_gb_more_btn.svg") no-repeat center center/cover; opacity: 0; }
+.gallery.pc .menu div .more_btn { position: relative; top: 22px; z-index: 1; width: 92px; height: 29px; background: url("https://cheongmac.blob.core.windows.net/gallery/intro_gb_more_btn.svg") no-repeat center center/cover; opacity: 0; }
 .gallery.pc .menu div .bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: all .5s ease; opacity: 0; }
 .gallery.pc .menu div.story .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_story.png") no-repeat top left/cover; }
 .gallery.pc .menu div.works .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_works.png") no-repeat center center/cover; }
@@ -168,7 +168,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .view_all .section { display: flex; flex-direction: column; overflow: hidden; }
 .gallery.pc .detail .view_all .info { flex: 2.5; justify-content: space-between; align-items: center; border-right: 1px solid rgba(0, 0, 0, .15); text-align: center; padding: 10% 0; text-align: center; }
 .gallery.pc .detail .view_all .return_btn { position: relative; display: inline-block; width: 90px; height: 90px; border-radius: 50%; background-color: #F26F3D; margin-bottom: 12px; cursor: pointer; }
-.gallery.pc .detail .view_all .return_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("/images/gallery/detail_return_btn.svg") no-repeat center center/cover; }
+.gallery.pc .detail .view_all .return_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("https://cheongmac.blob.core.windows.net/gallery/detail_return_btn.svg") no-repeat center center/cover; }
 .gallery.pc .detail .view_all .return_btn:hover .arrow { animation: arrow_motion_left 1.3s infinite; }
 .gallery.pc .detail .view_all .return p { font-size: 16px; }
 .gallery.pc .detail .view_all .list { flex: 7.5; flex-direction: row; flex-wrap: wrap; align-items: center; align-content: center; justify-content: center; background-color: #F5F5F5; }
@@ -193,7 +193,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .view_all.type_2 { background-color: #ffffff; }
 .gallery.pc .detail .view_all.type_2 .return { position: relative; text-align: center; z-index: 10; }
 .gallery.pc .detail .view_all.type_2 .return_btn { position: relative; display: inline-block; width: 90px; height: 90px; border-radius: 50%; border: 1px solid #333333; background-color: #ffffff; margin-bottom: 12px; cursor: pointer; }
-.gallery.pc .detail .view_all.type_2 .return_btn .arrow { transform: translate(-50%, -50%) rotate( 180deg );background: url("/images/gallery/detail_more_btn.svg") no-repeat center center/cover; }
+.gallery.pc .detail .view_all.type_2 .return_btn .arrow { transform: translate(-50%, -50%) rotate( 180deg );background: url("https://cheongmac.blob.core.windows.net/gallery/detail_more_btn.svg") no-repeat center center/cover; }
 .gallery.pc .detail .view_all.type_2 .return_btn:hover .arrow { animation: unset; }
 .gallery.pc .detail .view_all .works { width: 100%; height: 100%; flex-direction: row; }
 .gallery.pc .detail .view_all .works .layout { padding: 10% 0; display: flex; flex-direction: column; overflow: hidden; background-color: #ffffff; }
