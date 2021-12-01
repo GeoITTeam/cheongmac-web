@@ -235,7 +235,7 @@ include_once('../page_chk.php');
                 <div class="inner">
                     <div class="content">
                         <p class="title">예약 상담 안내</p>
-                        <div class="info_box">
+                        <div class="info_box" onclick="telephone('051-804-1119')">
                             <div class="icon">
                                 <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M9.74659 6.6165L6.5528 1.93227C6.07799 1.23589 5.12764 1.05799 4.43309 1.53549C1.94328 3.24724 0.621768 6.30545 1.62436 9.15572C5.12359 19.1037 12.6915 24.732 19.4031 27.0257C22.2201 27.9884 25.1639 26.5884 26.8504 24.1353C27.364 23.3882 27.1555 22.3641 26.3906 21.8774L21.763 18.9326C20.9903 18.4409 19.9754 18.5793 19.3627 19.2601L18.3923 20.3383C17.8158 20.9789 16.872 21.151 16.1602 20.6651C13.1212 18.5906 9.96416 14.95 8.05549 12.4487C7.46165 11.6704 7.61602 10.5711 8.37366 9.95116L9.38473 9.12392C10.1371 8.50831 10.2942 7.41973 9.74659 6.6165Z" stroke="#4F4F4F" stroke-width="1.875"/>
@@ -244,7 +244,7 @@ include_once('../page_chk.php');
                             <div class="desc">
                                 <p><span class="item telephone">TEL</span>051 - 804 - 1119</p>
                                 <p><span class="item fax">FAX</span>051 - 337 - 1101</p>
-                                <p class="caution"><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg"> 주차는 건물 지하주차장에 가능합니다.</p>
+                                <p class="caution"><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg" > 주차는 건물 지하주차장에 가능합니다.</p>
                             </div>
                         </div>
                     </div>
