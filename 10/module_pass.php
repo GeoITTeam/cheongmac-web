@@ -221,7 +221,7 @@
     }
     function passCheckDelete(seq, currentPassword, checkSns = false){
         // 인증체크
-        dataURL = '<?=BACKEND_PAGE?>/Members/check/password';
+        dataURL = '<?=BACKEND_PAGE2?>/Members/check/password';
         data = {
             "seq": seq,
             "currentPassword": currentPassword
@@ -306,7 +306,7 @@
     function passCheckSave(valueEmail, checkSms, checkEmail, newPassword, currentPassword){
 
         // 인증체크
-        dataURL = '<?=BACKEND_PAGE?>/Members/check/password';
+        dataURL = '<?=BACKEND_PAGE2?>/Members/check/password';
         data = {
             "seq": seq,
             "currentPassword": currentPassword
@@ -368,7 +368,7 @@
     function passSearch(id, name, hp){
         let frm = document.pass_form;
         let authCheck = false;
-        dataURL = '<?=BACKEND_PAGE?>/Members/find/password';
+        dataURL = '<?=BACKEND_PAGE2?>/Members/find/password';
         data = {
             id: id,
             name: name,
@@ -417,7 +417,7 @@
 
     function idSearch(name, hp){
         let frm = document.pass_form;
-        dataURL = '<?=BACKEND_PAGE?>/Members/find/id';
+        dataURL = '<?=BACKEND_PAGE2?>/Members/find/id';
         data = {
             name: name,
             hp: hp,
@@ -465,7 +465,7 @@
 
     function idCheck(user_id){
         let frm = document.join_form;
-        dataURL = '<?=BACKEND_PAGE?>/Members/single/id/' + user_id;
+        dataURL = '<?=BACKEND_PAGE2?>/Members/single/id/' + user_id;
         data = {
             id: user_id,
         };
