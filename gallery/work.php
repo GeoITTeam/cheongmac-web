@@ -155,7 +155,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 04) FUNCTIONS
      * **************************************** */
     function get_artist_all() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/Artists/preview';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';
         axios
             .get(dataURL, {
                 headers: {
@@ -192,7 +192,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     function get_works(artistId, worksId) {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/Works/artistId/' + artistId;
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/works/artistId/' + artistId;
         var worksId = (worksId) ? worksId : 0;
 
         axios
@@ -257,7 +257,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     function get_withWorks() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/Artists/preview/withWorks';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
         axios
             .get(dataURL, {
                 headers: {
@@ -382,7 +382,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 "height" : $('.gallery.pc .group .thumbnail').height(),
                 "top" : $('.gallery.pc .group .thumbnail').offset().top
             });
-
         }, 300);
     }
 </script>
