@@ -20,12 +20,12 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         <div class="content detail story">
             <div class="section introduce">
                 <div class="info">
-                    <h3 class="subtitle">INTERVIEW</h3>
-                    <h1 class="title">
+                    <h3 id="subtitle" class="subtitle">INTERVIEW</h3>
+                    <h1 id="story_title" class="title">
                         박용범 원장<br>
                         <span class="sub">: 청맥 갤러리 기념사</span>
                     </h1>
-                    <h3 class="description">
+                    <h3 id="description" class="description">
                         환자분들에게 전해드리고 싶은 감사와
                         응원의 마음으로 청맥갤러리를 오픈하게
                         되었습니다.
@@ -51,19 +51,15 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 <div class="swiper pc_work_priview_slide">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <div class="thumnail" onclick="gvideo_open('<iframe src=\'<?=ST_VIDEO_URL?>/root04_1_4_mov.mp4\' title=\'YouTube video player\'' +
-                                    ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
-                                    ' allowfullscreen></iframe>')">
-                                <img src="<?=$IMG_URL?>/story_1.png">
-                                <span class="play_time">3:58</span>
+                            <div class="thumnail" >
+                                <img id="story_video1" src="<?=$IMG_URL?>/story_1_pc.png" onclick="gvideo_open('<iframe src=\'<?=ST_VIDEO_URL?>/root04_1_4_mov.mp4\' title=\'YouTube video player\'' +
+                                        ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
+                                        ' allowfullscreen></iframe>')"/>
                             </div>
                         </div>
                         <div class="swiper-slide">
-                            <div class="thumnail" onclick="gvideo_open('<iframe src=\'<?=ST_VIDEO_URL?>/root04_1_4_mov.mp4\' title=\'YouTube video player\'' +
-                                    ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
-                                    ' allowfullscreen></iframe>')">
-                                <img src="<?=$IMG_URL?>/story_2.png"/>
-                                <span class="play_time">3:58</span>
+                            <div class="thumnail" >
+                                <img id="story_video2" src="<?=$IMG_URL?>/story_2_pc.png" onclick=""/>
                             </div>
                         </div>
                         <div class="swiper-slide">
@@ -116,7 +112,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 type: "Episode",
                 imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1.png",
                 title: "청맥병원 속‘웃는얼굴’",
-                hit: "145회",
                 date: "2021.12.14",
                 description: "더 나은 내일을 위해 찾아오는 발걸음 이지만 병원이 주는 차갑고\n낯선 느낌들이 환자들에게 가까이 다가가기 어렵게 하는 것은\n아닌가. 라는 고민으로 작지만 청맥으로 찾아오시는 걸음을 행복\n하게 해드리고 싶어 오래전 부터 준비해오던 것이 ‘청맥갤러리’\n였습니다.\n병실은 물론 복도에도 설치될 그림들을 통해 청맥병원과 함께 하\n시는 모든 분들에 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히\n소망합니다."
             },
@@ -124,7 +119,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 type: "Interview",
                 imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2.png",
                 title: "박용범 원장 : 청맥 갤러리 기념사",
-                hit: "145회",
                 date: "2021.12.14",
                 description: "더 나은 내일을 위해 찾아오는 발걸음 이지만 병원이 주는 차갑고\n낯선 느낌들이 환자들에게 가까이 다가가기 어렵게 하는 것은\n아닌가. 라는 고민으로 작지만 청맥으로 찾아오시는 걸음을 행복\n하게 해드리고 싶어 오래전 부터 준비해오던 것이 ‘청맥갤러리’\n였습니다.\n병실은 물론 복도에도 설치될 그림들을 통해 청맥병원과 함께 하\n시는 모든 분들에 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히\n소망합니다."
             }
@@ -150,6 +144,22 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     let works_slide_length = pc_work_priview_slide.slides.length;
                     $('#_artist_activeNum').text(this.realIndex + 1);
                     $('#_artist_length').text(works_slide_length - 1);
+
+                    switch(this.realIndex + 1){
+                        case 1:
+                            $('#story_video1').attr('onclick',"gvideo_open(\'<iframe src=\\'https://cheongmac.blob.core.windows.net/video/root04_1_4_mov.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
+                            $('#story_video2').attr('onclick',"");
+                            $('#subtitle').text('INTERVIEW');
+                            $('#story_title').html('박용범 원장<br><span class=\"sub\">: 청맥 갤러리 기념사</span>');
+                            $('#description').text('환자분들에게 전해드리고 싶은 감사와 응원의 마음으로 청맥갤러리를 오픈하게 되었습니다.');
+                            break;
+                        default:
+                            $('#story_video1').attr('onclick',"");
+                            $('#story_video2').attr('onclick',"gvideo_open(\'<iframe src=\\'https://cheongmac.blob.core.windows.net/video/root04_1_4_mov.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
+                            $('#subtitle').text('Episode');
+                            $('#story_title').html('청맥병원 속<br><span class=\"sub\">: 웃는얼굴</span>');
+                            $('#description').text('환자분들에게 전해드리고 싶은 감사와 응원의 마음으로 청맥갤러리를 오픈하게 되었습니다.');
+                    }
                 },
             }
         });
@@ -160,7 +170,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('#_type').text(dataStorys[artist_num].type);
         $('#_work_img').attr('src', dataStorys[artist_num].imageUrl);
         $('#_name').text(dataStorys[artist_num].title);
-        $('#_hit').text(dataStorys[artist_num].hit);
         $('#_date').text(dataStorys[artist_num].date);
         $('#_description').text(dataStorys[artist_num].description);
 
