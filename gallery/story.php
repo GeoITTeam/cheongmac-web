@@ -26,8 +26,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                         <span class="sub">: 청맥 갤러리 기념사</span>
                     </h1>
                     <h3 id="description" class="description">
-                        환자분들에게 전해드리고 싶은 감사와
-                        응원의 마음으로 청맥갤러리를 오픈하게
+                        환자분들에게 전해드리고 싶은 감사와<br>
+                        응원의 마음으로 청맥갤러리를 오픈하게<br>
                         되었습니다.
                     </h3>
                 </div>
@@ -151,14 +151,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('INTERVIEW');
                             $('#story_title').html('박용범 원장<br><span class=\"sub\">: 청맥 갤러리 기념사</span>');
-                            $('#description').text('환자분들에게 전해드리고 싶은 감사와 응원의 마음으로 청맥갤러리를 오픈하게 되었습니다.');
+                            $('#description').html('환자분들에게 전해드리고 싶은 감사와<br>응원의 마음으로 청맥갤러리를 오픈하게<br>되었습니다.');
                             break;
                         default:
                             $('#story_video1').attr('onclick',"");
                             $('#story_video2').attr('onclick',"gvideo_open(\'<iframe src=\\'https://cheongmac.blob.core.windows.net/video/root04_1_4_mov.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
                             $('#subtitle').text('Episode');
                             $('#story_title').html('청맥병원 속<br><span class=\"sub\">: 웃는얼굴</span>');
-                            $('#description').text('환자분들에게 전해드리고 싶은 감사와 응원의 마음으로 청맥갤러리를 오픈하게 되었습니다.');
+                            $('#description').html('환자분들에게 전해드리고 싶은 감사와<br>응원의 마음으로 청맥갤러리를 오픈하게<br>되었습니다.');
                     }
                 },
             }
