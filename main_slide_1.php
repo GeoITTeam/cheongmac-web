@@ -66,7 +66,7 @@
         let popupActive = "";
         let popupID = $('#swiper-popup');
         axios
-            .get('<?=BACKEND_PAGE2?>/Popups/active', {
+            .get('<?=BACKEND_PAGE2?>/popups/active', {
                 headers: {
                     accept: 'application/json'
                 }
@@ -83,7 +83,7 @@
 
                 for (let i = 0; i < popupActive.length; i++) {
                     let titleSplit = popupActive[i].title;
-                    let subjectSplit = popupActive[i].subject;
+                    let subjectSplit = '[' + popupActive[i].subject + ']';
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
