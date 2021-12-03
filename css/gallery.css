@@ -216,7 +216,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .view_all .works .group.col_4 .inner .item:nth-child(4n) { margin-right: 0; }
 
 /* STORY */
-.gallery.pc .detail.story .introduce { padding: 305px 72px 10% 168px; }
+.gallery.pc .detail.story .introduce { flex: unset; width: 610px;  padding: 305px 72px 10% 168px; }
 .gallery.pc .detail.story .introduce .subtitle { font-family: 'Pretendard'; font-style: normal; font-weight: 500; font-size: 24px; line-height: 120%; letter-spacing: -0.02em; text-transform: uppercase; color: #545454; text-align: left; }
 .gallery.pc .detail.story .introduce .title { font-family: 'Pretendard'; font-style: normal; font-weight: 500; font-size: 42px; line-height: 160%; letter-spacing: -0.02em; color: #000000; white-space: unset; text-align: left; margin-bottom: 64px; }
 .gallery.pc .detail.story .introduce .title .sub{ font-family: 'Pretendard'; font-style: normal; font-weight: 500; font-size: 36px; line-height: 140%; letter-spacing: -0.02em; color: #000000; white-space: unset; text-align: left; }
@@ -260,10 +260,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .menu div .more_btn { width: 73px; height: 23px; }
 
     /* STORY */
-    .gallery.pc .detail.story .introduce .title { font-size: 32px; }
-    .gallery.pc .detail.story .introduce .title .sub { font-size: 26px; }
-    .gallery.pc .detail.story .introduce .subtitle { font-size: 18px; }
-    .gallery.pc .detail.story .introduce .description { font-size: 18px; }
+
 
     /* WORKS */
     .gallery.pc .detail .gallery { padding: 9% 0; }
