@@ -66,7 +66,7 @@
         let popupActive = "";
         let popupID = $('#swiper-popup');
         axios
-            .get('<?=BACKEND_PAGE?>/Popups/active', {
+            .get('<?=BACKEND_PAGE2?>/Popups/active', {
                 headers: {
                     accept: 'application/json'
                 }
@@ -82,9 +82,8 @@
                 slidetime[2] = 4000;
 
                 for (let i = 0; i < popupActive.length; i++) {
-                    let titleSplit = popupActive[i].title.split(']');
-                    titleSplit[0] += "]";
-                    titleSplit[1] = titleSplit[1].substr(1,titleSplit[1].length);
+                    let titleSplit = popupActive[i].title;
+                    let subjectSplit = popupActive[i].subject;
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
@@ -104,7 +103,7 @@
                     if(checkHref){
                         insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
                     }
-                    insertData += "class=\"desc\"><span class=\"point\">"+ titleSplit[0]  +"</span><br class=\"m_br\"><span>" + titleSplit[1]  +"</span>\n" +
+                    insertData += "class=\"desc\"><span class=\"point\">"+ subjectSplit  +"</span><br class=\"m_br\"><span>" + titleSplit  +"</span>\n" +
                         "                                </div>\n" +
                         "                            </div>\n" +
                         "                        </div>";
