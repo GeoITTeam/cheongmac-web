@@ -7,8 +7,6 @@ if(!empty($_POST['ss_seq'])&&!empty($_POST['ss_id'])&&!empty($_POST['user_type']
     $_SESSION['ss_id'] = $_POST['ss_id'];
     $_SESSION['user_type'] = $_POST['user_type'];
     $_SESSION['user_name'] = $_POST['user_name'];
-    $_SESSION['user_num'] = $_POST['user_name'];
-    $_SESSION['user_sex'] = $_POST['user_name'];
     session_write_close();
 }
 

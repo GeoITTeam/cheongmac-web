@@ -110,6 +110,13 @@ switch($state) {
                     $mb_email = $data['mb_email'];
                     $mb_birthday = $data['mb_birthyear'].'-'.$data['mb_birthday'];
                     $mb_gender = $data['mb_gender'];
+                    switch($data['mb_gender']){
+                        case 1:
+                            $mb_gender = 'male';
+                            break;
+                        default:
+                            $mb_gender = 'female';
+                    }
 
                     // 성공
                     echo "
@@ -243,6 +250,13 @@ switch($state) {
                 $mb_email = $data['mb_email'];
                 $mb_birthday = $data['mb_birthyear'].'-'.substr($data['mb_birthday'],0,2).'-'.substr($data['mb_birthday'],2,2);
                 $mb_gender = $data['mb_gender'];
+                switch($data['mb_gender']){
+                    case 1:
+                        $mb_gender = 'male';
+                        break;
+                    default:
+                        $mb_gender = 'female';
+                }
 
                 // 성공
                 echo "

@@ -84,7 +84,7 @@ switch($mode){
         <script>
             // seq 확인
                 let frm = document.formSession;     
-                dataURL = '".BACKEND_PAGE."/Members/single/id/$id';
+                dataURL = '".BACKEND_PAGE2."/Members/single/id/$id';
                 
                  // 결과
                 axios
@@ -100,7 +100,7 @@ switch($mode){
                     let checkType = res.data.userType;
                 
                     // 인증체크
-                    dataURL = '".BACKEND_PAGE."/Members/seq/' + checkSeq;
+                    dataURL = '".BACKEND_PAGE2."/Members/seq/' + checkSeq;
                     data = {
                         'seq': checkSeq
                     };
@@ -292,11 +292,11 @@ switch($mode){
                             </tr>
                             <tr>
                                 <td class="radio_style">
-                                    <input type="radio" name="idnum2_ck" id="idnum2_1" class="radio" value="1"
-                                        <?=$mb_gender == 1 ? 'checked' : ''?>/>
+                                    <input type="radio" name="idnum2_ck" id="idnum2_1" class="radio" value="male"
+                                        <?=$mb_gender == 'male' ? 'checked' : ''?>/>
                                     <label for="idnum2_1">남자</label>
-                                    <input type="radio" name="idnum2_ck" id="idnum2_2" class="radio" value="2"
-                                        <?=$mb_gender == 2 ? 'checked' : ''?>/>
+                                    <input type="radio" name="idnum2_ck" id="idnum2_2" class="radio" value="female"
+                                        <?=$mb_gender == 'female' ? 'checked' : ''?>/>
                                     <label for="idnum2_2">여자</label>
                                     <input type="hidden" name="idnum2">
                                 </td>
