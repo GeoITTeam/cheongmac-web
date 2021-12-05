@@ -79,8 +79,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         </div>
         <div class="content detail m_artist_intro">
             <div class="section artist_list">
-                <div class='item _0' onclick='story_change(0)'>박용범 원장</div>
-                <div class='item _1' onclick='story_change(1)'>갤러리 설치기</div>
+                <div class='item _0' onclick='story_change(0)'>갤러리 설치기</div>
+                <div class='item _1' onclick='story_change(1)'>박용범 원장</div>
             </div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
@@ -109,18 +109,20 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
     let dataStorys = [
             {
-                type: "Episode",
-                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1.png",
+                type: "Gallery Episode",
+                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
                 title: "청맥병원 속‘웃는얼굴’",
                 date: "2021.12.14",
-                description: "더 나은 내일을 위해 찾아오는 발걸음 이지만 병원이 주는 차갑고\n낯선 느낌들이 환자들에게 가까이 다가가기 어렵게 하는 것은\n아닌가. 라는 고민으로 작지만 청맥으로 찾아오시는 걸음을 행복\n하게 해드리고 싶어 오래전 부터 준비해오던 것이 ‘청맥갤러리’\n였습니다.\n병실은 물론 복도에도 설치될 그림들을 통해 청맥병원과 함께 하\n시는 모든 분들에 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히\n소망합니다."
+                description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n\n" +
+                    "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
             },
             {
                 type: "Interview",
-                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2.png",
+                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
                 title: "박용범 원장 : 청맥 갤러리 기념사",
                 date: "2021.12.14",
-                description: "더 나은 내일을 위해 찾아오는 발걸음 이지만 병원이 주는 차갑고\n낯선 느낌들이 환자들에게 가까이 다가가기 어렵게 하는 것은\n아닌가. 라는 고민으로 작지만 청맥으로 찾아오시는 걸음을 행복\n하게 해드리고 싶어 오래전 부터 준비해오던 것이 ‘청맥갤러리’\n였습니다.\n병실은 물론 복도에도 설치될 그림들을 통해 청맥병원과 함께 하\n시는 모든 분들에 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히\n소망합니다."
+                description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n\n" +
+                    "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
             }
     ];
 
@@ -165,13 +167,13 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         });
 
         $('.gallery.m .artist_list .item').removeClass('active');
-        $('.gallery.m .artist_list .item._' + artist_num).addClass('active');
+        $('.gallery.m .artist_list .item._0').addClass('active');
 
-        $('#_type').text(dataStorys[artist_num].type);
-        $('#_work_img').attr('src', dataStorys[artist_num].imageUrl);
-        $('#_name').text(dataStorys[artist_num].title);
-        $('#_date').text(dataStorys[artist_num].date);
-        $('#_description').text(dataStorys[artist_num].description);
+        $('#_type').text(dataStorys[0].type);
+        $('#_work_img').attr('src', dataStorys[0].imageUrl);
+        $('#_name').text(dataStorys[0].title);
+        $('#_date').text(dataStorys[0].date);
+        $('#_description').text(dataStorys[0].description);
 
     });
 
@@ -201,10 +203,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 04) FUNCTIONS
      * **************************************** */
     function story_change(selectedIndex) {
+        $('.gallery.m .artist_list .item').removeClass('active');
+        $('.gallery.m .artist_list .item._' + selectedIndex).addClass('active');
         $('#_type').text(dataStorys[selectedIndex].type);
         $('#_work_img').attr('src', dataStorys[selectedIndex].imageUrl);
         $('#_name').text(dataStorys[selectedIndex].title);
-        $('#_hit').text(dataStorys[selectedIndex].hit);
         $('#_date').text(dataStorys[selectedIndex].date);
         $('#_description').text(dataStorys[selectedIndex].description);
 
