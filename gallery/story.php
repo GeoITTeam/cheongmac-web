@@ -83,7 +83,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 <div class='item _1' onclick='story_change(1)'>박용범 원장</div>
             </div>
             <div class="section main_thumbanil">
-                <img class="thumbnail" id="_work_img">
+                <img class="thumbnail" id="_work_img" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
+                                        ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
+                                        ' allowfullscreen></iframe>')">
             </div>
         </div>
         <div class="content detail m_introduce">
@@ -210,6 +212,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('#_name').text(dataStorys[selectedIndex].title);
         $('#_date').text(dataStorys[selectedIndex].date);
         $('#_description').text(dataStorys[selectedIndex].description);
+
+        switch(selectedIndex){
+            case 0:
+                $('#_work_img').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
+                break;
+            default:
+                $('#_work_img').attr('onclick','');
+        }
 
         $('html, body').animate({scrollTop: 0}, 200);
     }
