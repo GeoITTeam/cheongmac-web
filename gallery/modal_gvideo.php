@@ -1,5 +1,5 @@
 <div class="gvideo_content">
-    <span class="gvideo_close_btn"><img src="<?= ST_BTN_URL ?>/btn_root03_video_close.png"></span>
+    <span class="gvideo_close_btn"><img src="<?= ST_MAIN_URL ?>/btn_main_slide1_close_btn.svg"></span>
     <div class="gvideo_obj"></div>
 </div>
 <div class="gvideo_content_bg"></div>
