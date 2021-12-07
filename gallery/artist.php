@@ -67,15 +67,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     </div>
 </div>
 
-
-
-
-
-
-
-
-
-
 <script type="text/javascript" src="/js/gallery.js"></script>
 <script>
     /* **************************************** *
