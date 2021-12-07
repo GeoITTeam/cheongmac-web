@@ -236,7 +236,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "</div>" +
                             "<div class='author division_line'>" +
                             "<img src='" + e.imageUrl + "'>" +
-                            "<p>" + e.description + "</p>" +
+                            "<p>" + e.descriptionPreview + "</p>" +
                             "</div>" +
                             "</div>" +
                             "<div class='option_box'>" +
