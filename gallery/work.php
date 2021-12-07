@@ -6,12 +6,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/gallery.css"/>
 
-<style>
-    /* 임시 CSS */
-    .cover.works { display: none !important; }
-    .content.work { opacity: 1 !important; }
-</style>
-
 <div class="gallery pc">
     <div class="outer">
         <div class="cover works">
@@ -116,7 +110,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     });
 
     /* **************************************** *
-     * 02) MOUSE WHEEL EVENT (PC)
+     * 02) ON LOAD
+     * **************************************** */
+    $(window).load(function() {
+        if ( device_type === 'm' ) {
+            scrollX_move(artist_num-1);
+        }
+    });
+
+    /* **************************************** *
+     * 03) MOUSE WHEEL EVENT (PC)
      * **************************************** */
     $('.cover').bind('wheel', function(){
         $('.cover .scroll_down, .cover .title').addClass('remove');
@@ -138,7 +141,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
 
     /* **************************************** *
-     * 03) SWIPER SLIDE
+     * 04) SWIPER SLIDE
      * **************************************** */
     function make_m_other_work_slide() {
         var m_other_work_slide = new Swiper(".m_other_work_slide", {
@@ -148,7 +151,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     /* **************************************** *
-     * 04) FUNCTIONS
+     * 05) FUNCTIONS
      * **************************************** */
     function get_artist_all() {
         dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';
@@ -204,7 +207,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 if (deviceWidth <= '1140') {
                     // 모바일
                     $('.gallery.m .artist_list .item').removeClass('active');
-                    $('.gallery.m .artist_list .item._' + artistId).addClass('active');
+                    setTimeout(function () {
+                        $('.gallery.m .artist_list .item._' + artistId).addClass('active');
+                    }, 200);
 
                     m_adjustHtml(worksId);
 

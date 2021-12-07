@@ -56,9 +56,12 @@ $(window).on('resize',init_resize);
  * 05) FUNCTIONS
  * **************************************** */
 function resize_reload() {
+    var delay = 300;
+    var timer = null;
+
     timer = setTimeout(function () {
         location.reload();
-    }, 500);
+    }, delay);
 }
 
 function detail_view(page, num, direct) {
