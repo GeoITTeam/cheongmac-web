@@ -60,7 +60,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         </div>
     </div>
 </div>
-
 <div class="gallery m">
     <div class="outer">
         <div class="content detail type">
@@ -91,8 +90,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     </div>
 </div>
 
-<input type="hidden" id="_artistId">
-
 <script type="text/javascript" src="/js/gallery.js"></script>
 <script>
     let dataWorks = [];
@@ -105,13 +102,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 01) ON READY
      * **************************************** */
     $(document).ready(function () {
-        var type = getParameterByName('num');
-        var artist_num = (type) ? type : 1;
-        $('#_artistId').val(artist_num);
-
-        var direct = getParameterByName('direct');
-        var direct_num = (direct) ? direct : 0;
-
         get_artist_all();
         get_withWorks();
         setTimeout(function () {
@@ -120,7 +110,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     });
 
     /* **************************************** *
-     * 02) MOUSE WHEEL EVENT (PC)
+     * 02) ON LOAD
+     * **************************************** */
+    $(window).load(function() {
+        if ( device_type === 'm' ) {
+            scrollX_move(artist_num-1);
+        }
+    });
+
+    /* **************************************** *
+     * 03) MOUSE WHEEL EVENT (PC)
      * **************************************** */
     $('.cover').bind('wheel', function(){
         $('.cover .scroll_down, .cover .title').addClass('remove');
@@ -142,7 +141,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
 
     /* **************************************** *
-     * 03) SWIPER SLIDE
+     * 04) SWIPER SLIDE
      * **************************************** */
     function make_m_other_work_slide() {
         var m_other_work_slide = new Swiper(".m_other_work_slide", {
@@ -152,7 +151,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     /* **************************************** *
-     * 04) FUNCTIONS
+     * 05) FUNCTIONS
      * **************************************** */
     function get_artist_all() {
         dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';
@@ -170,7 +169,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     // 모바일
                     data.forEach(function(e){
                         $('.gallery.m .section.artist_list').append(
-                            "<div class='item _"+e.id+"' onclick='get_works("+e.id+")'>"+e.name+"作</div>"
+                            "<div class='item _"+e.id+"' onclick='get_works("+e.id+", 0); scrollX_move("+(e.id-1)+")'>"+e.name+"作</div>"
                         );
                     });
                 } else {
@@ -193,7 +192,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
     function get_works(artistId, worksId) {
         dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/works/artistId/' + artistId;
-        var worksId = (worksId) ? worksId : 0;
 
         axios
             .get(dataURL, {
@@ -203,21 +201,17 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .then((res) => {
                 let data = res.data;
+                dataWorks = data;
 
                 var deviceWidth = $(window).width();
                 if (deviceWidth <= '1140') {
                     // 모바일
                     $('.gallery.m .artist_list .item').removeClass('active');
-                    $('.gallery.m .artist_list .item._' + artistId).addClass('active');
+                    setTimeout(function () {
+                        $('.gallery.m .artist_list .item._' + artistId).addClass('active');
+                    }, 200);
 
-                    dataWorks = data;
-                    const findedIndex = data.findIndex((d) => d.id === worksId);
-                    if (findedIndex !== -1) {
-                        currentWorkIndex = findedIndex;
-                    } else {
-                        currentWorkIndex = 0;
-                    }
-                    m_adjustHtml(currentWorkIndex);
+                    m_adjustHtml(worksId);
 
                     $(".m_other_work_slide .swiper-wrapper .swiper-slide").remove();
 
@@ -236,11 +230,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
                 } else {
                     // PC
-                    // $('#_artistId').val(artistId);
                     $('.gallery.pc .artist_list .item').removeClass('active');
                     $('.gallery.pc .artist_list .item._' + artistId).addClass('active');
 
-                    dataWorks = data;
                     const findedIndex = data.findIndex((d) => d.id === worksId);
                     if (findedIndex !== -1) {
                         currentWorkIndex = findedIndex;
@@ -252,7 +244,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
+                // location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -288,11 +280,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
         currentWorkIndex = selectedIndex;
         $('.gallery.pc #_artist_activeNum').text(selectedIndex + 1);
-
-        setTimeout(function () {
-            $('.gallery.pc #_description').css('width', $('.gallery.pc #_work_img').width());
-            $('.gallery.pc #_description').css('height', $('.gallery.pc #_work_img').height());
-        }, 300);
     }
 
     function m_adjustHtml(selectedIndex) {
@@ -309,7 +296,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     function slide_change(direction) {
         var active_slide = parseInt($('.gallery.pc #_artist_activeNum').text());
         var slide_length = parseInt($('.gallery.pc #_artist_length').text());
-        // var _artistId = $('#_artistId').val();
 
         if ( direction === 'prev') {
             if ( active_slide - 1 >= 1 ) {
@@ -385,4 +371,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
         }, 300);
     }
+
+    function scrollX_move(e) {
+        $('.gallery.m .artist_list').animate( { scrollLeft: e*88 }, 300);
+    }
+
+    $('.section.gallery .preview').hover(function() {
+        $('.gallery.pc #_description').css('width', $('.gallery.pc #_work_img').width());
+        $('.gallery.pc #_description').css('height', $('.gallery.pc #_work_img').height());
+        $('.gallery.pc #_description').addClass('view');
+    }, function(){
+        $('.gallery.pc #_description').removeClass('view');
+    });
 </script>

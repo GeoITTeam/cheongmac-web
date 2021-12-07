@@ -15,7 +15,23 @@
 /* **************************************** *
  * 01) INIT
  * **************************************** */
+(function(d) {
+    var config = {
+            kitId: 'vyb7knu',
+            scriptTimeout: 3000,
+            async: true
+        },
+        h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,"")+" wf-inactive";},config.scriptTimeout),tk=d.createElement("script"),f=false,s=d.getElementsByTagName("script")[0],a;h.className+=" wf-loading";tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!="complete"&&a!="loaded")return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)
+})(document);
 
+let deviceWidth = $(window).width();
+let device_type = (deviceWidth <= '1140') ? "m" : "pc";
+
+let type = getParameterByName('num');
+let artist_num = (type) ? type : 1;
+
+let direct = getParameterByName('direct');
+let direct_num = (direct) ? direct : 0;
 
 /* **************************************** *
  * 02) ON READY
@@ -39,29 +55,27 @@ $(window).on('resize',init_resize);
 /* **************************************** *
  * 05) FUNCTIONS
  * **************************************** */
-
 function resize_reload() {
-    var before_device = $(window).width() >= 1140 ? 'pc' : 'm';
-
+    var delay = 300;
     var timer = null;
-    clearTimeout(timer);
 
     timer = setTimeout(function () {
-        var after_device = $(window).width() >= 1140 ? 'pc' : 'm';
-
-        if ( before_device != after_device ) {
-            location.reload()
-        }
-    }, 300);
+        location.reload();
+    }, delay);
 }
 
 function detail_view(page, num, direct) {
     var url_protocol = location.protocol + "//";
     var url_host = location.host + "/gallery/";
-    if ( !num ) {
-        var gallery_url = url_protocol + url_host + page + ".php";
-    } else {
+
+    if ( num && !direct ) {
         var gallery_url = url_protocol + url_host + page + ".php?num=" + num;
+    } else if ( !num && direct ) {
+        var gallery_url = url_protocol + url_host + page + ".php?direct=" + direct;
+    } else if ( num && direct ) {
+        var gallery_url = url_protocol + url_host + page + ".php?num=" + num + "&direct=" + direct;
+    } else {
+        var gallery_url = url_protocol + url_host + page + ".php";
     }
     location.href = gallery_url;
 }
