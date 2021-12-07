@@ -1,5 +1,6 @@
 <?php
 include_once('_head.php');
+include_once('modal_zoom.php');
 
 $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 ?>
@@ -46,7 +47,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section artist_list"></div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
-                <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
+                <p class="location"><img class="source" src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
                 <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg">
             </div>
         </div>
@@ -164,6 +165,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     $('.gallery.m #_name').text(data[0].artist.name);
                     $('.gallery.m #_nameEnglish').text(data[0].artist.nameEnglish);
                     $('.gallery.m #_work_img').attr('src', data[0].artist.imageUrl);
+                    $('.gallery.m .fullscreen').attr('onclick','zoom_open(\'' + data[0].artist.imageUrl + '\');');
                     $('.gallery.m #_location').text(data[0].location);
                     $('.gallery.m #_info').text(data[0].artist.info);
                     $('.gallery.m #_description').text(data[0].artist.description);

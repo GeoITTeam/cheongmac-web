@@ -1,5 +1,6 @@
 <?php
 include_once('_head.php');
+include_once('modal_zoom.php');
 
 $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 ?>
@@ -70,7 +71,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section artist_list"></div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
-                <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
+                <p class="location"><img class="source" src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
                 <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg">
             </div>
         </div>
@@ -290,6 +291,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_name').text(dataWorks[selectedIndex].name);
         $('.gallery.m #_info').text(dataWorks[selectedIndex].info);
         $('.gallery.m #_work_img').attr('src', dataWorks[selectedIndex].imageUrl);
+        $('.gallery.m .fullscreen').attr('onclick','zoom_open(\'' + dataWorks[selectedIndex].imageUrl + '\');');
         $('.gallery.m #_description').text(dataWorks[selectedIndex].description);
     }
 
@@ -339,6 +341,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_name').text(withWorks[artistId - 1].works[worksId].name);
         $('.gallery.m #_info').text(withWorks[artistId - 1].works[worksId].info);
         $('.gallery.m #_work_img').attr('src', withWorks[artistId - 1].works[worksId].imageUrl);
+        $('.gallery.m .fullscreen').attr('onclick','zoom_open(\'' + withWorks[artistId - 1].works[worksId].imageUrl + '\');');
         $('.gallery.m #_description').text(withWorks[artistId - 1].works[worksId].description);
         $('.gallery.m .m_artist_intro').focus();
 
