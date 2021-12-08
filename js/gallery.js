@@ -2,14 +2,11 @@
  * File       : gallery.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-11-30
+ * Update : 2021-12-08
  *
  * SUMMARY:
  * 01) INIT
- * 02) ON READY
- * 03) ON LOAD
- * 04) ON RESIZE
- * 05) FUNCTIONS
+ * 02) FUNCTIONS
  */
 
 /* **************************************** *
@@ -34,26 +31,7 @@ let direct = getParameterByName('direct');
 let direct_num = (direct) ? direct : 0;
 
 /* **************************************** *
- * 02) ON READY
- * **************************************** */
-
-
-/* **************************************** *
- * 03) ON LOAD
- * **************************************** */
-
-/* **************************************** *
- * 04) ON RESIZE
- * **************************************** */
-function init_resize(){
-    resize_reload();
-}
-
-$(window).on('resize',init_resize);
-
-
-/* **************************************** *
- * 05) FUNCTIONS
+ * 02) FUNCTIONS
  * **************************************** */
 function resize_reload() {
     var delay = 300;
