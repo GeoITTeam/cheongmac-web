@@ -768,7 +768,7 @@
         };
 
         axios
-            .delete('<?=BACKEND_PAGE?>/Counsels', {
+            .delete('<?=BACKEND_PAGE2?>/Counsels', {
                 headers: {
                     accept: 'application/json',
                     'Content-Type': 'application/json',
@@ -828,7 +828,7 @@
         };
 
         axios
-            .post('<?=BACKEND_PAGE?>/Counsels', target, {
+            .post('<?=BACKEND_PAGE2?>/Counsels', target, {
                 headers: {
                     accept: 'application/json',
                 },
@@ -884,7 +884,7 @@
         };
 
         axios
-            .put('<?=BACKEND_PAGE?>/Counsels', target, {
+            .put('<?=BACKEND_PAGE2?>/Counsels', target, {
                 headers: {
                     accept: 'application/json',
                 },
