@@ -34,7 +34,7 @@
         // 리스트용
         let dataActive = "";
         let dataListID = $('#reserve_list');
-        let dataURL = '<?=BACKEND_PAGE2?>/Reservations/paginated?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
+        let dataURL = '<?=BACKEND_PAGE2?>/reservations/paginated?pageSize=' + list_range + '&pageIndex='+ (board_page - 1);
 
         // 페이징용
         let pagingListID = $('#paging_list');
@@ -42,7 +42,7 @@
         // 검색내용이 있을 경우
 
         if($('#br_search').val()){
-            dataURL = '<?=BACKEND_PAGE2?>/Reservations/contains/' +
+            dataURL = '<?=BACKEND_PAGE2?>/reservations/contains/' +
                 $('#ex_select').val() + '/type/online?query=' + $('#br_search').val() +
                 '&pageSize=' + + list_range + '&pageIndex='+ (board_page - 1);
 
@@ -221,11 +221,11 @@
         // 뷰용
         let dataActive = "";
         let dataListID = $('#reserve_view');
-        let dataURL = '<?=BACKEND_PAGE2?>/Reservations/with/counsel/seq/' + seq;
+        let dataURL = '<?=BACKEND_PAGE2?>/reservations/with/counsel/seq/' + seq;
         let insertData = "";
 
         if(data){
-            dataURL = '<?=BACKEND_PAGE2?>/Reservations/with/counsel/seq/' + seq + '/hashedPass/' + data;
+            dataURL = '<?=BACKEND_PAGE2?>/reservations/with/counsel/seq/' + seq + '/hashedPass/' + data;
         }
 
         // 초기화
@@ -371,7 +371,7 @@
                 ?>
 
                 // 조회수 올리기
-                dataURL = "<?=BACKEND_PAGE2?>/Reservations/increase/hit";
+                dataURL = "<?=BACKEND_PAGE2?>/reservations/increase/hit";
                 const data = {
                     seq: seq,
                 };
@@ -589,7 +589,7 @@
                 };
 
                 axios
-                    .post('<?=BACKEND_PAGE2?>/Reservations', target, {
+                    .post('<?=BACKEND_PAGE2?>/reservations', target, {
                         headers: {
                             accept: 'application/json',
                         },
@@ -659,7 +659,7 @@
                 };
 
                 axios
-                    .post('<?=BACKEND_PAGE2?>/Reservations', target, {
+                    .post('<?=BACKEND_PAGE2?>/reservations', target, {
                         headers: {
                             accept: 'application/json',
                         },
@@ -708,7 +708,7 @@
         };
 
         axios
-            .delete('<?=BACKEND_PAGE2?>/Reservations', {
+            .delete('<?=BACKEND_PAGE2?>/reservations', {
                 headers: {
                     accept: 'application/json',
                     'Content-Type': 'application/json',
