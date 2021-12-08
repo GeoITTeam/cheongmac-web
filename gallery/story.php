@@ -103,29 +103,24 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     /* **************************************** *
      * 01) INIT
      * **************************************** */
-    let type = getParameterByName('num');
-    let artist_num = (type) ? type : 0;
-
-    let direct = getParameterByName('direct');
-    let direct_num = (direct) ? direct : 0;
 
     let dataStorys = [
-            {
-                type: "Gallery Episode",
-                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
-                title: "청맥병원 속‘웃는얼굴’",
-                date: "2021.12.14",
-                description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n\n" +
-                    "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
-            },
-            {
-                type: "Interview",
-                imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
-                title: "박용범 원장 : 청맥 갤러리 기념사",
-                date: "2021.12.14",
-                description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n\n" +
-                    "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
-            }
+        {
+            type: "Gallery Episode",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
+            title: "청맥병원 속‘웃는얼굴’",
+            date: "2021.12.14",
+            description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n" +
+                "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
+        },
+        {
+            type: "Interview",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
+            title: "박용범 원장 : 청맥 갤러리 기념사",
+            date: "2021.12.14",
+            description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n" +
+                "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
+        }
     ];
 
     /* **************************************** *
