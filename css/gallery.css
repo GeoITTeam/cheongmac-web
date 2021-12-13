@@ -157,7 +157,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .art .preview { display: flex; flex-direction: row; justify-content: space-evenly; flex: 1; padding-bottom: 3%; }
 .gallery.pc .detail .art .preview img { object-fit: contain; }
 .gallery.pc .detail .art .division_line { position: relative; }
-.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: 0; width: 1px; height: 200%; background: rgba(0, 0, 0, .15); }
+.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: -50%; width: 50%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); }
 .gallery.pc .swiper-slide-active .content.artist .division_line { animation: artist_fade_in .6s forwards linear; }
 .gallery.pc .detail .art .representative { width: 22%; display: flex; align-items: flex-end; }
 .gallery.pc .detail .art .author { width: 36%; display: flex; flex-direction: column; }
