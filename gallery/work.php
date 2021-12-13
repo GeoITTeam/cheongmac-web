@@ -71,7 +71,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
                 <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
-                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg">
+                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open()">
             </div>
         </div>
         <div class="content detail m_introduce">
@@ -97,6 +97,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     let currentWorkIndex = 0;
 
     let withWorks = [];
+
+    active_page = 'work';
 
     /* **************************************** *
      * 01) ON READY
@@ -291,6 +293,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_info').text(dataWorks[selectedIndex].info);
         $('.gallery.m #_work_img').attr('src', dataWorks[selectedIndex].imageUrl);
         $('.gallery.m #_description').text(dataWorks[selectedIndex].description);
+
+        active_num = dataWorks[selectedIndex].id;
     }
 
     function slide_change(direction) {
@@ -341,6 +345,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_img').attr('src', withWorks[artistId - 1].works[worksId].imageUrl);
         $('.gallery.m #_description').text(withWorks[artistId - 1].works[worksId].description);
         $('.gallery.m .m_artist_intro').focus();
+
+        active_page = 'work';
+        active_num = withWorks[artistId - 1].works[worksId].id;
 
         $('html, body').animate({scrollTop: 0}, 200);
     }

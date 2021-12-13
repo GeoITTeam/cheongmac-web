@@ -80,6 +80,10 @@ body.anti_scroll { overflow: hidden; }
 .gallery .content { display: flex; }
 .gallery .bg_obj { position: absolute; top: 0; left: 0; width: 100%; height: 100vh; object-fit: cover; }
 
+.pinchZoom_wrap { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .9); z-index: 10000; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.pinchZoom_wrap .close_btn { position: absolute; top: 20px; right: 20px; width: 32px; height: 32px; background: url("https://cheongmac.blob.core.windows.net/gallery/btn_close.svg"); z-index: 10; }
+.pinchZoom_wrap .content { width: 100%; height: 100%; }
+
 .gallery.pc .cover { position: absolute; top: 0; left: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-wrap: nowrap; width: 100%; height: 100vh; overflow: hidden; z-index: 100; }
 .gallery.pc .cover .bg { position: absolute; display: inline-block; width: 100%; height: 100%; -webkit-mask: url('/images/img_mask.png'); mask: url('/images/img_mask.png'); -webkit-mask-size: 7100% 100%; mask-size: 7100% 100%; }
 .gallery.pc .cover.artist .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_artist.png") no-repeat center center/cover; }
