@@ -349,8 +349,9 @@ body.anti_scroll { overflow: hidden; }
 
     /* ARTISTS */
     .gallery.m .detail { padding: 0 20px; }
-    .gallery.m .detail h2 { font-size: 12px; color: #707070; margin-bottom: 4px; }
+    .gallery.m .detail h2 { font-size: 13px; color: #707070; margin-bottom: 4px; padding-left: 4px; }
     .gallery.m .detail h1 { font-size: 20px; color: #303030; font-family: "Noto Sans KR"; }
+    .gallery.m .detail h1 #_nameEnglish { font-size: 16px; }
     .gallery.m .detail.type { flex-direction: column; padding-top: 100px; margin-bottom: 12px; }
     .gallery.m .m_artist_intro { flex-direction: column; padding: 20px 0 32px; background-color: #F9F9F9; margin-bottom: 60px; }
     .gallery.m .m_artist_intro .artist_list { display: flex; overflow-x: scroll; padding-left: 20px; margin-bottom: 14px; }
