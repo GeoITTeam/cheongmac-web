@@ -35,7 +35,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section gallery">
                 <div class="preview">
                     <img id="_work_img">
-                    <div class="description" id="_description"></div>
+                    <div class="description"><p class="description_title">작품해설</p><span id="_description"></span></div>
                 </div>
                 <div class="option_box">
                     <div class="slide_count pc_artists"><span id="_artist_activeNum"></span><span class="between">of</span><span id="_artist_length"></span></div>
@@ -377,10 +377,10 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     $('.section.gallery .preview').hover(function() {
-        $('.gallery.pc #_description').css('width', $('.gallery.pc #_work_img').width());
-        $('.gallery.pc #_description').css('height', $('.gallery.pc #_work_img').height());
-        $('.gallery.pc #_description').addClass('view');
+        $('.gallery.pc .description').css('width', $('.gallery.pc #_work_img').width());
+        $('.gallery.pc .description').css('height', $('.gallery.pc #_work_img').height());
+        $('.gallery.pc .description').addClass('view');
     }, function(){
-        $('.gallery.pc #_description').removeClass('view');
+        $('.gallery.pc .description').removeClass('view');
     });
 </script>
