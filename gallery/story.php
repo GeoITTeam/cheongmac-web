@@ -22,13 +22,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 <div class="info">
                     <h3 id="subtitle" class="subtitle">EPISODE</h3>
                     <h1 id="story_title" class="title">
-                        청맥병원 속<br>
-                        <span class="sub">: 웃는얼굴</span>
+                        갤러리 설치기<br>
+                        <span class="sub">: 청맥속 '웃는얼굴'</span>
                     </h1>
                     <h3 id="description" class="description">
-                        환자분들에게 전해드리고 싶은 감사와<br>
-                        응원의 마음으로 청맥갤러리를 오픈하게<br>
-                        되었습니다.
+                        환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다.
                     </h3>
                 </div>
                 <div class="option_box more">
@@ -71,7 +69,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     </div>
 </div>
 
-<div class="gallery m">
+<div class="gallery m story">
     <div class="outer">
         <div class="content detail type">
             <h2>Story</h2>
@@ -108,18 +106,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         {
             type: "Gallery Episode",
             imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
-            title: "청맥병원 속‘웃는얼굴’",
+            title: "청맥병원 속 ‘웃는얼굴’",
             date: "2021.12.14",
-            description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n" +
-                "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
+            description: "환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다."
         },
         {
             type: "Interview",
             imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
             title: "박용범 원장 : 청맥 갤러리 기념사",
             date: "2021.12.14",
-            description: "청맥으로 찾아오시는 걸음을 행복하게 해드리고 싶어 오래 전부터 준비해오던 것이 ‘청맥갤러리’였습니다.\n" +
-                "병원 곳곳에 설치된 그림들을 통해 청맥병원과 함께 하는 모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
+            description: "모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
         }
     ];
 
@@ -150,14 +146,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('INTERVIEW');
                             $('#story_title').html('박용범 원장<br><span class=\"sub\">: 청맥 갤러리 기념사</span>');
-                            $('#description').html('환자분들에게 전해드리고 싶은 감사와<br>응원의 마음으로 청맥갤러리를 오픈하게<br>되었습니다.');
+                            $('#description').html('모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다.');
                             break;
                         default:
                             $('#story_video1').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
                             $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('EPISODE');
-                            $('#story_title').html('청맥병원 속<br><span class=\"sub\">: 웃는얼굴</span>');
-                            $('#description').html('환자분들에게 전해드리고 싶은 감사와<br>응원의 마음으로 청맥갤러리를 오픈하게<br>되었습니다.');
+                            $('#story_title').html('갤러리 설치기<br><span class=\"sub\">: 청맥 속 ‘웃는얼굴’</span>');
+                            $('#description').html('환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다.');
                     }
                 },
             }
