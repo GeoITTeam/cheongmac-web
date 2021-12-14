@@ -24,9 +24,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     <div class="content menu">
                         <div class="story" onclick="detail_view('story', '1')">
                             <h1>STORY</h1>
-                            <p>청맥병원은
-                                다양한 문화활동을 통해
-                                환우분들에게 다가가고자 합니다.</p>
+                            <p>청맥은 다양한 문화가치를
+                                환우분들과 공유하고자 합니다.</p>
                             <span class="more_btn"></span>
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
@@ -255,7 +254,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 07) DATA
      * **************************************** */
     function get_works_all() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/Works/preview';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/works/preview';
         axios
             .get(dataURL, {
                 headers: {
@@ -284,7 +283,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     function get_artist_all() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/Artists/preview';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';
         axios
             .get(dataURL, {
                 headers: {
