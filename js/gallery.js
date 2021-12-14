@@ -30,6 +30,9 @@ let artist_num = (type) ? type : 1;
 let direct = getParameterByName('direct');
 let direct_num = (direct) ? direct : 0;
 
+let active_page = '';
+let active_num = 0;
+
 /* **************************************** *
  * 02) FUNCTIONS
  * **************************************** */
@@ -66,4 +69,19 @@ function getParameterByName(name, url) {
     if (results) {
         return results[2];
     }
+}
+
+function pinchZoom_open() {
+    $("body").append(
+        "<div class='pinchZoom_wrap'>" +
+        "<span class='close_btn' onclick='pinchZoom_close()'></span>" +
+        "<div class='content'></div>" +
+        "</div>"
+    );
+
+    $(".pinchZoom_wrap .content").html("<iframe width='100%' height='100%' src='https://cheongmacworkdetail.azurewebsites.net/"+active_page+"/"+active_num+"'></iframe>");
+}
+
+function pinchZoom_close() {
+    $(".pinchZoom_wrap").remove();
 }
