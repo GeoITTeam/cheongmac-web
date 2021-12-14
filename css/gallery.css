@@ -353,7 +353,7 @@ body.anti_scroll { overflow: hidden; }
 
     /* ARTISTS */
     .gallery.m .detail { padding: 0 20px; }
-    .gallery.m .detail h2 { font-size: 13px; color: #707070; margin-bottom: 4px; padding-left: 4px; }
+    .gallery.m .detail h2 { font-size: 13px; color: #707070; margin-bottom: 4px; padding-left: 3px; color: #F47128; }
     .gallery.m .detail h1 { font-size: 20px; color: #303030; font-family: "Noto Sans KR"; }
     .gallery.m .detail h1 #_nameEnglish { font-size: 16px; }
     .gallery.m .detail.type { flex-direction: column; padding-top: 100px; margin-bottom: 12px; }
