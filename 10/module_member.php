@@ -1,7 +1,7 @@
 <script>
     function memberDelete(seq, type = 1){
 
-        dataURL = '<?=BACKEND_PAGE2?>/Members/rank';
+        dataURL = '<?=BACKEND_PAGE2?>/members/rank';
         data = {
             "seq": seq,
             "userType": "withdrawal",
@@ -57,7 +57,7 @@
 
     function memberSave(valueEmail, checkSms, checkEmail, newPassword = null){
 
-        dataURL = '<?=BACKEND_PAGE2?>/Members';
+        dataURL = '<?=BACKEND_PAGE2?>/members';
 
         //SNS 아이디 유무 판별
         if (id.substring(0, 6) == 'kakao_' ||
@@ -157,7 +157,7 @@
 
     function memberSelect(){
 
-        dataURL = '<?=BACKEND_PAGE2?>/Members/seq/' + seq;
+        dataURL = '<?=BACKEND_PAGE2?>/members/seq/' + seq;
 
         if(seq){
             axios
@@ -265,7 +265,7 @@
 
     function signUp(mb_id, mb_userType, mb_passwd, mb_name, mb_gender, mb_phone, mb_email, birthday,
                     allowNotificationsSMS, allowNotificationsEmail){
-        dataURL = '<?=BACKEND_PAGE2?>/Members/signUp';
+        dataURL = '<?=BACKEND_PAGE2?>/members/signUp';
         data = {
             id: mb_id,
             userType: mb_userType,
@@ -781,7 +781,7 @@
     function signUpdate(seq, userType, newPassword, name, sex, hp, email, birthday,
                         allowNotificationsSMS, allowNotificationsEmail){
 
-        dataURL = '<?=BACKEND_PAGE2?>/Members';
+        dataURL = '<?=BACKEND_PAGE2?>/members';
         data = {
             'seq': seq,
             'userType': userType,
