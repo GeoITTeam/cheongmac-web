@@ -26,7 +26,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                         <span class="sub">: 청맥속 '웃는얼굴'</span>
                     </h1>
                     <h3 id="description" class="description">
-                        환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다.
+                        환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다.
                     </h3>
                 </div>
                 <div class="option_box more">
@@ -108,7 +108,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
             title: "청맥병원 속 ‘웃는얼굴’",
             date: "2021.12.14",
-            description: "환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다."
+            description: "환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다."
         },
         {
             type: "Interview",
@@ -153,7 +153,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('EPISODE');
                             $('#story_title').html('갤러리 설치기<br><span class=\"sub\">: 청맥 속 ‘웃는얼굴’</span>');
-                            $('#description').html('환자분들을 위한 마음으로 청맥갤러리를 오픈하게 되었습니다.');
+                            $('#description').html('환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다.');
                     }
                 },
             }
