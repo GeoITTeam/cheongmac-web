@@ -84,7 +84,7 @@ switch($mode){
         <script>
             // seq 확인
                 let frm = document.formSession;     
-                dataURL = '".BACKEND_PAGE2."/Members/single/id/$id';
+                dataURL = '".BACKEND_PAGE2."/members/single/id/$id';
                 
                  // 결과
                 axios
@@ -100,7 +100,7 @@ switch($mode){
                     let checkType = res.data.userType;
                 
                     // 인증체크
-                    dataURL = '".BACKEND_PAGE2."/Members/seq/' + checkSeq;
+                    dataURL = '".BACKEND_PAGE2."/members/seq/' + checkSeq;
                     data = {
                         'seq': checkSeq
                     };

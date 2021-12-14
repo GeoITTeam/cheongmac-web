@@ -153,7 +153,7 @@ switch($state) {
                             // 폼 확인
                             let frm = document.formSession;     
                             
-                            dataURL = '".BACKEND_PAGE2."/Members/signIn';
+                            dataURL = '".BACKEND_PAGE2."/members/signIn';
                                 data = {
                                     id: '$mb_id',
                                     password: '$mb_pass',
@@ -183,7 +183,7 @@ switch($state) {
                                             frm.user_type.value = res.data.userType;
                                             frm.user_name.value = res.data.name;
                                             // 4. 로그인 카운팅 증가
-                                            let dataURL1 = '".BACKEND_PAGE2."/Members/visit';
+                                            let dataURL1 = '".BACKEND_PAGE2."/members/visit';
                                             const data1 = {
                                                 seq: res.data.seq,
                                             };
@@ -203,7 +203,7 @@ switch($state) {
                                         }else{
                                         
                                           // 3. 데이터 수정
-                                            let dataURL1 = '".BACKEND_PAGE2."/Members';
+                                            let dataURL1 = '".BACKEND_PAGE2."/members';
                                             const data1 = {
                                                 seq: dataActive.seq,
                                                 name: '$mb_name',
@@ -229,7 +229,7 @@ switch($state) {
                                                     frm.user_name.value = res.data.name;
                                                 
                                                     // 5. 로그인 카운팅 증가
-                                                    let dataURL2 = '".BACKEND_PAGE2."/Members/visit';
+                                                    let dataURL2 = '".BACKEND_PAGE2."/members/visit';
                                                     const data2 = {
                                                         seq: res.data.seq,
                                                     };
@@ -255,7 +255,7 @@ switch($state) {
                                     .catch((err) => {
                                         console.log(err);
                                         // 3. 아이디가 없어서 아이디 가입
-                                        let dataURL1 = '".BACKEND_PAGE2."/Members/signUp';
+                                        let dataURL1 = '".BACKEND_PAGE2."/members/signUp';
                                         const data1 = {
                                             userType: 'member',
                                             id: '$mb_id',
@@ -276,7 +276,7 @@ switch($state) {
                                             })
                                             .then((res) => {
                                                 // 4. 아이디 가입후 로그인 처리
-                                                let dataURL2 = '".BACKEND_PAGE2."/Members/signIn';
+                                                let dataURL2 = '".BACKEND_PAGE2."/members/signIn';
                                                 const data2 = {
                                                     id: '$mb_id',
                                                     password: '$mb_pass',
@@ -297,7 +297,7 @@ switch($state) {
                                                         frm.user_name.value = res.data.name;
                                                         
                                                         // 로그인 체크
-                                                        let dataURL3 = '".BACKEND_PAGE2."/Members/visit';
+                                                        let dataURL3 = '".BACKEND_PAGE2."/members/visit';
                                                         const data3 = {
                                                             seq: res.data.seq,
                                                         };
@@ -452,7 +452,7 @@ switch($state) {
                         // 폼 확인
                         let frm = document.formSession;     
                         
-                        dataURL = '".BACKEND_PAGE2."/Members/signIn';
+                        dataURL = '".BACKEND_PAGE2."/members/signIn';
                             data = {
                                 id: '$mb_id',
                                 password: '$mb_pass',
@@ -483,7 +483,7 @@ switch($state) {
                                         frm.user_name.value = res.data.name;
                 
                                         // 4. 로그인 카운팅 증가
-                                        let dataURL1 = '".BACKEND_PAGE2."/Members/visit';
+                                        let dataURL1 = '".BACKEND_PAGE2."/members/visit';
                                         const data1 = {
                                             seq: res.data.seq,
                                         };
@@ -503,7 +503,7 @@ switch($state) {
                                     }else{
                                     
                                       // 3. 데이터 수정
-                                        let dataURL1 = '".BACKEND_PAGE2."/Members';
+                                        let dataURL1 = '".BACKEND_PAGE2."/members';
                                         const data1 = {
                                             seq: dataActive.seq,
                                             name: '$mb_name',
@@ -529,7 +529,7 @@ switch($state) {
                                                 frm.user_name.value = res.data.name;
                                             
                                                 // 5. 로그인 카운팅 증가
-                                                let dataURL2 = '".BACKEND_PAGE2."/Members/visit';
+                                                let dataURL2 = '".BACKEND_PAGE2."/members/visit';
                                                 const data2 = {
                                                     seq: res.data.seq,
                                                 };
@@ -555,7 +555,7 @@ switch($state) {
                                 .catch((err) => {
                                     console.log(err);
                                     // 3. 아이디가 없어서 아이디 가입
-                                    let dataURL1 = '".BACKEND_PAGE2."/Members/signUp';
+                                    let dataURL1 = '".BACKEND_PAGE2."/members/signUp';
                                     const data1 = {
                                         userType: 'member',
                                         id: '$mb_id',
@@ -576,7 +576,7 @@ switch($state) {
                                         })
                                         .then((res) => {
                                             // 4. 아이디 가입후 로그인 처리
-                                            let dataURL2 = '".BACKEND_PAGE2."/Members/signIn';
+                                            let dataURL2 = '".BACKEND_PAGE2."/members/signIn';
                                             const data2 = {
                                                 id: '$mb_id',
                                                 password: '$mb_pass',
@@ -597,7 +597,7 @@ switch($state) {
                                                     frm.user_name.value = res.data.name;
                                                     
                                                     // 로그인 체크
-                                                    let dataURL3 = '".BACKEND_PAGE2."/Members/visit';
+                                                    let dataURL3 = '".BACKEND_PAGE2."/members/visit';
                                                     const data3 = {
                                                         seq: res.data.seq,
                                                     };
@@ -670,7 +670,7 @@ switch($state) {
                 // 폼 확인
                 let frm = document.formSession;     
                 
-                dataURL = '".BACKEND_PAGE2."/Members/signIn';
+                dataURL = '".BACKEND_PAGE2."/members/signIn';
                 data = {
                     id: '$id',
                     password: '$pw',
@@ -714,7 +714,7 @@ switch($state) {
                             frm.user_name.value = res.data.name;
     
                             // 5. 로그인 카운팅 증가
-                            let dataURL1 = '".BACKEND_PAGE2."/Members/visit';
+                            let dataURL1 = '".BACKEND_PAGE2."/members/visit';
                             const data1 = {
                                 seq: res.data.seq,
                             };
