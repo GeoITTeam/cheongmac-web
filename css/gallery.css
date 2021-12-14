@@ -248,6 +248,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ padding-left: 0; max-width: 622px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-prev{ padding-left: 5%!important; max-width: 900px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-active img{opacity: 1;}
+.gallery.pc .detail.story .introduce .option_box .slide_move span.between, .gallery.pc .detail.story .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
 .gvideo_content { position: fixed; width: 100%; max-width: 1200px; visibility: hidden; padding: 0; opacity: 0; transition: .3s ease; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 99999; }
 .gvideo_content.show { visibility: visible; opacity: 1; }
 .gvideo_content iframe { width: 100%; }
