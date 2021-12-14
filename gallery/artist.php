@@ -47,7 +47,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
                 <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
-                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg">
+                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open()">
             </div>
         </div>
         <div class="content detail m_introduce">
@@ -69,6 +69,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
 <script type="text/javascript" src="/js/gallery.js"></script>
 <script>
+    active_page = 'artist';
+
     /* **************************************** *
      * 01) ON READY
      * **************************************** */
@@ -167,6 +169,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     $('.gallery.m #_location').text(data[0].location);
                     $('.gallery.m #_info').text(data[0].artist.info);
                     $('.gallery.m #_description').text(data[0].artist.description);
+
+                    active_num = data[0].artist.id;
 
                     $(".m_other_work_slide .swiper-wrapper .swiper-slide").remove();
                     data.forEach(function(e, i){
