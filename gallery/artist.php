@@ -233,7 +233,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "</div>" +
                             "</div>" +
 
-                            "<div class='section art'>" +
+                            "<div class='section art gradient_divier'>" +
                             "<div class='preview'>" +
                             "<div class='representative division_line'>" +
                             "<img src='" + e.works[0].imageUrl + "'>" +
