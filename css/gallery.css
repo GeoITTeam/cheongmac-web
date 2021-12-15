@@ -122,7 +122,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .more_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("https://cheongmac.blob.core.windows.net/gallery/detail_more_btn.svg") no-repeat center center/cover; }
 .gallery.pc .detail .more_btn:hover .arrow { animation: arrow_motion_right 1.3s infinite; }
 .gallery.pc .detail .more p { font-size: 16px; }
-.gallery.pc .detail .option_box { display: flex; flex-direction: column; align-items: center; flex-wrap: nowrap; font-size: 20px; }
+.gallery.pc .detail .option_box { position: relative; display: flex; flex-direction: column; align-items: center; flex-wrap: nowrap; font-size: 20px; }
 .gallery.pc .detail .option_box .slide_count { margin-bottom: 24px; }
 .gallery.pc .detail .option_box .slide_count .between { margin: 0 6px; }
 .gallery.pc .detail .option_box .slide_move span { cursor: pointer; }
@@ -163,7 +163,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .art .preview { display: flex; flex-direction: row; justify-content: space-evenly; flex: 1; padding-bottom: 3%; }
 .gallery.pc .detail .art .preview img { object-fit: contain; }
 .gallery.pc .detail .art .division_line { position: relative; }
-.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: -50%; width: 50%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); }
+.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: -50%; width: 50%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); z-index: -1; }
 .gallery.pc .swiper-slide-active .content.artist .division_line { animation: artist_fade_in .6s forwards linear; }
 .gallery.pc .detail .art .representative { width: 24%; display: flex; align-items: flex-end; }
 .gallery.pc .detail .art .author { width: 36%; display: flex; flex-direction: column; }
