@@ -67,7 +67,7 @@
 #header #menu > li:hover > a > span::before { width: 100%; transition: all .3s; }
 #header #menu > li:hover > a, #menu > li.current-page-ancestor > a { color: #F26F3D; font-weight: bold; }
 /* 2depth */
-#header #menu > li > ul { display: none; width: 100%; position: absolute; }
+#header #menu > li > ul { display: none; width: 100%; position: absolute; margin-top: -1px; }
 #header #menu > li:last-child ul { border-right: 0; }
 #header #menu > li > ul > li { display: block; }
 #header #menu > li > ul > li > a { padding: 6.5px; font-family: 'Noto Sans KR'; font-style: normal; font-weight: normal; font-size: 18px; line-height: 1.7; text-align: center; letter-spacing: -0.02em; color: #4F4F4F; }
@@ -78,13 +78,12 @@
 #header div.header_wrap div.header_inner .user_area { position: absolute; top: 0; right: 90px; z-index: 551; }
 #header div.header_wrap div.header_inner .user_area ul a li { position: relative; float: left; line-height: 75px; color: #414144; }
 #header div.header_wrap div.header_inner .user_area ul a li{ font-family: 'Noto Sans KR'; font-style: normal; font-weight: normal; font-size: 15px; line-height: 75px; text-align: center; letter-spacing: -0.02em; padding-left: 32px; }
-#header div.header_wrap div.header_inner .user_area ul a li::before { content: ''; position: absolute; top: 30px; left: 10px; width: 16px; height: 18px; }
-#header div.header_wrap div.header_inner .user_area ul a:nth-last-child(3) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login.png") center center/cover no-repeat; }
-#header div.header_wrap div.header_inner .user_area ul a:nth-last-child(2) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_care.png")  center center/cover no-repeat; }
-#header div.header_wrap div.header_inner .user_area ul a:nth-last-child(1) li { color: #F26F3D!important; }
-#header div.header_wrap div.header_inner .user_area ul a:nth-last-child(1) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_reserve.png") center center/cover no-repeat; }
+#header div.header_wrap div.header_inner .user_area ul a li::before { content: ''; position: absolute; top: 29px; left: 10px; width: 18px; height: 18px; }
+#header div.header_wrap div.header_inner .user_area ul a.review li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_review.png") center center/cover no-repeat; }
+#header div.header_wrap div.header_inner .user_area ul a.gallery li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_gallery.png")  center center/cover no-repeat; }
+#header div.header_wrap div.header_inner .user_area ul a.mypage li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_mypage.png") center center/cover no-repeat; }
+#header div.header_wrap div.header_inner .user_area ul a.login li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login.png") center center/cover no-repeat; }
 #header div.header_wrap div.header_inner .user_area ul a:hover li { font-weight: bold; }
-#header div.header_wrap div.header_inner .user_area ul a:hover li::after { width: 100%; transition: all .3s; }
 /* mobile */
 #small_menu_btn, #small_menu_overlay, #small_menu_container { display: none; }
 /* scroll hide menu error debugging */
@@ -95,8 +94,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent #logo a img.logo_w { display: block; }
 #header.transparent #menu > li > a { color: #ffffff; }
 #header.transparent div.header_wrap div.header_inner .user_area ul a li { color: #ffffff; }
-#header.transparent div.header_wrap div.header_inner .user_area ul a:nth-last-child(3) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login_w.png") center center/cover no-repeat; }
-#header.transparent div.header_wrap div.header_inner .user_area ul a:nth-last-child(2) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_care_w.png")  center center/cover no-repeat; }
 /* E ---- add transparent ---- */
 /* S ---- add transparent + hover ---- */
 #header.transparent:hover #logo a img.logo { display: block; }
@@ -105,8 +102,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent:hover #menu > li > a { color: #000000; }
 #header.transparent #menu > li:hover > a, #menu > li.current-page-ancestor > a { color: #F26F3D; font-weight: bold; }
 #header.transparent:hover div.header_wrap div.header_inner .user_area ul a li { color: #000000; }
-#header.transparent:hover div.header_wrap div.header_inner .user_area ul a:nth-last-child(3) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login.png") center center/cover no-repeat; }
-#header.transparent:hover div.header_wrap div.header_inner .user_area ul a:nth-last-child(2) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_care.png")  center center/cover no-repeat; }
 /* E ---- add transparent + hover ---- */
 /* S ---- add transparent type2---- */
 #header.transparent.type2 .menu_container { background-color: transparent; box-shadow: unset; }
@@ -118,8 +113,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent.type2 #menu-item-3:hover > ul, #header.transparent.type2 #menu-item-4:hover > ul,
 #header.transparent.type2 #menu-item-5:hover > ul, #header.transparent.type2 #menu-item-6:hover > ul { background-color: transparent }
 #header.transparent.type2 div.header_wrap div.header_inner .user_area ul a li { color: #000000; }
-#header.transparent.type2 div.header_wrap div.header_inner .user_area ul a:nth-last-child(3) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login.png") center center/cover no-repeat; }
-#header.transparent.type2 div.header_wrap div.header_inner .user_area ul a:nth-last-child(2) li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_care.png")  center center/cover no-repeat; }
 /* E ---- add transparent ---- */
 /* 1600px */
 @media (max-width: 1600px) {

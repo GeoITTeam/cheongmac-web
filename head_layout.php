@@ -1,5 +1,6 @@
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/header.css"/>
-<header id="header" class="">
+
+<header id="header">
     <div class="header_wrap">
         <div class="header_inner">
             <h1 id="logo">
@@ -89,25 +90,19 @@
             </nav>
             <div class="user_area">
                 <ul>
+                    <a href="<?=URL_MENU_05?>/06.php" class="review"><li>치료후기</li></a>
+                    <a href="<?=URL_GALLERY?>" class="gallery"><li>청맥더하기</li></a>
                     <?php
                     if(isset($_SESSION['ss_id'])) {
                         ?>
-                        <a href="<?=URL_MENU_10?>/06.php">
-                            <li>마이페이지</li>
-                        </a>
-                        <a href="<?=URL_MENU_10?>/03.php">
-                            <li><?=$MENU_NAME_10_3?></li>
-                        </a>
+                        <a href="<?=URL_MENU_10?>/06.php" class="mypage"><li>마이페이지</li></a>
                         <?php
                     } else {
                         ?>
-                        <a href="<?=URL_MENU_10?>/02.php">
-                            <li><?=$MENU_NAME_10_2?></li>
-                        </a>
+                        <a href="<?=URL_MENU_10?>/02.php" class="login"><li>로그인</li></a>
                         <?php
                     }
                     ?>
-                    <a href="<?=URL_MENU_05?>/06.php"><li><?=$MENU_NAME_5_6?></li></a>
                 </ul>
             </div>
         </div>
@@ -174,7 +169,6 @@
          * **************************************** */
         // save gnb submenu dropdown background size
         let gnb_sub_menu_height = 0;
-
 
         /* **************************************** *
          * INIT
