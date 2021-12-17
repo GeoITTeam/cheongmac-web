@@ -30,7 +30,6 @@ let artist_num = (type) ? type : 1;
 let direct = getParameterByName('direct');
 let direct_num = (direct) ? direct : 0;
 
-let active_page = '';
 let active_work_num = 0;
 let active_artist_num = 0;
 
@@ -73,7 +72,7 @@ function getParameterByName(name, url) {
     }
 }
 
-function pinchZoom_open() {
+function pinchZoom_open(selectedPage, selectedIndex) {
     $("body").append(
         "<div class='pinchZoom_wrap'>" +
         "<span class='close_btn' onclick='pinchZoom_close()'></span>" +
@@ -81,7 +80,7 @@ function pinchZoom_open() {
         "</div>"
     );
 
-    $(".pinchZoom_wrap .content").html("<iframe width='100%' height='100%' src='https://cheongmacworkdetail.azurewebsites.net/"+active_page+"/"+active_work_num+"'></iframe>");
+    $(".pinchZoom_wrap .content").html("<iframe width='100%' height='100%' src='https://cheongmacworkdetail.azurewebsites.net/"+selectedPage+"/"+selectedIndex+"'></iframe>");
 }
 
 function pinchZoom_close() {
