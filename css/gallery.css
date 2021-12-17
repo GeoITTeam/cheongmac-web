@@ -270,6 +270,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .detail .introduce h2 { font-size: 16px; }
     .gallery.pc .detail .introduce h3 { font-size: 14px; margin-bottom: 12px; }
     .gallery.pc .detail .more_btn { width: 72px; height: 72px; }
+    .gallery.pc .view_all.type_2 .return_btn { width: 72px; height: 72px; }
 
     /* WORKS */
     .gallery.pc .detail .gallery { padding: 9% 0; }
@@ -288,6 +289,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .detail .introduce { padding: 9% 0; }
     .gallery.pc .detail .introduce .distance { margin-bottom: 32px; }
     .gallery.pc .detail .more_btn { width: 60px; height: 60px; }
+    .gallery.pc .view_all.type_2 .return_btn { width: 60px; height: 60px; }
     .gallery.pc .detail .option_box .slide_count { font-size: 18px; }
 
     /* INTRO */
