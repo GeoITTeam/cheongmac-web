@@ -88,18 +88,19 @@
                     </li>
                 </ul>
             </nav>
+
             <div class="user_area">
                 <ul>
-                    <a href="<?=URL_MENU_05?>/06.php" class="review"><li>치료후기</li></a>
-                    <a href="<?=URL_GALLERY?>" class="gallery"><li>청맥더하기</li></a>
+                    <a href="<?=URL_MENU_05?>/06.php" class="review"><li><img src="https://cheongmac.blob.core.windows.net/common/ic_header_review.png" alt="review"/>치료후기</li></a>
+                    <a href="<?=URL_GALLERY?>" class="gallery"><li><img src="https://cheongmac.blob.core.windows.net/common/ic_header_gallery.png" alt="gallery"/>청맥더하기</li></a>
                     <?php
                     if(isset($_SESSION['ss_id'])) {
                         ?>
-                        <a href="<?=URL_MENU_10?>/06.php" class="mypage"><li>마이페이지</li></a>
+                        <a href="<?=URL_MENU_10?>/06.php" class="mypage"><li><img src="https://cheongmac.blob.core.windows.net/common/ic_header_mypage.png" alt="mypage"/>마이페이지</li></a>
                         <?php
                     } else {
                         ?>
-                        <a href="<?=URL_MENU_10?>/02.php" class="login"><li>로그인</li></a>
+                        <a href="<?=URL_MENU_10?>/02.php" class="login"><li><img src="https://cheongmac.blob.core.windows.net/common/ic_header_login.png" alt="login"/>로그인</li></a>
                         <?php
                     }
                     ?>
