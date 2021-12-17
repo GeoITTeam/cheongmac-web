@@ -296,7 +296,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .intro .title { width: 36%; }
     .gallery.pc .menu div h1 { font-size: 38px; }
     .gallery.pc .menu div p { font-size: 18px; }
-    .gallery.pc .menu div .more_btn { width: 73px; height: 23px; }
+    .gallery.pc .menu div .more_btn { width: 120px; height: 39px; }
 
     /* STORY */
     .gallery.pc .detail.story .introduce .subtitle { font-size: 20px;}
