@@ -64,7 +64,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     <div class="outer">
         <div class="content detail type">
             <h2>Works</h2>
-            <h1><span id="_name"></span> <span id="_nameEnglish"></span></h1>
+            <h1 onclick="detail_view('artist', active_artist_num)"><span id="_name"></span> <span id="_nameEnglish"></span></h1>
         </div>
         <div class="content detail m_artist_intro">
             <div class="section artist_list"></div>
@@ -294,7 +294,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_img').attr('src', dataWorks[selectedIndex].imageUrl);
         $('.gallery.m #_description').text(dataWorks[selectedIndex].description);
 
-        active_num = dataWorks[selectedIndex].id;
+        active_work_num = dataWorks[selectedIndex].id;
+        active_artist_num = dataWorks[selectedIndex].artist.id;
+
     }
 
     function slide_change(direction) {
@@ -347,7 +349,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m .m_artist_intro').focus();
 
         active_page = 'work';
-        active_num = withWorks[artistId - 1].works[worksId].id;
+        active_work_num = withWorks[artistId - 1].works[worksId].id;
 
         $('html, body').animate({scrollTop: 0}, 200);
     }
