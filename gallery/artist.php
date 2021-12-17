@@ -170,7 +170,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     $('.gallery.m #_info').text(data[0].artist.info);
                     $('.gallery.m #_description').text(data[0].artist.description);
 
-                    active_num = data[0].artist.id;
+                    active_work_num = data[0].artist.id;
 
                     $(".m_other_work_slide .swiper-wrapper .swiper-slide").remove();
                     data.forEach(function(e, i){
