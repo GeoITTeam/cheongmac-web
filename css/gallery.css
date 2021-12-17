@@ -386,7 +386,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.m .m_introduce .artist_info .name span.smaller { font-size: 14px; }
     .gallery.m .m_introduce .artist_info .info { font-size: 12px; color: #999999; font-family: "Noto Sans KR"; }
     .gallery.m .m_introduce .artist_info .info.mt_8 { margin-top: 8px; }
-    .gallery.m .m_introduce .work_desc { font-size: 14px; color: #303030; font-family: "Noto Sans KR"; white-space: pre-line; margin-bottom: 86px; }
+    .gallery.m .m_introduce .work_desc { font-size: 14px; color: #303030; font-family: "Noto Sans KR"; white-space: pre-line; margin-bottom: 86px; word-break: normal; }
     .gallery.m .m_introduce .other_work { margin-bottom: 80px; }
     .gallery.m .m_introduce .other_work .title { position: relative; display: flex; justify-content: space-between; font-size: 18px; color: #000000; font-family: "Noto Sans KR"; margin-bottom: 28px; }
     .gallery.m .m_introduce .other_work .title p { display: inline-block; font-size: 12px; color: #9F9F9F; }
