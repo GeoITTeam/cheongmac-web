@@ -75,19 +75,23 @@
 #header #menu > li > ul > li:first-child > a { padding-top: 24.5px; }
 #header #menu > li > ul > li:last-child > a { padding-bottom: 36.5px; }
 #header #menu > li > ul > li:hover > a, #menu > li > ul > li.current-menu-item > a, #menu > li > ul > li.current-page-ancestor > a { color: #F26F3D; font-weight: bold; }
-#header div.header_wrap div.header_inner .user_area { position: absolute; top: 0; right: 90px; z-index: 551; }
+#header div.header_wrap div.header_inner .user_area { position: absolute; top: 0; right: 100px; z-index: 551; }
 #header div.header_wrap div.header_inner .user_area ul a li { position: relative; float: left; line-height: 75px; color: #414144; }
-#header div.header_wrap div.header_inner .user_area ul a li{ font-family: 'Noto Sans KR'; font-style: normal; font-weight: normal; font-size: 15px; line-height: 75px; text-align: center; letter-spacing: -0.02em; padding-left: 32px; }
-#header div.header_wrap div.header_inner .user_area ul a li::before { content: ''; position: absolute; top: 29px; left: 10px; width: 18px; height: 18px; }
-#header div.header_wrap div.header_inner .user_area ul a.review li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_review.png") center center/cover no-repeat; }
-#header div.header_wrap div.header_inner .user_area ul a.gallery li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_gallery.png")  center center/cover no-repeat; }
-#header div.header_wrap div.header_inner .user_area ul a.mypage li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_mypage.png") center center/cover no-repeat; }
-#header div.header_wrap div.header_inner .user_area ul a.login li::before { background:url("https://cheongmac.blob.core.windows.net/common/ic_header_login.png") center center/cover no-repeat; }
+#header div.header_wrap div.header_inner .user_area ul a li{ font-family: 'Noto Sans KR'; font-style: normal; font-weight: normal; font-size: 15px; line-height: 75px; text-align: center; letter-spacing: -0.02em; padding-left: 50px; }
+#header div.header_wrap div.header_inner .user_area ul a img { position: relative; right: 6px; }
+#header div.header_wrap div.header_inner .user_area ul a.review img { width: 18px; }
+#header div.header_wrap div.header_inner .user_area ul a.gallery img { width: 16px }
+#header div.header_wrap div.header_inner .user_area ul a.mypage img { width: 12px }
+#header div.header_wrap div.header_inner .user_area ul a.login img { width: 13px }
+
 #header div.header_wrap div.header_inner .user_area ul a:hover li { font-weight: bold; }
+
 /* mobile */
 #small_menu_btn, #small_menu_overlay, #small_menu_container { display: none; }
+
 /* scroll hide menu error debugging */
 body.search_open #header, body.open_menu #header {-webkit-transform: none !important;-ms-transform: none !important;transform: none !important;}
+
 /* S ---- add transparent ---- */
 #header.transparent .menu_container { background-color: transparent; box-shadow: unset; }
 #header.transparent #logo a img.logo { display: none; }
@@ -95,6 +99,7 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent #menu > li > a { color: #ffffff; }
 #header.transparent div.header_wrap div.header_inner .user_area ul a li { color: #ffffff; }
 /* E ---- add transparent ---- */
+
 /* S ---- add transparent + hover ---- */
 #header.transparent:hover #logo a img.logo { display: block; }
 #header.transparent:hover #logo a img.logo_w { display: none; }
@@ -103,7 +108,8 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent #menu > li:hover > a, #menu > li.current-page-ancestor > a { color: #F26F3D; font-weight: bold; }
 #header.transparent:hover div.header_wrap div.header_inner .user_area ul a li { color: #000000; }
 /* E ---- add transparent + hover ---- */
-/* S ---- add transparent type2---- */
+
+/* S ---- add transparent (type2) ---- */
 #header.transparent.type2 .menu_container { background-color: transparent; box-shadow: unset; }
 #header.transparent.type2 .menu_container_bg { background: transparent;}
 #header.transparent.type2 #logo a img.logo { display: block; }
@@ -113,20 +119,22 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
 #header.transparent.type2 #menu-item-3:hover > ul, #header.transparent.type2 #menu-item-4:hover > ul,
 #header.transparent.type2 #menu-item-5:hover > ul, #header.transparent.type2 #menu-item-6:hover > ul { background-color: transparent }
 #header.transparent.type2 div.header_wrap div.header_inner .user_area ul a li { color: #000000; }
-/* E ---- add transparent ---- */
-/* 1600px */
+/* E ---- add transparent (type2) ---- */
+
+@media (max-width: 1760px) {
+    #header div.header_wrap div.header_inner .user_area ul a li { font-size: 14px; padding-left: 28px; }
+}
+
 @media (max-width: 1600px) {
     #header #menu { margin-left: -80px; font-size: 15px; }
     #header #menu > li > a { padding: 23.5px 20px; font-size: 17px; }
     #header #header div.header_wrap div.header_inner .user_area ul a li { font-size: 13px; }
 }
 
-/* 1400px */
 @media (max-width: 1400px) {
     #header .menu_container_bg { background-size: 270px auto; }
 }
 
-/* 1280px */
 @media (max-width: 1280px) {
     #header { height: 80px; }
     #header .header_wrap:before { left: 20px; right: 20px; }
