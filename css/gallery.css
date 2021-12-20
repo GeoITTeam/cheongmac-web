@@ -278,6 +278,7 @@ body.anti_scroll { overflow: hidden; }
     /* ARTISTS */
     .gallery.pc .detail .art { padding: 9% 0; }
     .gallery.pc .detail .art .author p { font-size: 19px; max-height: 100px; }
+    .gallery.pc .view_all .list .item { font-size: 26px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -319,7 +320,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .view_all h2 { font-size: 18px; }
     .gallery.pc .view_all .info { padding: 9% 0; }
     .gallery.pc .view_all .return_btn { width: 60px; height: 60px; }
-    .gallery.pc .view_all .list .item { font-size: 25px; }
+    .gallery.pc .view_all .list .item { font-size: 24px; }
 }
 
 @media screen and (max-width: 1140px) {
