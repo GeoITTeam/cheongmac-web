@@ -35,7 +35,12 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section gallery">
                 <div class="preview">
                     <img id="_work_img">
-                    <div class="description"><p class="description_title">작품해설</p><span id="_description"></span></div>
+                    <div class="description">
+                        <p class="description_title">작품해설</p>
+                        <span id="_description"></span>
+                        <span class="blur_preview_date">2021.12.30
+                            최초 공개</span>
+                    </div>
                 </div>
                 <div class="option_box">
                     <div class="slide_count pc_artists"><span id="_artist_activeNum"></span><span class="between">of</span><span id="_artist_length"></span></div>
@@ -277,6 +282,20 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.pc #_artist_activeNum').text(dataWorks[selectedIndex].artist.id);
         $('.gallery.pc #_artist_length').text(dataWorks.length);
 
+        if ( dataWorks[selectedIndex].isComingSoon === true ) {
+            $('.gallery.pc #_work_img').addClass('blur_preview');
+            $('.gallery.pc .description').addClass('blur_preview');
+            $('.gallery.pc .description').addClass('view');
+            $('.gallery.pc .description_title').addClass('hide');
+            $('.gallery.pc #_description').addClass('blur_preview');
+        } else {
+            $('.gallery.pc #_work_img').removeClass('blur_preview');
+            $('.gallery.pc .description').removeClass('blur_preview');
+            $('.gallery.pc .description').removeClass('view');
+            $('.gallery.pc .description_title').removeClass('hide');
+            $('.gallery.pc #_description').removeClass('blur_preview');
+        }
+
         $('.gallery.pc .view_all').removeClass('view');
         $('.gallery.pc .section.works .group .inner .item').remove();
 
@@ -359,13 +378,17 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.pc .section.works .group').addClass('col' + _col);
 
         dataWorks.forEach(function(e, i){
+            var tmp = '';
+            e.isComingSoon === false ? tmp = 'work' : tmp = 'blur_preview';
+
             $('.gallery.pc .section.works .group .inner').append(
-                "<div class='item' onclick='pc_adjustHtml("+i+")'>" +
+                "<div class='item "+tmp+"' onclick='pc_adjustHtml("+i+")'>" +
                 "<img class='thumbnail' src='"+e.imageUrl+"'>" +
                 "<div class='description' id='_description'>" +
                 "<span class='name'>"+e.name+"</span>" +
                 "<span class='artist_name'>"+e.artist.name+"作</span>" +
                 "</div>" +
+                "<p class='blur_preview_date'>2021.12.30<br>최초 공개</p>" +
                 "</div>");
         });
 
@@ -388,10 +411,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.pc .description').css('height', $('.gallery.pc #_work_img').height());
         $('.gallery.pc .description').addClass('view');
     }, function(){
-        $('.gallery.pc .description').removeClass('view');
+        if( $('.gallery.pc .description.blur_preview').length === 0 ) {
+            $('.gallery.pc .description').removeClass('view');
+        }
     });
-
-    function blur_preview() {
-        console.log('h');
-    }
 </script>
