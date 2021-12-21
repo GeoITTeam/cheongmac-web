@@ -103,6 +103,8 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail { width: 100%; height: 100%; flex-direction: row; flex-wrap: nowrap; opacity: 0; }
 .gallery.pc .detail.view { opacity: 1; }
 .gallery.pc .detail .section { display: flex; flex-direction: column; overflow: hidden; }
+.gallery.pc .detail .gradient_divier { position: relative; }
+.gallery.pc .detail .gradient_divier:before { content: ''; position: absolute; top: 0; left: 0; width: 12%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); }
 .gallery.pc .detail .introduce { flex: 2.5; justify-content: space-between; align-items: center; background-color: #ffffff; text-align: center; padding: 10% 0; }
 .gallery.pc .detail .introduce  h1 { font-size: 28px; margin-bottom: 8px; white-space: pre-line; line-height: 1.4; color: #333333; }
 .gallery.pc .detail .introduce  h1.smaller { font-size: 26px; }
@@ -120,7 +122,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .more_btn .arrow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 16px; background: url("https://cheongmac.blob.core.windows.net/gallery/detail_more_btn.svg") no-repeat center center/cover; }
 .gallery.pc .detail .more_btn:hover .arrow { animation: arrow_motion_right 1.3s infinite; }
 .gallery.pc .detail .more p { font-size: 16px; }
-.gallery.pc .detail .option_box { display: flex; flex-direction: column; align-items: center; flex-wrap: nowrap; font-size: 20px; }
+.gallery.pc .detail .option_box { position: relative; display: flex; flex-direction: column; align-items: center; flex-wrap: nowrap; font-size: 20px; }
 .gallery.pc .detail .option_box .slide_count { margin-bottom: 24px; }
 .gallery.pc .detail .option_box .slide_count .between { margin: 0 6px; }
 .gallery.pc .detail .option_box .slide_move span { cursor: pointer; }
@@ -161,9 +163,9 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .art .preview { display: flex; flex-direction: row; justify-content: space-evenly; flex: 1; padding-bottom: 3%; }
 .gallery.pc .detail .art .preview img { object-fit: contain; }
 .gallery.pc .detail .art .division_line { position: relative; }
-.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: -50%; width: 50%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); }
+.gallery.pc .detail .art .division_line:after { content: ''; position: absolute; top: -30%; right: -50%; width: 50%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); z-index: -1; }
 .gallery.pc .swiper-slide-active .content.artist .division_line { animation: artist_fade_in .6s forwards linear; }
-.gallery.pc .detail .art .representative { width: 22%; display: flex; align-items: flex-end; }
+.gallery.pc .detail .art .representative { width: 24%; display: flex; align-items: flex-end; }
 .gallery.pc .detail .art .author { width: 36%; display: flex; flex-direction: column; }
 .gallery.pc .detail .art .author p { margin-top: 42px; white-space: pre-line; text-align: right; font-size: 22px; line-height: 1.3; padding-right: 20px; overflow: hidden; }
 .gallery.pc .view_all { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #F5F5F5; display: flex; opacity: 0; transition: opacity .5s; z-index: -1; }
@@ -186,13 +188,19 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .introduce .artist_list .item { width: 50%; text-align: center; margin-bottom: 32px; font-size: 20px; color: #969696; cursor: pointer; transition: color .4s; }
 .gallery.pc .detail .introduce .artist_list .item:hover { color: #F26F3D; }
 .gallery.pc .detail .introduce .artist_list .item.active { color: #303030; }
-.gallery.pc .detail .introduce .artist_list .item:nth-child(11), .gallery.pc .detail .introduce .artist_list .item:nth-child(12) { margin-bottom: 0; }
+.gallery.pc .detail .introduce .artist_list .item:nth-child(13), .gallery.pc .detail .introduce .artist_list .item:nth-child(14) { margin-bottom: 0; }
 .gallery.pc .detail .gallery { flex: 7.5; justify-content: space-between; background-color: #F5F5F5; padding: 10% 0; align-items: center; }
-.gallery.pc .detail .gallery .preview { display: flex; flex-direction: row; justify-content: space-evenly; align-items: center; flex: 1; /*max-width: 40%;*/ max-height: 92%; overflow: hidden; }
+.gallery.pc .detail .gallery .preview { position: relative; display: flex; flex-direction: row; justify-content: space-evenly; align-items: center; flex: 1; /*max-width: 40%;*/ max-height: 92%; overflow: hidden; }
 .gallery.pc .detail .gallery .preview img { position: relative; z-index: 10; width: 90%; max-height: 100%; object-fit: contain; }
+.gallery.pc .detail .gallery .preview img.blur_preview { filter: blur(8px) brightness(0.9); }
 .gallery.pc .detail .gallery .preview .description { position: absolute; display: flex; flex-direction: column; justify-content: flex-end; flex-wrap: nowrap; padding: 60px 50px; font-size: 18px; line-height: 1.6; overflow: hidden; z-index: -1; }
 .gallery.pc .detail .gallery .preview .description.view { background: linear-gradient(180deg, rgba(0, 0, 0, 0.54) 0%, rgba(0, 0, 0, 0) 0.01%, rgba(0, 0, 0, 0.9) 98.44%); color: #ffffff; z-index: 10; }
+.gallery.pc .detail .gallery .preview .description.blur_preview { justify-content: center; text-align: center; background: unset !important; }
 .gallery.pc .detail .gallery .preview .description .description_title { font-size: 24px; padding-bottom: 6px; margin-bottom: 12px; border-bottom: 1px solid #ffffff; }
+.gallery.pc .detail .gallery .preview .description .description_title.hide { display: none; }
+.gallery.pc .detail .gallery .preview .description #_description.blur_preview { display: none; }
+.gallery.pc .detail .gallery .preview .description .blur_preview_date { display: none; font-size: 20px; white-space: pre-line; }
+.gallery.pc .detail .gallery .preview .description.blur_preview .blur_preview_date { display: block; }
 .gallery.pc .detail .gallery .preview .swiper-wrapper { height: auto; }
 .gallery.pc .detail .gallery .preview .swiper-slide:before { content: ''; position: absolute; top: 0; right: 0; width: 200%; height: 200%; z-index: 1; background-color: #F5F5F5; }
 .gallery.pc .detail .gallery .preview .swiper-button-lock { display: block; opacity: .5; cursor: not-allowed; }
@@ -209,10 +217,15 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .view_all .works .group .inner { max-width: 1030px; width: 100%; height: 100%; display: flex; flex-direction: row; align-content: center; justify-content: center; align-items: center; flex-wrap: wrap; }
 .gallery.pc .view_all .works .group .title { position: absolute; top: 26%; left: 50%; transform: translateX(-50%); font-size: 34px; color: #333333; }
 .gallery.pc .view_all .works .group img { width: 100%; height: 100%; object-fit: cover; }
-.gallery.pc .view_all .works .group .item .description { position: absolute; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; flex-wrap: nowrap; padding: 24px; font-size: 18px; line-height: 1.5; overflow: hidden; z-index: -1; }
-.gallery.pc .view_all .works .group .item .description .name { font-family: "Noto Sans KR"; font-size: 21px; margin-bottom: 4px; }
-.gallery.pc .view_all .works .group .item .description .artist_name { font-family: "Noto Sans KR"; font-size: 16px; }
-.gallery.pc .view_all .works .group .item:hover .description { background: rgba(0, 0, 0, .6); color: #ffffff; z-index: 10; }
+.gallery.pc .view_all .works .group .item.work .description { position: absolute; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; flex-wrap: nowrap; padding: 24px; font-size: 18px; line-height: 1.5; overflow: hidden; z-index: -1; }
+.gallery.pc .view_all .works .group .item.work .description .name { font-family: "Noto Sans KR"; font-size: 21px; margin-bottom: 4px; }
+.gallery.pc .view_all .works .group .item.work .description .artist_name { font-family: "Noto Sans KR"; font-size: 16px; }
+.gallery.pc .view_all .works .group .item.work .blur_preview_date { display: none; }
+.gallery.pc .view_all .works .group .item.work:hover .description { background: rgba(0, 0, 0, .6); color: #ffffff; z-index: 10; }
+.gallery.pc .view_all .works .group .item.blur_preview { position: relative; }
+.gallery.pc .view_all .works .group .item.blur_preview .description { display: none; }
+.gallery.pc .view_all .works .group .item.blur_preview .blur_preview_date { position: absolute; top: 0; left: 0; width: 250px; height: 250px; background: rgba(0, 0, 0, .4); display: flex; justify-content: center; align-items: center; text-align: center; color: #ffffff; font-size: 16px; }
+
 /*.gallery.pc .view_all .works .group.col_1 .inner .item { width: 33%; }*/
 .gallery.pc .view_all .works .group .inner .item { width: 250px; height: 250px; margin-right: 10px; }
 
@@ -248,6 +261,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ padding-left: 0; max-width: 622px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-prev{ padding-left: 5%!important; max-width: 900px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-active img{opacity: 1;}
+.gallery.pc .detail.story .introduce .option_box .slide_move span.between, .gallery.pc .detail.story .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
 .gvideo_content { position: fixed; width: 100%; max-width: 1200px; visibility: hidden; padding: 0; opacity: 0; transition: .3s ease; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 99999; }
 .gvideo_content.show { visibility: visible; opacity: 1; }
 .gvideo_content iframe { width: 100%; }
@@ -267,6 +281,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .detail .introduce h2 { font-size: 16px; }
     .gallery.pc .detail .introduce h3 { font-size: 14px; margin-bottom: 12px; }
     .gallery.pc .detail .more_btn { width: 72px; height: 72px; }
+    .gallery.pc .view_all.type_2 .return_btn { width: 72px; height: 72px; }
 
     /* WORKS */
     .gallery.pc .detail .gallery { padding: 9% 0; }
@@ -274,6 +289,7 @@ body.anti_scroll { overflow: hidden; }
     /* ARTISTS */
     .gallery.pc .detail .art { padding: 9% 0; }
     .gallery.pc .detail .art .author p { font-size: 19px; max-height: 100px; }
+    .gallery.pc .view_all .list .item { font-size: 26px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -285,13 +301,14 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .detail .introduce { padding: 9% 0; }
     .gallery.pc .detail .introduce .distance { margin-bottom: 32px; }
     .gallery.pc .detail .more_btn { width: 60px; height: 60px; }
+    .gallery.pc .view_all.type_2 .return_btn { width: 60px; height: 60px; }
     .gallery.pc .detail .option_box .slide_count { font-size: 18px; }
 
     /* INTRO */
     .gallery.pc .intro .title { width: 36%; }
     .gallery.pc .menu div h1 { font-size: 38px; }
     .gallery.pc .menu div p { font-size: 18px; }
-    .gallery.pc .menu div .more_btn { width: 73px; height: 23px; }
+    .gallery.pc .menu div .more_btn { width: 120px; height: 39px; }
 
     /* STORY */
     .gallery.pc .detail.story .introduce .subtitle { font-size: 20px;}
@@ -314,7 +331,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .view_all h2 { font-size: 18px; }
     .gallery.pc .view_all .info { padding: 9% 0; }
     .gallery.pc .view_all .return_btn { width: 60px; height: 60px; }
-    .gallery.pc .view_all .list .item { font-size: 25px; }
+    .gallery.pc .view_all .list .item { font-size: 24px; }
 }
 
 @media screen and (max-width: 1140px) {
@@ -372,6 +389,9 @@ body.anti_scroll { overflow: hidden; }
     .gallery.m .m_artist_intro .main_thumbanil .location { left: 36px; font-size: 12px; color: #ffffff; font-family: "Noto Sans KR"; }
     .gallery.m .m_artist_intro .main_thumbanil .location img { position: relative; top: -1px; margin-right: 3px; width: 18px; }
     .gallery.m .m_artist_intro .main_thumbanil .fullscreen { right: 36px; }
+    .gallery.m .m_artist_intro .main_thumbanil .blur_preview { position: absolute; width: calc(100% - 40px); height: 100%; border-radius: 10px; background: rgba(0, 0, 0, .3); justify-content: center; align-items: center; text-align: center; font-size: 16px; color: #ffffff; z-index: 1; display: none; }
+    .gallery.m .m_artist_intro .main_thumbanil .blur_preview.view { display: flex; }
+    .gallery.m .m_artist_intro .main_thumbanil .blur_preview .blur_preview_date { white-space: pre-line; }
     .gallery.m .m_introduce { display: flex; flex-direction: column; }
     .gallery.m .m_introduce .artist_info { position: relative; display: flex; flex-direction: column; padding-left: 44px; margin-bottom: 28px; }
     .gallery.m .m_introduce .artist_info.align_start { padding-left: 0; }
@@ -381,7 +401,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.m .m_introduce .artist_info .name span.smaller { font-size: 14px; }
     .gallery.m .m_introduce .artist_info .info { font-size: 12px; color: #999999; font-family: "Noto Sans KR"; }
     .gallery.m .m_introduce .artist_info .info.mt_8 { margin-top: 8px; }
-    .gallery.m .m_introduce .work_desc { font-size: 14px; color: #303030; font-family: "Noto Sans KR"; white-space: pre-line; margin-bottom: 86px; }
+    .gallery.m .m_introduce .work_desc { font-size: 14px; color: #303030; font-family: "Noto Sans KR"; white-space: pre-line; margin-bottom: 86px; word-break: normal; }
     .gallery.m .m_introduce .other_work { margin-bottom: 80px; }
     .gallery.m .m_introduce .other_work .title { position: relative; display: flex; justify-content: space-between; font-size: 18px; color: #000000; font-family: "Noto Sans KR"; margin-bottom: 28px; }
     .gallery.m .m_introduce .other_work .title p { display: inline-block; font-size: 12px; color: #9F9F9F; }
@@ -389,6 +409,11 @@ body.anti_scroll { overflow: hidden; }
     .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .thumbnail { width: 110px; height: 110px; object-fit: cover; border-radius: 6px; margin-bottom: 6px; }
     .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .work_name { width: 110px; font-size: 12px; color: #000000; line-height: 1.1; margin-bottom: 4px; }
     .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .name { width: 110px; font-size: 10px; color: #606060; line-height: 1; }
+    .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .work { position: absolute; top: 0; left: 0; width: 110px; height: 110px; }
+    .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .blur_preview_date { display: none; }
+    .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .blur_preview { position: absolute; top: 0; left: 0; width: 110px; height: 110px; background: rgba(0, 0, 0, .4); border-radius: 6px; display: flex; justify-content: center; align-items: center; text-align: center; color: #ffffff; }
+    .gallery.m .m_introduce .other_work .m_other_work_slide .swiper-slide .blur_preview .blur_preview_date { display: block; white-space: pre-line; }
+
 
     /* STORY */
     .gallery.m.story .detail h2 { color: #F47128;}

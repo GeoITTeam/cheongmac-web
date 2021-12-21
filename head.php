@@ -1,5 +1,4 @@
 <?php
-
 // post 조건 검색시 세션저장
 if(!empty($_POST['ss_seq'])&&!empty($_POST['ss_id'])&&!empty($_POST['user_type'])&&!empty($_POST['user_name'])){
     session_start();
@@ -16,44 +15,14 @@ include_once('head_layout.php');
 include_once('modal_alert.php');
 include_once('modal_quick.php');
 include_once('quick_icon.php');
-
 ?>
+
 <div class="quick_bar_m">
     <ul>
-        <!-- 청맥안내 -->
-        <a class="about">
-            <li>
-                <span onclick="location.href='/06/03.php'"></span>
-            </li>
-        </a>
-        <!-- 나의의료진 -->
-        <a class="doctors" onclick="doctors_modal_open('recommendation')">
-            <li><span></span></li>
-        </a>
-        <!-- 의료진상담 -->
-        <a class="counseling" href="<?=URL_MENU_10?>/09.php" target="_blank">
-            <li><span></span></li>
-        </a>
-        <!-- 치료후기 -->
-        <a class="review" href="<?=URL_MENU_05?>/06.php" target="_blank">
-            <li><span></span></li>
-        </a>
-        <!-- SNS -->
-        <a class="sns">
-            <li>
-                <span onclick="sns_div_view()"></span>
-                <div class="sns_div">
-                    <div>
-                        <button onclick="sns_select(1)"></button>
-                    </div>
-                    <div>
-                        <button onclick="sns_select(3)"></button>
-                    </div>
-                    <div>
-                        <button onclick="sns_select(2)"></button>
-                    </div>
-                </div>
-            </li>
-        </a>
+        <a class="about"><li><span onclick="location.href='/06/03.php'"></span></li></a>
+        <a class="doctors"><li><span onclick="doctors_modal_open('recommendation')"></span></li></a>
+        <a class="counseling"><li><span onclick="location.href='/10/09.php'"></span></li></a>
+        <a class="review"><li><span onclick="location.href='/05/06.php'"></span></li></a>
+        <a class="gallery"><li><span onclick="location.href='/gallery'"></span></li></a>
     </ul>
 </div>
