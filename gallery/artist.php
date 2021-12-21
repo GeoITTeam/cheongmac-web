@@ -75,7 +75,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 01) ON READY
      * **************************************** */
     $(document).ready(function () {
-        get_withMain();
+        get_withWorks();
         get_artist(artist_num);
     });
 
@@ -192,8 +192,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             });
     }
 
-    function get_withMain() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withMain';
+    function get_withWorks() {
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
         axios
             .get(dataURL, {
                 headers: {
@@ -236,7 +236,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "<div class='section art'>" +
                             "<div class='preview'>" +
                             "<div class='representative division_line'>" +
-                            "<img src='" + e.work.imageUrl + "'>" +
+                            "<img src='" + e.works[0].imageUrl + "'>" +
                             "</div>" +
                             "<div class='author division_line'>" +
                             "<img src='" + e.imageUrl + "'>" +

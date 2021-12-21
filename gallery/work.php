@@ -74,6 +74,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         <div class="content detail m_artist_intro">
             <div class="section artist_list"></div>
             <div class="section main_thumbanil">
+                <div class="blur_preview">
+                    <p class="blur_preview_date">2021.12.30
+                        최초 공개
+                    </p>
+                </div>
                 <img class="thumbnail" id="_work_img">
                 <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
                 <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open()">
@@ -101,7 +106,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     let currentArtistIndex = 0;
     let currentWorkIndex = 0;
 
-    let withMain = [];
+    let withWorks = [];
 
     active_page = 'work';
 
@@ -110,7 +115,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * **************************************** */
     $(document).ready(function () {
         get_artist_all();
-        get_withMain();
+        get_withWorks();
         setTimeout(function () {
             get_works(artist_num, direct_num);
         }, 200);
@@ -223,9 +228,13 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     $(".m_other_work_slide .swiper-wrapper .swiper-slide").remove();
 
                     data.forEach(function(e, i){
+                        var tmp = '';
+                        e.isComingSoon === false ? tmp = 'work' : tmp = 'blur_preview';
+
                         $(".m_other_work_slide .swiper-wrapper").append(
                             "<div class='swiper-slide'>" +
-                            "<div class='item' onclick=\"other_work_direct("+e.artist.id+", "+i+")\">" +
+                            "<div class='item "+tmp+"' onclick='other_work_direct("+e.artist.id+", "+i+")'>" +
+                            "<p class='blur_preview_date'>2021.12.30<br>최초 공개</p></div>" +
                             "<img class='thumbnail' src='"+e.imageUrl+"'>" +
                             "<p class='work_name'>"+e.name+"</p>" +
                             "<p class='name'>"+e.artist.name+" 作</p>" +
@@ -255,8 +264,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             });
     }
 
-    function get_withMain() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withMain';
+    function get_withWorks() {
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
         axios
             .get(dataURL, {
                 headers: {
@@ -265,7 +274,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .then((res) => {
                 let data = res.data;
-                withMain = data;
+                withWorks = data;
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
@@ -313,6 +322,12 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_img').attr('src', dataWorks[selectedIndex].imageUrl);
         $('.gallery.m #_description').text(dataWorks[selectedIndex].description);
 
+        if ( dataWorks[selectedIndex].isComingSoon === true ) {
+            $('.gallery.m .blur_preview').addClass('view');
+        } else {
+            $('.gallery.m .blur_preview').removeClass('view');
+        }
+
         active_num = dataWorks[selectedIndex].id;
     }
 
@@ -358,15 +373,15 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     });
     
     function other_work_direct(artistId, worksId) {
-        $('.gallery.m #_location').text(withMain[artistId - 1].works[worksId].location);
-        $('.gallery.m #_work_name').text(withMain[artistId - 1].works[worksId].name);
-        $('.gallery.m #_info').text(withMain[artistId - 1].works[worksId].info);
-        $('.gallery.m #_work_img').attr('src', withMain[artistId - 1].works[worksId].imageUrl);
-        $('.gallery.m #_description').text(withMain[artistId - 1].works[worksId].description);
+        $('.gallery.m #_location').text(withWorks[artistId - 1].works[worksId].location);
+        $('.gallery.m #_work_name').text(withWorks[artistId - 1].works[worksId].name);
+        $('.gallery.m #_info').text(withWorks[artistId - 1].works[worksId].info);
+        $('.gallery.m #_work_img').attr('src', withWorks[artistId - 1].works[worksId].imageUrl);
+        $('.gallery.m #_description').text(withWorks[artistId - 1].works[worksId].description);
         $('.gallery.m .m_artist_intro').focus();
 
         active_page = 'work';
-        active_num = withMain[artistId - 1].works[worksId].id;
+        active_num = withWorks[artistId - 1].works[worksId].id;
 
         $('html, body').animate({scrollTop: 0}, 200);
     }
