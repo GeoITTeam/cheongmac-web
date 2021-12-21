@@ -72,7 +72,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 01) ON READY
      * **************************************** */
     $(document).ready(function () {
-        get_withWorks();
+        get_withMain();
         get_artist(artist_num);
     });
 
@@ -185,12 +185,12 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
+                // location.replace('https://www.yeshazi.com')
             });
     }
 
-    function get_withWorks() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
+    function get_withMain() {
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withMain';
         axios
             .get(dataURL, {
                 headers: {
@@ -233,7 +233,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "<div class='section art gradient_divier'>" +
                             "<div class='preview'>" +
                             "<div class='representative division_line'>" +
-                            "<img src='" + e.works[0].imageUrl + "'>" +
+                            "<img src='" + e.work.imageUrl + "'>" +
                             "</div>" +
                             "<div class='author division_line'>" +
                             "<img src='" + e.imageUrl + "'>" +
@@ -264,7 +264,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
+                // location.replace('https://www.yeshazi.com')
             });
     }
 
