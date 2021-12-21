@@ -64,14 +64,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     <div class="outer">
         <div class="content detail type">
             <h2>Works</h2>
-            <h1><span id="_name"></span> <span id="_nameEnglish"></span></h1>
+            <h1 onclick="detail_view('artist', active_artist_num)"><span id="_name"></span> <span id="_nameEnglish"></span></h1>
         </div>
         <div class="content detail m_artist_intro">
             <div class="section artist_list"></div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img">
                 <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
-                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open()">
+                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open('work', active_work_num)">
             </div>
         </div>
         <div class="content detail m_introduce">
@@ -97,8 +97,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     let currentWorkIndex = 0;
 
     let withMain = [];
-
-    active_page = 'work';
 
     /* **************************************** *
      * 01) ON READY
@@ -294,7 +292,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('.gallery.m #_work_img').attr('src', dataWorks[selectedIndex].imageUrl);
         $('.gallery.m #_description').text(dataWorks[selectedIndex].description);
 
-        active_num = dataWorks[selectedIndex].id;
+        active_work_num = dataWorks[selectedIndex].id;
+        active_artist_num = dataWorks[selectedIndex].artist.id;
+
     }
 
     function slide_change(direction) {
