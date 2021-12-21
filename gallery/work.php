@@ -96,7 +96,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     let currentArtistIndex = 0;
     let currentWorkIndex = 0;
 
-    let withWorks = [];
+    let withMain = [];
 
     active_page = 'work';
 
@@ -105,7 +105,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * **************************************** */
     $(document).ready(function () {
         get_artist_all();
-        get_withWorks();
+        get_withMain();
         setTimeout(function () {
             get_works(artist_num, direct_num);
         }, 200);
@@ -188,7 +188,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
+                // location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -250,8 +250,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             });
     }
 
-    function get_withWorks() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
+    function get_withMain() {
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withMain';
         axios
             .get(dataURL, {
                 headers: {
@@ -260,11 +260,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .then((res) => {
                 let data = res.data;
-                withWorks = data;
+                withMain = data;
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
+                // location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -339,15 +339,15 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     });
     
     function other_work_direct(artistId, worksId) {
-        $('.gallery.m #_location').text(withWorks[artistId - 1].works[worksId].location);
-        $('.gallery.m #_work_name').text(withWorks[artistId - 1].works[worksId].name);
-        $('.gallery.m #_info').text(withWorks[artistId - 1].works[worksId].info);
-        $('.gallery.m #_work_img').attr('src', withWorks[artistId - 1].works[worksId].imageUrl);
-        $('.gallery.m #_description').text(withWorks[artistId - 1].works[worksId].description);
+        $('.gallery.m #_location').text(withMain[artistId - 1].works[worksId].location);
+        $('.gallery.m #_work_name').text(withMain[artistId - 1].works[worksId].name);
+        $('.gallery.m #_info').text(withMain[artistId - 1].works[worksId].info);
+        $('.gallery.m #_work_img').attr('src', withMain[artistId - 1].works[worksId].imageUrl);
+        $('.gallery.m #_description').text(withMain[artistId - 1].works[worksId].description);
         $('.gallery.m .m_artist_intro').focus();
 
         active_page = 'work';
-        active_num = withWorks[artistId - 1].works[worksId].id;
+        active_num = withMain[artistId - 1].works[worksId].id;
 
         $('html, body').animate({scrollTop: 0}, 200);
     }
@@ -390,4 +390,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }, function(){
         $('.gallery.pc .description').removeClass('view');
     });
+
+    function blur_preview() {
+        console.log('h');
+    }
 </script>
