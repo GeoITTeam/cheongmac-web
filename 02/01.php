@@ -739,6 +739,141 @@ include_once('../page_chk.php');
         if ( move_option != "no" ) {
             m_menu_move('doctors');
         }
+
+        // S -- EVENT (TEMP)                         ~ 2021/12/31 (FRI)
+        $('.event_santa').remove();
+
+        var appear_probability = Math.floor(Math.random() * 10); // 0~9
+
+        if ( appear_probability > 1 ) { // 80%
+            if ( device == 'pc' ) {
+                $(".img_slide").append(
+                    "<div class='event_santa'>" +
+                    "<div class='content'>" +
+                    "<span><img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat.png' alt='event_santa_hat'/></span>" +
+                    "<span class='event_close' onclick='event_close()'><img src='https://cheongmac.blob.core.windows.net/common/event_close_btn.png' alt='event_close_btn'/></span>" +
+                    "</div>" +
+                    "</div>"
+                );
+
+                if ( doctor == 'park' ) {
+                    $('.event_santa').css({
+                        top : '0.6%',
+                        left : '26.8%',
+                        width : '17.6%'
+                    });
+                }
+
+                if ( doctor == 'jang' ) {
+                    $('.event_santa').css({
+                        top : '0',
+                        left : '25.8%',
+                        width : '18.6%'
+                    });
+                }
+
+                if ( doctor == 'kim' ) {
+                    $('.event_santa').css({
+                        top : '0.8%',
+                        left : '26.8%',
+                        width : '16.8%'
+                    });
+                }
+
+                if ( doctor == 'jeon' ) {
+                    $('.event_santa').css({
+                        top : '0.2%',
+                        left : '26.8%',
+                        width : '18.2%'
+                    });
+                }
+
+                if ( doctor == 'bae' ) {
+                    $('.event_santa').css({
+                        top : '0.6%',
+                        left : '25.8%',
+                        width : '18.2%'
+                    });
+                }
+
+                if ( doctor == 'lee' ) {
+                    $('.event_santa').css({
+                        top : '0',
+                        left : '25.8%',
+                        width : '19.8%'
+                    });
+                }
+
+                $('.event_santa .event_close').css({
+                    top : '4px',
+                    right : '-16px'
+                });
+            }
+            if ( device == 'm' ) {
+                $(".flexible_photo").append(
+                    "<div class='event_santa'>" +
+                    "<div class='content'>" +
+                    "<span><img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat.png' alt='event_santa_hat'/></span>" +
+                    "<span class='event_close' onclick='event_close()'><img src='https://cheongmac.blob.core.windows.net/common/event_close_btn.png' alt='event_close_btn'/></span>" +
+                    "</div>" +
+                    "</div>"
+                );
+
+                if ( doctor == 'park' ) {
+                    $('.event_santa').css({
+                        top : '4px',
+                        left : '35.8%',
+                        width : '41.2%',
+                    });
+                }
+
+                if ( doctor == 'jang' ) {
+                    $('.event_santa').css({
+                        top : '2px',
+                        left : '33%',
+                        width : '44.2%',
+                    });
+                }
+
+                if ( doctor == 'kim' ) {
+                    $('.event_santa').css({
+                        top : '1px',
+                        left : '33.8%',
+                        width : '37.2%',
+                    });
+                }
+
+                if ( doctor == 'jeon' ) {
+                    $('.event_santa').css({
+                        top : '3px',
+                        left : '34.8%',
+                        width : '42.2%',
+                    });
+                }
+
+                if ( doctor == 'bae' ) {
+                    $('.event_santa').css({
+                        top : '1px',
+                        left : '31.8%',
+                        width : '42.2%',
+                    });
+                }
+
+                if ( doctor == 'lee' ) {
+                    $('.event_santa').css({
+                        top : '1px',
+                        left : '35.8%',
+                        width : '44.2%',
+                    });
+                }
+            }
+        }
+
+        $('.swiper-button-next').click(function(){
+            $('.event_santa').remove();
+        });
+        // E -- EVENT (TEMP)                         ~ 2021/12/31 (FRI)
+
     }
 
     function doctor_direct(e) {
