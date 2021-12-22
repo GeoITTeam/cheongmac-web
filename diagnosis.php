@@ -123,6 +123,13 @@
                     </div>
                     <div class="item" theme_num="3">
                         <div class="inner">
+                            <img src="<?=ST_COMMON_URL?>/img_diagnosis_theme1_thumbnail_santa.png"/>
+                            <img src="<?=ST_COMMON_URL?>/img_diagnosis_theme1_mobile_frame.png"/>
+                        </div>
+                    </div>
+                     <!-- MOBILE 
+                    <div class="item" theme_num="3">
+                        <div class="inner">
                             <img src="<?=ST_COMMON_URL?>/img_diagnosis_theme1_thumbnail3.png"/>
                             <img src="<?=ST_COMMON_URL?>/img_diagnosis_theme1_mobile_frame.png"/>
                             <div class="star_effect">
@@ -134,6 +141,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                 </div>
             </div>
             <div class="bg theme_1">
@@ -184,7 +192,10 @@
         <div class="content">
             <div class="item" theme_num="1"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail1.svg"></div>
             <div class="item" theme_num="2"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail2.svg"></div>
+            <div class="item" theme_num="3"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail_santa.svg"></div>
+            <!--
             <div class="item" theme_num="3"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail3.svg"></div>
+            -->
         </div>
         <a href="https://혈관.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
     </div>
