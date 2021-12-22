@@ -50,6 +50,6 @@ define('ST_VIDEO_URL', STORAGE_URL.'/video');
 define('AUTH_PAGE', 'https://yeshazi.com');
 
 // 백앤드 연결 설정
-define('BACKEND_PAGE', 'https://cheongmacbackend.azurewebsites.net/v1');
-define('BACKEND_PAGE2', 'https://cheongmacbackend.azurewebsites.net/v2');
+define('BACKEND_PAGE', 'https://cheongmacbackendv2.azurewebsites.net/v1');
+define('BACKEND_PAGE2', 'https://cheongmacbackendv2.azurewebsites.net/v2');
 ?>

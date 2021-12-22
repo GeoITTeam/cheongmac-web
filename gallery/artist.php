@@ -146,7 +146,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 05) FUNCTIONS
      * **************************************** */
     function get_artist(num) {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/works/artistId/' + num;
+        dataURL = 'https://cheongmacbackendv2.azurewebsites.net/v2/works/artistId/' + num;
         axios
             .get(dataURL, {
                 headers: {
@@ -193,7 +193,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     function get_withWorks() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
+        dataURL = 'https://cheongmacbackendv2.azurewebsites.net/v2/artists/preview/withWorks';
         axios
             .get(dataURL, {
                 headers: {
