@@ -400,7 +400,7 @@ $(document).ready(function(){
     var fifty_fifty_chance = Math.floor(Math.random() * 2); // 0~1
     var url_path = window.location.pathname;
 
-    if ( appear_probability > 1 ) {
+    if ( appear_probability > 3 ) { // 60%
         if ( /*url_path != '/05/03.php' &&*/ url_path != '/02/01.php' ) {
             if ( fifty_fifty_chance === 0 || device_type === 'm' ) {
                 $("body").append(

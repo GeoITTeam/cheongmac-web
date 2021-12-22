@@ -745,7 +745,7 @@ include_once('../page_chk.php');
 
         var appear_probability = Math.floor(Math.random() * 10); // 0~9
 
-        if ( appear_probability > 1 ) { // 80%
+        if ( appear_probability > 3 ) { // 60%
             if ( device == 'pc' ) {
                 $(".img_slide").append(
                     "<div class='event_santa'>" +
