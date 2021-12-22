@@ -106,6 +106,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .gradient_divier { position: relative; }
 .gallery.pc .detail .gradient_divier:before { content: ''; position: absolute; top: 0; left: 0; width: 12%; height: 200%; background: linear-gradient(89.26deg, rgba(5, 5, 5, 0.06) 0.68%, rgba(0, 0, 0, 0) 99.41%); }
 .gallery.pc .detail .introduce { flex: 2.5; justify-content: space-between; align-items: center; background-color: #ffffff; text-align: center; padding: 10% 0; }
+.gallery.pc .detail .introduce .info { width: 100%; }
 .gallery.pc .detail .introduce  h1 { font-size: 28px; margin-bottom: 8px; white-space: pre-line; line-height: 1.4; color: #333333; }
 .gallery.pc .detail .introduce  h1.smaller { font-size: 26px; }
 .gallery.pc .detail .introduce  h1 span.smaller { font-size: 18px; }
@@ -183,12 +184,18 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .view_all .list .item:hover { color: #F26F3D; }
 
 /* WORKS */
-.gallery.pc .detail .introduce .artist_list { position: relative; top: 16px; display: flex; flex-direction: row; flex-wrap: wrap; }
-.gallery.pc .detail .introduce .artist_list:after { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 1px; height: 100%; background-color: #e5e5e5; }
-.gallery.pc .detail .introduce .artist_list .item { width: 50%; text-align: center; margin-bottom: 32px; font-size: 20px; color: #969696; cursor: pointer; transition: color .4s; }
+.gallery.pc .detail .introduce .artist_list { position: relative; top: 16px; display: flex; flex-direction: column; flex-wrap: wrap; }
+.gallery.pc .detail .introduce .artist_list:after { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 1px; height: calc(100% - 25px); background-color: #e5e5e5; }
+.gallery.pc .detail .introduce .artist_list .item { width: 50%; text-align: center; height: 50px; font-size: 20px; color: #969696; cursor: pointer; transition: color .4s; }
 .gallery.pc .detail .introduce .artist_list .item:hover { color: #F26F3D; }
 .gallery.pc .detail .introduce .artist_list .item.active { color: #303030; }
 .gallery.pc .detail .introduce .artist_list .item:nth-child(13), .gallery.pc .detail .introduce .artist_list .item:nth-child(14) { margin-bottom: 0; }
+.gallery.pc .detail .introduce .artist_list.row_6 { height: 300px; }
+.gallery.pc .detail .introduce .artist_list.row_7 { height: 350px; }
+.gallery.pc .detail .introduce .artist_list.row_8 { height: 400px; }
+.gallery.pc .detail .introduce .artist_list.row_9 { height: 450px; }
+.gallery.pc .detail .introduce .artist_list.row_10 { height: 500px; }
+
 .gallery.pc .detail .gallery { flex: 7.5; justify-content: space-between; background-color: #F5F5F5; padding: 10% 0; align-items: center; }
 .gallery.pc .detail .gallery .preview { position: relative; display: flex; flex-direction: row; justify-content: space-evenly; align-items: center; flex: 1; /*max-width: 40%;*/ max-height: 92%; overflow: hidden; }
 .gallery.pc .detail .gallery .preview img { position: relative; z-index: 10; width: 90%; max-height: 100%; object-fit: contain; }
@@ -273,7 +280,13 @@ body.anti_scroll { overflow: hidden; }
     /* GB */
     .gallery.pc .cover .title { width: 300px; }
     .gallery.pc .cover.works .title { width: 248px; }
-    .gallery.pc .detail .introduce .artist_list .item { margin-bottom: 18px; font-size: 17px; }
+    .gallery.pc .detail .introduce .artist_list .item { height: 36px; font-size: 16px; }
+    .gallery.pc .detail .introduce .artist_list:after { height: calc(100% - 18px); }
+    .gallery.pc .detail .introduce .artist_list.row_6 { height: 216px; }
+    .gallery.pc .detail .introduce .artist_list.row_7 { height: 252px; }
+    .gallery.pc .detail .introduce .artist_list.row_8 { height: 288px; }
+    .gallery.pc .detail .introduce .artist_list.row_9 { height: 324px; }
+    .gallery.pc .detail .introduce .artist_list.row_10 { height: 360px; }
     .gallery.pc .detail .introduce .distance { margin-bottom: 40px; }
     .gallery.pc .detail .introduce h1 { font-size: 24px; }
     .gallery.pc .detail .introduce h1.smaller { font-size: 22px; }
@@ -320,7 +333,13 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .detail .gallery .preview { max-height: 82%; }
     .gallery.pc .detail .gallery .preview .description { padding: 32px 24px; font-size: 16px; }
     .gallery.pc .detail .gallery .preview .description .description_title { font-size: 20px; margin-bottom: 8px; padding-bottom: 4px; }
-    .gallery.pc .detail .introduce .artist_list .item { margin-bottom: 12px; font-size: 15px; }
+    .gallery.pc .detail .introduce .artist_list .item { height: 28px; font-size: 14px; }
+    .gallery.pc .detail .introduce .artist_list:after { height: calc(100% - 14px); }
+    .gallery.pc .detail .introduce .artist_list.row_6 { height: 168px; }
+    .gallery.pc .detail .introduce .artist_list.row_7 { height: 196px; }
+    .gallery.pc .detail .introduce .artist_list.row_8 { height: 224px; }
+    .gallery.pc .detail .introduce .artist_list.row_9 { height: 252px; }
+    .gallery.pc .detail .introduce .artist_list.row_10 { height: 280px; }
     .gallery.pc .view_all .works .layout { padding: 9% 0; }
     .gallery.pc .view_all .works .group img { max-height: 280px; }
     .gallery.pc .view_all.type_2 .return_btn { width: 60px; height: 60px; }
