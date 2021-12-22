@@ -191,8 +191,10 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "<div class='item _"+e.id+"' onclick='get_works("+e.id+")'>"+e.name+"</div>"
                         );
                     });
-                }
 
+                    var rowNum = Math.ceil(data.length / 2);
+                    $('.gallery.pc .detail .introduce .artist_list').addClass('row_' + rowNum);
+                }
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
