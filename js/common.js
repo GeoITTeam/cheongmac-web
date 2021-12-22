@@ -467,7 +467,7 @@ $(document).ready(function(){
 });
 
 function event_view() {
-    location.href = 'https://blog.naver.com/yeshazi';
+    location.href = 'https://blog.naver.com/yeshazi/222601147845';
 }
 
 function event_close() {
