@@ -743,9 +743,9 @@ include_once('../page_chk.php');
         // S -- EVENT (TEMP)                         ~ 2021/12/31 (FRI)
         $('.event_santa').remove();
 
-        var appear_probability = Math.floor(Math.random() * 10); // 0~9
+        var chancePercentage = Math.random() * 100;
 
-        if ( appear_probability > 1 ) { // 80%
+        if ( chancePercentage < 60 ) { // 60%
             if ( device == 'pc' ) {
                 $(".img_slide").append(
                     "<div class='event_santa'>" +

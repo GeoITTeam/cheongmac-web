@@ -395,12 +395,12 @@ $(document).ready(function(){
     var deviceWidth = $(window).width();
     var device_type = (deviceWidth <= '1140') ? "m" : "pc";
 
-    var appear_probability = Math.floor(Math.random() * 10); // 0~9
+    var chancePercentage = Math.random() * 100;
 
     var fifty_fifty_chance = Math.floor(Math.random() * 2); // 0~1
     var url_path = window.location.pathname;
 
-    if ( appear_probability > 1 ) {
+    if ( chancePercentage < 60 ) { // 60%
         if ( /*url_path != '/05/03.php' &&*/ url_path != '/02/01.php' ) {
             if ( fifty_fifty_chance === 0 || device_type === 'm' ) {
                 $("body").append(
