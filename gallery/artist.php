@@ -31,7 +31,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     <p>이전페이지로</p>
                 </div>
             </div>
-            <div class="section list"></div>
+            <div class="section list">
+                <div class="item_list"></div>
+            </div>
         </div>
     </div>
 </div>
@@ -185,7 +187,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                // location.replace('https://www.yeshazi.com')
+                location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -252,10 +254,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     });
 
                     data.forEach(function(e){
-                        $('.gallery.pc .view_all .section.list').append(
+                        $('.gallery.pc .view_all .section.list .item_list').append(
                             "<div class='item' onclick='artist_direct_select("+e.id+")'>"+e.name+" "+e.nameEnglish+"</div>"
                         );
                     });
+
+                    var rowNum = Math.ceil(data.length / 2);
+                    $('.gallery.pc .view_all .section.list .item_list').addClass('row_' + rowNum);
+
 
                     $('.gallery.pc #_artist_length').text(data.length);
 
@@ -264,7 +270,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                // location.replace('https://www.yeshazi.com')
+                location.replace('https://www.yeshazi.com')
             });
     }
 

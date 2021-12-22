@@ -198,7 +198,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                // location.replace('https://www.yeshazi.com')
+                location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -260,7 +260,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                // location.replace('https://www.yeshazi.com')
+                location.replace('https://www.yeshazi.com')
             });
     }
 
@@ -278,7 +278,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             })
             .catch(() => {
                 alert('오류가 발생하였습니다.');
-                // location.replace('https://www.yeshazi.com')
+                location.replace('https://www.yeshazi.com')
             });
     }
 
