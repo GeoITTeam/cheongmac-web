@@ -395,7 +395,7 @@ $(document).ready(function(){
     var deviceWidth = $(window).width();
     var device_type = (deviceWidth <= '1140') ? "m" : "pc";
 
-    var chancePercentage = Math.random() * 100;
+    var appear_probability = Math.floor(Math.random() * 10); // 0~9
 
     var fifty_fifty_chance = Math.floor(Math.random() * 2); // 0~1
     var url_path = window.location.pathname;
