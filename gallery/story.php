@@ -1,7 +1,6 @@
 <?php
 include_once('_head.php');
 include_once('modal_gvideo.php');
-include_once('modal_video.php');
 
 $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 ?>
@@ -49,16 +48,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <div class="section gallery">
                 <div class="swiper pc_work_priview_slide">
                     <div class="swiper-wrapper">
-                    <div class="swiper-slide">
+                        <div class="swiper-slide">
                             <div class="thumnail" >
-                                <img id="story_video1" src="<?=$IMG_URL?>/story_1_pc.png" onclick="video_open('<iframe src=\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')" />
+                                <img id="story_video1" src="<?=$IMG_URL?>/story_2_pc.png" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
+                                        ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
+                                        ' allowfullscreen></iframe>')"/>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="thumnail" >
-                                <img id="story_video2" src="<?=$IMG_URL?>/story_2_pc.png" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
-                                        ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
-                                        ' allowfullscreen></iframe>')"/>
+                                <img id="story_video2" src="<?=$IMG_URL?>/story_1_pc.png" onclick=""/>
                             </div>
                         </div>
                         <div class="swiper-slide">
@@ -78,8 +77,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         </div>
         <div class="content detail m_artist_intro">
             <div class="section artist_list">
-                <div class='item _0' onclick='story_change(0)'>박용범 원장</div>
-                <div class='item _1' onclick='story_change(1)'>갤러리 설치기</div>
+                <div class='item _0' onclick='story_change(0)'>갤러리 설치기</div>
+                <div class='item _1' onclick='story_change(1)'>박용범 원장</div>
             </div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
@@ -105,18 +104,18 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
     let dataStorys = [
         {
-            type: "Interview",
-            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
-            title: "박용범 원장 : 청맥 갤러리 기념사",
-            date: "2021.12.14",
-            description: "모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
-        },
-        {
             type: "Gallery Episode",
             imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
             title: "청맥병원 속 ‘웃는얼굴’",
             date: "2021.12.14",
             description: "환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다."
+        },
+        {
+            type: "Interview",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
+            title: "박용범 원장 : 청맥 갤러리 기념사",
+            date: "2021.12.14",
+            description: "모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
         }
     ];
 
@@ -142,16 +141,16 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     $('#_artist_length').text(works_slide_length - 1);
 
                     switch(this.realIndex + 1){
-                        case 1:
-                            $('#story_video1').attr('onclick', "video_open('<iframe src=\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')");
-                            $('#story_video2').attr('onclick', "");
+                        case 2:
+                            $('#story_video1').attr('onclick',"");
+                            $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('INTERVIEW');
                             $('#story_title').html('박용범 원장<br><span class=\"sub\">: 청맥 갤러리 기념사</span>');
                             $('#description').html('모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다.');
                             break;
                         default:
-                            $('#story_video1').attr('onclick', "");
-                            $('#story_video2').attr('onclick', "gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
+                            $('#story_video1').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
+                            $('#story_video2').attr('onclick',"");
                             $('#subtitle').text('EPISODE');
                             $('#story_title').html('갤러리 설치기<br><span class=\"sub\">: 청맥 속 ‘웃는얼굴’</span>');
                             $('#description').html('환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다.');
@@ -206,11 +205,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $('#_description').text(dataStorys[selectedIndex].description);
 
         switch(selectedIndex){
-            case 1:
+            case 0:
                 $('#_work_img').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
                 break;
             default:
-                $('#_work_img').attr('onclick', "video_open(\'<iframe src=\\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\\' allowfullscreen\\></iframe>\')");
+                $('#_work_img').attr('onclick','');
         }
 
         $('html, body').animate({scrollTop: 0}, 200);
