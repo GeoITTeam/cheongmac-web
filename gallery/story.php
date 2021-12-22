@@ -82,9 +82,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 <div class='item _1' onclick='story_change(1)'>갤러리 설치기</div>
             </div>
             <div class="section main_thumbanil">
-                <img class="thumbnail" id="_work_img" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
-                                        ' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\'' +
-                                        ' allowfullscreen></iframe>')">
+                <img class="thumbnail" id="_work_img" onclick="video_open('<iframe src=\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')" >
             </div>
         </div>
         <div class="content detail m_introduce">
