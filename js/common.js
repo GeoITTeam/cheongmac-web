@@ -406,7 +406,7 @@ $(document).ready(function(){
                 $("body").append(
                     "<div class='event_santa'>" +
                     "<div class='content'>" +
-                    "<img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat.png' alt='event_santa_hat'/>" +
+                    "<img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat2.png' alt='event_santa_hat'/>" +
                     "<span class='event_close' onclick='event_close()'><img src='https://cheongmac.blob.core.windows.net/common/event_close_btn.png' alt='event_close_btn'></span>" +
                     "</div>" +
                     "</div>"
