@@ -78,8 +78,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         </div>
         <div class="content detail m_artist_intro">
             <div class="section artist_list">
-                <div class='item _1' onclick='story_change(0)'>박용범 원장</div>
-                <div class='item _0' onclick='story_change(1)'>갤러리 설치기</div>
+                <div class='item _0' onclick='story_change(0)'>박용범 원장</div>
+                <div class='item _1' onclick='story_change(1)'>갤러리 설치기</div>
             </div>
             <div class="section main_thumbanil">
                 <img class="thumbnail" id="_work_img" onclick="gvideo_open('<iframe src=\'https://www.youtube.com/embed/hMJ1DagLMrI\' title=\'YouTube video player\'' +
@@ -210,7 +210,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 $('#_work_img').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
                 break;
             default:
-                $('#_work_img').attr('onclick', "video_open('<iframe src=\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')");
+                $('#_work_img').attr('onclick', "video_open(\'<iframe src=\\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\\' allowfullscreen\\></iframe>\')");
         }
 
         $('html, body').animate({scrollTop: 0}, 200);
