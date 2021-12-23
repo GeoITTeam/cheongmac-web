@@ -81,7 +81,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 </div>
                 <img class="thumbnail" id="_work_img">
                 <p class="location"><img src="https://cheongmac.blob.core.windows.net/gallery/btn_location.png"><span id="_location"></span></p>
-                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open('work', active_work_num)">
+                <img class="fullscreen" src="https://cheongmac.blob.core.windows.net/gallery/btn_fullscreen.svg" onclick="pinchZoom_open('work', active_num)">
             </div>
         </div>
         <div class="content detail m_introduce">
