@@ -57,9 +57,14 @@ $('#diagnosis .item').mouseenter(function () {
         subject = '의료진 찾기';
         color_hex = '#f6743e'
     } else if ( theme_num == '3' ) { // 자궁근종
+        desc = '재밌게 해보는';
+        subject = '산타 찾기';
+        color_hex = '#e84b53';
+        /*
         desc = '소중한 내 몸을 위한';
         subject = '자궁근종';
         color_hex = '#ea7075'
+        */
     }
 
     // reset
