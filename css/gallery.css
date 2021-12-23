@@ -259,8 +259,8 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail.story .introduce { flex: unset; width: 30%; max-width: 610px; padding: 25vh 4% 10% 6%;}
 .gallery.pc .detail.story .introduce .info { width: 100%;}
 .gallery.pc .detail.story .introduce .subtitle { font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 24px; line-height: 28px; letter-spacing: -0.02em; text-transform: uppercase; color: #545454; text-align: left; }
-.gallery.pc .detail.story .introduce .title { font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 42px; line-height: 67px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; margin-bottom: 64px; }
-.gallery.pc .detail.story .introduce .title .sub{ font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 24px; line-height: 28px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; }
+.gallery.pc .detail.story .introduce .title { font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 42px; line-height: 67px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; }
+.gallery.pc .detail.story .introduce .sub{ font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 24px; line-height: 28px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; margin-bottom: 64px; }
 .gallery.pc .detail.story .introduce .description { font-family: 'Pretendard'; font-style: normal; font-weight: 300; font-size: 22px; line-height: 26px; letter-spacing: -0.02em; color: #000000; text-align: left; }
 .gallery.pc .detail.story .introduce .option_box { align-items: flex-start; width: 100% }
 .gallery.pc .detail.story .introduce .option_box .slide_move{ width: 100%; text-align: left; }
@@ -273,7 +273,6 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide .thumnail{ position: relative; width: 100%; height: 100%; max-width: 622px; max-height: 408px; cursor: pointer; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ align-items: flex-start; padding-top: 25vh; height: 100%;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ padding-left: 0; max-width: 622px;}
-.gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-prev{ padding-left: 5%!important; max-width: 900px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-active img{opacity: 1;}
 .gallery.pc .detail.story .introduce .option_box .slide_move span.between, .gallery.pc .detail.story .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
 .gvideo_content { position: fixed; width: 100%; max-width: 1200px; visibility: hidden; padding: 0; opacity: 0; transition: .3s ease; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 99999; }
@@ -338,7 +337,7 @@ body.anti_scroll { overflow: hidden; }
     /* STORY */
     .gallery.pc .detail.story .introduce .subtitle { font-size: 20px;}
     .gallery.pc .detail.story .introduce .title { font-size: 38px; }
-    .gallery.pc .detail.story .introduce .title .sub{ font-size: 20px;}
+    .gallery.pc .detail.story .introduce .sub{ font-size: 20px;}
     .gallery.pc .detail.story .introduce .description { font-size: 18px;}
 
     /* WORKS */
@@ -398,8 +397,8 @@ body.anti_scroll { overflow: hidden; }
     .gallery.m .menu .story .swiper-pagination-bullet-active { background: #393939; }
     .gallery.m .menu .story .item { position: relative; width: 100%; height: 372px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; padding: 0 20px 32px; color: #ffffff; }
     .gallery.m .menu .story .item .title .icon { margin-left: 4px; }
-    .gallery.m .menu .story .item.slide_1 { background: url("https://cheongmac.blob.core.windows.net/gallery/story_1_m.png") no-repeat center center/cover; }
-    .gallery.m .menu .story .item.slide_2 { background: url("https://cheongmac.blob.core.windows.net/gallery/story_2_m.png") no-repeat center center/cover; }
+    .gallery.m .menu .story .item.slide_1 { background: url("https://cheongmac.blob.core.windows.net/gallery/story_0_m.png") no-repeat center center/cover; }
+    .gallery.m .menu .story .item.slide_2 { background: url("https://cheongmac.blob.core.windows.net/gallery/story_1_m.png") no-repeat center center/cover; }
     .gallery.m .menu .slide_count .works_active_slide { color: #3F3F3F; }
     .gallery.m .menu .works { position: relative; width: 100%; height: 249px; margin: 40px 0; padding: 0 20px; overflow: hidden; }
     .gallery.m .menu .works .item { position: relative; height: 212px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; border-radius: 20px; padding: 0 16px 20px; color: #ffffff; overflow: hidden; }
