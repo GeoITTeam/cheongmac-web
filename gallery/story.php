@@ -7,11 +7,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/gallery.css"/>
 
-<style>
-    .cover.story { display: none !important; }
-    .content.detail.story { opacity: 1 !important; }
-</style>
-
 <div class="gallery pc">
     <div class="outer">
         <div class="cover story">
@@ -26,14 +21,10 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         <div class="content detail story">
             <div class="section introduce">
                 <div class="info">
-                    <h3 id="subtitle" class="subtitle">INTERVIEW</h3>
-                    <h1 id="story_title" class="title">
-                        박용범 원장<br>
-                        <span class="sub">: 청맥 갤러리 기념사</span>
-                    </h1>
-                    <h3 id="description" class="description">
-                        모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다.
-                    </h3>
+                    <h3 id="subtitle" class="subtitle"></h3>
+                    <h1 id="story_title" class="title"></h1>
+                    <h2 id="story_title_sub" class="sub"></h2>
+                    <h3 id="description" class="description"></h3>
                 </div>
                 <div class="option_box more">
                     <div class="slide_move">
@@ -41,9 +32,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <img src="<?=$IMG_URL?>/btn_prev.svg">
                         </span>
                         <span class="all">
-                            <span id="_artist_activeNum">1</span>
+                            <span id="_artist_activeNum"></span>
                             <span class="between"> / </span>
-                            <span id="_artist_length">2</span>
+                            <span id="_artist_length"></span>
                         </span>
                         <span class="next">
                             <img src="<?=$IMG_URL?>/btn_next.svg">
@@ -67,12 +58,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             <h1 id="_type"></h1>
         </div>
         <div class="content detail m_artist_intro">
-            <div class="section artist_list">
-                <div class='item _0' onclick='story_change(0)'>박용범 원장</div>
-                <div class='item _1' onclick='story_change(1)'>갤러리 설치기</div>
-            </div>
+            <div class="section artist_list"></div>
             <div class="section main_thumbanil">
-                <img class="thumbnail" id="_work_img" onclick="video_open('<iframe src=\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')" >
+                <img class="thumbnail" id="_work_img">
             </div>
         </div>
         <div class="content detail m_introduce">
@@ -93,19 +81,21 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     let dataStorys = [
         {
             type: "Interview",
-            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_m.png",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_0_" + device_type + ".png",
             videoUrl: "https://cheongmac.blob.core.windows.net/video/gallery_story_introduction.mp4",
-            title: "박용범 원장 : 청맥 갤러리 기념사",
-            date: "2021.12.14",
-            description: "모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다."
+            mainTitle: "박용범 원장",
+            subTitle: ": 청맥 갤러리 기념사",
+            description: "모든 분들의 얼굴에도 그림처럼 웃음 꽃이 피게 되길 간절히 소망합니다.",
+            date: "2021.12.14"
         },
         {
-            type: "Gallery Episode",
-            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_2_m.png",
+            type: "Episode",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_" + device_type + ".png",
             videoUrl: "https://www.youtube.com/embed/hMJ1DagLMrI",
-            title: "청맥병원 속 ‘웃는얼굴’",
-            date: "2021.12.14",
-            description: "환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다."
+            mainTitle: "갤러리 설치기",
+            subTitle: ": 청맥 속 '웃는 얼굴'",
+            description: "환자분들을 생각하며 오픈한 청맥갤러리 설치 과정을 담았습니다.",
+            date: "2021.12.14"
         }
     ];
 
@@ -113,24 +103,13 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
      * 02) ON READY
      * **************************************** */
     $(document).ready(function () {
-
-        get_storys();
-
-
-
-
-
-
-
-        $('.gallery.m .artist_list .item').removeClass('active');
-        $('.gallery.m .artist_list .item._0').addClass('active');
-
-        $('#_type').text(dataStorys[0].type);
-        $('#_work_img').attr('src', dataStorys[0].imageUrl);
-        $('#_name').text(dataStorys[0].title);
-        $('#_date').text(dataStorys[0].date);
-        $('#_description').text(dataStorys[0].description);
-
+        if ( device_type === 'pc' ) {
+            pc_make_artist_list();
+        }
+        if ( device_type === 'm' ) {
+            m_make_artist_list();
+            m_story_change(artist_num);
+        }
     });
 
     /* **************************************** *
@@ -158,13 +137,33 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     /* **************************************** *
      * 04) FUNCTIONS
      * **************************************** */
-    function get_storys() {
+    function make_pc_artist_slide() {
+        let pc_work_priview_slide = new Swiper(".pc_work_priview_slide", {
+            slidesPerView: 1.9,
+            mousewheel: true,
+            loop: false,
+            navigation: {
+                nextEl: ".next",
+                prevEl: ".prev",
+            },
+            on: {
+                init: function () {
+                    pc_story_change(this.realIndex);
+                },
+                activeIndexChange: function () {
+                    pc_story_change(this.realIndex);
+                },
+            }
+        });
+    }
+
+    function pc_make_artist_list() {
         // slide item create
         dataStorys.forEach(function(e, i){
             $('.gallery.pc .pc_work_priview_slide .swiper-wrapper').append(
                 "<div class='swiper-slide'>" +
                 "<div class='thumnail'>" +
-                "<img src='story_"+i+"_pc.png' onclick='gallery_video_open("+i+")'/>" +
+                "<img src='https://cheongmac.blob.core.windows.net/gallery/story_"+i+"_pc.png' onclick='gb_video_open("+i+")'/>" +
                 "</div>" +
                 "</div>"
             );
@@ -177,49 +176,36 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         make_pc_artist_slide();
     }
 
-    function make_pc_artist_slide() {
-        let pc_work_priview_slide = new Swiper(".pc_work_priview_slide", {
-            slidesPerView: 1.9,
-            mousewheel: true,
-            loop: false,
-            navigation: {
-                nextEl: ".next",
-                prevEl: ".prev",
-            },
-            on: {
-                init : function() {
-                    console.log(this.realIndex);
-                },
-                slideChange: function () {
-                    console.log('1');
-                    // const pc_artist_slide = document.querySelector('.pc_artist_slide').swiper;
-                    // $('.gallery.pc #_artist_activeNum').text(pc_artist_slide.realIndex + 1);
-                },
-            }
+    function pc_story_change(selectedIndex) {
+        $('#subtitle').text(dataStorys[selectedIndex].type);
+        $('#story_title').text(dataStorys[selectedIndex].mainTitle);
+        $('#story_title_sub').text(dataStorys[selectedIndex].subTitle);
+        $('#description').text(dataStorys[selectedIndex].description);
+        $('#_artist_length').text(dataStorys.length);
+        $('#_artist_activeNum').text(selectedIndex + 1);
+    }
+
+    function m_make_artist_list() {
+        dataStorys.forEach(function(e, i){
+            $('.gallery.m .artist_list').append(
+                "<div class='item _"+i+"' onclick='m_story_change("+i+")'>"+e.mainTitle+"</div>"
+            );
         });
     }
 
-    function story_change(selectedIndex) {
-        $('.gallery.m .artist_list .item').removeClass('active');
-        $('.gallery.m .artist_list .item._' + selectedIndex).addClass('active');
+    function m_story_change(selectedIndex) {
         $('#_type').text(dataStorys[selectedIndex].type);
         $('#_work_img').attr('src', dataStorys[selectedIndex].imageUrl);
-        $('#_name').text(dataStorys[selectedIndex].title);
+        $('#_work_img').attr('onclick', "gb_video_open(" + selectedIndex + ")");
+        $('#_name').text(dataStorys[selectedIndex].mainTitle + " " + dataStorys[selectedIndex].subTitle);
         $('#_date').text(dataStorys[selectedIndex].date);
         $('#_description').text(dataStorys[selectedIndex].description);
 
-        switch(selectedIndex){
-            case 1:
-                $('#_work_img').attr('onclick',"gvideo_open(\'<iframe src=\\'https://www.youtube.com/embed/hMJ1DagLMrI\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture allowfullscreen\\'></iframe>\')");
-                break;
-            default:
-                $('#_work_img').attr('onclick', "video_open(\'<iframe src=\\'<?=ST_VIDEO_URL?>/gallery_story_introduction.mp4\\' title=\\'YouTube video player\\' frameborder=\\'0\\' allow=\\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\\' allowfullscreen></iframe>\')");
-        }
+        $('.gallery.m .artist_list .item').removeClass('active');
+        setTimeout(function () {
+            $('.gallery.m .artist_list .item._' + selectedIndex).addClass('active');
+        }, 100);
 
         $('html, body').animate({scrollTop: 0}, 200);
-    }
-
-    function gallery_video_open() {
-        console.log(1);
     }
 </script>
