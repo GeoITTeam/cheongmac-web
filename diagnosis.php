@@ -192,7 +192,7 @@
         <div class="content">
             <div class="item" theme_num="1"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail1.svg"></div>
             <div class="item" theme_num="2"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail2.svg"></div>
-            <div class="item" theme_num="3"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail_santa.svg"></div>
+            <div class="item" theme_num="3"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail_santa.png"></div>
             <!--
             <div class="item" theme_num="3"><img src="<?=ST_COMMON_URL?>/img_diagnosis_m_thumbnail3.svg"></div>
             -->
