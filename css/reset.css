@@ -16,6 +16,7 @@
  * 07) 서브컨텐츠 기본 스타일 2 (contents 2)
  * 08) 서브컨텐츠 기본 스타일 3 (contents 3)
  * 09) 미디어컨텐츠 기본 스타일 (media)
+ * 10) EVENT (TEMP)
  */
 
 /* **************************************** *
@@ -100,7 +101,7 @@ blockquote:before, blockquote:after, q:before, q:after { content: ""; }
     background-color: #ffffff;
     display: none;
     border-top: 1px solid rgba(0, 0, 0, .1);
-    z-index: 50;
+    z-index: 10000;
 }
 .quick_bar_m ul a li {
     position: relative;
@@ -1741,4 +1742,26 @@ span.quotation_marks.end::before {
         width: auto;
         margin: 0 30px
     }
+}
+
+/* **************************************** *
+ * 10) EVENT (TEMP)
+ * **************************************** */
+
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout { justify-content: space-between !important; }
+
+/* GB */
+.event_santa { position: absolute; top: 0; left: 0; z-index: 1004; display: flex; width: 94px; }
+.event_santa span { display: inline-block; }
+.event_santa img { object-fit: contain !important; cursor: pointer; transition: opacity .1s; }
+.event_santa img:hover { opacity: .7; }
+.event_santa .content { position: absolute; transition-delay: .5s; }
+.event_santa .event_obj { filter: drop-shadow(1px 1px 2px #777777); }
+.event_santa .event_close { position: absolute; border-radius: 30px; top: -10px; right: -12px; width: 26px; height: 26px; }
+
+/* QUICK BAR */
+.event_santa.quick_bar .content { width: 100%; }
+
+@media screen and (max-width: 1140px) {
+    .event_santa .event_close { top: 0; right: -16px; width: 30px; height: 30px; }
 }
