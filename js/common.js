@@ -339,6 +339,32 @@ function resize_reload() {
 }
 
 
+function gb_video_open(selectedIndex) {
+    var video_url = '';
+    if ( selectedIndex === 0 ) { // 청맥 갤러리 기념사
+        video_url = 'https://cheongmac.blob.core.windows.net/video/gallery_story_introduction.mp4';
+    } else if ( selectedIndex === 1 ) { // 갤러리 설치기
+        video_url = 'https://www.youtube.com/embed/hMJ1DagLMrI'
+    }
+
+    $('body').append(
+        "<div class='gb_video_outer'><div class='gb_video_inner'><div class='gb_video_content'></div><span class='gb_video_close_btn' onclick='gb_video_close()'></span></div></div>"
+    );
+    $(".gb_video_content").html('<iframe src="'+video_url+'" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+
+    $("iframe").each(function () {
+        $(this).css("width", "100%");
+        $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
+    });
+
+    $('body').addClass('anti_scroll');
+}
+
+function gb_video_close() {
+    $('.gb_video_outer').fadeOut(100, function(){ $(this).remove();});
+    $('body').removeClass('anti_scroll');
+}
+
 /* **************************************** *
  * 02) ON READY
  * **************************************** */
