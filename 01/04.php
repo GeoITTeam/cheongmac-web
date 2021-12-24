@@ -22,7 +22,7 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">11월</div>
                         <div class="list">
-                            <li class="point">41회 대한정맥학회 추계 학술대회 '우수상'수상
+                            <li class="point">41회 대한정맥학회 추계 학술대회 <span class="excellent">'우수상'수상</span>
                                 : '베나실수술후 부작용 사례'
                                 (Extremely severe delayed allergic reaction
                                 after CAC (VenaSeal) operation for varicose vein)
