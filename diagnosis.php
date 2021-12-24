@@ -23,8 +23,8 @@
         </header>
         <div class="title">
             <h1><span class="desc">손쉽게 해보는</span>
-                <span class="subject">자가진단</span> 테스트!</h1>
-            <p>나의 건강상태를 확인해 보세요.</p>
+            <span class="subject">자가진단</span> <span class="type">테스트!</span></h1>
+            <p class="description">나의 건강상태를 확인해 보세요.</p>
         </div>
         <?php
         $theme_para = $_GET['theme'];
