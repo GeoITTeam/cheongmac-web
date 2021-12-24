@@ -24,111 +24,35 @@
  * **************************************** */
 
 html { width: 100%; height: 100%; }
-* {margin:0; padding:0}
-*, *:after, *:before {
-    box-sizing: border-box;
-}
+* { margin:0; padding:0 }
+*, *:after, *:before { box-sizing: border-box; }
 a, abbr, acronym, address, applet, article, aside, audio, b, blockquote, big, body, center, canvas, caption, cite, code,
 datalist, dd, del, details, dfn, dl, div, dt, em, embed, fieldset, figcaption, figure, font, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, html, i, iframe, img, ins, kbd,
-keygen, label, legend, li, meter, nav, menu, object, ol, output, p, pre, progress, q, s, samp, section, small, span, source, strike, strong, sub, sup, table, tbody, td, tfoot, thead, th, tr, td, video, tt, u, ul, var, input {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    font: inherit;
-    font-size: 100%;
-    vertical-align: baseline;
-    box-sizing: border-box;
-    word-break: keep-all;
-}
-body {
-    color: #333;
-    font-size: 85%;
-    line-height: 1.5em;
-    -webkit-text-size-adjust: none;
-}
-h1, h2, h3, h4, h5, h6, table, tr, th, td, input, button, select, textarea {
-    font-size: 1em;
-    box-sizing: border-box;
-}
-strong{
-    font-weight: bold;
-}
-body, input, button, select, textarea, sub {
-    font-family: "NanumSquare", sans-serif;
-    -webkit-text-size-adjust: none;
-}
-input{
-    font-family: "Noto Sans KR", sans-serif;
-    border: 1px solid;
-}
-cite, address, optgroup {
-    font-style: normal;
-}
-kbd, samp, code {
-    font-family: monospace;
-}
-a {
-    color: inherit;
-}
-a:link, a:visited, a:focus, a:active {
-    text-decoration: none;
-}
-button, label {
-    cursor: pointer;
-    border: none;
-}
-code {
-    display: block;
-}
-input[type="submit"] {
-    -webkit-appearance: none;
-}
-legend, hr {
-    position: absolute;
-    top: 0;
-    left: 0;
-    overflow: hidden;
-}
-legend, hr, caption {
-    overflow: hidden;
-    width: 0;
-    height: 0;
-    font-size: 0;
-    line-height: 0;
-}
-img, input, button, select, textarea {
-    vertical-align: middle;
-    max-width: 100%;
-}
-li, ul, ol {
-    list-style: none;
-}
-img, fieldset {
-    border: 0;
-}
-abbr, acronym {
-    border-bottom: 1px dotted black;
-    cursor: help;
-}
-table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
-    border-spacing: 0;
-}
-article, aside, audio, canvas, datalist, details, embed, figcaption, figure, footer, header, hgroup, keygen, meter, nav, output, progress, section, source, video {
-    display: block;
-}
-mark, rp, rt, ruby, summary, time {
-    display: inline;
-}
-blockquote, q {
-    quotes: none;
-}
-blockquote:before, blockquote:after,
-q:before, q:after {
-    content: "";
-}
+keygen, label, legend, li, meter, nav, menu, object, ol, output, p, pre, progress, q, s, samp, section, small, span, source, strike, strong, sub, sup, table, tbody, td, tfoot, thead, th, tr, td, video, tt, u, ul, var, input { margin: 0; padding: 0; border: 0; font: inherit; font-size: 100%; vertical-align: baseline; box-sizing: border-box; word-break: keep-all; }
+body { color: #333; font-size: 85%; line-height: 1.5em; -webkit-text-size-adjust: none; }
+body.anti_scroll { overflow-y: hidden; }
+h1, h2, h3, h4, h5, h6, table, tr, th, td, input, button, select, textarea { font-size: 1em; box-sizing: border-box; }
+strong { font-weight: bold; }
+body, input, button, select, textarea, sub { font-family: "NanumSquare", sans-serif; -webkit-text-size-adjust: none; }
+input { font-family: "Noto Sans KR", sans-serif; border: 1px solid; }
+cite, address, optgroup { font-style: normal; }
+kbd, samp, code { font-family: monospace; }
+a { color: inherit; }
+a:link, a:visited, a:focus, a:active { text-decoration: none; }
+button, label { cursor: pointer; border: none; }
+code { display: block; }
+input[type="submit"] { -webkit-appearance: none; }
+legend, hr { position: absolute; top: 0; left: 0; overflow: hidden; }
+legend, hr, caption { overflow: hidden; width: 0; height: 0; font-size: 0; line-height: 0; }
+img, input, button, select, textarea { vertical-align: middle; max-width: 100%; }
+li, ul, ol { list-style: none; }
+img, fieldset { border: 0; }
+abbr, acronym { border-bottom: 1px dotted black; cursor: help; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; border-spacing: 0; }
+article, aside, audio, canvas, datalist, details, embed, figcaption, figure, footer, header, hgroup, keygen, meter, nav, output, progress, section, source, video { display: block; }
+mark, rp, rt, ruby, summary, time { display: inline; }
+blockquote, q { quotes: none; }
+blockquote:before, blockquote:after, q:before, q:after { content: ""; }
 
 /* **************************************** *
  * 02) 컨텐츠기본 스타일
@@ -177,7 +101,7 @@ q:before, q:after {
     background-color: #ffffff;
     display: none;
     border-top: 1px solid rgba(0, 0, 0, .1);
-    z-index: 10000;
+    z-index: 50;
 }
 .quick_bar_m ul a li {
     position: relative;
@@ -203,8 +127,8 @@ q:before, q:after {
 .quick_bar_m ul a.review li span {
     background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_review.svg') no-repeat center center/cover;
 }
-.quick_bar_m ul a.sns li span {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns.svg') no-repeat center center/cover;
+.quick_bar_m ul a.gallery li span {
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_gallery.svg') no-repeat center center/cover;
 }
 .quick_bar_m ul a li::before {
     content: "";
@@ -217,133 +141,6 @@ q:before, q:after {
 }
 .quick_bar_m ul a:last-child li::before {
     content: unset;
-}
-.quick_bar_m ul a li div.about_div {
-    position: absolute;
-    bottom: 90px;
-    left: 0;
-    width: 100%;
-    height: 210px;
-    border-radius: 40px;
-    z-index: 99;
-    display: none;
-}
-.quick_bar_m ul a li div.about_div.item_4 {
-    height: 280px;
-}
-.quick_bar_m ul a li div.about_div::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 0;
-    border-style: solid;
-    border-width: 15px 10px;
-    left: 50%;
-    margin-left: -10px;
-    border-color: #E57C3F transparent transparent transparent;
-    bottom: -25px;
-}
-.quick_bar_m ul a li div.about_div div {
-    float: left;
-    width: 100%
-}
-.quick_bar_m ul a li div.about_div button {
-    width: 60px;
-    height: 60px;
-    border-radius: 50px;
-    box-shadow: 3px 4px 10px 2px rgba(0,0,0,.2);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(1) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_telephone.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(2) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_location.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(3) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_time.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(4) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_doctors.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(1) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_telephone_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(2) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_location_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(3) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_about_time_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div:nth-child(4) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_doctors_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.about_div div button {
-    margin-bottom: 10px;
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-}
-.quick_bar_m ul a li div.about_div div:last-child button {
-    margin-bottom: 0;
-}
-.quick_bar_m ul a li div.sns_div {
-    position: absolute;
-    bottom: 90px;
-    left: 0;
-    width: 100%;
-    height: 210px;
-    border-radius: 40px;
-    z-index: 99;
-    display: none;
-}
-.quick_bar_m ul a li div.sns_div::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 0;
-    border-style: solid;
-    border-width: 15px 10px;
-    left: 50%;
-    margin-left: -10px;
-    border-color: #E57C3F transparent transparent transparent;
-    bottom: -25px;
-}
-.quick_bar_m ul a li div.sns_div div {
-    float: left;
-    width: 100%
-}
-.quick_bar_m ul a li div.sns_div button {
-    width: 60px;
-    height: 60px;
-    border-radius: 50px;
-    box-shadow: 3px 4px 10px 2px rgba(0,0,0,.2);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(1) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_youtube.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(2) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_blog.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(3) button {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_instagram.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(1) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_youtube_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(2) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_blog_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div:nth-child(3) button:hover {
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_sns_instagram_col.png') no-repeat center center/cover, rgb(255, 255, 255);
-}
-.quick_bar_m ul a li div.sns_div div button {
-    margin-bottom: 10px;
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-}
-.quick_bar_m ul a li div.sns_div div:last-child button {
-    margin-bottom: 0;
 }
 
 @media screen and (max-width: 1140px) {
@@ -736,6 +533,15 @@ q:before, q:after {
 .section_title_sub.detail h2.title span {font-size: 20px}
 .cont_title {font-size: 24px; color: #333; font-weight: 500; padding: 40px 0 15px; border-bottom: 2px solid #333; margin-bottom: 10px}
 .w_wrap.in_page .content .cont_title {padding-top: 0; border: 0}
+
+.gb_video_outer { position: fixed; top: 0; left: 0; z-index: 10001; width: 100%; height: 100%; background: rgba(0, 0, 0, .9); display: flex; justify-content: center; align-items: center; padding: 0 20%; }
+.gb_video_inner { position: relative; width: 100%; }
+.gb_video_close_btn { position: absolute; top: -72px; right: -10px; display: inline-block; width: 52px; height: 52px; background: url("https://cheongmac.blob.core.windows.net/btn/btn_video_close.svg") no-repeat center center/cover; cursor: pointer; }
+
+@media screen and (max-width: 1140px) {
+    .gb_video_outer { padding: 0; }
+    .gb_video_close_btn { top: -52px; right: 0; width: 40px; height: 40px; }
+}
 
 /* **************************************** *
  * 06) 서브컨텐츠 기본 스타일 1 (contents 1)
