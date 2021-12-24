@@ -47,19 +47,29 @@ $('#diagnosis .item').mouseenter(function () {
     let subject = '';
     let desc = '';
     let color_hex = '';
+    let type = '';
 
     if ( theme_num == '1' ) { // 하지정맥류
         desc = '손쉽게 해보는!';
         subject = '하지정맥류';
-        color_hex = '#3c7eed'
+        color_hex = '#3c7eed';
+        type = '테스트';
     } else if ( theme_num == '2' ) { // 나에게 맞는 의료진
         desc = '나에게 필요한!';
         subject = '의료진 찾기';
         color_hex = '#f6743e'
+        type = '테스트';
     } else if ( theme_num == '3' ) { // 자궁근종
+        /* 자궁 근종
         desc = '소중한 내 몸을 위한';
         subject = '자궁근종';
-        color_hex = '#ea7075'
+        color_hex = '#ea7075';
+        type = '테스트';
+        */
+        desc = '청맥병원 나눔 더하기!';
+        subject = '산타 찾기';
+        color_hex = '#e94b53'
+        type = '이벤트';
     }
 
     // reset
@@ -72,7 +82,9 @@ $('#diagnosis .item').mouseenter(function () {
     $('#diagnosis .title').addClass('active');
     $('#diagnosis .desc').text(desc);
     $('#diagnosis .subject').text(subject);
+    $('#diagnosis .type').text(type);
     $('#diagnosis p').css("background-color", color_hex);
+
     timer = setTimeout(function () {
         $('#diagnosis .title h1 .subject').css('color', color_hex);
     }, 500);
@@ -85,6 +97,7 @@ $('#diagnosis .item').mouseleave(function () {
     $('#diagnosis .title').removeClass('active');
     $('#diagnosis .desc').text('손쉽게 해보는');
     $('#diagnosis .subject').text('자가진단');
+    $('#diagnosis .type').text('테스트');
     $('#diagnosis h1 .subject').css('color', '#3c7eed');
     $('#diagnosis p').css("background-color", '#f6753e');
 });
