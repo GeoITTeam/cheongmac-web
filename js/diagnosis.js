@@ -101,6 +101,7 @@ $('#diagnosis .item').on('click', function () {
     } else if ( $theme_num == '2' ) {
         $test_url = 'https://xn--6j1bm74b.com/recommendation';
     } else if ( $theme_num == '3' ) {
+        gtag('event', 'click_diagnosis_santa');
         window.open("https://blog.naver.com/yeshazi/222601589702");
         return;
         // $test_url = 'https://xn--6j1bm74b.com/uterus';
