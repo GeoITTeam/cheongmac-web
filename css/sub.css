@@ -153,6 +153,8 @@
 .history_wrap .history_container .item .content ul li::before { content: "-"; position: absolute; top: 0; left: -14px; }
 .history_wrap .history_container .item .content ul li.point { font-weight: bold; }
 .history_wrap .history_container .item .content ul .list { margin-left: 16px; }
+.history_wrap .history_container .item .content ul .list .excellent { position: relative; }
+.history_wrap .history_container .item .content ul .list .excellent:after { content: ''; position: absolute; top: 0; right: -38px; width: 34px; height: 35px; background: url("https://cheongmac.blob.core.windows.net/contents/page_1_4_excellent.png") no-repeat center center/cover; }
 .history_wrap .history_container .item.full_width .content { margin-left: 20%; }
 .history_wrap .history_container .txt-ani { -webkit-clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); transform: translate3d(0, .3em, 0) skewY(5deg); transition: clip-path .6s ease-out, transform .6s ease-out, opacity .6s ease-out; transition: clip-path .6s ease-out, transform .6s ease-out, -webkit-clip-path .6s ease-out, opacity .6s ease-out; -webkit-transform: translate3d(0, .3em, 0) skewY(5deg); -webkit-transition: clip-path .6s ease-out, transform .6s ease-out, opacity .6s ease-out; -webkit-transition: clip-path .6s ease-out, transform .6s ease-out, -webkit-clip-path .6s ease-out, opacity .7s ease-out; opacity: 0; overflow: hidden; }
 .history_wrap .history_container .img_body { overflow: hidden; }
@@ -833,6 +835,7 @@
     .history_wrap .history_container .item .content ul { font-size: 16px; margin-bottom: 12px; }
     .history_wrap .history_container .item .content ul li { margin-bottom: 10px; }
     .history_wrap .history_container .item .content ul.mt40 { margin-top: 30px; }
+    .history_wrap .history_container .item .content ul .list .excellent:after { top: 2px; right: -22px; width: 20px; height: 21px; }
     .history_ending { margin-top: -6%; }
 
 
