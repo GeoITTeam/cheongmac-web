@@ -128,30 +128,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         }
     });
 
-    /* **************************************** *
-     * 03) MOUSE WHEEL EVENT (PC)
-     * **************************************** */
-    $('.cover').bind('wheel', function(){
-        $('.cover .scroll_down, .cover .title').addClass('remove');
-
-        setTimeout(function () {
-            $('.content.detail').addClass('view');
-        }, 200);
-
-        setTimeout(function () {
-            $('.cover').addClass('remove');
-            $('#header').removeClass('transparent');
-            $('.content.detail').addClass('view');
-        }, 900);
-
-        setTimeout(function () {
-            $('.cover').remove();
-        }, 2200);
-    });
-
 
     /* **************************************** *
-     * 04) SWIPER SLIDE
+     * 03) SWIPER SLIDE
      * **************************************** */
     function make_m_other_work_slide() {
         var m_other_work_slide = new Swiper(".m_other_work_slide", {
@@ -161,7 +140,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     /* **************************************** *
-     * 05) FUNCTIONS
+     * 04) FUNCTIONS
      * **************************************** */
     function get_artist_all() {
         dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';

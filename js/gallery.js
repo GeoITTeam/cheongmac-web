@@ -2,11 +2,12 @@
  * File       : gallery.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-12-08
+ * Update : 2021-12-24
  *
  * SUMMARY:
  * 01) INIT
- * 02) FUNCTIONS
+ * 02) SCROLL EVENT
+ * 03) FUNCTIONS
  */
 
 /* **************************************** *
@@ -33,9 +34,29 @@ let direct_num = (direct) ? direct : 0;
 let active_work_num = 0;
 let active_artist_num = 0;
 
+let isOpen = false;
 
 /* **************************************** *
- * 02) FUNCTIONS
+ * 02) SCROLL EVENT (PC)
+ * **************************************** */
+$('.cover').bind('wheel', function(){
+    pc_cover_remove();
+});
+
+$('.cover').bind('click', function(){
+    pc_cover_remove();
+});
+
+$(document).keydown(function(event){
+    var key = event.keyCode;
+    if( isOpen === false && key === 40 || isOpen === false && key === 13 ) {
+        pc_cover_remove();
+        isOpen = true;
+    }
+});
+
+/* **************************************** *
+ * 03) FUNCTIONS
  * **************************************** */
 function resize_reload() {
     var delay = 300;
@@ -44,6 +65,24 @@ function resize_reload() {
     timer = setTimeout(function () {
         location.reload();
     }, delay);
+}
+
+function pc_cover_remove() {
+    $('.cover .scroll_down, .cover .title').addClass('remove');
+
+    setTimeout(function () {
+        $('.content.detail').addClass('view');
+    }, 200);
+
+    setTimeout(function () {
+        $('.cover').addClass('remove');
+        $('#header').removeClass('transparent');
+        $('.content.detail').addClass('view');
+    }, 900);
+
+    setTimeout(function () {
+        $('.cover').remove();
+    }, 2200);
 }
 
 function detail_view(page, num, direct) {

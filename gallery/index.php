@@ -137,7 +137,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     var pc_slide_intro = new Swiper(".pc_slide_intro", {
         direction: "vertical",
         mousewheel: true,
-        touchRatio: 0,
+        keyboard: true,
         speed : 700,
         on: {
             slideChange: function () {
@@ -150,6 +150,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             },
             activeIndexChange: function () {
                 $('.anti_drag').removeClass('unset');
+            },
+            touchStart: function () {
+                pc_slide_intro.slideNext();
+            },
+            keyPress: function (e, keyCode) {
+                if ( keyCode === 13 || keyCode === 40 ) {
+                    pc_slide_intro.slideNext();
+                }
             }
         }
     });
