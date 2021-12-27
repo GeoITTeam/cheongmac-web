@@ -42,24 +42,24 @@
                                     $nameLine2 = '즐거워요.';
                                     break;
                                 case 2:
+                                    $row['seq'] = '2656';
+                                    $nameLine1 = '수술하기 위해';
+                                    $nameLine2 = '맨해튼에서 왔어요.';
+                                    break;
+                                case 3:
                                     $row['seq'] = '2652';
                                     $nameLine1 = '피부궤양도';
                                     $nameLine2 = '하지정맥류였나요?';
                                     break;
-                                case 3:
+                                case 4:
                                     $row['seq'] = '2641';
                                     $nameLine1 = '아이들과 공놀이가';
                                     $nameLine2 = '꿈이었어요.';
                                     break;
-                                case 4:
-                                    $row['seq'] = '2650';
-                                    $nameLine1 = '숨이 차서';
-                                    $nameLine2 = '힘이 들었어요.';
-                                    break;
                                 case 1:
-                                    $row['seq'] = '2656';
-                                    $nameLine1 = '수술하기 위해';
-                                    $nameLine2 = '맨해튼에서 왔어요.';
+                                    $row['seq'] = '2691';
+                                    $nameLine1 = '어깨결림의 원인이';
+                                    $nameLine2 = '하지정맥류였어요.';
                                     break;
                             }
                             ?>
