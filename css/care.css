@@ -1861,7 +1861,7 @@ em{
  * 11) 에디터내부 스타일
  * **************************************** */
 .cont_scroll{
-    font-family: 'Pretendard';
+    font-family: 'Noto Sans KR';
 }
 .cont_scroll > .editor-box-content p {
     margin-bottom: 1rem;
