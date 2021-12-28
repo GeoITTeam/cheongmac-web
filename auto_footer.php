@@ -2,7 +2,7 @@
     $('document').ready(function(){
 
         // 회사 정보 불러오기
-        dataURL = '<?=BACKEND_PAGE?>/Companies/first';
+        dataURL = '<?=BACKEND_PAGE2?>/companies/first';
 
         // 백앤드 처리
         axios
