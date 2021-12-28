@@ -37,27 +37,27 @@
                             for($i = 1; $i < 6; $i++) {
                             switch($i){
                                 case 5:
-                                    $row['seq'] = '2651';
+                                    $row['seq'] = '285';
                                     $nameLine1 = '이제는 삶이';
                                     $nameLine2 = '즐거워요.';
                                     break;
                                 case 2:
-                                    $row['seq'] = '2656';
+                                    $row['seq'] = '289';
                                     $nameLine1 = '수술하기 위해';
                                     $nameLine2 = '맨해튼에서 왔어요.';
                                     break;
                                 case 3:
-                                    $row['seq'] = '2652';
+                                    $row['seq'] = '286';
                                     $nameLine1 = '피부궤양도';
                                     $nameLine2 = '하지정맥류였나요?';
                                     break;
                                 case 4:
-                                    $row['seq'] = '2641';
+                                    $row['seq'] = '283';
                                     $nameLine1 = '아이들과 공놀이가';
                                     $nameLine2 = '꿈이었어요.';
                                     break;
                                 case 1:
-                                    $row['seq'] = '2691';
+                                    $row['seq'] = '294';
                                     $nameLine1 = '어깨결림의 원인이';
                                     $nameLine2 = '하지정맥류였어요.';
                                     break;
