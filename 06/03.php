@@ -284,7 +284,7 @@ include_once('../page_chk.php');
 
         $.ajax({
             type : "GET",
-            url : "<?=BACKEND_PAGE?>/Base/check/holiday",
+            url : "<?=BACKEND_PAGE2?>/base/check/holiday",
             dataType : "text",
             success : function(data){
                 if ( data == 'true' ) {
