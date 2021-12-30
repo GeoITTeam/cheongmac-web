@@ -834,7 +834,7 @@
         if (forum_id === 'contribution') {
             forumNum = 5;
         }
-        location.href='/05/0' + forumNum +  + '.php';
+        location.href='/05/0' + forumNum + '.php';
         /*
         NOTE: 2021/12/28 호의를 통해 책  Modal 을 제거하지만, 아직 대안이 확실하지 않기 때문에 주석처리만 추가 @JaeWang
         let modal_wrap = document.getElementById('story_root_modal_wrap');
