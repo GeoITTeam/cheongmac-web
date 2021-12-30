@@ -375,22 +375,30 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             var tmp = '';
             e.isComingSoon === false ? tmp = 'work' : tmp = 'blur_preview';
 
-            $('.gallery.pc .section.works .group .inner').append(
-                "<div class='item "+tmp+"' onclick='pc_adjustHtml("+i+")'>" +
-                "<img class='thumbnail' src='"+e.imageUrl+"'>" +
-                "<div class='description' id='_description'>" +
-                "<span class='name'>"+e.name+"</span>" +
-                "<span class='artist_name'>"+e.artist.name+"作</span>" +
-                "</div>" +
-                "<p class='blur_preview_date'>2021.12.30<br>최초 공개</p>" +
-                "</div>");
+            if ( dataWorks.length > 4 ) {
+                $('.gallery.pc .group .title').addClass('full');
+            } else {
+                $('.gallery.pc .group .title').removeClass('full');
+            }
+
+            if ( i < 8 ) {
+                $('.gallery.pc .section.works .group .inner').append(
+                    "<div class='item "+tmp+"' onclick='pc_adjustHtml("+i+")'>" +
+                    "<img class='thumbnail' src='"+e.imageUrl+"'>" +
+                    "<div class='description' id='_description'>" +
+                    "<span class='name'>"+e.name+"</span>" +
+                    "<span class='artist_name'>"+e.artist.name+"作</span>" +
+                    "</div>" +
+                    "<p class='blur_preview_date'>2021.12.30<br>최초 공개</p>" +
+                    "</div>");
+            }
         });
 
         setTimeout(function () {
             $('.gallery.pc .group .description').css({
                 "width" : $('.gallery.pc .group .thumbnail').width(),
                 "height" : $('.gallery.pc .group .thumbnail').height(),
-                "top" : $('.gallery.pc .group .thumbnail').offset().top
+                // "top" : $('.gallery.pc .group .thumbnail').offset().top
             });
 
         }, 300);
