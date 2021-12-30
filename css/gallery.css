@@ -230,8 +230,9 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .view_all .works .group { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; }
 .gallery.pc .view_all .works .group .inner { max-width: 1030px; width: 100%; height: 100%; display: flex; flex-direction: row; align-content: center; justify-content: center; align-items: center; flex-wrap: wrap; }
 .gallery.pc .view_all .works .group .title { position: absolute; top: 26%; left: 50%; transform: translateX(-50%); font-size: 34px; color: #333333; }
+.gallery.pc .view_all .works .group .title.full { top: 22%; }
 .gallery.pc .view_all .works .group img { width: 100%; height: 100%; object-fit: cover; }
-.gallery.pc .view_all .works .group .item.work .description { position: absolute; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; flex-wrap: nowrap; padding: 24px; font-size: 18px; line-height: 1.5; overflow: hidden; z-index: -1; }
+.gallery.pc .view_all .works .group .item.work .description { position: absolute; top: 0; left: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; flex-wrap: nowrap; padding: 24px; font-size: 18px; line-height: 1.5; overflow: hidden; z-index: -1; }
 .gallery.pc .view_all .works .group .item.work .description .name { font-family: "Noto Sans KR"; font-size: 21px; margin-bottom: 4px; }
 .gallery.pc .view_all .works .group .item.work .description .artist_name { font-family: "Noto Sans KR"; font-size: 16px; }
 .gallery.pc .view_all .works .group .item.work .blur_preview_date { display: none; }
@@ -241,7 +242,8 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .view_all .works .group .item.blur_preview .blur_preview_date { position: absolute; top: 0; left: 0; width: 250px; height: 250px; background: rgba(0, 0, 0, .4); display: flex; justify-content: center; align-items: center; text-align: center; color: #ffffff; font-size: 16px; }
 
 /*.gallery.pc .view_all .works .group.col_1 .inner .item { width: 33%; }*/
-.gallery.pc .view_all .works .group .inner .item { width: 250px; height: 250px; margin-right: 10px; }
+.gallery.pc .view_all .works .group .inner .item { position: relative; width: 200px; height: 200px; margin-right: 10px; }
+.gallery.pc .view_all .works .group .inner .item:nth-child(5), .gallery.pc .view_all .works .group .inner .item:nth-child(6), .gallery.pc .view_all .works .group .inner .item:nth-child(7), .gallery.pc .view_all .works .group .inner .item:nth-child(8) { margin-top: 10px; }
 
 .gallery.pc .view_all .works .group.col_2 .inner .item:last-child, .gallery.pc .view_all .works .group.col_3 .inner .item:last-child { margin-right: 0; }
 .gallery.pc .view_all .works .group.col_4 .inner .item:nth-child(4n) { margin-right: 0; }
