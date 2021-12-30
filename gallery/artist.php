@@ -171,7 +171,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     }
 
     function get_withWorks() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withWorks';
+        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview/withMain';
         axios
             .get(dataURL, {
                 headers: {
@@ -214,7 +214,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "<div class='section art gradient_divier'>" +
                             "<div class='preview'>" +
                             "<div class='representative division_line'>" +
-                            "<img src='" + e.works[0].imageUrl + "'>" +
+                            "<img src='" + e.work.imageUrl + "'>" +
                             "</div>" +
                             "<div class='author division_line'>" +
                             "<img src='" + e.imageUrl + "'>" +
