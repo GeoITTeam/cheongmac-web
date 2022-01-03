@@ -7,7 +7,6 @@
  * SUMMARY:
  * 01) FUNCTION
  * 02) ON READY
- * 03) EVENT (TEMP)
  */
 
 
@@ -412,90 +411,3 @@ $(document).ready(function() {
         }
     });
 });
-
-
-/* **************************************** *
- * 03) EVENT (TEMP)
- * **************************************** */
-$(document).ready(function(){
-    var deviceWidth = $(window).width();
-    var device_type = (deviceWidth <= '1140') ? "m" : "pc";
-
-    var appear_probability = Math.floor(Math.random() * 10); // 0~9
-
-    var fifty_fifty_chance = Math.floor(Math.random() * 2); // 0~1
-    var url_path = window.location.pathname;
-
-    if ( appear_probability > 3 ) { // 60%
-        if ( /*url_path != '/05/03.php' &&*/ url_path != '/02/01.php' ) {
-            if ( fifty_fifty_chance === 0 || device_type === 'm' ) {
-                $("body").append(
-                    "<div class='event_santa'>" +
-                    "<div class='content'>" +
-                    "<img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat2.png' alt='event_santa_hat'/>" +
-                    "<span class='event_close' onclick='event_close()'><img src='https://cheongmac.blob.core.windows.net/common/event_close_btn.png' alt='event_close_btn'></span>" +
-                    "</div>" +
-                    "</div>"
-                );
-
-                if ( device_type === 'pc' ) {
-                    $('.event_santa .content').each(function() {
-                        $(this).css({
-                            left : Math.random() * ($('body').width() - 140 - $(this).width()),
-                            top : (Math.random() * ($('body').height() - 300 - $(this).height()) + 80),
-                            width : 100
-                        });
-                    });
-                }
-
-                if ( device_type === 'm' ) {
-                    $('.event_santa .content').each(function() {
-                        $(this).css({
-                            left : Math.random() * ($('body').width() - $(this).width()),
-                            top : (Math.random() * ($('body').height() - 240 - $(this).height()) + 80),
-                            width : 72
-                        });
-                    });
-
-                    $('.event_santa .event_close').each(function() {
-                        $(this).css({
-                            top : '-10px',
-                            right : '-16px',
-                            width : '22px',
-                            height : '22px'
-                        });
-                    });
-                }
-
-            } else if ( fifty_fifty_chance === 1 ) {
-                $(".quick_wrap .quick_container").append(
-                    "<div class='event_santa quick_bar'>" +
-                    "<div class='content'>" +
-                    "<img class='event_obj' onclick='event_view()' src='https://cheongmac.blob.core.windows.net/common/event_santa_hat.png' alt='event_santa_hat'/>" +
-                    "<span class='event_close' onclick='event_close()'><img src='https://cheongmac.blob.core.windows.net/common/event_close_btn.png' alt='event_close_btn'></span>" +
-                    "</div>" +
-                    "</div>"
-                );
-
-                $('.event_santa .content').each(function() {
-                    $('.event_santa').css({
-                        top : '1px',
-                        left : "auto",
-                        right : '12px',
-                        width : '57px',
-                    });
-                });
-
-                $('.quick_wrap .text_box').css('top', '-52px');
-            }
-        }
-    }
-});
-
-function event_view() {
-    location.href = 'https://blog.naver.com/yeshazi/222601589702';
-}
-
-function event_close() {
-    $('.event_santa').fadeOut(300, function(){ $(this).remove();});
-}
