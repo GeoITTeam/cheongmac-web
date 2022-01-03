@@ -2078,3 +2078,5 @@
 .cont_scroll{
     font-family: 'Pretendard';
 }
+
+.cont_scroll p span { word-break: normal; }

@@ -47,34 +47,19 @@ $('#diagnosis .item').mouseenter(function () {
     let subject = '';
     let desc = '';
     let color_hex = '';
-    let type = '';
-    let description = '';
 
     if ( theme_num == '1' ) { // 하지정맥류
         desc = '손쉽게 해보는!';
         subject = '하지정맥류';
-        color_hex = '#3c7eed';
-        type = '테스트';
-        description = '나의 건강상태를 확인해 보세요.';
+        color_hex = '#3c7eed'
     } else if ( theme_num == '2' ) { // 나에게 맞는 의료진
         desc = '나에게 필요한!';
         subject = '의료진 찾기';
-        color_hex = '#f6743e';
-        type = '테스트';
-        description = '나의 건강상태를 확인해 보세요.';
+        color_hex = '#f6743e'
     } else if ( theme_num == '3' ) { // 자궁근종
-        /* 자궁 근종
         desc = '소중한 내 몸을 위한';
         subject = '자궁근종';
-        color_hex = '#ea7075';
-        type = '테스트';
-        description = '';
-        */
-        desc = '재밌게 해보는';
-        subject = '산타 찾기';
-        color_hex = '#E84B53';
-        type = '이벤트!';
-        description = '연말 맞이 이벤트에 참여해 보세요.';
+        color_hex = '#ea7075'
     }
 
     // reset
@@ -87,10 +72,7 @@ $('#diagnosis .item').mouseenter(function () {
     $('#diagnosis .title').addClass('active');
     $('#diagnosis .desc').text(desc);
     $('#diagnosis .subject').text(subject);
-    $('#diagnosis .type').text(type);
-    $('#diagnosis .description').text(description);
     $('#diagnosis p').css("background-color", color_hex);
-
     timer = setTimeout(function () {
         $('#diagnosis .title h1 .subject').css('color', color_hex);
     }, 500);
@@ -103,8 +85,6 @@ $('#diagnosis .item').mouseleave(function () {
     $('#diagnosis .title').removeClass('active');
     $('#diagnosis .desc').text('손쉽게 해보는');
     $('#diagnosis .subject').text('자가진단');
-    $('#diagnosis .type').text('테스트');
-    $('#diagnosis .description').text('나의 건강상태를 확인해 보세요.');
     $('#diagnosis h1 .subject').css('color', '#3c7eed');
     $('#diagnosis p').css("background-color", '#f6753e');
 });
@@ -121,10 +101,7 @@ $('#diagnosis .item').on('click', function () {
     } else if ( $theme_num == '2' ) {
         $test_url = 'https://xn--6j1bm74b.com/recommendation';
     } else if ( $theme_num == '3' ) {
-        gtag('event', 'click_diagnosis_santa');
-        window.open("https://blog.naver.com/yeshazi/222601589702");
-        return;
-        // $test_url = 'https://xn--6j1bm74b.com/uterus';
+        $test_url = 'https://xn--6j1bm74b.com/uterus';
     }
 
     $(".modal_content").html('<iframe width="100%" height="100%" src="'+ $test_url +'" title="YouTube video player" frameborder="0" scrolling="no" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
