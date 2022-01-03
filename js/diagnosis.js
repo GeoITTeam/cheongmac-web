@@ -101,9 +101,7 @@ $('#diagnosis .item').on('click', function () {
     } else if ( $theme_num == '2' ) {
         $test_url = 'https://xn--6j1bm74b.com/recommendation';
     } else if ( $theme_num == '3' ) {
-        window.open("https://blog.naver.com/yeshazi/222601589702");
-        return;
-        // $test_url = 'https://xn--6j1bm74b.com/uterus';
+        $test_url = 'https://xn--6j1bm74b.com/uterus';
     }
 
     $(".modal_content").html('<iframe width="100%" height="100%" src="'+ $test_url +'" title="YouTube video player" frameborder="0" scrolling="no" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
