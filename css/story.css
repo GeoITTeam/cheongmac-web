@@ -230,7 +230,7 @@
 }
 #story_list .textnail{
     position: relative;
-    margin: 30px 10px;
+    margin: 12px 10px 30px;
     padding: 0;
 }
 #story_list .textnail .s_data{
