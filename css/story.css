@@ -161,7 +161,7 @@
 }
 #story_list {
     width: 100%;
-    max-width: 1320px;
+    max-width: 1200px;
     margin: 60px auto 0;
     position: relative;
     display: flex;
@@ -178,6 +178,8 @@
     color: black;
 }
 #story_list .notiBox{
+    width: 300px;
+    text-align: center;
     animation: fadeInUp_1 0.6s ease-out;
 }
 #story_list .notiBox:nth-child(4n - 2){
@@ -203,35 +205,21 @@
     margin: 0;
     padding: 0;
 }
-#story_list .thumbnail_border{
-    position: absolute;
-    padding: 10px;
-    margin: 0;
-    width: 290px;
-    height: 218px;
-    max-height: unset;
-    border-top: 1px solid #ebebeb;
-    border-bottom: 3px solid #ebebeb;
-    color:transparent;
-    font-size: 20px;
-    font-weight: bolder;
-    text-align: center;
-}
+
 #story_list .frame{
-    width: calc(290px - 20px);
-    height: calc(218px - 20px);
+    width: 100%;
+    height: 248px;
     overflow: hidden;
     margin: 0;
-    border-radius: 16px;
+    padding: 0 50px;
+    border-radius: 0;
     position: relative;
-    top: 10px;
-    left: 10px;
 }
 #story_list .notiBox .cont img {
     padding: 0;
     margin: 0;
-    width: 270px;
-    height: 198px;
+    width: 200px;
+    height: 248px;
     max-height:unset;
     object-fit: cover;
     object-position: 50% 0;
@@ -242,11 +230,13 @@
 }
 #story_list .textnail{
     position: relative;
-    margin: 30px 10px;
+    margin: 14px 10px 30px;
     padding: 0;
 }
 #story_list .textnail .s_data{
-    padding-left: 30px;
+    padding-left: 0;
+    color: #ACACAC;
+    font-size: 12px;
 }
 #story_list .notiBox .cont h2{
     padding: 0;
@@ -266,17 +256,20 @@
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
     font-weight: 700;
-    font-size: 18px;
+    font-size: 16px;
     color: #333333;
-    margin-left: 30px;
+    margin-left: 0;
+    padding: 0 30px;
 }
 #story_list .list_title span:before{
     content: '';
-    position: absolute;
-    top: 0;
+    position: relative;
+    display: inline-block;
+    top: 2px;
     left: 0;
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
 }
 #story_list .list_title .ic_color1_1:before{
     background: url('https://cheongmac.blob.core.windows.net/common/ic_root05_top1_1.png') center center/cover no-repeat;
@@ -306,7 +299,7 @@
     background: url('https://cheongmac.blob.core.windows.net/common/ic_root05_top4_2.png') center center/cover no-repeat;
 }
 #story_list .notiBox .cont {
-    padding: 0 0 30px 30px;
+    padding: 0;
 }
 
 @media screen and (max-width: 1140px) {
@@ -323,6 +316,7 @@
         height: 140px;
         padding: 0;
         margin: 0;
+        text-align: left;
     }
 
     #story_list .notiBox .box {
@@ -342,15 +336,13 @@
         z-index: 2;
     }
 
-    #story_list .thumbnail_border{
-        display: none;
-    }
-
     #story_list .frame{
         width: 120px;
         height: 110px;
         top: 0;
         left: 0;
+        border-radius: 16px;
+        padding: 0;
     }
     #story_list .notiBox .cont img {
         width: 120px;
@@ -381,11 +373,13 @@
         margin-left: 40px;
         line-height: 1.2;
         margin-top: 4px;
+        padding: 0;
     }
     #story_list .list_title span:before {
         content: '';
         left: 140px;
-        top: 10px;
+        top: 12px;
+        position: absolute;
     }
     #story_list .notiBox .cont .s_data{
         padding: 0 0 12px 50px;
@@ -443,12 +437,12 @@
  * 04) 뉴아이콘 스타일
  * **************************************** */
 .thumbnail_new{
- width: 22px;
- height: 24px;
+ width: 24px;
+ height: 26px;
  background: url('https://cheongmac.blob.core.windows.net/common/ic_root05_page_list_new_pc.png') center center/cover no-repeat;
  position: absolute;
- top: 10px;
- left: 30px;
+ top: 0;
+ left: -90px;
  z-index: 2;
 }
 
