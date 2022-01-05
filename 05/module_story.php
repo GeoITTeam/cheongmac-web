@@ -133,7 +133,7 @@
                         else{
                             insertData += "" +
                                 "                   <div class=\"frame\">" +
-                                "                       <img src=\"https://cheongmac.blob.core.windows.net/test/story" + (i + 1) + ".png\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no.gif'\">";
+                                "                       <img src=\"" + dataActive[i].thumbnailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no.gif'\">";
                         }
                         insertData += "" +
                             "                   </div>";
