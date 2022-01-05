@@ -104,15 +104,28 @@
                             checkMobile = true;
                         }
 
+
+
                         // 랜더링
                         insertData += "" +
                             "<div class=\"notiBox\">" +
                             "   <div class=\"box transition\">" +
                             "       <div class=\"cont\">" +
                             "           <span class=\"thumbnail\">" +
-                            "               <a onclick=\"story_modal_open(\'story_view\',\'" + dataActive[i].seq + "\',\'" + cate1 + "\');\">" +
-                            "                   <div class=\"thumbnail_border\">" +
-                            "                   </div>";
+                            "               <a onclick=\"story_modal_open(\'story_view\',\'" + dataActive[i].seq + "\',\'" + cate1 + "\');\">";
+                        //    "                   <div class=\"thumbnail_border\">" +
+                        //    "                   </div>";
+                        //if(checkMobile) {
+                        //    insertData += "                   <div class=\"frame\">" +
+                        //        "                       <img src=\"" + dataActive[i].thumbnailMobileUrl + "\" onerror=\"this.src='<?//=ST_COMMON_URL?>///img_root05_thumb_no.gif'\">";
+                        //}
+                        //else{
+                        //    insertData += "" +
+                        //        "                   <div class=\"frame\">" +
+                        //        "                       <img src=\"" + dataActive[i].thumbnailUrl + "\" onerror=\"this.src='<?//=ST_COMMON_URL?>///img_root05_thumb_no.gif'\">";
+                        //}
+
+                        // 임시 사이즈 정보 변경
                         if(checkMobile) {
                             insertData += "                   <div class=\"frame\">" +
                                 "                       <img src=\"" + dataActive[i].thumbnailMobileUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no.gif'\">";
