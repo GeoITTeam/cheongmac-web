@@ -224,7 +224,7 @@
         let dataURL = '<?=BACKEND_PAGE2?>/reservations/with/counsel/seq/' + seq;
         let insertData = "";
 
-        if(data){
+        if (data !== false) {
             dataURL = '<?=BACKEND_PAGE2?>/reservations/with/counsel/seq/' + seq + '/hashedPass/' + data;
         }
 
