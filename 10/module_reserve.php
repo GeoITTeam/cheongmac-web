@@ -577,7 +577,7 @@
             },
             success: function (data) {
                 // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
-                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? '' : undefined;
+                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
 
                 let target = {
                     "subject": counsel_title,
