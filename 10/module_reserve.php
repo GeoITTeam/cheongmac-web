@@ -217,9 +217,6 @@
     }
 
     function reserveView(seq, data = false){
-        console.log('Work3'); // JaeWang
-        console.log(data); // JaeWang
-
         // 뷰용
         let dataActive = "";
         let dataListID = $('#reserve_view');
@@ -579,7 +576,8 @@
                 content_passwd: counsel_passwd
             },
             success: function (data) {
-                counsel_passwd = data;
+                // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
+                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? '' : undefined;
 
                 let target = {
                     "subject": counsel_title,
@@ -935,6 +933,9 @@
     function pw_chk(seq) {
         let result = "";
         let content_passwd = document.getElementById('pw_password').value;
+        if (!content_passwd || content_passwd === '') {
+            return;
+        }
 
         $.ajax({
             url: "/ajax/ajax_chk.php",
@@ -947,7 +948,6 @@
 
                 passwd_close();
 
-                console.log(data); // JaeWang
                 reserveChk(seq, data);
 
             }, error: function (err) {
@@ -1189,8 +1189,6 @@
 
         setTimeout(function() {
             modal_wrap.classList.add('on');
-            console.log('Work2'); // JaeWang
-            console.log(data); // JaeWang
             reserveView(seq, data);
         }, 300);
 
