@@ -217,6 +217,8 @@
     }
 
     function reserveView(seq, data = false){
+        console.log('Work3'); // JaeWang
+        console.log(data); // JaeWang
 
         // 뷰용
         let dataActive = "";
@@ -945,6 +947,7 @@
 
                 passwd_close();
 
+                console.log(data); // JaeWang
                 reserveChk(seq, data);
 
             }, error: function (err) {
@@ -1186,6 +1189,8 @@
 
         setTimeout(function() {
             modal_wrap.classList.add('on');
+            console.log('Work2'); // JaeWang
+            console.log(data); // JaeWang
             reserveView(seq, data);
         }, 300);
 
