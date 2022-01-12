@@ -1962,5 +1962,74 @@
         checkValue = filter;
         obj.value = checkValue;
     }
+    function reserve_tel_modal_close(obj){
+        let modal_wrap = document.getElementById('reserve_tel_modal_wrap');
+        let modal_obj = document.getElementById(obj);
+
+        alt_modal.style.display = 'block';
+        alt_complate.style.display = 'block';
+        alt_fail.style.display = 'none';
+        alt_check.style.display = 'none';
+        alt_confirm.style.display = 'block';
+        alt_title.innerText = "창 닫기";
+
+        alt_msg[0].innerHTML = "<div>이 기능을 이용하려면 창을 닫아야 합니다!</div><div>창을 닫으시겠습니까?</div><div style='font-size: 14px;margin-top: 6px;'><span style='color:#777777;'>* 현재 작성된 내용은 삭제됩니다.</span></div>";
+
+        alt_ok.onclick = function() {
+
+            alt_modal.style.display = 'none';
+            alt_complate.style.display = 'none';
+            alt_fail.style.display = 'block';
+            alt_check.style.display = 'block';
+            alt_confirm.style.display = 'none';
+
+            modal_wrap.classList.remove('on');
+            setTimeout(function() {
+                modal_wrap.style.display = 'none';
+                modal_obj.style.display = 'none';
+            }, 300);
+        };
+
+        alt_cancel.onclick = function() {
+            alt_modal.style.display = 'none';
+            alt_complate.style.display = 'none';
+            alt_fail.style.display = 'block';
+            alt_check.style.display = 'block';
+            alt_confirm.style.display = 'none';
+        };
+
+        return false;
+    }
+    function reserve_tel_modal_open(obj) {
+        let modal_wrap = document.getElementById('reserve_tel_modal_wrap');
+        let modal_close = document.getElementById("reserve_tel_close");
+        let modal_obj = document.getElementById(obj);
+
+        if( modal_wrap.style.display == 'block'){
+
+            setTimeout(function() {
+                modal_wrap.style.display = 'block';
+                modal_obj.style.display = 'block';
+            }, 300);
+
+        }else{
+            modal_wrap.style.display = 'block';
+            modal_obj.style.display = 'block';
+        }
+
+        setTimeout(function() {
+            modal_wrap.classList.add('on');
+        }, 300);
+
+        modal_close.onclick = function() {
+            reserve_tel_modal_close(obj);
+        };
+
+        window.onclick = function(event) {
+            if (event.target == modal_wrap) {
+                reserve_tel_modal_close(obj)
+            }
+        }
+    }
 </script>
 
