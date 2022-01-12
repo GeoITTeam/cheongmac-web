@@ -29,6 +29,7 @@ if(empty($ss_id)){
 // 추가설정
 include_once('modal_reserve.php');
 include_once('modal_reserve_write.php');
+include_once('modal_reserve_tel.php');
 include_once('module_reserve.php');
 ?>
 <link
