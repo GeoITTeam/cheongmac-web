@@ -152,6 +152,11 @@ include_once('module_reserve.php');
                 상담하기
             </a>
         </p>
+        <p id="counsel_tel_btn" class="counsel_btn type2" onclick="reserve_tel_modal_open('reserve_tel_view');">
+            <a>
+                전화상담
+            </a>
+        </p>
         <div class="search_check_result">
             총&nbsp;<strong id="row_num"></strong>개의 글이 검색되었습니다.
         </div>

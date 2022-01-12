@@ -4,7 +4,7 @@
  * File       : reserve.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-10-06
+ * Update : 2022-01-12
  *
  * Dependency : 의료진상담 스타일
  *
@@ -21,6 +21,7 @@
  * 10) 모달뷰 스타일 및 애니메이션
  * 11) 모달뷰답변관련 스타일
  * 12) 모달상담하기 스타일 및 애니메이션
+ * 13) 모달전화하기 스타일 및 애니메이션
  */
 
 /* **************************************** *
@@ -205,13 +206,20 @@ body{
 * 04) 내부버튼 스타일
 * **************************************** */
  .counsel_btn {
-     display: inline-block;
+     display: inline-flex;
      padding: 10px 40px 10px 20px;
      cursor: pointer;
      font-size: 16px;
      background-color: #2A3760;
      margin: 10px;
      border: unset;
+     font-family: 'Pretendard';
+     font-style: normal;
+     font-weight: 400;
+     width: 146px;
+     height: 44px;
+     align-items: center;
+     justify-content: center;
  }
 
 .counsel_btn a {
@@ -223,11 +231,25 @@ body{
 .counsel_btn a::after {
     content: '';
     position: absolute;
-    top: 2px;
+    top: 0;
     left: 60px;
     width: 20px;
     height: 20px;
     background: url("https://cheongmac.blob.core.windows.net/btn/btn_reserve_pencil.svg") no-repeat center center/cover;
+}
+
+.counsel_btn.type2{
+    margin: 10px 10px 10px 0;
+    background-color: transparent;
+    border: 1px solid #2A3760;
+}
+
+.counsel_btn.type2 a {
+    color: #2A3760;
+}
+
+.counsel_btn.type2 a::after {
+    background: url("https://cheongmac.blob.core.windows.net/btn/btn_reserve_tel.svg") no-repeat center center/cover;
 }
 
 @media screen and (max-width:1140px){
