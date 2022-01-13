@@ -153,7 +153,7 @@ include_once('module_reserve.php');
                 상담하기
             </a>
         </p>
-        <p id="counsel_tel_btn" class="counsel_btn type2" onclick="reserve_tel_modal_open('reserve_tel_view');">
+        <p id="counsel_tel_btn" class="counsel_btn type2" onclick="reserve_tel_open();">
             <a>
                 전화상담
             </a>

@@ -2717,7 +2717,7 @@ body{
 /* **************************************** *
 * 12) 모달전화하기 스타일 및 애니메이션
 * **************************************** */
-#reserve_tel_modal_wrap {
+#reserve_tel {
     display: none;
     position: fixed;
     z-index: 10001;
@@ -2730,10 +2730,10 @@ body{
     color: #414144;
     background: rgba(119, 119, 119, 0.3);
 }
-#reserve_tel_modal_wrap.on{
+#reserve_tel.on{
     display: block;
 }
-#reserve_tel_modal_wrap .reserve_tel_modal_inner {
+#reserve_tel > div {
     position: relative;
     background-color: #F3F3F3;;
     border: none;
@@ -2749,14 +2749,14 @@ body{
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
     border-radius: 40px;
 }
-#reserve_tel_modal_wrap.on .reserve_tel_modal_inner {
+#reserve_tel.on > div {
     transform: translate(-50%, -50%);
     transition: transform 0.3s ease-out;
 }
-#reserve_tel_modal_wrap .reserve_tel_close {
+#reserve_tel .reserve_tel_close {
     position: absolute;
-    top: 30px;
-    left: 30px;
+    top: 55px;
+    left: 46px;
     font-size: 24px;
     font-weight: bold;
     color: black;
@@ -2767,12 +2767,12 @@ body{
     transition: opacity 0.3s;
     z-index: 100;
 }
-#reserve_tel_modal_wrap.on .reserve_tel_close {
+#reserve_tel.on .reserve_tel_close {
     opacity: 1;
     animation: opacity_rotale1 1.4s;
     /*모달 글쓰기 기능가져옴*/
 }
-#reserve_tel_modal_wrap .reserve_tel_close:before {
+#reserve_tel .reserve_tel_close:before {
     content: '';
     width: 24px;
     height: 2px;
@@ -2785,13 +2785,13 @@ body{
     left: 6px;
     transition: transform 2s;
 }
-#reserve_tel_modal_wrap .reserve_tel_close:hover:before{
+#reserve_tel .reserve_tel_close:hover:before{
     transform: rotate(
             540deg
     );
     transition: transform 2s;
 }
-#reserve_tel_modal_wrap .reserve_tel_close:after {
+#reserve_tel .reserve_tel_close:after {
     content: '';
     width: 24px;
     height: 2px;
@@ -2804,16 +2804,308 @@ body{
     left: 6px;
     transition: transform 2s;
 }
-#reserve_tel_modal_wrap .reserve_tel_close:hover:after{
+#reserve_tel .reserve_tel_close:hover:after{
     transform: rotate(
             90deg
     );
     transition: transform 2s;
 }
-#reserve_tel_modal_wrap #reserve_tel_view{
+#reserve_tel .reserve_tel_view{
     position: relative;
     overflow: hidden;
     background: url("https://cheongmac.blob.core.windows.net/common/bg_reserve_tel_cover.svg") no-repeat center center/cover;
     width: 100%;
     height: 100%;
+}
+#reserve_tel .reserve_tel_view_contents{
+    position: relative;
+    padding: 132px 40px 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#reserve_tel .reserve_tel_view_contents_title{
+    position: relative;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    margin-bottom: 56px;
+}
+#reserve_tel .reserve_tel_view_contents_title_main{
+    position: relative;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 40px;
+    color: #000000;
+}
+#reserve_tel .reserve_tel_view_contents_title_sub {
+    position: relative;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 55px;
+    color: #777777;
+}
+#reserve_tel .reserve_tel_view_contents_detail{
+    position: relative;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    margin-bottom: 66px;
+    width: 100%;
+    font-size: 18px;
+    line-height: 26px;
+    color: #333333;
+}
+#reserve_tel .reserve_tel_view_contents_detail_inputbox{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-bottom: 30px;
+    height: 46px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_inputbox label {
+    width: 80px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_inputbox input {
+    width: calc(100% - 80px);
+    background: #E8EBF5;
+    border: 1px solid #617DC5;
+    box-sizing: border-box;
+    border-radius: 3px;
+    height: 100%;
+    padding: 0 12px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_inputbox p {
+    margin-left: 80px;
+    font-size: 12px;
+    color: red;
+    height: 20px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 100%;
+    height: 46px;
+    background: white;
+    margin-bottom: 80px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox input{
+    width: calc(100% - 44px);
+    height: 100%;
+    border: 1px solid #617DC5;
+    border-right: none;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    z-index:1;
+    padding: 0 12px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox label{
+    position: absolute;
+    left: 10px;
+    z-index:2;
+}
+#reserve_tel .selectbox_arrow {
+    position: absolute;
+    left: calc(100% - 44px);
+    width: 44px;
+    height: 100%;
+    border: 1px solid #617DC5;
+    z-index: 2;
+    background: white;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+#reserve_tel .selectbox_arrow:before {
+    content: '';
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #617DC5;
+    border-right: none;
+    border-top: none;
+    transform: rotate(-45deg);
+    transition: transform 1s;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on .selectbox_arrow{
+    background: #E8EBF5;
+    cursor: pointer;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on .selectbox_arrow:before{
+    transform: rotate(135deg);
+    transition: transform 1s;
+}
+#reserve_tel .selectbox_select{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-radius: 3px;
+    z-index: 0;
+}
+#reserve_tel .selectbox_select ul {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-radius: 3px;
+}
+#reserve_tel .selectbox_select li {
+    padding: 4px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: 1px solid black;
+    background: white;
+    position: absolute;
+    width: 100%;
+    height: 34px;
+    transition: transform 0.6s;
+    transform: translateY(0);
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on .selectbox_select li:nth-child(1) {
+    transform: translateY(calc(46px + 10px));
+    transition: transform 1.2s;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on li:nth-child(2) {
+    transform: translateY(calc(80px + 20px));
+    transition: transform 1.4s;
+}
+#reserve_tel .selectbox_select p {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+}
+#reserve_tel .reserve_tel_view_contents_detail_checkbox {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    display: inline-flex;
+    align-content: center;
+    align-items: center;
+    height: 46px;
+    margin-bottom: 40px;
+    width: 100%;
+    justify-content: space-between;
+}
+#reserve_tel .reserve_tel_view_contents_detail_checkbox span {
+    color: #929292;
+}
+#reserve_tel .reserve_tel_view_contents_detail_checkbox a {
+    font-weight: 600;
+    color: #929292;
+    margin-left: 10px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_checkbox label {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    z-index: 3;
+    display: inline-block;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    position: relative;
+    margin: 0 8px;
+    border: none;
+}
+#reserve_tel #checkbox_label_input{
+    display: none;
+}
+#reserve_tel .checkbox_label_custom{
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    text-align: center;
+    font-size: 18px;
+    line-height: 26px;
+    padding: 0;
+    margin: 0;
+    border-radius: 100%;
+    border: 1px solid #B6B6B6;
+    display: inline-block;
+}
+#reserve_tel .checkbox_label_custom:before {
+    content: '\e928';
+    text-align: center;
+    font-family: 'xeicon';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: scale(1) translate(-50%, -50%);
+    color: #B6B6B6;
+    opacity: 0.5;
+    transition: opacity 1s;
+}
+#reserve_tel #checkbox_label_input:checked ~ .checkbox_label_custom {
+     background-color: #617DC5;
+     border: none;
+}
+#reserve_tel #checkbox_label_input:checked ~ .checkbox_label_custom:before {
+    color: white;
+    opacity: 1;
+}
+#reserve_tel .reserve_tel_view_contents_detail_button{
+    width: 100%;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+}
+#reserve_tel .reserve_tel_view_contents_detail_button button {
+    color: #ffffff;
+    background: #2A3760;
+    border-radius: 3px;
+    margin: 0;
+    padding: 8px 0;
+    display: inline-flex;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    justify-content: center;
+    position: relative;
+}
+#reserve_tel .reserve_tel_view_contents_detail_button button:before{
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: 109px;
+    width: 0;
+    height: 1px;
+    background: white;
+}
+#reserve_tel .reserve_tel_view_contents_detail_button.on button:before {
+    content: '';
+    width: 100px;
+    transition: width 1s;
+}
+#reserve_tel .reserve_tel_view_contents_detail_button button:after {
+     content: '';
+     position: absolute;
+     top: 20px;
+     left: 109px;
+     width: 20px;
+     height: 20px;
+     background: none;
+     transition: background 1s, left 1s;
+ }
+#reserve_tel .reserve_tel_view_contents_detail_button.on button:after {
+    content: '';
+    left: 209px;
+    background: url(https://cheongmac.blob.core.windows.net/common/ic_reserve_pencil.svg) no-repeat center center/cover;
+    transition: background 1s, left 1s;
 }

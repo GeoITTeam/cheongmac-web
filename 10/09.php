@@ -24,7 +24,7 @@ if ( $_SESSION['user_type'] != 'admin' && $_SESSION['user_type'] != 'manager') {
             let maskWidth  = window.document.body.clientWidth;
 
             if(maskWidth > 1140){
-                $('#counsel_btn').trigger('click');
+                //$('#counsel_btn').trigger('click');
             }
         });
     </script>
