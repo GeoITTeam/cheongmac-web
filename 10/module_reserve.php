@@ -1143,7 +1143,7 @@
                         alt_fail.style.display = 'block';
                         alt_check.style.display = 'block';
                         alt_confirm.style.display = 'none';
-                        reserve_tel_submit(counsel_username, counsel_usertel, counsel_type);
+                        reserve_tel_submit(counsel_username, counsel_usertel, counsel_type, true);
                     };
                     break;
             }
