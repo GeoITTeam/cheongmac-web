@@ -3272,6 +3272,7 @@ body{
         margin-bottom: 14px;
         height: 40px;
         z-index: 1;
+        width: 100%;
     }
     #counseling #tel .m_reserve_tel_view_contents_detail_inputbox label {
         width: 60px;
