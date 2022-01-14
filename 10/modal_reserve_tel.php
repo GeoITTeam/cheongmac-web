@@ -125,6 +125,7 @@
 
             modal_wrap.classList.remove('on');
             setTimeout(function() {
+                reserve_tel_clear();
                 modal_wrap.style.display = 'none';
                 modal_obj.style.display = 'none';
             }, 300);
