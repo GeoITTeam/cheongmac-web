@@ -154,22 +154,22 @@ include_once('module_reserve.php');
                                 <ul class="m_selectbox_select_ul">
                                     <li>
                                         <div id="m_selectbox_select_ul_value1" class="m_selectbox_select_ul_value">
-                                            <p>비용문의</p>
+                                            <p>예약 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div id="m_selectbox_select_ul_value2" class="m_selectbox_select_ul_value">
-                                            <p>하지정맥류</p>
+                                            <p>수술 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div id="m_selectbox_select_ul_value3" class="m_selectbox_select_ul_value">
-                                            <p>혈관질환</p>
+                                            <p>비용 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div id="m_selectbox_select_ul_value4" class="m_selectbox_select_ul_value">
-                                            <p>자궁질환</p>
+                                            <p>진료 문의</p>
                                         </div>
                                     </li>
                                 </ul>

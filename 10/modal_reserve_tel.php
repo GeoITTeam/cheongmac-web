@@ -20,22 +20,22 @@
                             <ul class="selectbox_select_ul">
                                 <li>
                                     <div id="selectbox_select_ul_value1" class="selectbox_select_ul_value">
-                                        <p>비용문의</p>
+                                        <p>예약 문의</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div id="selectbox_select_ul_value2" class="selectbox_select_ul_value">
-                                        <p>하지정맥류</p>
+                                        <p>수술 문의</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div id="selectbox_select_ul_value3" class="selectbox_select_ul_value">
-                                        <p>혈관질환</p>
+                                        <p>비용 문의</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div id="selectbox_select_ul_value4" class="selectbox_select_ul_value">
-                                        <p>자궁질환</p>
+                                        <p>진료 문의</p>
                                     </div>
                                 </li>
                             </ul>
@@ -234,16 +234,16 @@
         let changeType = 0;
         //type 수정
         switch(type){
-            case "비용문의":
+            case "예약 문의":
                 changeType = 1;
                 break;
-            case "하지정맥류":
+            case "수술 문의":
                 changeType = 2;
                 break;
-            case "혈관질환":
+            case "비용 문의":
                 changeType = 3;
                 break;
-            case "자궁질환":
+            case "진료 문의":
                 changeType = 4;
                 break;
         }
