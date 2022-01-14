@@ -54,8 +54,8 @@ include_once('module_reserve.php');
     <div id="reserve_search_list" class="content">
         <div id="counseling" class="modal_div">
             <label class="switch">
-                <label for="counsel_type_check">의료진상담</label>
-                <label for="counsel_type_check">전화상담</label>
+                <label for="counsel_type_check">의료진 상담</label>
+                <label for="counsel_type_check">전화 상담</label>
                 <input type="checkbox" id="counsel_type_check" class="counsel_type_check" name="counsel_type_check">
                 <span class="slider round"></span>
             </label>
