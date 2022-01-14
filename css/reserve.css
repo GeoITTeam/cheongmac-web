@@ -2743,10 +2743,10 @@ body{
     position: relative;
     display: inline-block;
     margin-right: 10px;
-    top: 2px;
+    top: 0;
     left: 0;
     width: 32px;
-    height: 40px;
+    height: 32px;
     background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_top8_1.svg') center center/cover no-repeat;
 }
 #reserve_tel > div {
@@ -3249,8 +3249,8 @@ body{
         display: inline-block;
         float: left;
         width: 24px;
-        height: 30px;
-        margin: 6px 10px 0 0;
+        height: 24px;
+        margin: 8px 10px 0 0;
         background: url(https://cheongmac.blob.core.windows.net/common/ic_reserve_top8_1.png) center center/cover no-repeat;
         mix-blend-mode: multiply;
     }
