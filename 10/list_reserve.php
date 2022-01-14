@@ -212,14 +212,14 @@ include_once('module_reserve.php');
                 <input type="text" id="br_search" name="s_key" value="" class="search_word"/>
                 <button class="search_btn" onclick="reserveList(1)"/>
         </div>
-        <p id="counsel_btn" class="counsel_btn" onclick="reserve_write_modal_open('reserve_write_view');">
-            <a>
-                의료진 상담
-            </a>
-        </p>
         <p id="counsel_tel_btn" class="counsel_btn type2" onclick="reserve_tel_open();">
             <a>
                 전화 상담
+            </a>
+        </p>
+        <p id="counsel_btn" class="counsel_btn" onclick="reserve_write_modal_open('reserve_write_view');">
+            <a>
+                의료진 상담
             </a>
         </p>
         <div class="search_check_result">
