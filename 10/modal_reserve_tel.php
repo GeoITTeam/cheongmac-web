@@ -205,12 +205,35 @@
 
     function reserve_tel_submit(user_name, user_phone_number, type){
 
-        if(user_name !== "" && user_phone_number !== "" && type >= 1){
+        let changeType = 0;
+        //type 수정
+        switch(type){
+            case "비용문의":
+                changeType = 1;
+                break;
+            case "하지정맥류":
+                changeType = 2;
+                break;
+            case "혈관질환":
+                changeType = 3;
+                break;
+            case "자궁질환":
+                changeType = 4;
+                break;
+        }
+
+        console.log(user_name);
+        console.log(user_phone_number);
+        console.log(type);
+        console.log(changeType);
+
+
+        if(user_name !== "" && user_phone_number !== "" && changeType >= 1){
 
             let target = {
                 "userName": user_name,
                 "userPhoneNumber": user_phone_number,
-                "type": type
+                "type": changeType
             };
 
             axios
@@ -274,7 +297,7 @@
 
                 let user_name = $("#inputbox1_input").val();
                 let user_phone_number = $("#inputbox2_input").val();
-                let type = $("#selectbox_input").val() == "원무과" ? 1 : 2;
+                let type = $("#selectbox_input").val();
 
                 reserve_tel_submit(user_name, user_phone_number, type);
                 return true;
