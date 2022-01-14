@@ -10,6 +10,38 @@
                     </span>
                 </div>
                 <div class="reserve_tel_view_contents_detail">
+                    <div id="reserve_tel_view_contents_detail_selectbox" class="reserve_tel_view_contents_detail_selectbox">
+                        <input type="text" id="selectbox_input"
+                               name="selectbox_input"
+                               readonly
+                        />
+                        <label id="selectbox_label" for="selectbox_input">상담부서를 선택해 주세요.</label>
+                        <div id="selectbox_select" class="selectbox_select">
+                            <ul class="selectbox_select_ul">
+                                <li>
+                                    <div id="selectbox_select_ul_value1" class="selectbox_select_ul_value">
+                                        <p>비용문의</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div id="selectbox_select_ul_value2" class="selectbox_select_ul_value">
+                                        <p>하지정맥류</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div id="selectbox_select_ul_value3" class="selectbox_select_ul_value">
+                                        <p>혈관질환</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div id="selectbox_select_ul_value4" class="selectbox_select_ul_value">
+                                        <p>자궁질환</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="selectbox_arrow"></div>
+                    </div>
                     <div id="reserve_tel_view_contents_detail_inputbox1" class="reserve_tel_view_contents_detail_inputbox">
                         <label for="inputbox1_input">이름</label>
                         <input type="text" id="inputbox1_input"
@@ -23,28 +55,6 @@
                                name="inputbox2_input"
                                onkeyup="checkInputPhone(this)">
                         <p id="inputbox1_p" class="inputbox_p"></p>
-                    </div>
-                    <div id="reserve_tel_view_contents_detail_selectbox" class="reserve_tel_view_contents_detail_selectbox">
-                        <input type="text" id="selectbox_input"
-                               name="selectbox_input"
-                               readonly
-                        />
-                        <label id="selectbox_label" for="selectbox_input">상담부서를 선택해 주세요.</label>
-                        <div id="selectbox_select" class="selectbox_select">
-                            <ul class="selectbox_select_ul">
-                                <li>
-                                    <div id="selectbox_select_ul_value1" class="selectbox_select_ul_value">
-                                        <p>원무과</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div id="selectbox_select_ul_value2" class="selectbox_select_ul_value">
-                                        <p>외래과</p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="selectbox_arrow"></div>
                     </div>
                     <div id="reserve_tel_view_contents_detail_checkbox" class="reserve_tel_view_contents_detail_checkbox">
                             <span>개인정보 수집 및 이용동의</span>
@@ -221,11 +231,6 @@
                 changeType = 4;
                 break;
         }
-
-        console.log(user_name);
-        console.log(user_phone_number);
-        console.log(type);
-        console.log(changeType);
 
 
         if(user_name !== "" && user_phone_number !== "" && changeType >= 1){

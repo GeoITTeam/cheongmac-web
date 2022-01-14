@@ -233,7 +233,7 @@ body{
     content: '';
     position: absolute;
     top: 0;
-    left: 60px;
+    left: 80px;
     width: 20px;
     height: 20px;
     background: url("https://cheongmac.blob.core.windows.net/btn/btn_reserve_pencil.svg") no-repeat center center/cover;
@@ -251,6 +251,7 @@ body{
 
 .counsel_btn.type2 a::after {
     background: url("https://cheongmac.blob.core.windows.net/btn/btn_reserve_tel.svg") no-repeat center center/cover;
+    left: 60px;
 }
 
 @media screen and (max-width:1140px){
@@ -2744,7 +2745,7 @@ body{
     max-width: 430px;
     max-height: 774px;
     top: 50%;
-    left: 50%;
+    left: calc(50% + 400px);
     transform: translate(-50%, 100%);
     transition: transform 0.3s ease-out;
     padding: 16px;
@@ -2867,6 +2868,7 @@ body{
     flex-direction: row;
     margin-bottom: 30px;
     height: 46px;
+    z-index: 1;
 }
 #reserve_tel .reserve_tel_view_contents_detail_inputbox label {
     width: 80px;
@@ -2895,7 +2897,8 @@ body{
     width: 100%;
     height: 46px;
     background: white;
-    margin-bottom: 80px;
+    margin-bottom: 30px;
+    z-index:10;
 }
 #reserve_tel .reserve_tel_view_contents_detail_selectbox input{
     width: calc(100% - 44px);
@@ -2904,13 +2907,13 @@ body{
     border-right: none;
     border-top-left-radius: 3px;
     border-bottom-left-radius: 3px;
-    z-index:1;
+    z-index:11;
     padding: 0 12px;
 }
 #reserve_tel .reserve_tel_view_contents_detail_selectbox label{
     position: absolute;
     left: 10px;
-    z-index:2;
+    z-index:12;
 }
 #reserve_tel .selectbox_arrow {
     position: absolute;
@@ -2950,7 +2953,7 @@ body{
     left: 0;
     width: 100%;
     border-radius: 3px;
-    z-index: 0;
+    z-index: 2;
 }
 #reserve_tel .selectbox_select ul {
     position: absolute;
@@ -2971,13 +2974,21 @@ body{
     transition: transform 0.6s;
     transform: translateY(0);
 }
-#reserve_tel .reserve_tel_view_contents_detail_selectbox.on .selectbox_select li:nth-child(1) {
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on li:nth-child(1) {
     transform: translateY(calc(46px + 10px));
     transition: transform 1.2s;
 }
 #reserve_tel .reserve_tel_view_contents_detail_selectbox.on li:nth-child(2) {
     transform: translateY(calc(80px + 20px));
     transition: transform 1.4s;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on li:nth-child(3) {
+    transform: translateY(calc(114px + 30px));
+    transition: transform 1.6s;
+}
+#reserve_tel .reserve_tel_view_contents_detail_selectbox.on li:nth-child(4) {
+    transform: translateY(calc(148px + 40px));
+    transition: transform 1.8s;
 }
 #reserve_tel .selectbox_select p {
     display: inline-flex;

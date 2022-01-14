@@ -212,12 +212,12 @@ include_once('module_reserve.php');
         </div>
         <p id="counsel_btn" class="counsel_btn" onclick="reserve_write_modal_open('reserve_write_view');">
             <a>
-                상담하기
+                의료진 상담
             </a>
         </p>
         <p id="counsel_tel_btn" class="counsel_btn type2" onclick="reserve_tel_open();">
             <a>
-                전화상담
+                전화 상담
             </a>
         </p>
         <div class="search_check_result">
