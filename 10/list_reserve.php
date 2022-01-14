@@ -149,7 +149,7 @@ include_once('module_reserve.php');
                                    name="m_selectbox_input"
                                    readonly
                             />
-                            <label id="m_selectbox_label" for="m_selectbox_input">상담부서를 선택해 주세요.</label>
+                            <label id="m_selectbox_label" for="m_selectbox_input">상담 내용을 선택해 주세요.</label>
                             <div id="m_selectbox_select" class="m_selectbox_select">
                                 <ul class="m_selectbox_select_ul">
                                     <li>

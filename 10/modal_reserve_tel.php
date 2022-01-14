@@ -15,7 +15,7 @@
                                name="selectbox_input"
                                readonly
                         />
-                        <label id="selectbox_label" for="selectbox_input">상담부서를 선택해 주세요.</label>
+                        <label id="selectbox_label" for="selectbox_input">상담 내용을 선택해 주세요.</label>
                         <div id="selectbox_select" class="selectbox_select">
                             <ul class="selectbox_select_ul">
                                 <li>
