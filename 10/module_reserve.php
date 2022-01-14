@@ -991,6 +991,8 @@
         let counsel_username;
         let counsel_usertel;
         let counsel_content;
+        let counsel_type;
+        let counsel_private_check = $("input:checkbox[name=privacy_chk]").is(":checked");
 
         switch(num){
             // 글쓰기
@@ -1001,14 +1003,19 @@
                 counsel_username = $('#counseling input[name=post_username]').val();
                 counsel_usertel = $('#counseling input[name=post_usertel]').val();
                 counsel_content = $('#counseling textarea[name=post_content]').val();
+                alt_title.innerText = "의료진 상담 문의";
+            // 전화상담
+            case 2:
+                counsel_username = $('#counseling #tel input[name=m_inputbox1_input').val();
+                counsel_usertel = $('#counseling #tel  input[name=m_inputbox2_input]').val();
+                counsel_type = $('#counseling #tel input[name=m_selectbox_input]').val();
+                alt_title.innerText = "전화 상담 문의";
                 break;
         }
 
-        // 2. 확인 모달창 추가 설정
-        alt_title.innerText = "의료진 상담 문의";
 
-        // 3. 조건 확인 (check false로 오류 확인)
-        check = true;
+        // 2. 조건 확인 (check false로 오류 확인)
+        let check = true;
 
         switch(num){
             case 1:
@@ -1044,14 +1051,6 @@
                     return false;
                 }
 
-                if(counsel_usertel.length < 12){
-                    alt_msg[1].innerHTML = "연락처는 10자리 이상이어야합니다.";
-                    alt_modal.style.display = 'block';
-                    check = false;
-                    $('input[name=post_usertel]').focus();
-                    return false;
-                }
-
                 reg = /^01([0|1|6|7|8|9]?)-?([0-9]{3,4})-?([0-9]{4})$/;
 
                 if(!reg.test(counsel_usertel)){
@@ -1063,21 +1062,57 @@
                 }
 
                 if( counsel_content == "" ){
-                    alt_msg[1].innerHTML = "내용을 입력해주세요";
+                    alt_msg[1].innerHTML = "상담내용을 입력해주세요";
                     alt_modal.style.display = 'block';
                     check = false;
                     $('textarea[name=post_id]').focus();
                     return false
                 }
 
-                if ($("input:checkbox[name=privacy_chk]").is(":checked") == false) {
-                    alt_msg[1].innerHTML = "개인정보 수집 및 이용 방침에 동의해 주세요.";
+                break;
+            case 2:
+                if( counsel_type == "" ){
+                    alt_msg[1].innerHTML = "상담내용을 선택해주세요";
                     alt_modal.style.display = 'block';
                     check = false;
+                    $('#counseling #tel input[name=m_selectbox_input').focus();
                     return false
                 }
 
+                if (counsel_username == ''){
+                    alt_msg[1].innerHTML = "성함을 입력해 주세요.";
+                    alt_modal.style.display = 'block';
+                    check = false;
+                    $('#counseling #tel input[name=m_inputbox_input1').focus();
+                    return false;
+                }
+
+                if (counsel_usertel == ''){
+                    alt_msg[1].innerHTML = "연락처를 입력해 주세요.";
+                    alt_modal.style.display = 'block';
+                    check = false;
+                    $('#counseling #tel input[name=m_inputbox_input2').focus();
+                    return false;
+                }
+
+                reg = /^01([0|1|6|7|8|9]?)-?([0-9]{3,4})-?([0-9]{4})$/;
+
+                if(!reg.test(counsel_usertel)){
+                    alt_msg[1].innerHTML = "휴대폰 번호는 '01X-XXX-XXXX' 또는 '01X-XXXX-XXXX' 으로 구성해야합니다.";
+                    alt_modal.style.display = 'block';
+                    check = false;
+                    $('#counseling #tel input[name=m_inputbox_input2').focus();
+                    return false;
+                }
+
                 break;
+        }
+
+        if (counsel_private_check == false) {
+            alt_msg[1].innerHTML = "개인정보 수집 및 이용 방침에 동의해 주세요.";
+            alt_modal.style.display = 'block';
+            check = false;
+            return false
         }
 
         if(check){
@@ -1089,18 +1124,29 @@
             switch(num) {
                 // 글쓰기
                 case 1:
-                    alt_msg[0].innerHTML = "상담문의를 하시겠습니까?";
+                    alt_msg[0].innerHTML = "의료진 상담문의를 하시겠습니까?";
+                    alt_ok.onclick = function() {
+                        alt_modal.style.display = 'none';
+                        alt_complate.style.display = 'none';
+                        alt_fail.style.display = 'block';
+                        alt_check.style.display = 'block';
+                        alt_confirm.style.display = 'none';
+                        insertCounsel();
+                    };
+                    break;
+                // 전화상담
+                case 2:
+                    alt_msg[0].innerHTML = "전화 상담문의를 하시겠습니까?";
+                    alt_ok.onclick = function() {
+                        alt_modal.style.display = 'none';
+                        alt_complate.style.display = 'none';
+                        alt_fail.style.display = 'block';
+                        alt_check.style.display = 'block';
+                        alt_confirm.style.display = 'none';
+                        reserve_tel_submit(counsel_username, counsel_usertel, counsel_type, true);
+                    };
                     break;
             }
-
-            alt_ok.onclick = function() {
-                alt_modal.style.display = 'none';
-                alt_complate.style.display = 'none';
-                alt_fail.style.display = 'block';
-                alt_check.style.display = 'block';
-                alt_confirm.style.display = 'none';
-                insertCounsel();
-            };
 
             alt_cancel.onclick = function() {
                 alt_modal.style.display = 'none';
