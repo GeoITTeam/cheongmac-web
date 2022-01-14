@@ -419,7 +419,7 @@ body{
 }
 .counseling .section_list .notiBox{
     clear: both;
-    width: 100%;
+    width: calc(100% - 20px);
     float: none;
     padding: 0;
     margin-bottom: 10px;
