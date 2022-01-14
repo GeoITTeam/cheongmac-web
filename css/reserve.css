@@ -2090,7 +2090,7 @@ body{
     font-size: 16px;
     line-height: 23px;
     color: #777777;
-    margin-left: 0;
+    margin-left: 54px;
 }
 #reserve_write_modal_wrap .counseling{
     display: none;
@@ -2861,6 +2861,8 @@ body{
     font-size: 16px;
     line-height: 55px;
     color: #777777;
+    display: flex;
+    justify-content: center;
 }
 #reserve_tel .reserve_tel_view_contents_detail{
     position: relative;
