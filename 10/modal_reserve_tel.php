@@ -97,7 +97,7 @@
         return true;
     }
 
-    function reserve_tel_close(){
+    function reserve_tel_close(type=0){
 
         alt_modal.style.display = 'block';
         alt_complate.style.display = 'block';
@@ -107,6 +107,13 @@
         alt_title.innerText = "창 닫기";
 
         alt_msg[0].innerHTML = "<div>이 기능을 이용하려면 창을 닫아야 합니다!</div><div>창을 닫으시겠습니까?</div><div style='font-size: 14px;margin-top: 6px;'><span style='color:#777777;'>* 현재 작성된 내용은 삭제됩니다.</span></div>";
+
+        switch(type){
+            case 1:
+                alt_msg[0].innerHTML = "<div>상담 모달창을 닫으시겠습니까?</div>";
+                break;
+        }
+
 
         alt_ok.onclick = function() {
 
@@ -201,11 +208,20 @@
         return checkSelect;
     }
 
-    function reserve_tel_alert(message){
+    function reserve_tel_alert(message, type=0){
         alt_title.innerText = "전화 상담 문의";
 
         alt_check.onclick = function() {
             alt_modal.style.display = 'none';
+            switch(type){
+                case 1:
+                    // 모달창 닫기
+                    reserve_tel_close(1);
+                case 2:
+                    // 모바일데이터 클리어
+                    m_reserve_tel_clear();
+                    break;
+            }
         };
         alt_msg[1].innerHTML = message;
         alt_modal.style.display = 'block';
@@ -213,7 +229,7 @@
         return true;
     }
 
-    function reserve_tel_submit(user_name, user_phone_number, type){
+    function reserve_tel_submit(user_name, user_phone_number, type, checkMobile=false){
 
         let changeType = 0;
         //type 수정
@@ -248,7 +264,11 @@
                     },
                 })
                 .then((res) => {
-                    reserve_tel_alert("상담 문의가 완료되었습니다!");
+                    if(checkMobile){
+                        reserve_tel_alert("상담 문의가 완료되었습니다!",2);
+                        return true;
+                    }
+                    reserve_tel_alert("상담 문의가 완료되었습니다!",1);
                     return true;
                 })
                 .catch((err) => {
