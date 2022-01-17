@@ -754,35 +754,32 @@ body{
     }
     #counseling .select_arrow {
         position: absolute;
-        left: 85%;
-        width: 15%;
+        left: calc(100% - 44px);
+        width: 44px;
         height: 40px;
-        border: 1px solid black;
+        border: 1px solid #617DC5;
         z-index: 2;
         background: white;
+        cursor: pointer;
     }
     #counseling .select_arrow:before {
         content: '';
         position: absolute;
-        top: 50%;
-        left: 50%;
-        width: 0;
-        height: 0;
-        pointer-events: none;
-        border-style: solid;
-        border-width: 8px 5px 0 5px;
-        border-color: #999 transparent transparent transparent;
+        top: 12px;
+        right: 16px;
+        width: 10px;
+        height: 10px;
+        border: 2px solid #617DC5;
+        border-right: none;
+        border-top: none;
         transform: rotate(
-                0deg)translate(-50%,-50%);
-        transform-origin: top left;
+                -45deg);
         transition: transform 1s;
     }
     #counseling .select_arrow:hover {
         background: #999;
         cursor: pointer;
-    }
-    #counseling .select_arrow:hover:before {
-        border-color: white transparent transparent transparent;
+        background: #E8EBF5;
     }
     #counseling #counselPC_select.on {
         display: block;
@@ -792,8 +789,7 @@ body{
     }
     #counseling #counsel_select.on ~ .select_arrow:before {
         transform: rotate(
-                180deg)translate(-50%,-50%);
-        transform-origin: top left;
+                135deg);
         transition: transform 1s;
     }
     #counseling textarea,
@@ -815,9 +811,11 @@ body{
     #counseling input[type="text"]::placeholder,
     #counseling input[type="password"]::placeholder{
         font-family: 'Noto Sans KR';
+        font-style: normal;
         font-weight: 500;
-        font-size: 14px;
-        color: #838383;
+        font-size: 12px;
+        color: #232120;
+        padding: 2px 6px;
     }
     #counseling .counsel_text{
         width: 100%;
@@ -836,22 +834,32 @@ body{
     }
     #counseling .counsel_content::placeholder{
         font-family: 'Noto Sans KR';
+        font-style: normal;
         font-weight: 500;
-        font-size: 14px;
-        color: #838383;
+        font-size: 12px;
+        color: #232120;
+        padding: 2px 6px;
     }
     #counseling #counsel_text{
-        width: 85%;
+        width: calc(100% - 44px);
         background: white;
-        border: 1px solid #232120;
+        border: 1px solid #617DC5;
         border-right: unset;
         border-top-right-radius: unset;
         border-bottom-right-radius: unset;
-        border-top-left-radius: 4px;
-        border-bottom-left-radius: 4px;
+        border-top-left-radius: 3px;
+        border-bottom-left-radius: 3px;
         line-height: 26px;
         height: 40px;
         z-index: 3;
+    }
+    #counseling #counsel_text::placeholder{
+        font-family: 'Noto Sans KR';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 12px;
+        color: #232120;
+        padding: 2px 6px;
     }
     #counseling input[type='radio']{
         display: none;
@@ -1090,7 +1098,7 @@ body{
     padding: 4px 20px;
     cursor: pointer;
     border-radius: 4px;
-    border: 1px solid black;
+    border: 1px solid #617DC5;
     background: white;
     position: absolute;
     width: 100%;
@@ -1118,19 +1126,19 @@ body{
     z-index: -3;
 }
 #counseling .select_wrap.on .select_ul li:nth-child(1) {
-    transform: translateY(calc(100% + 6px));
+    transform: translateY(calc(40px + 5px - 10px));
     transition: transform 1.2s;
 }
 #counseling .select_wrap.on .select_ul li:nth-child(2) {
-    transform: translateY(calc(200% + 12px));
+    transform: translateY(calc(80px + 10px - 10px));
     transition: transform 1.4s;
 }
 #counseling .select_wrap.on .select_ul li:nth-child(3) {
-    transform: translateY(calc(300% + 18px));
+    transform: translateY(calc(120px + 15px - 10px));
     transition: transform 1.6s;
 }
 #counseling .select_wrap.on .select_ul li:nth-child(4) {
-    transform: translateY(calc(400% + 24px));
+    transform: translateY(calc(160px + 20px - 10px));
     transition: transform 1.8s;
 }
 #counseling .select_wrap .select_ul li:hover{
@@ -1143,18 +1151,7 @@ body{
 #counseling .select_wrap .option{
     display: flex;
     align-items: center;
-}
-#counseling .select_wrap .option .icon{
-    width: 28px;
-    height: 28px;
-}
-#counseling .select_wrap .option .icon:before{
-    content:'ex)';
-    font-size: 12px;
-    font-weight: 500;
-    color: black;
-    position: relative;
-    top: 4px;
+    height: 100%;
 }
 #counseling .select_wrap.active .select_ul{
     display: block;
@@ -3385,19 +3382,19 @@ body{
     }
 
     #counseling #tel .m_reserve_tel_view_contents_detail_selectbox.on li:nth-child(1) {
-        transform: translateY(calc(44px + 5px));
+        transform: translateY(calc(40px + 5px));
         transition: transform 1.2s;
     }
     #counseling #tel .m_reserve_tel_view_contents_detail_selectbox.on li:nth-child(2) {
-        transform: translateY(calc(84px + 10px));
+        transform: translateY(calc(80px + 10px));
         transition: transform 1.4s;
     }
     #counseling #tel .m_reserve_tel_view_contents_detail_selectbox.on li:nth-child(3) {
-        transform: translateY(calc(124px + 15px));
+        transform: translateY(calc(120px + 15px));
         transition: transform 1.6s;
     }
     #counseling #tel .m_reserve_tel_view_contents_detail_selectbox.on li:nth-child(4) {
-        transform: translateY(calc(164px + 20px));
+        transform: translateY(calc(160px + 20px));
         transition: transform 1.8s;
     }
     #counseling #tel .m_selectbox_select p {
