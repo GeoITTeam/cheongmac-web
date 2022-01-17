@@ -1017,38 +1017,8 @@
 
     function InsertLike(seq){
 
-        let loginCheck = "<?=$_SESSION['ss_id']?>";
+        likesIncrease(seq);
 
-        if(loginCheck){
-
-            likesIncrease(seq);
-
-        }else{
-            alt_complate.style.display = 'block';
-            alt_fail.style.display = 'none';
-            alt_check.style.display = 'none';
-            alt_confirm.style.display = 'block';
-            alt_title.innerText="치료후기";
-            alt_msg[0].innerHTML = "로그인 후 좋아요를 검색할 수 있습니다.<br> 로그인을 하시겠습니까?";
-            alt_modal.style.display = 'block';
-
-            alt_ok.onclick = function() {
-                alt_modal.style.display = 'none';
-                location.href='/10/02.php?save_url=\"/05/06.php\"';
-                alt_complate.style.display = 'none';
-                alt_fail.style.display = 'block';
-                alt_check.style.display = 'block';
-                alt_confirm.style.display = 'none';
-            };
-
-            alt_cancel.onclick = function() {
-                alt_modal.style.display = 'none';
-                alt_complate.style.display = 'none';
-                alt_fail.style.display = 'block';
-                alt_check.style.display = 'block';
-                alt_confirm.style.display = 'none';
-            };
-        }
     }
 
     function likeList(num){
