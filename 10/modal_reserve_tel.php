@@ -81,6 +81,7 @@
     let modal_obj = document.getElementById('reserve_tel_view');
     let checkClear = false;
     let checkSelect = false;
+    let checkReserveTelScroll = $(document).scrollTop();
 
     // 펑션 관리
     function reserve_tel_clear(){
@@ -122,6 +123,8 @@
             alt_fail.style.display = 'block';
             alt_check.style.display = 'block';
             alt_confirm.style.display = 'none';
+            $('html, body').css({'overflow': '', 'height': ''});
+            window.scrollTo(0,checkReserveTelScroll);
 
             modal_wrap.classList.remove('on');
             setTimeout(function() {
@@ -142,6 +145,7 @@
         return false;
     }
     function reserve_tel_open() {
+
 
         if( modal_wrap.style.display == 'block'){
 
@@ -168,6 +172,20 @@
                 reserve_tel_close()
             }
         }
+
+        // 기능추가: 스크롤 기능 막기
+        checkReserveTelScroll = $(document).scrollTop();
+        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+        $('#reserve_tel').on('scroll touchmove mousewheel', function(event) {
+            if (event.target == modal_wrap) {
+                event.preventDefault();
+                event.stopPropagation();
+                return false;
+            }else{
+                return true;
+            }
+        });
+
     }
     function reserve_tel_check(){
         checkClear = false;
