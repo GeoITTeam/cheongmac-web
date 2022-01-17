@@ -4,6 +4,7 @@
     // 뒤로가기 커스텀 이벤트 기능 저장용
     let backControl = null;
     let callbackFunction = null;
+    let maskWidth  = window.document.body.clientWidth;
 
     function care_close(obj){
         // 변수 관리
@@ -19,9 +20,12 @@
         window.scrollTo(0,checkCareScroll);
 
         // 뒤로가기 커스텀 이벤트 제거
-        window.removeEventListener('popstate', callbackFunction);
-        backControl = null;
-        callbackFunction = null;
+        if(maskWidth <= 1140){
+            window.removeEventListener('popstate', callbackFunction);
+            backControl = null;
+            callbackFunction = null;
+        }
+
         setTimeout(function() {
             modal_wrap.style.display = 'none';
             modal_obj.style.display = 'none';
@@ -65,22 +69,29 @@
             modal_obj.style.display = 'block';
         }
 
-        // 뒤로가기 커스텀 이벤트 처리
-        callbackFunction = function() {
-            care_close(obj);
+        // 뒤로가기 커스텀 이벤트 제거
+        if(maskWidth <= 1140) {
+            window.removeEventListener('popstate', callbackFunction);
+            backControl = null;
+            callbackFunction = null;
+
+            // 뒤로가기 커스텀 이벤트 처리
+            callbackFunction = function () {
+                care_close(obj);
+            }
+
+            // 뒤로가기 커스텀 이벤트 감지
+            backControl = function (callbackFunction) {
+                // 뒤로가기 기능 중지
+                history.pushState({page: "saveURL"}, document.title, location.pathname);
+
+                // 뒤로가기 커스텀 이벤트 추가
+                window.addEventListener('popstate', callbackFunction);
+            }
+
+            // 실행
+            backControl(callbackFunction);
         }
-
-        // 뒤로가기 커스텀 이벤트 감지
-        backControl = function(callbackFunction) {
-            // 뒤로가기 기능 중지
-            history.pushState({page:"saveURL"}, document.title, location.pathname);
-
-            // 뒤로가기 커스텀 이벤트 추가
-            window.addEventListener('popstate', callbackFunction);
-        }
-
-        // 실행
-        backControl(callbackFunction);
 
         // 랜더링
         setTimeout(function() {
