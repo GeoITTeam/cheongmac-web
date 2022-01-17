@@ -934,6 +934,16 @@
         let result = "";
         let content_passwd = document.getElementById('pw_password').value;
         if (!content_passwd || content_passwd === '') {
+            modal_wrap.style.display = 'none';
+            modal_counseling.style.display = 'none';
+            alt_title.innerText = "비밀번호 확인";
+
+            alt_check.onclick = function() {
+                alt_modal.style.display = 'none';
+            };
+
+            alt_msg[1].innerHTML = "게시판의 비밀번호를 입력해 주세요!";
+            alt_modal.style.display = 'block';
             return;
         }
 
