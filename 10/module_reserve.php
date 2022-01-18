@@ -71,7 +71,7 @@
                 let insertData = "";
 
                 // 총검색수 집어 넣기
-                $('#row_num').html(res.data.count);
+                $('#row_num').html(res.data.count.toLocaleString());
 
                 // 검색 문구가 있을 경우 그대로 살려두기
                 maskWidth = window.document.body.clientWidth;
