@@ -78,26 +78,22 @@ include_once('module_reserve.php');
                                 <ul class="select_ul">
                                     <li>
                                         <div class="option type1 value1">
-                                            <div class="icon"></div>
-                                            <p>하지정맥류 진료 문의</p>
+                                            <p>예약 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="option type1 value2">
-                                            <div class="icon"></div>
-                                            <p>하지정맥류 수술 문의</p>
+                                            <p>수술 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="option type1 value3">
-                                            <div class="icon"></div>
-                                            <p>수술비용 문의</p>
+                                            <p>비용 문의</p>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="option type1 value4">
-                                            <div class="icon"></div>
-                                            <p>자궁근종색전술 문의</p>
+                                            <p>진료 문의</p>
                                         </div>
                                     </li>
                                 </ul>
