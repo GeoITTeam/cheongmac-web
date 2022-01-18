@@ -42,7 +42,7 @@
                     ";
                     echo "<span class='first_main'>어떤점이 궁금하신가요?</span>";
                     echo"
-                    <span class='first_child'>궁금한 사항을 알려주시면 의료진이 직접 답변드립니다.</span>
+                    <span class='first_child'>궁금한 사항을 알려주시면 의료진이 답변드립니다.</span>
                     ";
                 }else{
                     echo $top_page_name;
