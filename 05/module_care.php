@@ -1,6 +1,11 @@
 <script>
     let checkCareScroll = $(document).scrollTop();
 
+    // 뒤로가기 커스텀 이벤트 기능 저장용
+    let backControl = null;
+    let callbackFunction = null;
+    let maskWidth  = window.document.body.clientWidth;
+
     function care_close(obj){
         // 변수 관리
         let modal_wrap = document.getElementById('care_modal_wrap');
@@ -13,6 +18,13 @@
         $('.care_prev_next').removeClass('preview');
         $('html, body').css({'overflow': '', 'height': ''});
         window.scrollTo(0,checkCareScroll);
+
+        // 뒤로가기 커스텀 이벤트 제거
+        if(maskWidth <= 1140){
+            window.removeEventListener('popstate', callbackFunction);
+            backControl = null;
+            callbackFunction = null;
+        }
 
         setTimeout(function() {
             modal_wrap.style.display = 'none';
@@ -55,6 +67,30 @@
         }else{
             modal_wrap.style.display = 'block';
             modal_obj.style.display = 'block';
+        }
+
+        // 뒤로가기 커스텀 이벤트 제거
+        if(maskWidth <= 1140) {
+            window.removeEventListener('popstate', callbackFunction);
+            backControl = null;
+            callbackFunction = null;
+
+            // 뒤로가기 커스텀 이벤트 처리
+            callbackFunction = function () {
+                care_close(obj);
+            }
+
+            // 뒤로가기 커스텀 이벤트 감지
+            backControl = function (callbackFunction) {
+                // 뒤로가기 기능 중지
+                history.pushState({page: "saveURL"}, document.title, location.pathname);
+
+                // 뒤로가기 커스텀 이벤트 추가
+                window.addEventListener('popstate', callbackFunction);
+            }
+
+            // 실행
+            backControl(callbackFunction);
         }
 
         // 랜더링
