@@ -1209,11 +1209,15 @@
         return false;
     }
 
+    let checkReserveScroll = $(document).scrollTop();
+
     function reserve_close(obj){
         let modal_wrap = document.getElementById('reserve_modal_wrap');
         let modal_obj = document.getElementById(obj);
 
         modal_wrap.classList.remove('on');
+        $('html, body').css({'overflow': '', 'height': ''});
+        window.scrollTo(0,checkReserveScroll);
 
         setTimeout(function() {
             modal_wrap.style.display = 'none';
@@ -1260,8 +1264,9 @@
         }
 
         // 스크롤 기능 막기
-        let modal_wrap_id = $('#reserve_modal_wrap');
-        modal_wrap_id.on('scroll touchmove mousewheel', function(event) {
+        checkReserveScroll = $(document).scrollTop();
+        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+        $('#reserve_modal_wrap').on('scroll touchmove mousewheel', function(event) {
             if (event.target == modal_wrap) {
                 event.preventDefault();
                 event.stopPropagation();
@@ -1487,6 +1492,8 @@
 
     }
 
+    let checkReserveWriteScroll = $(document).scrollTop();
+
     function reserve_write_modal_open(obj) {
         let modal_wrap = document.getElementById('reserve_write_modal_wrap');
         let modal_close = document.getElementById("reserve_write_close");
@@ -1528,8 +1535,9 @@
         }
 
         // 스크롤 기능 막기
-        let modal_wrap_id = $('#reserve_write_modal_wrap');
-        modal_wrap_id.on('scroll touchmove mousewheel', function(event) {
+        checkReserveWriteScroll = $(document).scrollTop();
+        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+        $('#reserve_write_modal_wrap').on('scroll touchmove mousewheel', function(event) {
             if (event.target == modal_wrap) {
                 event.preventDefault();
                 event.stopPropagation();
@@ -1701,6 +1709,9 @@
             alt_fail.style.display = 'block';
             alt_check.style.display = 'block';
             alt_confirm.style.display = 'none';
+
+            $('html, body').css({'overflow': '', 'height': ''});
+            window.scrollTo(0,checkReserveWriteScroll);
 
             goCounselPCClear();
 
