@@ -2442,12 +2442,14 @@ body{
     font-weight: 500;
     font-size: 16px;
     color: #929292;
-    padding: 6px 22px;
+    padding: 6px 8px;
     margin: 6px 4px;
     border: 1px solid #929292;
     border-radius: 30px;
     cursor: pointer;
     transition: padding 1s;
+    width: 100%;
+    max-width: calc(25% - 8px);
 }
 #reserve_write_modal_wrap .selection.mini_button{
     color: white;
