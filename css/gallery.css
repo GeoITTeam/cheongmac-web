@@ -70,6 +70,7 @@
 /* RESET */
 body.anti_scroll { overflow: hidden; }
 ::-webkit-scrollbar { display: none !important; }
+img { -webkit-user-select: none; -webkit-user-drag: none; }
 
 /* GB */
 .gallery.pc { display: block; }
