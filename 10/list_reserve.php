@@ -60,141 +60,141 @@ include_once('module_reserve.php');
                 <span class="slider round"></span>
             </label>
             <span class="close" onclick="goMobileClose()">&times;</span>
-            <div class="switch_slide">
-                <div id="write" class="on">
-                    <div class="modal_new_title_wrap">
-                        <div class="modal_new_title"><div class="ic_color6_1"></div>의료진 상담 문의</div>
-                        <span class="modal_new_content">
-                            청맥 의료진 6인이 <span style="color:#F64F19">직접</span> 답변을 드립니다.<br>
-                        </span>
-                    </div>
-                    <div class="counselprocess">
-                        <div class="full">
-                            <input type="text" id="counsel_text" class="counsel_text" name="post_title"
-                                   autocomplete="off"
-                                   placeholder="클릭시 직접 문의가능"
-                            />
-                            <div id="counsel_select" class="counsel_select select_wrap">
-                                <ul class="select_ul">
-                                    <li>
-                                        <div class="option type1 value1">
-                                            <p>예약 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div class="option type1 value2">
-                                            <p>수술 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div class="option type1 value3">
-                                            <p>비용 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div class="option type1 value4">
-                                            <p>진료 문의</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="select_arrow"></div>
-                        </div>
-                        <div class="full">
-                            <label><input type="radio" id="post_id1" class="counsel_radio" name="post_id"
-                                          value="1"
-                                          checked="checked">
-                                <div class="customRadio">
-                                </div>
-                                공개글
-                            </label>
-                            <label><input type="radio" id="post_id2" class="counsel_radio" name="post_id"
-                                          value="2">
-                                <div class="customRadio">
-                                </div>
-                                비공개글
-                            </label>
-                            <input type="password" id="counsel_passwd" class="counsel_passwd"
-                                   name="post_passwd"
-                                   placeholder="비번">
-                        </div>
-                        <div class="full">
-                            <input type="text" class="counsel_input" name="post_username"
-                                   placeholder="성함">
-                            <input type="text" class="counsel_input" name="post_usertel"
-                                   onkeyup="inputPhoneNumber(this)"
-                                   placeholder="연락처">
-                        </div>
-                        <div class="full">
-                                <textarea rows="3" id="counsel_content"
-                                          class="counsel_content" name="post_content"
-                                          placeholder="내용"></textarea>
-                        </div>
-                    </div>
-                </div>
-                <div id="tel">
-                    <div class="modal_new_title_wrap">
-                        <div class="modal_new_title"><div class="ic_color8_1"></div>전화 상담 문의</div>
+            <div class="switch_cover">
+                <div class="switch_slide">
+                    <div id="write" class="on">
+                        <div class="modal_new_title_wrap">
+                            <div class="modal_new_title"><div class="ic_color6_1"></div>의료진 상담 문의</div>
                             <span class="modal_new_content">
-                        환자분의 연락 가능한 정보를 기재해주세요.<br>
-                    </span>
-                    </div>
-                    <div class="counselprocess">
-                        <div id="m_reserve_tel_view_contents_detail_selectbox" class="m_reserve_tel_view_contents_detail_selectbox">
-                            <input type="text" id="m_selectbox_input"
-                                   name="m_selectbox_input"
-                                   readonly
-                            />
-                            <label id="m_selectbox_label" for="m_selectbox_input">상담 내용을 선택해 주세요.</label>
-                            <div id="m_selectbox_select" class="m_selectbox_select">
-                                <ul class="m_selectbox_select_ul">
-                                    <li>
-                                        <div id="m_selectbox_select_ul_value1" class="m_selectbox_select_ul_value">
-                                            <p>예약 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div id="m_selectbox_select_ul_value2" class="m_selectbox_select_ul_value">
-                                            <p>수술 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div id="m_selectbox_select_ul_value3" class="m_selectbox_select_ul_value">
-                                            <p>비용 문의</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div id="m_selectbox_select_ul_value4" class="m_selectbox_select_ul_value">
-                                            <p>진료 문의</p>
-                                        </div>
-                                    </li>
-                                </ul>
+                                청맥 의료진 6인이 <span style="color:#F64F19">직접</span> 답변을 드립니다.<br>
+                            </span>
+                        </div>
+                        <div class="counselprocess">
+                            <div class="full">
+                                <input type="text" id="counsel_text" class="counsel_text" name="post_title"
+                                       autocomplete="off"
+                                       placeholder="클릭시 직접 문의가능"
+                                />
+                                <div id="counsel_select" class="counsel_select select_wrap">
+                                    <ul class="select_ul">
+                                        <li>
+                                            <div class="option type1 value1">
+                                                <p>예약 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="option type1 value2">
+                                                <p>수술 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="option type1 value3">
+                                                <p>비용 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="option type1 value4">
+                                                <p>진료 문의</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="select_arrow"></div>
                             </div>
-                            <div class="m_selectbox_arrow"></div>
+                            <div class="full">
+                                <label><input type="radio" id="post_id1" class="counsel_radio" name="post_id"
+                                              value="1"
+                                              checked="checked">
+                                    <div class="customRadio">
+                                    </div>
+                                    공개글
+                                </label>
+                                <label><input type="radio" id="post_id2" class="counsel_radio" name="post_id"
+                                              value="2">
+                                    <div class="customRadio">
+                                    </div>
+                                    비공개글
+                                </label>
+                                <input type="password" id="counsel_passwd" class="counsel_passwd"
+                                       name="post_passwd"
+                                       placeholder="비번">
+                            </div>
+                            <div class="full">
+                                <input type="text" class="counsel_input" name="post_username"
+                                       placeholder="성함">
+                                <input type="text" class="counsel_input" name="post_usertel"
+                                       onkeyup="inputPhoneNumber(this)"
+                                       placeholder="연락처">
+                            </div>
+                            <div class="full">
+                                    <textarea rows="3" id="counsel_content"
+                                              class="counsel_content" name="post_content"
+                                              placeholder="내용"></textarea>
+                            </div>
                         </div>
-                        <div id="m_reserve_tel_view_contents_detail_inputbox1" class="m_reserve_tel_view_contents_detail_inputbox">
-                            <label for="m_inputbox1_input">이름</label>
-                            <input type="text" id="m_inputbox1_input"
-                                   name="m_inputbox1_input"
-                                   onkeyup="checkInputName(this)">
+                    </div>
+                    <div id="tel">
+                        <div class="modal_new_title_wrap">
+                            <div class="modal_new_title"><div class="ic_color8_1"></div>전화 상담 문의</div>
+                                <span class="modal_new_content">
+                            환자분의 연락 가능한 정보를 기재해주세요.<br>
+                        </span>
                         </div>
-                        <div id="m_reserve_tel_view_contents_detail_inputbox2" class="m_reserve_tel_view_contents_detail_inputbox">
-                            <label for="m_inputbox2_input">전화번호</label>
-                            <input type="text" id="m_inputbox2_input"
-                                   name="m_inputbox2_input"
-                                   onkeyup="checkInputPhone(this)">
+                        <div class="counselprocess">
+                            <div id="m_reserve_tel_view_contents_detail_selectbox" class="m_reserve_tel_view_contents_detail_selectbox">
+                                <input type="text" id="m_selectbox_input"
+                                       name="m_selectbox_input"
+                                       readonly
+                                />
+                                <label id="m_selectbox_label" for="m_selectbox_input">상담 내용을 선택해 주세요.</label>
+                                <div id="m_selectbox_select" class="m_selectbox_select">
+                                    <ul class="m_selectbox_select_ul">
+                                        <li>
+                                            <div id="m_selectbox_select_ul_value1" class="m_selectbox_select_ul_value">
+                                                <p>예약 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div id="m_selectbox_select_ul_value2" class="m_selectbox_select_ul_value">
+                                                <p>수술 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div id="m_selectbox_select_ul_value3" class="m_selectbox_select_ul_value">
+                                                <p>비용 문의</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div id="m_selectbox_select_ul_value4" class="m_selectbox_select_ul_value">
+                                                <p>진료 문의</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="m_selectbox_arrow"></div>
+                            </div>
+                            <div id="m_reserve_tel_view_contents_detail_inputbox1" class="m_reserve_tel_view_contents_detail_inputbox">
+                                <input type="text" id="m_inputbox1_input"
+                                       name="m_inputbox1_input"
+                                       onkeyup="checkInputName(this)" placeholder="이름">
+                            </div>
+                            <div id="m_reserve_tel_view_contents_detail_inputbox2" class="m_reserve_tel_view_contents_detail_inputbox">
+                                <input type="text" id="m_inputbox2_input"
+                                       name="m_inputbox2_input"
+                                       onkeyup="checkInputPhone(this)" placeholder="전화번호">
+                            </div>
                         </div>
                     </div>
                 </div>
-                <button class="counsel_save" onclick="goCounselSave(1)">
-                    상담하기
-                </button>
-                <p id="privacy_chk">
-                    <input type="checkbox" id="privacy_checkbox" name="privacy_chk">
-                    개인정보 수집 및 이용동의
-                    <a href="<?= URL_MENU_10 ?>/10.php" target="_blank">[보기]</a>
-                </p>
             </div>
+            <button class="counsel_save" onclick="goCounselSave(1)">
+                상담하기
+            </button>
+            <p id="privacy_chk">
+                <input type="checkbox" id="privacy_checkbox" name="privacy_chk">
+                개인정보 수집 및 이용동의
+                <a href="<?= URL_MENU_10 ?>/10.php" target="_blank">[보기]</a>
+            </p>
         </div>
         <div id="counselingLine"></div>
         <div class="search_bar">
