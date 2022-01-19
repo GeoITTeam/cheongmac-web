@@ -45,7 +45,7 @@ img { -webkit-user-drag: none; }
 #sns_root .pc_layout .title h1 .light.yellow { background-color: #111111; }
 #sns_root .pc_layout .title h1 .light.green { background-color: #111111; }
 #sns_root .pc_layout .title h1 .light:last-child { margin-right: 0; }
-#sns_root .pc_layout .content .menus { display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: flex-start; width: 100%; height: 660px; }
+#sns_root .pc_layout .content .menus { display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: flex-start; width: 100%; height: 632px; }
 #sns_root .pc_layout .content .menus .item { position: relative; width: 18%; margin-right: 3%; cursor: pointer; }
 #sns_root .pc_layout .content .menus .item:last-child { margin-right: 0; }
 #sns_root .pc_layout .content .menus .item img { width: 100%; }
