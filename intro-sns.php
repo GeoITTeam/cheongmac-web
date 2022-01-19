@@ -24,7 +24,7 @@ include_once ('config.php');
     <!-- PC -->
     <div class="pc_layout">
         <header>
-            <a href="https://혈관.com">
+            <a href="https://www.yeshazi.com">
                 <img src="<?=ST_COMMON_URL?>/ic_header_logo.svg">
             </a>
         </header>
@@ -70,7 +70,7 @@ include_once ('config.php');
             <div class="item instagram" onclick="sns_view('instagram')"><img src="<?=ST_COMMON_URL?>/img_sns_m_thumbnail2.png"></div>
             <div class="item blog" onclick="sns_view('blog')"><img src="<?=ST_COMMON_URL?>/img_sns_m_thumbnail3.png"></div>
         </div>
-        <a href="https://혈관.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
+        <a href="https://www.yeshazi.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
     </div>
 </section>
 
