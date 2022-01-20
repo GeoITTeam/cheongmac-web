@@ -110,7 +110,7 @@ img { -webkit-user-drag: none; }
     #sns_root .pc_layout .title h2 { width: 376px; height: 50px; line-height: 50px; font-size: 32px; margin-bottom: 36px; }
     #sns_root .pc_layout .title h1 { font-size: 74px; }
     #sns_root .pc_layout .title h1 .light { top: -8px; width: 66px; height: 66px; line-height: 66px; font-size: 44px; margin-right: 8px; }
-    #sns_root .pc_layout .content .menus { height: 520px; }
+    #sns_root .pc_layout .content .menus { height: 480px; }
 }
 
 @media screen and (max-width: 1760px) {
