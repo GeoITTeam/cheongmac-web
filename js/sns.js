@@ -76,7 +76,8 @@ $('.pc_layout .item').mouseenter(function () {
 $('.pc_layout .item').mouseleave(function () {
   // reset
   $('#setTitle').text('새롭게 그려내는');
-  $('#setSubject').text('청맥병원 SNS').css('color', '#111111');
+  $('#setSubject').text('').css('color', '#111111');
+  $('#setSubject').append('청맥병원 <span class="light red">S</span><span class="light yellow">N</span><span class="light green">S</span>');
   $('.pc_layout .item').addClass('active');
 });
 
