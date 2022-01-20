@@ -75,6 +75,35 @@ img { -webkit-user-drag: none; }
 #sns_root .pc_layout .content .menus .item.blog.active .bg { background-color: #09C65B; }
 #sns_root .pc_layout .content .menus .item.active .bg_icon.scale { transform: scale(1.18); }
 
+@media screen and (max-height: 1440px) {
+    /* PC GB */
+    #sns_root .pc_layout .title { margin-top: 120px; }
+    #sns_root .pc_layout .title h2 { width: 420px; height: 64px; line-height: 64px; font-size: 41px; margin-bottom: 36px; }
+    #sns_root .pc_layout .title h1 { font-size: 98px; }
+    #sns_root .pc_layout .title h1 .light { width: 96px; height: 96px; line-height: 96px; font-size: 66px; }
+    #sns_root .pc_layout .content .menus { height: 560px; }
+    #sns_root .pc_layout .content .menus .item { width: 16%; }
+    #sns_root .pc_layout .content .menus .item.instagram .bg { bottom: 34%; left: -180%; width: 270%; }
+    #sns_root .pc_layout .content .menus .item.youtube .bg { top: -42%; left: 0; width: 410%; }
+    #sns_root .pc_layout .content .menus .item.blog .bg { bottom: 38%; width: 300%; }
+    #sns_root .pc_layout .content .menus .item.instagram .bg_icon._1 { left: -68%; top: -60%; width: 90%; }
+    #sns_root .pc_layout .content .menus .item.instagram .bg_icon._2 { left: -116%; top: 38%; width: 36%; }
+    #sns_root .pc_layout .content .menus .item.instagram .bg_icon._3 { left: -84%; top: 28%; width: 39%; }
+    #sns_root .pc_layout .content .menus .item.youtube .bg_icon._1 { right: -48%; top: -24%; width: 29%; }
+    #sns_root .pc_layout .content .menus .item.youtube .bg_icon._2 { right: -220%; top: -92%; width: 35%; }
+    #sns_root .pc_layout .content .menus .item.youtube .bg_icon._3 { right: -164%; top: -56%; width: 66%; }
+    #sns_root .pc_layout .content .menus .item.blog .bg_icon._1 { right: -130%; top: 6%; width: 82%; }
+    #sns_root .pc_layout .content .menus .item.blog .bg_icon._2 { right: -110%; top: 6%; width: 64%; }
+}
+
+@media screen and (max-height: 1240px) {
+    /* PC GB */
+    #sns_root .pc_layout .title { margin-top: 108px; }
+    #sns_root .pc_layout .title h2 { width: 400px; height: 60px; line-height: 60px; font-size: 37px; margin-bottom: 36px; }
+    #sns_root .pc_layout .title h1 { font-size: 92px; }
+    #sns_root .pc_layout .title h1 .light { top: -10px; width: 80px; height: 80px; line-height: 80px; font-size: 50px; margin-right: 8px; }
+}
+
 @media screen and (max-width: 1920px) {
     /* PC GB */
     #sns_root .pc_layout .title { margin-top: 108px; }
