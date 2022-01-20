@@ -113,6 +113,15 @@ img { -webkit-user-drag: none; }
     #sns_root .pc_layout .content .menus { height: 480px; }
 }
 
+@media screen and (max-height: 980px) {
+    /* PC GB */
+    #sns_root .pc_layout .title { margin-top: 100px; }
+    #sns_root .pc_layout .title h2 { width: 340px; height: 46px; line-height: 46px; font-size: 27px; margin-bottom: 32px; }
+    #sns_root .pc_layout .title h1 { font-size: 70px; }
+    #sns_root .pc_layout .title h1 .light { top: -6px; width: 62px; height: 62px; line-height: 62px; font-size: 42px; margin-right: 8px; }
+    #sns_root .pc_layout .content .menus { height: 440px; }
+}
+
 @media screen and (max-width: 1760px) {
     /* PC GB */
     #sns_root .pc_layout .title { margin-top: 96px; }
