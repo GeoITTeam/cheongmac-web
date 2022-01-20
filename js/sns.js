@@ -32,7 +32,7 @@ $(window).load(function() {
   setTimeout(function () {
     $('.m_layout .title').addClass('active');
     $('.m_layout .item').addClass('active');
-  }, 600);
+  }, 300);
 });
 
 
