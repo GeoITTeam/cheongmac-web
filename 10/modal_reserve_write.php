@@ -61,10 +61,10 @@
                                     하지정맥류
                                 </button>
                                 <button class="mini_button">
-                                    근종색전술
+                                    동맥질환
                                 </button>
                                 <button class="mini_button">
-                                    동맥질환
+                                    근종색전술
                                 </button>
                                 <button class="mini_button">
                                     기타
