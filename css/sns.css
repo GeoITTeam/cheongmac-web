@@ -147,11 +147,20 @@ img { -webkit-user-drag: none; }
     #sns_root .pc_layout .content .menus { height: 392px; }
 }
 
+@media screen and (max-height: 840px) {
+    /* PC GB */
+    #sns_root .pc_layout .title { margin-top: 74px; }
+    #sns_root .pc_layout .title h2 { width: 272px; height: 38px; line-height: 38px; font-size: 23px; margin-bottom: 26px; }
+    #sns_root .pc_layout .title h1 { font-size: 62px; margin-bottom: 10px; }
+    #sns_root .pc_layout .title h1 .light { top: -7px; width: 56px; height: 56px; line-height: 56px; font-size: 35px; margin-right: 6px; }
+    #sns_root .pc_layout .content .menus { height: 340px; }
+}
+
 @media screen and (max-width: 1440px) {
     /* PC GB */
     #sns_root .pc_layout .title h2 { width: 260px; height: 36px; line-height: 36px; font-size: 22px; margin-bottom: 28px; }
     #sns_root .pc_layout .title h1 { font-size: 50px; }
-    #sns_root .pc_layout .title h1 .light { top: -5px; width: 52px; height: 52px; line-height: 52px; font-size: 34px; margin-right: 6px; }
+    #sns_root .pc_layout .title h1 .light { top: -5px; width: 52px; height: 52px; line-height: 52px; font-size: 35px; margin-right: 6px; }
     #sns_root .pc_layout .content .menus { height: 340px; }
 }
 
