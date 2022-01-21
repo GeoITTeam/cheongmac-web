@@ -14,10 +14,26 @@
 /* **************************************** *
  * 01) ON LOAD
  * **************************************** */
+let deviceType = ($(window).width() <= '1140') ? "m" : "pc";
+let pcInitTimer = 1000;
+let mobileInitTimer = 600;
+let isFlashStop = false;
+let flashEvent = '';
+let flashDelay = 7000;
 
 $(window).load(function() {
-  pc_light_on();
-  m_light_on();
+  if ( deviceType === "pc" ) {
+    // init
+    pc_light_on();
+    // interval
+    pc_flash_on();
+  }
+  if ( deviceType === "m" ) {
+    // init
+    m_light_on();
+    // interval
+    m_flash_on();
+  }
 });
 
 
@@ -50,6 +66,7 @@ $('.pc_layout .item').mouseenter(function () {
   $('#setTitle').text('');
   $('#setSubject').text('').css('color', colorCode);
   $('.pc_layout .item').removeClass('active');
+  isFlashStop = true;
 
   // setting
   $('#setTitle').text(setTitle);
@@ -64,6 +81,7 @@ $('.pc_layout .item').mouseleave(function () {
   $('#setSubject').text('').css('color', '#111111');
   $('#setSubject').append('청맥병원 <span class="light red active">S</span><span class="light yellow active">N</span><span class="light green active">S</span>');
   $('.pc_layout .item').addClass('active');
+  isFlashStop = false;
 });
 
 
@@ -72,37 +90,64 @@ $('.pc_layout .item').mouseleave(function () {
  * **************************************** */
 
 function pc_light_on() {
-  let pcInitTimer = 1000;
-
   setTimeout(function () {
-    $('.pc_layout .item.youtube').addClass('active');
-    $('.pc_layout .light.red').addClass('active');
+    if (!isFlashStop) {
+      $('.pc_layout .item.youtube').addClass('active');
+      $('.pc_layout .light.red').addClass('active');
+    }
   }, pcInitTimer);
   setTimeout(function () {
-    $('.pc_layout .item.instagram').addClass('active');
-    $('.pc_layout .light.yellow').addClass('active');
+    if (!isFlashStop) {
+      $('.pc_layout .item.instagram').addClass('active');
+      $('.pc_layout .light.yellow').addClass('active');
+    }
   }, pcInitTimer * 2);
   setTimeout(function () {
-    $('.pc_layout .item.blog').addClass('active');
-    $('.pc_layout .light.green').addClass('active');
+    if (!isFlashStop) {
+      $('.pc_layout .item.blog').addClass('active');
+      $('.pc_layout .light.green').addClass('active');
+    }
   }, pcInitTimer * 3);
 }
 
 function m_light_on() {
-  let mobileInitTimer = 600;
-
   setTimeout(function () {
-    $('.m_layout .item.youtube').addClass('active');
-    $('.m_layout .light.red').addClass('active');
+    if (!isFlashStop) {
+      $('.m_layout .item.youtube').addClass('active');
+      $('.m_layout .light.red').addClass('active');
+    }
   }, mobileInitTimer);
   setTimeout(function () {
-    $('.m_layout .item.instagram').addClass('active');
-    $('.m_layout .light.yellow').addClass('active');
+    if (!isFlashStop) {
+      $('.m_layout .item.instagram').addClass('active');
+      $('.m_layout .light.yellow').addClass('active');
+    }
   }, mobileInitTimer * 2);
   setTimeout(function () {
-    $('.m_layout .item.blog').addClass('active');
-    $('.m_layout .light.green').addClass('active');
+    if (!isFlashStop) {
+      $('.m_layout .item.blog').addClass('active');
+      $('.m_layout .light.green').addClass('active');
+    }
   }, mobileInitTimer * 3);
+}
+
+function pc_flash_on() {
+  flashEvent = setInterval(function () {
+    if (!isFlashStop) {
+      $('.pc_layout .item').removeClass('active');
+      $('.pc_layout .light').removeClass('active');
+      pc_light_on();
+    }
+  }, flashDelay);
+}
+
+function m_flash_on() {
+  flashEvent = setInterval(function () {
+    if (!isFlashStop) {
+      $('.m_layout .light').removeClass('active');
+      m_light_on();
+    }
+  }, flashDelay);
 }
 
 function sns_view(selectedItem) {
