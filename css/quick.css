@@ -553,7 +553,7 @@
 .quick_wrap .icon_box li:hover:after { background: #f8642a; }
 .quick_wrap .icon_box li.about:after { content: '병원안내'; }
 .quick_wrap .icon_box li.location:after { content: '오시는길'; }
-.quick_wrap .icon_box li.sns:after { content: '함께하는청맥'; }
+.quick_wrap .icon_box li.sns:after { content: '청맥SNS'; }
 .quick_wrap .icon_box li.review:after { content: '치료후기'; }
 .quick_wrap .icon_box li.doctors:after { content: '나에게맞는의료진'; }
 .quick_wrap .text_box { width: 108px; height: 57px; text-align: center; background: url("https://cheongmac.blob.core.windows.net/common/bg_quick_bg.png") center center/100% no-repeat; position: absolute; top: -41px; right: -10px; z-index: 1002; font-size: 17px; color: #ffffff; }
