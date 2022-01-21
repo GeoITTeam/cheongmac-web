@@ -2,37 +2,22 @@
  * File       : sns.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-01-19
+ * Update : 2022-01-21
  *
  * SUMMARY:
- * 01) ON READY
+ * 01) ON LOAD
  * 02) MOUSE EVENT (PC)
  * 03) FUNCTION
  */
 
 
 /* **************************************** *
- * 01) ON READY
+ * 01) ON LOAD
  * **************************************** */
 
 $(window).load(function() {
-  /* PC */
-  $('.pc_layout .title').addClass('active');
-  setTimeout(function () {
-    $('.pc_layout .item.youtube').addClass('active');
-  }, 600);
-  setTimeout(function () {
-    $('.pc_layout .item.instagram').addClass('active');
-  }, 1200);
-  setTimeout(function () {
-    $('.pc_layout .item.blog').addClass('active');
-  }, 1800);
-
-  /* MOBILE */
-  setTimeout(function () {
-    $('.m_layout .title').addClass('active');
-    $('.m_layout .item').addClass('active');
-  }, 300);
+  pc_light_on();
+  m_light_on();
 });
 
 
@@ -77,7 +62,7 @@ $('.pc_layout .item').mouseleave(function () {
   // reset
   $('#setTitle').text('새롭게 그려내는');
   $('#setSubject').text('').css('color', '#111111');
-  $('#setSubject').append('청맥병원 <span class="light red">S</span><span class="light yellow">N</span><span class="light green">S</span>');
+  $('#setSubject').append('청맥병원 <span class="light red active">S</span><span class="light yellow active">N</span><span class="light green active">S</span>');
   $('.pc_layout .item').addClass('active');
 });
 
@@ -85,6 +70,40 @@ $('.pc_layout .item').mouseleave(function () {
 /* **************************************** *
  * 03) FUNCTION
  * **************************************** */
+
+function pc_light_on() {
+  let pcInitTimer = 1000;
+
+  setTimeout(function () {
+    $('.pc_layout .item.youtube').addClass('active');
+    $('.pc_layout .light.red').addClass('active');
+  }, pcInitTimer);
+  setTimeout(function () {
+    $('.pc_layout .item.instagram').addClass('active');
+    $('.pc_layout .light.yellow').addClass('active');
+  }, pcInitTimer * 2);
+  setTimeout(function () {
+    $('.pc_layout .item.blog').addClass('active');
+    $('.pc_layout .light.green').addClass('active');
+  }, pcInitTimer * 3);
+}
+
+function m_light_on() {
+  let mobileInitTimer = 600;
+
+  setTimeout(function () {
+    $('.m_layout .item.youtube').addClass('active');
+    $('.m_layout .light.red').addClass('active');
+  }, mobileInitTimer);
+  setTimeout(function () {
+    $('.m_layout .item.instagram').addClass('active');
+    $('.m_layout .light.yellow').addClass('active');
+  }, mobileInitTimer * 2);
+  setTimeout(function () {
+    $('.m_layout .item.blog').addClass('active');
+    $('.m_layout .light.green').addClass('active');
+  }, mobileInitTimer * 3);
+}
 
 function sns_view(selectedItem) {
   let sns_link = '';

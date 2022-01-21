@@ -66,9 +66,9 @@ img { -webkit-user-drag: none; }
 #sns_root .pc_layout .content .menus .item.blog .bg_icon._2 { right: -82%; top: 10%; width: 62%; }
 
 /* ACTIVE */
-#sns_root .pc_layout .title.active h1 .light.red { background-color: #E6291E; transition-delay: .6s; }
-#sns_root .pc_layout .title.active h1 .light.yellow { background-color: #FFC93D; transition-delay: 1.2s; }
-#sns_root .pc_layout .title.active h1 .light.green { background-color: #08C45A; transition-delay: 1.8s; }
+#sns_root .pc_layout .title h1 .light.red.active { background-color: #E6291E; }
+#sns_root .pc_layout .title h1 .light.yellow.active { background-color: #FFC93D; }
+#sns_root .pc_layout .title h1 .light.green.active { background-color: #08C45A; }
 #sns_root .pc_layout .content .menus .item.instagram.active .bg { background-color: #FDD65D; }
 #sns_root .pc_layout .content .menus .item.youtube.active .bg { background-color: #E6291E; }
 #sns_root .pc_layout .content .menus .item.blog.active .bg { background-color: #09C65B; }
@@ -183,10 +183,10 @@ img { -webkit-user-drag: none; }
     #sns_root .m_layout .logo img { position: relative; left: -2px; width: 50%; }
 
     /* ACTIVE */
-    #sns_root .m_layout .title.active h1 .light.red { background-color: #E6291E; transition-delay: .6s; }
-    #sns_root .m_layout .title.active h1 .light.yellow { background-color: #FFC93D; transition-delay: 1.2s; }
-    #sns_root .m_layout .title.active h1 .light.green { background-color: #08C45A; transition-delay: 1.8s; }
-    #sns_root .m_layout .content .item.youtube.active { animation: flipInX forwards .3s; animation-delay: .6s; }
-    #sns_root .m_layout .content .item.instagram.active { animation: flipInX forwards .3s; animation-delay: 1.2s; }
-    #sns_root .m_layout .content .item.blog.active { animation: flipInX forwards .3s; animation-delay: 1.8s; }
+    #sns_root .m_layout .title h1 .light.red.active { background-color: #E6291E; }
+    #sns_root .m_layout .title h1 .light.yellow.active { background-color: #FFC93D; }
+    #sns_root .m_layout .title h1 .light.green.active { background-color: #08C45A; }
+    #sns_root .m_layout .content .item.youtube.active { animation: flipInX forwards .3s; }
+    #sns_root .m_layout .content .item.instagram.active { animation: flipInX forwards .3s; }
+    #sns_root .m_layout .content .item.blog.active { animation: flipInX forwards .3s; }
 }
