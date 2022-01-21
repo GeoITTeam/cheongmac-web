@@ -23,10 +23,12 @@ let flashDelay = 7000;
 
 $(window).load(function() {
   if ( deviceType === "pc" ) {
-    // init
-    pc_light_on();
-    // interval
-    pc_flash_on();
+    setTimeout(function () {
+      // init
+      pc_light_on();
+      // interval
+      pc_flash_on();
+    }, pcInitTimer);
   }
   if ( deviceType === "m" ) {
     // init
