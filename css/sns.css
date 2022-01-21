@@ -34,8 +34,8 @@ img { -webkit-user-drag: none; }
 /* PC GB */
 #sns_root .m_layout { display: none; }
 #sns_root .pc_layout { position: relative; z-index: 1; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
-#sns_root .pc_layout header { position: fixed; top: 0; left: 0; padding: 52px 80px; width: 100%; z-index: 5; }
-#sns_root .pc_layout header a { display: inline-block; width: 11%; }
+#sns_root .pc_layout header { position: fixed; top: 0; left: 0; padding: 58px 80px 52px 86px ; width: 100%; z-index: 5; }
+#sns_root .pc_layout header a { display: inline-block; width: 13g%; }
 #sns_root .pc_layout .title { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; margin-top: 140px; text-align: center; }
 #sns_root .pc_layout .title h2 { width: 476px; height: 70px; line-height: 70px; border-radius: 70px; background-color: #111111; color: #ffffff; margin-bottom: 40px; font-family: "Pretendard", sans-serif; font-size: 48px; font-weight: normal; opacity: 0; animation: flipInX forwards 1.6s; }
 #sns_root .pc_layout .title h1 { font-size: 114px; line-height: 1; margin-bottom: 12px; font-family: "GmarketSansBold", sans-serif; color: #111111; opacity: 0; animation: flipInX forwards 1.6s; }
