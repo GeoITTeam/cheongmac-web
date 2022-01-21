@@ -180,7 +180,7 @@ img { -webkit-user-drag: none; }
     #sns_root .m_layout .title h1 .light:last-child { margin-right: 0; }
     #sns_root .m_layout .content .item { margin-bottom: 18px; opacity: 0; }
     #sns_root .m_layout .logo { text-align: center; }
-    #sns_root .m_layout .logo img { width: 42%; }
+    #sns_root .m_layout .logo img { width: 50%; }
 
     /* ACTIVE */
     #sns_root .m_layout .title.active h1 .light.red { background-color: #E6291E; transition-delay: .6s; }
