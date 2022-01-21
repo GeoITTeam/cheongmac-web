@@ -3469,6 +3469,7 @@ body{
     border-radius: unset!important;
     width: 80%!important;
     color: #999999;
+    font-size: 14px!important;
 }
 .filelist button{
     display: inline-block;
