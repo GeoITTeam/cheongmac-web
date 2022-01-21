@@ -4,7 +4,7 @@
  * File       : reserve.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-01-12
+ * Update : 2022-01-21
  *
  * Dependency : 의료진상담 스타일
  *
@@ -23,6 +23,7 @@
  * 12) 모달상담하기 스타일 및 애니메이션
  * 13) 모달전화하기 스타일 및 애니메이션
  * 14) 모바일 전화상담 스타일
+ * 15) 파일첨부 박스 및 리스트 스타일
  */
 
 /* **************************************** *
@@ -663,7 +664,6 @@ body{
         width: calc(100% - 20px);
         margin: 0 auto 40px;
         padding: 40px;
-        height: 600px;
     }
     #counseling .modal_new_title{
         font-family: 'Noto Sans KR';
@@ -2130,6 +2130,7 @@ body{
 }
 #reserve_write_modal_wrap .full:nth-child(3) .content_miniwrap{
     height: 180px;
+    align-content: flex-end;
 }
 #reserve_write_modal_wrap .full:nth-child(4){
     height: 90px;
@@ -2168,6 +2169,7 @@ body{
 }
 #reserve_write_modal_wrap .process_content{
     margin: 8px 0;
+    position: relative;
 }
 #reserve_write_modal_wrap .process_content span{
     font-family: 'Noto Sans KR';
@@ -2201,7 +2203,8 @@ body{
 #reserve_write_modal_wrap .content_miniwrap{
     width: 400px;
     height: 120px;
-    margin-top: 16px;
+    margin-top: 6px;
+    position: relative;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -3419,5 +3422,127 @@ body{
         font-weight: 300;
         z-index: 100;
         color: #535353;
+    }
+}
+
+/* **************************************** *
+* 15) 파일첨부 박스 및 리스트 스타일
+* **************************************** */
+.filebox {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.filebox label {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: #999999;
+    cursor: pointer;
+    height: 40px;
+    width: auto!important;
+    margin: 0 auto;
+}
+.filebox input[type='file'] {
+    position: absolute;
+    width: 0;
+    height: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+}
+.filelist {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+.filelist .filelist_menu{
+    position: relative;
+    width: 100%;
+    display: flex;
+}
+.filelist input[type='text'] {
+    display: inline-block;
+    height: 28px!important;
+    padding: 4px 10px!important;
+    border: 1px solid #dddddd;
+    border-radius: unset!important;
+    width: 80%!important;
+    color: #999999;
+}
+.filelist button{
+    display: inline-block;
+    padding: 4px 20px;
+    color: #fff;
+    font-size: 14px;
+    border: 1px solid #dddddd;
+    background-color: #999999;
+    border-radius: unset!important;
+    cursor: pointer;
+    height: 28px;
+    width: 20%;
+}
+
+@media screen and (max-width: 1140px){
+    #counseling .full:nth-child(5){
+        flex-direction: column;
+    }
+    .m_filebox {
+        position: relative;
+        top: 0;
+        right: 0;
+        width: 100%;
+    }
+    .m_filebox label {
+        display: inline-block;
+        padding: 10px 20px;
+        color: #fff;
+        background-color: #999999;
+        cursor: pointer;
+        height: 40px;
+        width: 100%!important;
+        margin: 0 auto;
+    }
+    .m_filebox input[type='file'] {
+        position: absolute;
+        width: 0;
+        height: 0;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+    }
+    .m_filelist {
+        position: relative;
+        top: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .m_filelist .m_filelist_menu{
+        position: relative;
+        width: 100%;
+        display: flex;
+    }
+    .m_filelist input[type='text'] {
+        display: inline-block;
+        height: 28px!important;
+        padding: 4px 10px!important;
+        border: 1px solid #dddddd;
+        border-radius: unset!important;
+        width: 80%!important;
+        color: #999999;
+    }
+    #counseling .m_filelist button{
+        display: inline-block;
+        padding: 4px;
+        color: #fff;
+        font-size: 14px;
+        border: 1px solid #dddddd;
+        background-color: #999999;
+        border-radius: unset!important;
+        cursor: pointer;
+        height: 28px;
+        width: 20%;
+        margin: 0;
     }
 }

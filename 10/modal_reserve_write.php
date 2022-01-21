@@ -113,9 +113,31 @@
                         <div class="process_num">3</div>
                         <div class="process_content">
                             <span>내용을 작성해주세요.</span>
+                            <br>
+                            <span style="color:#F47128">(첨부파일은 문서, 이미지로 최대 3개)</span>
+                            <span class="filebox">
+                                <label for="process_input_file_multiple">파일찾기</label>
+                                <input id="process_input_file_multiple"
+                                       type="file" data-type="file" name="reserve_files[]" value="" multiple="multiple"
+                                >
+                            </span>
                             <div class="content_miniwrap">
-                            <textarea rows="3" id="counselPC_content"
-                                      class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                                <div class="filelist">
+                                     <span class="filelist_menu">
+                                         <input type="text" class="filelist_menu_input" id="filelist_menu_input1" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(1);">삭제</button>
+                                    </span>
+                                    <span class="filelist_menu">
+                                         <input type="text" class="filelist_menu_input" id="filelist_menu_input2" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(3);">삭제</button>
+                                    </span>
+                                    <span class="filelist_menu">
+                                         <input type="text" class="filelist_menu_input" id="filelist_menu_input3" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(3);">삭제</button>
+                                    </span>
+                                </div>
+                                <textarea rows="3" id="counselPC_content"
+                                          class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
                             </div>
                         </div>
                     </div>

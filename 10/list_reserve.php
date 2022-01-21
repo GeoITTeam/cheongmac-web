@@ -131,6 +131,28 @@ include_once('module_reserve.php');
                                               class="counsel_content" name="post_content"
                                               placeholder="내용"></textarea>
                             </div>
+                            <div class="full">
+                                <span class="m_filebox">
+                                    <label for="m_process_input_file_multiple">파일찾기 (첨부파일은 문서, 이미지로 최대 3개)</label>
+                                    <input id="m_process_input_file_multiple"
+                                           type="file" data-type="file" name="m_reserve_files[]" value="" multiple="multiple"
+                                    >
+                                </span>
+                                <div class="m_filelist">
+                                     <span class="m_filelist_menu">
+                                         <input type="text" class="m_filelist_menu_input" id="m_filelist_menu_input1" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(1);">삭제</button>
+                                    </span>
+                                    <span class="m_filelist_menu">
+                                         <input type="text" class="m_filelist_menu_input" id="m_filelist_menu_input2" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(3);">삭제</button>
+                                    </span>
+                                    <span class="m_filelist_menu">
+                                         <input type="text" class="m_filelist_menu_input" id=m_filelist_menu_input3" readonly="readonly">
+                                         <button type="button" onclick="filelist_menu_delete(3);">삭제</button>
+                                    </span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                     <div id="tel">
