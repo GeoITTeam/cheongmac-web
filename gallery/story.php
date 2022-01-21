@@ -4,7 +4,7 @@ include_once('modal_gvideo.php');
 
 $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
-$preparing = true;
+$preparing = false;
 ?>
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/gallery.css"/>
