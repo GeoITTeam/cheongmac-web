@@ -1,4 +1,97 @@
 <script>
+    function fileUpload(fileId){
+        let checkUpload = document.getElementById(fileId);
+
+        for(let i = 0; i < checkUpload.files.length; i++){
+            let file = checkUpload.files[i];
+            const formData = new FormData();
+            formData.append('file', file);
+
+            axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData,  {
+                headers: {
+                    'Content-Type': 'multipart/form-data',
+                }
+            })
+                .then((res) => {
+
+                })
+                .catch((err) => {
+                    console.log(err);
+                    filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                });
+
+        }
+    }
+    function reserveWriteSubmit(target){
+
+        axios
+            .post('<?=BACKEND_PAGE2?>/reservations', target, {
+                headers: {
+                    accept: 'application/json',
+                },
+            })
+            .then((res) => {
+                // 값 초기화
+                goCounselPCClear();
+
+                let modal_wrap = document.getElementById('modal_wrap');
+                let modal_counseling = document.getElementById('modal_counseling');
+
+                modal_wrap.style.display = 'none';
+                modal_counseling.style.display = 'none';
+                alt_title.innerText = "의료진 상담 문의";
+
+                alt_check.onclick = function() {
+                    alt_modal.style.display = 'none';
+                    reserve_close('reserve_write_modal_wrap');
+                    reserveList(1);
+                };
+
+                alt_msg[1].innerHTML = "상담 문의가 완료되었습니다!";
+                alt_modal.style.display = 'block';
+
+                // 구글 분석 코드 추가
+                gtag('event', 'conversion', {'send_to': 'AW-347822477/EML2CJucgoEDEI2z7aUB'});
+                gtag('event', 'click_write_online');
+
+            })
+            .catch((err) => {
+                console.log(err);
+            });
+    }
+    function m_reserveWriteSubmit(target){
+
+        axios
+            .post('<?=BACKEND_PAGE2?>/reservations', target, {
+                headers: {
+                    accept: 'application/json',
+                },
+            })
+            .then((res) => {
+                // 값 초기화
+                goCounselClear();
+
+                alt_title.innerText = "의료진 상담 문의";
+
+                alt_check.onclick = function() {
+                    reserveList(1);
+                    reserve_close('counseling');
+                    alt_modal.style.display = 'none';
+                };
+                alt_msg[1].innerHTML = "상담 문의가 완료되었습니다!";
+                alt_modal.style.display = 'block';
+
+                // 구글 분석 코드 추가
+                gtag('event', 'conversion', {'send_to': 'AW-347822477/EML2CJucgoEDEI2z7aUB'});
+                gtag('event', 'click_write_online');
+
+            })
+            .catch((err) => {
+                console.log(err);
+            });
+    }
+</script>
+<script>
 
     function reserveList(num){
         // 필수 변환 인자
@@ -276,7 +369,6 @@
                     "   </p>" +
                     "   <div class=\"text_cont\">" +
                     "       <div class=\"cont_scroll\">" + dataActive.contents + "</div>" +
-                    "   </div>" +
                     "   <p class=\"btn_center\">";
 
                 <?php
@@ -579,43 +671,138 @@
                 // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
                 counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
 
-                let target = {
-                    "subject": counsel_title,
-                    "userName": counsel_username,
-                    "userHP": counsel_usertel,
-                    "contents": counsel_content,
-                    "isPublic": counsel_radio,
-                    "password": counsel_passwd
-                };
+                if(counsel_passwd == 'd41d8cd98f00b204e9800998ecf8427e'){
+                    consel_passwd = '';
+                }
 
-                axios
-                    .post('<?=BACKEND_PAGE2?>/reservations', target, {
+                let connsel_attachments = document.getElementById('process_input_file_multiple');
+                let target;
+
+                if(connsel_attachments.files.length > 0){
+
+                    let file = connsel_attachments.files[0];
+                    const formData = new FormData();
+                    formData.append('file', file);
+
+                    axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData,  {
                         headers: {
-                            accept: 'application/json',
-                        },
+                            'Content-Type': 'multipart/form-data',
+                        }
                     })
-                    .then((res) => {
-                        // 값 초기화
-                        goCounselClear();
+                        .then((res) => {
+                            if(connsel_attachments.files.length > 1){
+                                let file1 = connsel_attachments.files[1];
+                                const formData1 = new FormData();
+                                formData1.append('file', file1);
 
-                        alt_title.innerText = "의료진 상담 문의";
+                                axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData1,  {
+                                    headers: {
+                                        'Content-Type': 'multipart/form-data',
+                                    }
+                                })
+                                .then((res1) => {
+                                    if(connsel_attachments.files.length > 2){
+                                        let file2 = connsel_attachments.files[2];
+                                        const formData2 = new FormData();
+                                        formData2.append('file', file2);
 
-                        alt_check.onclick = function() {
-                            reserveList(1);
-                            reserve_close('counseling');
-                            alt_modal.style.display = 'none';
-                        };
-                        alt_msg[1].innerHTML = "상담 문의가 완료되었습니다!";
-                        alt_modal.style.display = 'block';
+                                        axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData2,  {
+                                            headers: {
+                                                'Content-Type': 'multipart/form-data',
+                                            }
+                                        })
+                                        .then((res2) => {
 
-                        // 구글 분석 코드 추가
-                        gtag('event', 'conversion', {'send_to': 'AW-347822477/EML2CJucgoEDEI2z7aUB'});
-                        gtag('event', 'click_write_online');
+                                            target = {
+                                                "subject": counsel_title,
+                                                "userName": counsel_username,
+                                                "userHP": counsel_usertel,
+                                                "contents": counsel_content,
+                                                "isPublic": counsel_radio,
+                                                "password": counsel_passwd,
+                                                "attachments": [
+                                                    {
+                                                        "fileName": res.data.fileName,
+                                                        "blobUrl": res.data.blobUrl,
+                                                    },
+                                                    {
+                                                        "fileName": res1.data.fileName,
+                                                        "blobUrl": res1.data.blobUrl,
+                                                    },
+                                                    {
+                                                        "fileName": res2.data.fileName,
+                                                        "blobUrl": res2.data.blobUrl,
+                                                    },
+                                                ],
+                                            };
+                                            m_reserveWriteSubmit(target);
+                                        })
+                                        .catch((err) => {
+                                            console.log(err);
+                                            m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                                        });
 
-                    })
-                    .catch((err) => {
-                        console.log(err);
-                    });
+                                    }else{
+                                        target = {
+                                            "subject": counsel_title,
+                                            "userName": counsel_username,
+                                            "userHP": counsel_usertel,
+                                            "contents": counsel_content,
+                                            "isPublic": counsel_radio,
+                                            "password": counsel_passwd,
+                                            "attachments": [
+                                                {
+                                                    "fileName": res.data.fileName,
+                                                    "blobUrl": res.data.blobUrl,
+                                                },
+                                                {
+                                                    "fileName": res1.data.fileName,
+                                                    "blobUrl": res1.data.blobUrl,
+                                                },
+                                            ],
+                                        };
+                                        m_reserveWriteSubmit(target);
+                                    }
+                                })
+                                .catch((err) => {
+                                    console.log(err);
+                                    m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                                });
+                            }else{
+                                target = {
+                                    "subject": counsel_title,
+                                    "userName": counsel_username,
+                                    "userHP": counsel_usertel,
+                                    "contents": counsel_content,
+                                    "isPublic": counsel_radio,
+                                    "password": counsel_passwd,
+                                    "attachments": [
+                                        {
+                                            "fileName": res.data.fileName,
+                                            "blobUrl": res.data.blobUrl,
+                                        },
+                                    ],
+                                };
+                                m_reserveWriteSubmit(target);
+                            }
+                        })
+                        .catch((err) => {
+                            console.log(err);
+                            m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                        });
+
+                }else{
+                    target = {
+                        "subject": counsel_title,
+                        "userName": counsel_username,
+                        "userHP": counsel_usertel,
+                        "contents": counsel_content,
+                        "isPublic": counsel_radio,
+                        "password": counsel_passwd
+                    };
+                }
+
+                m_reserveWriteSubmit(target);
 
             }, error: function (err) {
                 console.log(err);
@@ -641,7 +828,12 @@
             },
             success: function (data) {
 
-                counsel_passwd = data;
+                // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
+                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
+
+                if(counsel_passwd == 'd41d8cd98f00b204e9800998ecf8427e'){
+                    consel_passwd = '';
+                }
 
                 // isPublic true
                 let isPublic = true;
@@ -649,49 +841,135 @@
                     isPublic = false;
                 }
 
-                let target = {
-                    "subject": counsel_title,
-                    "userName": counsel_username,
-                    "userHP": counsel_usertel,
-                    "contents": counsel_content,
-                    "isPublic": isPublic,
-                    "password": counsel_passwd
-                };
+                let connsel_attachments = document.getElementById('process_input_file_multiple');
+                let target;
 
-                axios
-                    .post('<?=BACKEND_PAGE2?>/reservations', target, {
+
+                if(connsel_attachments.files.length > 0){
+
+                    let file = connsel_attachments.files[0];
+                    const formData = new FormData();
+                    formData.append('file', file);
+
+                    axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData,  {
                         headers: {
-                            accept: 'application/json',
-                        },
+                            'Content-Type': 'multipart/form-data',
+                        }
                     })
-                    .then((res) => {
-                        // 값 초기화
-                        goCounselPCClear();
+                        .then((res) => {
+                            if(connsel_attachments.files.length > 1){
+                                let file1 = connsel_attachments.files[1];
+                                const formData1 = new FormData();
+                                formData1.append('file', file1);
 
-                        let modal_wrap = document.getElementById('modal_wrap');
-                        let modal_counseling = document.getElementById('modal_counseling');
+                                axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData1,  {
+                                    headers: {
+                                        'Content-Type': 'multipart/form-data',
+                                    }
+                                })
+                                    .then((res1) => {
+                                        if(connsel_attachments.files.length > 2){
+                                            let file2 = connsel_attachments.files[2];
+                                            const formData2 = new FormData();
+                                            formData2.append('file', file2);
 
-                        modal_wrap.style.display = 'none';
-                        modal_counseling.style.display = 'none';
-                        alt_title.innerText = "의료진 상담 문의";
+                                            axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData2,  {
+                                                headers: {
+                                                    'Content-Type': 'multipart/form-data',
+                                                }
+                                            })
+                                                .then((res2) => {
 
-                        alt_check.onclick = function() {
-                            alt_modal.style.display = 'none';
-                            reserve_close('reserve_write_modal_wrap');
-                            reserveList(1);
-                        };
+                                                    target = {
+                                                        "subject": counsel_title,
+                                                        "userName": counsel_username,
+                                                        "userHP": counsel_usertel,
+                                                        "contents": counsel_content,
+                                                        "isPublic": counsel_radio,
+                                                        "password": counsel_passwd,
+                                                        "attachments": [
+                                                            {
+                                                                "fileName": res.data.fileName,
+                                                                "blobUrl": res.data.blobUrl,
+                                                            },
+                                                            {
+                                                                "fileName": res1.data.fileName,
+                                                                "blobUrl": res1.data.blobUrl,
+                                                            },
+                                                            {
+                                                                "fileName": res2.data.fileName,
+                                                                "blobUrl": res2.data.blobUrl,
+                                                            },
+                                                        ],
+                                                    };
+                                                    reserveWriteSubmit(target);
+                                                })
+                                                .catch((err) => {
+                                                    console.log(err);
+                                                    filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                                                });
 
-                        alt_msg[1].innerHTML = "상담 문의가 완료되었습니다!";
-                        alt_modal.style.display = 'block';
+                                        }else{
+                                            target = {
+                                                "subject": counsel_title,
+                                                "userName": counsel_username,
+                                                "userHP": counsel_usertel,
+                                                "contents": counsel_content,
+                                                "isPublic": counsel_radio,
+                                                "password": counsel_passwd,
+                                                "attachments": [
+                                                    {
+                                                        "fileName": res.data.fileName,
+                                                        "blobUrl": res.data.blobUrl,
+                                                    },
+                                                    {
+                                                        "fileName": res1.data.fileName,
+                                                        "blobUrl": res1.data.blobUrl,
+                                                    },
+                                                ],
+                                            };
+                                            reserveWriteSubmit(target);
+                                        }
+                                    })
+                                    .catch((err) => {
+                                        console.log(err);
+                                        filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                                    });
+                            }else{
+                                target = {
+                                    "subject": counsel_title,
+                                    "userName": counsel_username,
+                                    "userHP": counsel_usertel,
+                                    "contents": counsel_content,
+                                    "isPublic": counsel_radio,
+                                    "password": counsel_passwd,
+                                    "attachments": [
+                                        {
+                                            "fileName": res.data.fileName,
+                                            "blobUrl": res.data.blobUrl,
+                                        },
+                                    ],
+                                };
+                                reserveWriteSubmit(target);
+                            }
+                        })
+                        .catch((err) => {
+                            console.log(err);
+                            filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
+                        });
 
-                        // 구글 분석 코드 추가
-                        gtag('event', 'conversion', {'send_to': 'AW-347822477/EML2CJucgoEDEI2z7aUB'});
-                        gtag('event', 'click_write_online');
+                }else{
+                    target = {
+                        "subject": counsel_title,
+                        "userName": counsel_username,
+                        "userHP": counsel_usertel,
+                        "contents": counsel_content,
+                        "isPublic": counsel_radio,
+                        "password": counsel_passwd
+                    };
+                }
 
-                    })
-                    .catch((err) => {
-                        console.log(err);
-                    });
+                reserveWriteSubmit(target);
 
 
             }, error: function (err) {
@@ -2030,4 +2308,3 @@
         obj.value = checkValue;
     }
 </script>
-
