@@ -1005,6 +1005,7 @@
                 counsel_usertel = $('#counseling input[name=post_usertel]').val();
                 counsel_content = $('#counseling textarea[name=post_content]').val();
                 alt_title.innerText = "의료진 상담 문의";
+                break;
             // 전화상담
             case 2:
                 counsel_username = $('#counseling #tel input[name=m_inputbox1_input').val();
