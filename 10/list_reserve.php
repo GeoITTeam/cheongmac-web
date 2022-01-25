@@ -129,16 +129,15 @@ include_once('module_reserve.php');
                             <div class="full">
                                     <textarea rows="3" id="counsel_content"
                                               class="counsel_content" name="post_content"
-                                              placeholder="내용"></textarea>
+                                              placeholder="내용(첨부파일은 최대 3개까지 가능)"></textarea>
                             </div>
                             <div class="full">
-                                <span class="m_filebox">
-                                    <label for="m_process_input_file_multiple">파일찾기 (첨부파일은 문서, 이미지로 최대 3개)</label>
+                                <div class="m_filebox">
+                                    <label for="m_process_input_file_multiple">파일찾기</label>
                                     <input id="m_process_input_file_multiple"
                                            type="file" data-type="file" name="m_reserve_files[]" value="" multiple="multiple"
                                     >
-                                </span>
-                                <div id="m_filelist" class="m_filelist">
+                                    <div id="m_filelist" class="m_filelist"></div>
                                 </div>
                             </div>
                         </div>
@@ -456,6 +455,7 @@ include_once('module_reserve.php');
             renderHtml += '' +
                 '<span class="m_filelist_menu">' +
                 '<input type="text" class="m_filelist_menu_input" id="m_filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ files[i].name + '">' +
+                '<span class="m_filelist_menu_span" id="m_filelist_menu_span' + (i + 1) + '">' + formatBytes(files[i].size) + '</span>' +
                 '<button type="button" onclick="m_filelist_menu_delete('+ (i + 1) +');">삭제</button>' +
                 '</span>';
         }

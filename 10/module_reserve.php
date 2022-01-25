@@ -1,4 +1,15 @@
 <script>
+    function formatBytes(bytes, decimals = 2) {
+        if (bytes === 0) {
+            return '0 Bytes';
+        }
+        const k = 1024;
+        const dm = decimals < 0 ? 0 : decimals;
+        const sizes = ['Bytes', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'];
+        const i = Math.floor(Math.log(bytes) / Math.log(k));
+        return parseFloat((bytes / Math.pow(k, i)).toFixed(dm)) + ' ' + sizes[i];
+    }
+
     function fileUpload(fileId){
         let checkUpload = document.getElementById(fileId);
 
@@ -368,8 +379,18 @@
                     "       <span id=\"data_hit\" class=\"data_hit\">조회수 "+ dataActive.hits +"</span>" +
                     "   </p>" +
                     "   <div class=\"text_cont\">" +
-                    "       <div class=\"cont_scroll\">" + dataActive.contents + "</div>" +
-                    "   <p class=\"btn_center\">";
+                    "       <div class=\"cont_scroll\">" + dataActive.contents + "</div>";
+
+                if(dataActive.attachments.length >= 0){
+                    insertData += "<div class=\"cont_attactments\">";
+                    /*for(let i = 0; i < dataActive.attachments.length; i++){
+                        insertData += "<a class=\"attactment_name\" href=\"" + dataActive.attachments[i].blobUrl +"\">" + dataActive.attachments[i].fileName + "</a>";
+                    }*/
+                    insertData += "<a class=\"attactment_name\" href=\"https://cheongmac.blob.core.windows.net/attachment-counsel/1643024613438_%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202022-01-14%20%EC%98%A4%ED%9B%84%203.46.03.png\">첨부파일명: 메롱.png</a>";
+                    insertData += "</div>";
+                }
+
+                insertData += "<p class=\"btn_center\">";
 
                 <?php
                 if ( $_SESSION['user_type'] == 'admin' || $_SESSION['user_type'] == 'manager') {
@@ -380,8 +401,7 @@
                 }
                 ?>
 
-                insertData += "" +
-                    "   </p>" ;
+                insertData += "</p>";
                 insertData += "</div>";
 
 
@@ -670,10 +690,6 @@
             success: function (data) {
                 // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
                 counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
-
-                if(counsel_passwd == 'd41d8cd98f00b204e9800998ecf8427e'){
-                    consel_passwd = '';
-                }
 
                 let connsel_attachments = document.getElementById('process_input_file_multiple');
                 let target;
