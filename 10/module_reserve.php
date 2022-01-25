@@ -72,6 +72,8 @@
     }
     function m_reserveWriteSubmit(target){
 
+        console.log(target);
+
         axios
             .post('<?=BACKEND_PAGE2?>/reservations', target, {
                 headers: {
@@ -381,12 +383,20 @@
                     "   <div class=\"text_cont\">" +
                     "       <div class=\"cont_scroll\">" + dataActive.contents + "</div>";
 
-                if(dataActive.attachments.length >= 0){
+                if(dataActive.attachments.length > 0){
                     insertData += "<div class=\"cont_attactments\">";
-                    /*for(let i = 0; i < dataActive.attachments.length; i++){
-                        insertData += "<a class=\"attactment_name\" href=\"" + dataActive.attachments[i].blobUrl +"\">" + dataActive.attachments[i].fileName + "</a>";
-                    }*/
-                    insertData += "<a class=\"attactment_name\" href=\"https://cheongmac.blob.core.windows.net/attachment-counsel/1643024613438_%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202022-01-14%20%EC%98%A4%ED%9B%84%203.46.03.png\">첨부파일명: 메롱.png</a>";
+                    for(let i = 0; i < dataActive.attachments.length; i++){
+                        insertData += "<a class=\"attactment_name\" " +
+                            "href=\"" + dataActive.attachments[i].blobUrl +"\" " +
+                            "download=\"" + dataActive.attachments[i].fileName +"\">" +
+                            "<div class=\"name_tag\">" +
+                            "<input type=\"text\" class=\"tag_fileName\" value=\"" + dataActive.attachments[i].fileName + "\" />" +
+                            "<span class=\"tag_fileSize\">" + formatBytes(dataActive.attachments[i].fileSizeBytes) + "</span>" +
+                            "</div>" +
+                            "<span class=\"name_button\"" + "</span>" +
+                            "</a>";
+                    }
+
                     insertData += "</div>";
                 }
 
@@ -691,7 +701,7 @@
                 // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
                 counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
 
-                let connsel_attachments = document.getElementById('process_input_file_multiple');
+                let connsel_attachments = document.getElementById('m_process_input_file_multiple');
                 let target;
 
                 if(connsel_attachments.files.length > 0){
@@ -740,14 +750,17 @@
                                                     {
                                                         "fileName": res.data.fileName,
                                                         "blobUrl": res.data.blobUrl,
+                                                        "fileSizeBytes": res.data.fileSizeBytes,
                                                     },
                                                     {
                                                         "fileName": res1.data.fileName,
                                                         "blobUrl": res1.data.blobUrl,
+                                                        "fileSizeBytes": res1.data.fileSizeBytes,
                                                     },
                                                     {
                                                         "fileName": res2.data.fileName,
                                                         "blobUrl": res2.data.blobUrl,
+                                                        "fileSizeBytes": res2.data.fileSizeBytes,
                                                     },
                                                 ],
                                             };
@@ -770,10 +783,12 @@
                                                 {
                                                     "fileName": res.data.fileName,
                                                     "blobUrl": res.data.blobUrl,
+                                                    "fileSizeBytes": res.data.fileSizeBytes,
                                                 },
                                                 {
                                                     "fileName": res1.data.fileName,
                                                     "blobUrl": res1.data.blobUrl,
+                                                    "fileSizeBytes": res1.data.fileSizeBytes,
                                                 },
                                             ],
                                         };
@@ -796,6 +811,7 @@
                                         {
                                             "fileName": res.data.fileName,
                                             "blobUrl": res.data.blobUrl,
+                                            "fileSizeBytes": res.data.fileSizeBytes,
                                         },
                                     ],
                                 };
@@ -816,9 +832,9 @@
                         "isPublic": counsel_radio,
                         "password": counsel_passwd
                     };
-                }
 
-                m_reserveWriteSubmit(target);
+                    m_reserveWriteSubmit(target);
+                }
 
             }, error: function (err) {
                 console.log(err);
@@ -907,14 +923,17 @@
                                                             {
                                                                 "fileName": res.data.fileName,
                                                                 "blobUrl": res.data.blobUrl,
+                                                                "fileSizeBytes": res.data.fileSizeBytes,
                                                             },
                                                             {
                                                                 "fileName": res1.data.fileName,
                                                                 "blobUrl": res1.data.blobUrl,
+                                                                "fileSizeBytes": res1.data.fileSizeBytes,
                                                             },
                                                             {
                                                                 "fileName": res2.data.fileName,
                                                                 "blobUrl": res2.data.blobUrl,
+                                                                "fileSizeBytes": res2.data.fileSizeBytes,
                                                             },
                                                         ],
                                                     };
@@ -937,10 +956,12 @@
                                                     {
                                                         "fileName": res.data.fileName,
                                                         "blobUrl": res.data.blobUrl,
+                                                        "fileSizeBytes": res.data.fileSizeBytes,
                                                     },
                                                     {
                                                         "fileName": res1.data.fileName,
                                                         "blobUrl": res1.data.blobUrl,
+                                                        "fileSizeBytes": res1.data.fileSizeBytes,
                                                     },
                                                 ],
                                             };
@@ -963,6 +984,7 @@
                                         {
                                             "fileName": res.data.fileName,
                                             "blobUrl": res.data.blobUrl,
+                                            "fileSizeBytes": res.data.fileSizeBytes,
                                         },
                                     ],
                                 };
@@ -983,9 +1005,9 @@
                         "isPublic": counsel_radio,
                         "password": counsel_passwd
                     };
-                }
 
-                reserveWriteSubmit(target);
+                    reserveWriteSubmit(target);
+                }
 
 
             }, error: function (err) {
@@ -1308,6 +1330,7 @@
                 counsel_usertel = $('#counseling input[name=post_usertel]').val();
                 counsel_content = $('#counseling textarea[name=post_content]').val();
                 alt_title.innerText = "의료진 상담 문의";
+                break;
             // 전화상담
             case 2:
                 counsel_username = $('#counseling #tel input[name=m_inputbox1_input').val();

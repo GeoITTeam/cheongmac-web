@@ -3520,6 +3520,51 @@ body{
     width: 15px;
     position: absolute;
 }
+/* 다운로드 첨부물 확인*/
+.cont_attactments{
+    display: flex;
+    align-items: center;
+}
+.cont_attactments .attactment_name {
+    display: flex;
+    border: 1px solid #DDDDDD;
+    width: calc(100% - 40px);
+    height: calc(100% - 40px);
+    max-width: 260px;
+    max-height: 60px;
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.cont_attactments .name_tag{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Pretendard';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0.05em;
+    color: #333333;
+    position: relative;
+    width: calc(100% - 40px);
+}
+.cont_attactments .name_tag input[type='text'] {
+    width: 100%;
+    border: unset;
+}
+.cont_attactments .name_tag .tag_fileSize{
+    font-weight: 300;
+    font-size: 14px;
+    color: #949494;
+}
+
+.cont_attactments .name_button{
+    width: 20px;
+    height: 24px;
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_reserve_download.svg') center center/cover no-repeat;
+}
 
 @media screen and (max-width: 1140px){
     #counseling .full:nth-child(5){
@@ -3621,5 +3666,13 @@ body{
         transform: rotate(135deg);
         width: 15px;
         position: absolute;
+    }
+    .cont_attactments{
+        flex-direction: column;
+    }
+    .cont_attactments .attactment_name {
+        width: calc(100% - 20px);
+        height: calc(100% - 20px);
+        margin: 10px;
     }
 }
