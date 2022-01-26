@@ -517,9 +517,11 @@
         let renderHtml = "";
         $('#filelist').html(renderHtml);
         for(i = 0; i < files.length; i++){
+            let fileNameArr = files[i].name.split('.');
+            fileNameArr[0] = fileNameArr[0].substr(0,20) + '...';
             renderHtml += '' +
                 '<span class="filelist_menu">' +
-                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ files[i].name + '">' +
+                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ "[" + fileNameArr[fileNameArr.length - 1] + "] " +  fileNameArr[0] + '">' +
                 '<span class="filelist_menu_span" id="filelist_menu_span' + (i + 1) + '">' + formatBytes(files[i].size) + '</span>' +
                 '<button type="button" onclick="filelist_menu_delete('+ (i + 1) +');"></button>' +
                 '</span>';
