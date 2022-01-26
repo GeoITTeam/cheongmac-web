@@ -386,11 +386,15 @@
                 if(dataActive.attachments.length > 0){
                     insertData += "<div class=\"cont_attactments\">";
                     for(let i = 0; i < dataActive.attachments.length; i++){
+
+                        let fileNameArr = dataActive.attachments[i].fileName.split('.');
+                        fileNameArr[0] = fileNameArr[0].substr(0,20) + '...';
+
                         insertData += "<a class=\"attactment_name\" " +
                             "href=\"" + dataActive.attachments[i].blobUrl +"\" " +
-                            "download=\"" + dataActive.attachments[i].fileName +"\">" +
+                            "download=\"" + dataActive.attachments[i].fileName + "\">" +
                             "<div class=\"name_tag\">" +
-                            "<input type=\"text\" class=\"tag_fileName\" value=\"" + dataActive.attachments[i].fileName + "\" />" +
+                            "<input type=\"text\" class=\"tag_fileName\" value=\"" + "[" + fileNameArr[fileNameArr.length - 1] + "] " +  fileNameArr[0] + "\" />" +
                             "<span class=\"tag_fileSize\">" + formatBytes(dataActive.attachments[i].fileSizeBytes) + "</span>" +
                             "</div>" +
                             "<span class=\"name_button\"" + "</span>" +

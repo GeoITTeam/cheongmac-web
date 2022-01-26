@@ -3524,6 +3524,7 @@ body{
 .cont_attactments{
     display: flex;
     align-items: center;
+    justify-content: center;
 }
 .cont_attactments .attactment_name {
     display: flex;
