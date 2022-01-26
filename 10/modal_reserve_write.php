@@ -113,9 +113,17 @@
                         <div class="process_num">3</div>
                         <div class="process_content">
                             <span>내용을 작성해주세요.</span>
+                            <span style="font-size: 16px; color:#F47128">(첨부파일은 최대 3개)</span>
                             <div class="content_miniwrap">
-                            <textarea rows="3" id="counselPC_content"
-                                      class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                                <textarea rows="3" id="counselPC_content"
+                                          class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                            </div>
+                            <div class="filebox">
+                                <label for="process_input_file_multiple">파일첨부</label>
+                                <input id="process_input_file_multiple"
+                                       type="file" data-type="file" name="reserve_files[]" value="" multiple="multiple"
+                                >
+                                <div id="filelist" class="filelist"></div>
                             </div>
                         </div>
                     </div>
@@ -435,5 +443,145 @@
 
         });
 
+    });
+</script>
+<script>
+    function filelist_menu_alert(message){
+        alt_title.innerText = "의료진 상담 문의";
+        $('#process_input_file_multiple').val('');
+        alt_check.onclick = function() {
+            alt_modal.style.display = 'none';
+        };
+        alt_msg[1].innerHTML = message;
+        alt_modal.style.display = 'block';
+        return true;
+    }
+
+    function filelist_menu_render(){
+        let files = document.getElementById('process_input_file_multiple').files;
+        let renderHtml = "";
+        $('#filelist').html(renderHtml);
+        for(i = 0; i < files.length; i++){
+            renderHtml += '' +
+                '<span class="filelist_menu">' +
+                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ files[i].name + '">' +
+                '<button type="button" onclick="filelist_menu_delete('+ (i + 1) +');">삭제</button>' +
+                '</span>';
+        }
+        switch(files.length){
+            case 1:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 1)');
+                break;
+            case 2:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 2)');
+                break;
+            case 3:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 3)');
+                break;
+            default:
+                $('#reserve_write_modal_wrap textarea').css('height','');
+
+        }
+        $('#filelist').html(renderHtml);
+
+    }
+
+    function filelist_menu_delete(num){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        var dt = new DataTransfer()
+        for (let i = 0; i < files.length; i++) {
+            let file = files[i]
+            if (num - 1 !== i){
+                dt.items.add(file)
+            }
+        }
+
+        document.getElementById('process_input_file_multiple').files = dt.files;
+
+        filelist_menu_render();
+    }
+    function filelist_menu_alert(message){
+        alt_title.innerText = "의료진 상담 문의";
+        $('#process_input_file_multiple').val('');
+        alt_check.onclick = function() {
+            alt_modal.style.display = 'none';
+        };
+        alt_msg[1].innerHTML = message;
+        alt_modal.style.display = 'block';
+        return true;
+    }
+
+    function filelist_menu_render(){
+        let files = document.getElementById('process_input_file_multiple').files;
+        let renderHtml = "";
+        $('#filelist').html(renderHtml);
+        for(i = 0; i < files.length; i++){
+            renderHtml += '' +
+                '<span class="filelist_menu">' +
+                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ files[i].name + '">' +
+                '<span class="filelist_menu_span" id="filelist_menu_span' + (i + 1) + '">' + formatBytes(files[i].size) + '</span>' +
+                '<button type="button" onclick="filelist_menu_delete('+ (i + 1) +');"></button>' +
+                '</span>';
+        }
+        $('#filelist').html(renderHtml);
+
+    }
+
+    function filelist_menu_delete(num){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        let dt = new DataTransfer()
+        for (let i = 0; i < files.length; i++) {
+            let file = files[i]
+            if (num - 1 !== i){
+                dt.items.add(file)
+            }
+        }
+
+        document.getElementById('process_input_file_multiple').files = dt.files;
+
+        filelist_menu_render();
+    }
+
+    function filelist_menu_insert(){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        // 파일첨부 금지
+        if(files.length > 3){
+            filelist_menu_alert('3개를 초과하는 파일을 첨부할 수 없습니다!');
+            return false;
+        }
+
+        // 파일첨부 하기
+        filelist_menu_render();
+
+        return true;
+    }
+
+    $(document).ready(function(){
+        $('#process_input_file_multiple').on('change',function(e){
+            filelist_menu_insert();
+        });
+    });
+    function filelist_menu_insert(){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        // 파일첨부 금지
+        if(files.length > 3){
+            filelist_menu_alert('3개를 초과하는 파일을 첨부할 수 없습니다!');
+            return false;
+        }
+
+        // 파일첨부 하기
+        filelist_menu_render();
+
+        return true;
+    }
+
+    $(document).ready(function(){
+        $('#process_input_file_multiple').on('change',function(){
+            filelist_menu_insert();
+        });
     });
 </script>
