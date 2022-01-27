@@ -22,7 +22,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 </div>
                 <div class="swiper-slide">
                     <div class="content menu">
-                        <div class="story" onclick="detail_view('story', '1')">
+                        <div class="story" onclick="pcDetailView('story')">
                             <h1>STORY</h1>
                             <p>청맥은 다양한 문화가치를
                                 환우분들과 공유하고자 합니다.</p>
@@ -30,7 +30,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
                         </div>
-                        <div class="works" onclick="detail_view('work', '1')">
+                        <div class="works" onclick="pcDetailView('works')">
                             <h1>WORKS</h1>
                             <p>현재 전시 중인 작품과
                                 작품해설을 안내드립니다.</p>
@@ -38,8 +38,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
                         </div>
-                        <div class="artist" onclick="detail_view('artist', '1')">
-                            <h1>ARTIST</h1>
+                        <div class="artist" onclick="pcDetailView('artists')">
+                            <h1>ARTISTS</h1>
                             <p>청맥갤러리와
                                 함께하는 작가들을 소개합니다.</p>
                             <span class="more_btn"></span>
@@ -69,13 +69,13 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     <div class="swiper m_slide_intro_story">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <div class="item slide_1" onclick="detail_view('story', '0')">
+                                <div class="item slide_1" onclick="mDetailView('story', 0)">
                                     <p class="title">Story</p>
                                     <p class="desc">박용범 원장 : 청맥 갤러리 기념사</p>
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="item slide_2" onclick="detail_view('story', '1')">
+                                <div class="item slide_2" onclick="mDetailView('story', 1)">
                                     <p class="title">Story</p>
                                     <p class="desc">청맥병원 속 ‘웃는얼굴’</p>
                                 </div>
@@ -106,69 +106,120 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 <script type="text/javascript" src="/js/gallery.js"></script>
 <script>
     /* **************************************** *
-     * 01) INIT
-     * **************************************** */
-    $('#header').addClass('transparent');
-
-    /* **************************************** *
-     * 02) ON READY
+     * 01) ON READY
      * **************************************** */
     $(document).ready(function () {
-        m_ios_check();
+        $('#header').addClass('transparent');
+
+        // init ( m )
+        if ( deviceType === 'm' ) {
+            mIosDeviceCheck();
+
+            // get data ( mobile )
+            getWorksPreview();
+            getArtistsPreview();
+        }
     });
 
+
     /* **************************************** *
-     * 03) ON LOAD
+     * 02) ON LOAD
      * **************************************** */
-    window.onload = function () {
+    $(window).load(function() {
+        // desktop init
+        if ( deviceType === 'pc' ) {
+            // 1. make menu swiper slide
+            pcMakeMenuSwiper();
+
+            // 2. menu desc height match
+            pcMenuDescriptionHeightMatch();
+        }
+
         // mobile init
-        var deviceWidth = $(window).width();
-        if (deviceWidth <= '1140') {
-            m_init();
-            m_slide_make();
-        } else {
-            pc_height_match();
+        if ( deviceType === 'm' ) {
+            // init
+            mInitSetting();
+
+            // 1/3. story make swiper slide
+            mMakeStorySwiper();
+
+            // 2/3. works data append + make swiper slide
+            for (var i=0; i<dataWorksPreview.length; i++) {
+                $(".m_slide_intro_works .swiper-wrapper").append(
+                    "<div class='swiper-slide'>" +
+                    "<div class='item' onclick='mDetailView("+'"works", '+i+")'>" +
+                    "<img class='thumbnail' src='"+dataWorksPreview[i].imageUrl+"'>" +
+                    "<span class='bg_darkly'></span>" +
+                    "<p class='desc'>"+dataWorksPreview[i].artist.name+" 作</p>" +
+                    "<p class='name'>"+dataWorksPreview[i].name+"</p>" +
+                    "</div>" +
+                    "</div>"
+                );
+            }
+            mMakeWorksSwiper();
+
+
+            // 3/3. artists data append + make swiper slide
+            for (var j=0; j<dataArtistsPreview.length; j++) {
+                $(".m_slide_intro_artist .swiper-wrapper").append(
+                    "<div class='swiper-slide'>" +
+                    "<div class='item' onclick='mDetailView("+'"artists", '+j+")'>" +
+                    "<img class='thumbnail' src='"+dataArtistsPreview[j].imageUrl+"'>" +
+                    "<span class='bg_darkly'></span>" +
+                    "<p class='desc'>"+dataArtistsPreview[j].name+"</p>" +
+                    "<p class='name'>"+dataArtistsPreview[j].nameEnglish+"</p>" +
+                    "</div>" +
+                    "</div>"
+                );
+            }
+            mMakeArtistsSwiper();
         }
-    };
+    });
+
 
     /* **************************************** *
-     * 04) SWIPER SLIDE
+     * 03) SWIPER SLIDE
      * **************************************** */
-    var pc_slide_intro = new Swiper(".pc_slide_intro", {
-        direction: "vertical",
-        mousewheel: true,
-        keyboard: true,
-        speed : 700,
-        on: {
-            slideChange: function () {
-                if ( this.realIndex == '1' ) {
-                    clearTimeout(timer);
-                    var timer = setTimeout(function () {
-                        $('.anti_drag').addClass('unset');
-                    }, 2200);
-                }
-            },
-            activeIndexChange: function () {
-                $('.anti_drag').removeClass('unset');
-            },
-            touchStart: function () {
-                pc_slide_intro.slideNext();
-            },
-            keyPress: function (e, keyCode) {
-                if ( keyCode === 13 || keyCode === 40 ) {
+    function pcMakeMenuSwiper() {
+        var pc_slide_intro = new Swiper(".pc_slide_intro", {
+            direction: "vertical",
+            touchRatio: 0,
+            mousewheel: true,
+            keyboard: true,
+            speed : 700,
+            on: {
+                slideChange: function () {
+                    if ( this.realIndex == '1' ) {
+                        clearTimeout(timer);
+                        var timer = setTimeout(function () {
+                            $('.anti_drag').addClass('unset');
+                        }, 2200);
+                    }
+                },
+                activeIndexChange: function () {
+                    $('.anti_drag').removeClass('unset');
+                },
+                keyPress: function (e, keyCode) {
+                    if ( keyCode === 13 || keyCode === 40 ) {
+                        pc_slide_intro.slideNext();
+                    }
+                },
+                touchEnd: function () {
                     pc_slide_intro.slideNext();
-                }
+                },
             }
-        }
-    });
+        });
+    }
 
-    var m_slide_intro_story = new Swiper(".m_slide_intro_story", {
-        pagination: {
-            el: ".swiper-pagination",
-        },
-    });
+    function mMakeStorySwiper() {
+        var m_slide_intro_story = new Swiper(".m_slide_intro_story", {
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    }
 
-    function make_m_slide_intro_works() {
+    function mMakeWorksSwiper() {
         var m_slide_intro_works = new Swiper(".m_slide_intro_works", {
             slidesPerView: 2.3,
             spaceBetween: 20,
@@ -188,7 +239,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         });
     }
 
-    function make_m_slide_intro_artist() {
+    function mMakeArtistsSwiper() {
         var m_slide_intro_artist = new Swiper(".m_slide_intro_artist", {
             slidesPerView: 1.2,
             spaceBetween: 20,
@@ -208,8 +259,9 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         });
     }
 
+
     /* **************************************** *
-     * 05) ON TOUCH EVENT (MOBILE)
+     * 04) ON TOUCH EVENT (MOBILE)
      * **************************************** */
     var ts;
     $('.gallery.m .content.intro').bind('touchstart', function (e) {
@@ -227,10 +279,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         }
     });
 
+
     /* **************************************** *
-     * 06) FUNCTIONS
+     * 05) FUNCTIONS
      * **************************************** */
-    function pc_height_match() {
+    function pcMenuDescriptionHeightMatch() {
         var height_array = $(".gallery.pc .content.menu p").map(function () {
             return $(this).height();
         }).get();
@@ -238,84 +291,18 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         $(".gallery.pc .content.menu p").height(max_height);
     }
 
-    function m_init() {
-        $('body').addClass('anti_scroll');
-        setTimeout(function () {
-            scrollTo(0, 0);
-        }, 100);
-    }
-
-    function m_ios_check() {
+    function mIosDeviceCheck() {
         // 100vh error solving
         var varUA = navigator.userAgent.toLowerCase();
         if ( varUA.indexOf("iphone") > -1||varUA.indexOf("ipad") > -1||varUA.indexOf("ipod") > -1 ) {
             $('.gallery.m .intro').addClass('ios');
         }
     }
-    
-    function m_slide_make() {
-        get_works_all();
-        get_artist_all();
-    }
 
-    /* **************************************** *
-     * 07) DATA
-     * **************************************** */
-    function get_works_all() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/works/preview';
-        axios
-            .get(dataURL, {
-                headers: {
-                    accept: 'application/json',
-                }
-            })
-            .then((res) => {
-                let data = res.data;
-                data.forEach(function(e){
-                    $(".m_slide_intro_works .swiper-wrapper").append(
-                        "<div class='swiper-slide'>" +
-                        "<div class='item' onclick=\"detail_view('work', "+e.artist.id+")\">" +
-                        "<img class='thumbnail' src='"+e.imageUrl+"'>" +
-                        "<span class='bg_darkly'></span>" +
-                        "<p class='desc'>"+e.artist.name+" 作</p>" +
-                        "<p class='name'>"+e.name+"</p>" +
-                        "</div>" +
-                        "</div>");
-                });
-                make_m_slide_intro_works();
-            })
-            .catch(() => {
-                alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
-            });
-    }
-
-    function get_artist_all() {
-        dataURL = 'https://cheongmacbackend.azurewebsites.net/v2/artists/preview';
-        axios
-            .get(dataURL, {
-                headers: {
-                    accept: 'application/json',
-                }
-            })
-            .then((res) => {
-                let data = res.data;
-                data.forEach(function(e){
-                    $(".m_slide_intro_artist .swiper-wrapper").append(
-                        "<div class='swiper-slide'>" +
-                        "<div class='item' onclick=\"detail_view('artist', "+e.id+")\">" +
-                        "<img class='thumbnail' src='"+e.imageUrl+"'>" +
-                        "<span class='bg_darkly'></span>" +
-                        "<p class='desc'>"+e.name+"</p>" +
-                        "<p class='name'>"+e.nameEnglish+"</p>" +
-                        "</div>" +
-                        "</div>");
-                });
-                make_m_slide_intro_artist();
-            })
-            .catch(() => {
-                alert('오류가 발생하였습니다.');
-                location.replace('https://www.yeshazi.com')
-            });
+    function mInitSetting() {
+        $('body').addClass('anti_scroll');
+        setTimeout(function () {
+            scrollTo(0, 0);
+        }, 100);
     }
 </script>
