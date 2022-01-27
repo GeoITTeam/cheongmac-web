@@ -79,7 +79,7 @@ img { -webkit-user-drag: none; }
     #sns_root .pc_layout .title { margin-top: 120px; }
     #sns_root .pc_layout .title h2 { width: 420px; height: 64px; line-height: 64px; font-size: 41px; margin-bottom: 36px; }
     #sns_root .pc_layout .title h1 { font-size: 98px; }
-    #sns_root .pc_layout .title h1 .light { width: 96px; height: 96px; line-height: 96px; font-size: 66px; }
+    #sns_root .pc_layout .title h1 .light { width: 96px; height: 96px; line-height: 96px; font-size: 56px; }
     #sns_root .pc_layout .content .menus { height: 560px; }
     #sns_root .pc_layout .content .menus .item { width: 16%; }
     #sns_root .pc_layout .content .menus .item.instagram .bg { bottom: 34%; left: -180%; width: 270%; }
