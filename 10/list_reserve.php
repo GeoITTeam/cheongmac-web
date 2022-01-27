@@ -144,7 +144,7 @@ include_once('module_reserve.php');
                     </div>
                     <div id="tel">
                         <div class="modal_new_title_wrap">
-                            <div class="modal_new_title"><div class="ic_color8_1"></div>전화 상담 문의</div>
+                            <div class="modal_new_title"><img class="ic_color8_1" src="https://cheongmac.blob.core.windows.net/common/ic_reserve_top8_1.png">전화 상담 문의</div>
                                 <span class="modal_new_content">
                             환자분의 연락 가능한 정보를 기재해주세요.<br>
                         </span>
