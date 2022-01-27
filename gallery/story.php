@@ -1,6 +1,5 @@
 <?php
 include_once('_head.php');
-include_once('modal_gvideo.php');
 
 $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 ?>
@@ -12,10 +11,6 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         <div class="cover story">
             <span class="bg"></span>
             <img class="title" src="<?=$IMG_URL?>/title_story_pc.png">
-            <div class="scroll_down">
-                <p>Scroll</p>
-                <span class="scroll_move"></span>
-            </div>
         </div>
 
         <div class="content detail story">
@@ -28,16 +23,14 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 </div>
                 <div class="option_box more">
                     <div class="slide_move">
-                        <span class="prev">
-                            <img src="<?=$IMG_URL?>/btn_prev.svg">
+                        <span class="btn_more_works" onclick="pcDetailView('works')">
+                            <img src="<?=$IMG_URL?>/btn_more_works.svg">
                         </span>
                         <span class="all">
-                            <span id="_artist_activeNum"></span>
                             <span class="between"> / </span>
-                            <span id="_artist_length"></span>
                         </span>
-                        <span class="next">
-                            <img src="<?=$IMG_URL?>/btn_next.svg">
+                        <span class="btn_more_artists" onclick="pcDetailView('artists')">
+                            <img src="<?=$IMG_URL?>/btn_more_artists.svg">
                         </span>
                     </div>
                 </div>
@@ -78,10 +71,11 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     /* **************************************** *
      * 01) INIT
      * **************************************** */
-    let dataStorys = [
+    // data input
+    let dataStories = [
         {
             type: "Interview",
-            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_0_" + device_type + ".png",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_0_" + deviceType + ".png",
             videoUrl: "https://cheongmac.blob.core.windows.net/video/gallery_story_introduction.mp4",
             mainTitle: "박용범 원장",
             subTitle: ": 청맥 갤러리 기념사",
@@ -90,7 +84,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         },
         {
             type: "Episode",
-            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_" + device_type + ".png",
+            imageUrl: "https://cheongmac.blob.core.windows.net/gallery/story_1_" + deviceType + ".png",
             videoUrl: "https://www.youtube.com/embed/hMJ1DagLMrI",
             mainTitle: "갤러리 설치기",
             subTitle: ": 청맥 속 '웃는 얼굴'",
@@ -99,92 +93,125 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         }
     ];
 
+
     /* **************************************** *
      * 02) ON READY
      * **************************************** */
     $(document).ready(function () {
-        if ( device_type === 'pc' ) {
-            pc_make_artist_list();
-        }
-        if ( device_type === 'm' ) {
-            m_make_artist_list();
-            m_story_change(artist_num);
+        // init ( desktop )
+        if ( deviceType === 'pc' ) {
+            $('#header').addClass('transparent');
         }
     });
 
 
     /* **************************************** *
-     * 03) FUNCTIONS
+     * 03) ON LOAD
      * **************************************** */
-    function make_pc_artist_slide() {
+    $(window).load(function() {
+        // desktop init
+        if ( deviceType === 'pc' ) {
+            // 1. stories data append
+            dataStories.forEach(function(e, i){
+                $('.gallery.pc .pc_work_priview_slide .swiper-wrapper').append(
+                    "<div class='swiper-slide'>" +
+                    "<div class='thumnail'>" +
+                    "<img src='https://cheongmac.blob.core.windows.net/gallery/story_"+i+"_pc.png' onclick='gb_video_open("+i+")'/>" +
+                    "</div>" +
+                    "</div>"
+                );
+            });
+
+            // 2. dummy slide item
+            $('.gallery.pc .pc_work_priview_slide .swiper-wrapper').append("<div class='swiper-slide'></div>");
+
+            // 3. make slide
+            pcMakeStoriesSwiper();
+        }
+
+        // mobile init
+        if ( deviceType === 'm' ) {
+            // 1. stories data append
+            dataStories.forEach(function(e, i){
+                $('.gallery.m .artist_list').append(
+                    "<div class='item _"+i+"' onclick='mStoriesDataChange("+i+")'>"+e.mainTitle+"</div>"
+                );
+            });
+
+            mStoriesDataChange(currentIndex);
+        }
+    });
+
+
+    /* **************************************** *
+     * 04) SWIPER SLIDE
+     * **************************************** */
+    function pcMakeStoriesSwiper() {
         let pc_work_priview_slide = new Swiper(".pc_work_priview_slide", {
             slidesPerView: 1.9,
             mousewheel: true,
             loop: false,
-            navigation: {
-                nextEl: ".next",
-                prevEl: ".prev",
-            },
             on: {
                 init: function () {
-                    pc_story_change(this.realIndex);
+                    pcStoriesDataChange(this.realIndex);
+                    let currentIndex = 0;
+                    let swiperLength = this.slides.length - 1;
+                    let isPaused = false;
+                    let storyIntervalTimer = 4000;
+
+                    $(".pc_work_priview_slide").mouseenter(function(){ isPaused = true; });
+                    $(".pc_work_priview_slide").mouseleave(function(){ isPaused = false; });
+
+                    setTimeout(function (){
+                        var timer = setInterval(function () {
+                            if (!isPaused) {
+                                ++currentIndex;
+                                if (currentIndex >= swiperLength) {
+                                    currentIndex = 0;
+                                    pc_work_priview_slide.slideTo(0, 1000);
+                                } else {
+                                    pc_work_priview_slide.slideTo(currentIndex, 1000);
+                                }
+                            }
+                        }, storyIntervalTimer);
+                    }, pcCoverRemoveDelay)
+
                 },
                 activeIndexChange: function () {
-                    pc_story_change(this.realIndex);
+                    pcStoriesDataChange(this.realIndex);
                 },
             }
         });
     }
 
-    function pc_make_artist_list() {
-        // slide item create
-        dataStorys.forEach(function(e, i){
-            $('.gallery.pc .pc_work_priview_slide .swiper-wrapper').append(
-                "<div class='swiper-slide'>" +
-                "<div class='thumnail'>" +
-                "<img src='https://cheongmac.blob.core.windows.net/gallery/story_"+i+"_pc.png' onclick='gb_video_open("+i+")'/>" +
-                "</div>" +
-                "</div>"
-            );
-        });
 
-        // dummy slide item
-        $('.gallery.pc .pc_work_priview_slide .swiper-wrapper').append("<div class='swiper-slide'></div>");
-
-        // make slide
-        make_pc_artist_slide();
+    /* **************************************** *
+     * 05) FUNCTIONS
+     * **************************************** */
+    function pcStoriesDataChange(selectedIndex) {
+        $('#subtitle').text(dataStories[selectedIndex].type);
+        $('#story_title').text(dataStories[selectedIndex].mainTitle);
+        $('#story_title_sub').text(dataStories[selectedIndex].subTitle);
+        $('#description').text(dataStories[selectedIndex].description);
     }
 
-    function pc_story_change(selectedIndex) {
-        $('#subtitle').text(dataStorys[selectedIndex].type);
-        $('#story_title').text(dataStorys[selectedIndex].mainTitle);
-        $('#story_title_sub').text(dataStorys[selectedIndex].subTitle);
-        $('#description').text(dataStorys[selectedIndex].description);
-        $('#_artist_length').text(dataStorys.length);
-        $('#_artist_activeNum').text(selectedIndex + 1);
-    }
+    function mStoriesDataChange(selectedIndex) {
+        try {
+            $('#_type').text(dataStories[selectedIndex].type);
+            $('#_work_img').attr('src', dataStories[selectedIndex].imageUrl);
+            $('#_work_img').attr('onclick', "gb_video_open(" + selectedIndex + ")");
+            $('#_name').text(dataStories[selectedIndex].mainTitle + " " + dataStories[selectedIndex].subTitle);
+            $('#_date').text(dataStories[selectedIndex].date);
+            $('#_description').text(dataStories[selectedIndex].description);
 
-    function m_make_artist_list() {
-        dataStorys.forEach(function(e, i){
-            $('.gallery.m .artist_list').append(
-                "<div class='item _"+i+"' onclick='m_story_change("+i+")'>"+e.mainTitle+"</div>"
-            );
-        });
-    }
-
-    function m_story_change(selectedIndex) {
-        $('#_type').text(dataStorys[selectedIndex].type);
-        $('#_work_img').attr('src', dataStorys[selectedIndex].imageUrl);
-        $('#_work_img').attr('onclick', "gb_video_open(" + selectedIndex + ")");
-        $('#_name').text(dataStorys[selectedIndex].mainTitle + " " + dataStorys[selectedIndex].subTitle);
-        $('#_date').text(dataStorys[selectedIndex].date);
-        $('#_description').text(dataStorys[selectedIndex].description);
-
-        $('.gallery.m .artist_list .item').removeClass('active');
-        setTimeout(function () {
-            $('.gallery.m .artist_list .item._' + selectedIndex).addClass('active');
-        }, 100);
-
-        $('html, body').animate({scrollTop: 0}, 200);
+            $('.gallery.m .artist_list .item').removeClass('active');
+            setTimeout(function () {
+                $('.gallery.m .artist_list .item._' + selectedIndex).addClass('active');
+            }, 100);
+        } catch ( e ){
+            location.replace('https://www.yeshazi.com/gallery/story.php?id=0')
+        } finally {
+            $('html, body').animate({scrollTop: 0}, 200);
+        }
     }
 </script>

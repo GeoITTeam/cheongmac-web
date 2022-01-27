@@ -533,7 +533,7 @@ blockquote:before, blockquote:after, q:before, q:after { content: ""; }
 .cont_title {font-size: 24px; color: #333; font-weight: 500; padding: 40px 0 15px; border-bottom: 2px solid #333; margin-bottom: 10px}
 .w_wrap.in_page .content .cont_title {padding-top: 0; border: 0}
 
-.gb_video_outer { position: fixed; top: 0; left: 0; z-index: 10001; width: 100%; height: 100%; background: rgba(0, 0, 0, .9); display: flex; justify-content: center; align-items: center; padding: 0 20%; }
+.gb_video_outer { position: fixed; top: 0; left: 0; z-index: 10001; width: 100%; height: 100%; background: rgba(0, 0, 0, 1); display: flex; justify-content: center; align-items: center; padding: 0 20%; }
 .gb_video_inner { position: relative; width: 100%; }
 .gb_video_close_btn { position: absolute; top: -72px; right: -10px; display: inline-block; width: 52px; height: 52px; background: url("https://cheongmac.blob.core.windows.net/btn/btn_video_close.svg") no-repeat center center/cover; cursor: pointer; }
 
