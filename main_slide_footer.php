@@ -32,7 +32,8 @@ include_once('auto_footer.php');
                         <li>FAX : <span id="SetCompanyVO_fax"></span></li>
                     </div>
                     <div class="copyright">
-                        <p>Copyright ⓒ <?= date("Y"); ?> CHEONGMAC HOSPITAL ALL RIGHTS RESERVED.</p>
+                        <p>Copyright <?= date("Y"); ?>. CHEONGMAC HOSPITAL. ALL RIGHTS RESERVED.</p>
+                        <p style="color: #F47128;">(본 사이트에서 제공하는 모든 콘텐츠에 대한 권리는 청맥병원이 가지고 있습니다.) </p>
                     </div>
                 </ul>
             </div>

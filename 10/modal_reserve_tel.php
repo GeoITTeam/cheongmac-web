@@ -4,7 +4,7 @@
         <div id="reserve_tel_view" class="reserve_tel_view">
             <div id="reserve_tel_view_contents" class="reserve_tel_view_contents">
                 <div class="reserve_tel_view_contents_title">
-                    <div class="reserve_tel_view_contents_title_main"><div class="ic_color8_1">전화 상담 문의</div></div>
+                    <div class="reserve_tel_view_contents_title_main"><div><img class="ic_color8_1" src="https://cheongmac.blob.core.windows.net/common/ic_reserve_top8_1.png">전화 상담 문의</div></div>
                     <span class="reserve_tel_view_contents_title_sub">
                         청맥 의료진 6인이 직접 답변을 드립니다.<br>
                     </span>
@@ -81,6 +81,7 @@
     let modal_obj = document.getElementById('reserve_tel_view');
     let checkClear = false;
     let checkSelect = false;
+    let checkReserveTelScroll = $(document).scrollTop();
 
     // 펑션 관리
     function reserve_tel_clear(){
@@ -122,6 +123,8 @@
             alt_fail.style.display = 'block';
             alt_check.style.display = 'block';
             alt_confirm.style.display = 'none';
+            $('html, body').css({'overflow': '', 'height': ''});
+            window.scrollTo(0,checkReserveTelScroll);
 
             modal_wrap.classList.remove('on');
             setTimeout(function() {
@@ -142,6 +145,7 @@
         return false;
     }
     function reserve_tel_open() {
+
 
         if( modal_wrap.style.display == 'block'){
 
@@ -168,6 +172,20 @@
                 reserve_tel_close()
             }
         }
+
+        // 기능추가: 스크롤 기능 막기
+        checkReserveTelScroll = $(document).scrollTop();
+        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+        $('#reserve_tel').on('scroll touchmove mousewheel', function(event) {
+            if (event.target == modal_wrap) {
+                event.preventDefault();
+                event.stopPropagation();
+                return false;
+            }else{
+                return true;
+            }
+        });
+
     }
     function reserve_tel_check(){
         checkClear = false;
