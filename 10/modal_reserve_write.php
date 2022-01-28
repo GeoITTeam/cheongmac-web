@@ -61,10 +61,13 @@
                                     하지정맥류
                                 </button>
                                 <button class="mini_button">
-                                    자궁근종색전술
+                                    동맥질환
                                 </button>
                                 <button class="mini_button">
-                                    동맥질환
+                                    근종색전술
+                                </button>
+                                <button class="mini_button">
+                                    기타
                                 </button>
                                 <div id="counselCheck4" class="counselCheck">
                                     <input type="text" id="counselPC_text" class="counselPC_text" name="counselPC_title"
@@ -76,25 +79,25 @@
                                             <li>
                                                 <div class="option type1 value1">
                                                     <div class="icon"></div>
-                                                    <p>하지정맥류 진료 문의</p>
+                                                    <p>예약 문의</p>
                                                 </div>
                                             </li>
                                             <li>
                                                 <div class="option type1 value2">
                                                     <div class="icon"></div>
-                                                    <p>하지정맥류 수술 문의</p>
+                                                    <p>수술 문의</p>
                                                 </div>
                                             </li>
                                             <li>
                                                 <div class="option type1 value3">
                                                     <div class="icon"></div>
-                                                    <p>수술비용 문의</p>
+                                                    <p>비용 문의</p>
                                                 </div>
                                             </li>
                                             <li>
                                                 <div class="option type1 value4">
                                                     <div class="icon"></div>
-                                                    <p>자궁근종색전술 문의</p>
+                                                    <p>진료 문의</p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -110,9 +113,17 @@
                         <div class="process_num">3</div>
                         <div class="process_content">
                             <span>내용을 작성해주세요.</span>
+                            <span style="font-size: 16px; color:#F47128">(첨부파일은 최대 3개)</span>
                             <div class="content_miniwrap">
-                            <textarea rows="3" id="counselPC_content"
-                                      class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                                <textarea rows="3" id="counselPC_content"
+                                          class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                            </div>
+                            <div class="filebox">
+                                <label for="process_input_file_multiple">파일첨부</label>
+                                <input id="process_input_file_multiple"
+                                       type="file" data-type="file" name="reserve_files[]" value="" multiple="multiple"
+                                >
+                                <div id="filelist" class="filelist"></div>
                             </div>
                         </div>
                     </div>
@@ -285,6 +296,7 @@
 
 
         // 3. progress 2
+        let checkNum = 1;
         $('.mini_button').on('click',function(){
 
             // 클랙스 추가
@@ -297,17 +309,23 @@
 
             // 액션전 스크립팅 처리
             let pInsert = "";
-            let checkNum = 1;
+
 
             switch($('.mini_button.selection').text().trim()){
                 case '하지정맥류':
                     checkNum = 2;
                     break;
-                case '자궁근종색전술':
+                case '근종색전술':
                     checkNum = 3;
                     break;
                 case '동맥질환':
                     checkNum = 4;
+                    break;
+                case '기타':
+                    checkNum = 5;
+                    break;
+                default:
+                    checkNum = 1;
                     break;
             };
 
@@ -315,22 +333,23 @@
             $(".select_ul li > div").removeClass('type2');
             $(".select_ul li > div").removeClass('type3');
             $(".select_ul li > div").removeClass('type4');
+            $(".select_ul li > div").removeClass('type5');
 
             $(".select_ul li > div").addClass('type' + checkNum);
 
             if(checkNum == 1){
 
-                $(".select_ul li > div").eq(0).children('p').text('하지정맥류 진료 문의');
-                $(".select_ul li > div").eq(1).children('p').text('하지정맥류 수술 문의');
-                $(".select_ul li > div").eq(2).children('p').text('수술비용 문의');
-                $(".select_ul li > div").eq(3).children('p').text('자궁근종색전술 문의');
+                $(".select_ul li > div").eq(0).children('p').text('예약 문의');
+                $(".select_ul li > div").eq(1).children('p').text('수술 문의');
+                $(".select_ul li > div").eq(2).children('p').text('비용 문의');
+                $(".select_ul li > div").eq(3).children('p').text('진료 문의');
 
             }else{
 
-                $(".select_ul li > div").eq(0).children('p').text($('.mini_button.selection').html().trim() + ' 진료 문의');
-                $(".select_ul li > div").eq(1).children('p').text($('.mini_button.selection').html().trim() + ' 수술 문의');
-                $(".select_ul li > div").eq(2).children('p').text($('.mini_button.selection').html().trim() + ' 초기 증상');
-                $(".select_ul li > div").eq(3).children('p').text($('.mini_button.selection').html().trim() + ' 기타 문의');
+                $(".select_ul li > div").eq(0).children('p').text($('.mini_button.selection').text().trim() + ' 진료 문의');
+                $(".select_ul li > div").eq(1).children('p').text($('.mini_button.selection').text().trim() + ' 수술 문의');
+                $(".select_ul li > div").eq(2).children('p').text($('.mini_button.selection').text().trim() + ' 증상 문의');
+                $(".select_ul li > div").eq(3).children('p').text($('.mini_button.selection').text().trim() + ' 기타 문의');
 
             }
 
@@ -343,14 +362,21 @@
                     $('#counselPC_text').siblings('span').removeClass('clear');
                 }
 
-                $('#counselPC_select').removeClass('on');
+                if(checkNum !== 5) {
+                    $('#counselPC_select').removeClass('on');
+                }
 
             }else{
                 $('#counselCheck4').children('label').addClass('motion');
                 $('#counselPC_text').addClass('clear');
                 $('#counselPC_text').siblings('span').addClass('clear');
-                $('#counselPC_select').addClass('on');
-                $('#counselPC_select').focus();
+                if(checkNum !== 5){
+                    $('#counselPC_select').addClass('on');
+                    $('#counselPC_select').focus();
+                }else{
+                    $('#counselPC_text').focus();
+                }
+
             }
 
             checkOpenlevel();
@@ -360,14 +386,18 @@
         let checkFocus = false;
 
         $('#counselPC_text').on('focus',function(){
-            $('#counselPC_select').addClass('on');
-            checkFocus = true;
+            if(checkNum !== 5){
+                $('#counselPC_select').addClass('on');
+                checkFocus = true;
+            }
             checkOpenlevel();
         });
 
         $('#counselPC_text').on('blur',function(){
-            checkOpenlevel();
-            $('#counselPC_select').removeClass('on');
+            if(checkNum !== 5) {
+                checkOpenlevel();
+                $('#counselPC_select').removeClass('on');
+            }
         });
 
         // 4. customSelect script
@@ -413,5 +443,147 @@
 
         });
 
+    });
+</script>
+<script>
+    function filelist_menu_alert(message){
+        alt_title.innerText = "의료진 상담 문의";
+        $('#process_input_file_multiple').val('');
+        alt_check.onclick = function() {
+            alt_modal.style.display = 'none';
+        };
+        alt_msg[1].innerHTML = message;
+        alt_modal.style.display = 'block';
+        return true;
+    }
+
+    function filelist_menu_render(){
+        let files = document.getElementById('process_input_file_multiple').files;
+        let renderHtml = "";
+        $('#filelist').html(renderHtml);
+        for(i = 0; i < files.length; i++){
+            renderHtml += '' +
+                '<span class="filelist_menu">' +
+                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ files[i].name + '">' +
+                '<button type="button" onclick="filelist_menu_delete('+ (i + 1) +');">삭제</button>' +
+                '</span>';
+        }
+        switch(files.length){
+            case 1:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 1)');
+                break;
+            case 2:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 2)');
+                break;
+            case 3:
+                $('#reserve_write_modal_wrap textarea').css('height','calc(100% - 28px * 3)');
+                break;
+            default:
+                $('#reserve_write_modal_wrap textarea').css('height','');
+
+        }
+        $('#filelist').html(renderHtml);
+
+    }
+
+    function filelist_menu_delete(num){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        var dt = new DataTransfer()
+        for (let i = 0; i < files.length; i++) {
+            let file = files[i]
+            if (num - 1 !== i){
+                dt.items.add(file)
+            }
+        }
+
+        document.getElementById('process_input_file_multiple').files = dt.files;
+
+        filelist_menu_render();
+    }
+    function filelist_menu_alert(message){
+        alt_title.innerText = "의료진 상담 문의";
+        $('#process_input_file_multiple').val('');
+        alt_check.onclick = function() {
+            alt_modal.style.display = 'none';
+        };
+        alt_msg[1].innerHTML = message;
+        alt_modal.style.display = 'block';
+        return true;
+    }
+
+    function filelist_menu_render(){
+        let files = document.getElementById('process_input_file_multiple').files;
+        let renderHtml = "";
+        $('#filelist').html(renderHtml);
+        for(i = 0; i < files.length; i++){
+            let fileNameArr = files[i].name.split('.');
+            fileNameArr[0] = fileNameArr[0].substr(0,20) + '...';
+            renderHtml += '' +
+                '<span class="filelist_menu">' +
+                '<input type="text" class="filelist_menu_input" id="filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ "[" + fileNameArr[fileNameArr.length - 1] + "] " +  fileNameArr[0] + '">' +
+                '<span class="filelist_menu_span" id="filelist_menu_span' + (i + 1) + '">' + formatBytes(files[i].size) + '</span>' +
+                '<button type="button" onclick="filelist_menu_delete('+ (i + 1) +');"></button>' +
+                '</span>';
+        }
+        $('#filelist').html(renderHtml);
+
+    }
+
+    function filelist_menu_delete(num){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        let dt = new DataTransfer()
+        for (let i = 0; i < files.length; i++) {
+            let file = files[i]
+            if (num - 1 !== i){
+                dt.items.add(file)
+            }
+        }
+
+        document.getElementById('process_input_file_multiple').files = dt.files;
+
+        filelist_menu_render();
+    }
+
+    function filelist_menu_insert(){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        // 파일첨부 금지
+        if(files.length > 3){
+            filelist_menu_alert('3개를 초과하는 파일을 첨부할 수 없습니다!');
+            return false;
+        }
+
+        // 파일첨부 하기
+        filelist_menu_render();
+
+        return true;
+    }
+
+    $(document).ready(function(){
+        $('#process_input_file_multiple').on('change',function(e){
+            filelist_menu_insert();
+        });
+    });
+    function filelist_menu_insert(){
+        let files = document.getElementById('process_input_file_multiple').files;
+
+        // 파일첨부 금지
+        if(files.length > 3){
+            filelist_menu_alert('3개를 초과하는 파일을 첨부할 수 없습니다!');
+            return false;
+        }
+
+        // 파일첨부 하기
+        filelist_menu_render();
+
+        return true;
+    }
+
+    $(document).ready(function(){
+        $('#process_input_file_multiple').on('change',function(){
+            filelist_menu_insert();
+        });
     });
 </script>
