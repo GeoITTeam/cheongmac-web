@@ -100,7 +100,7 @@ $preparing = false;
         </div>
     </div>
 
-    <script type="text/javascript" src="/js/gallery.js"></script>
+    <script type="text/javascript" src="/js/gallery_tmp.js"></script>
     <script>
         /* **************************************** *
          * 01) INIT
