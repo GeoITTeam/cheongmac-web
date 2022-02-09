@@ -81,9 +81,22 @@
                 slidetime[1] = 4000;
                 slidetime[2] = 4000;
 
+                let maskWidth = window.document.body.clientWidth;
+                let checkPoint = false;
+
+                if(maskWidth <= 1140){
+                    checkPoint = true;
+                }
+
                 for (let i = 0; i < popupActive.length; i++) {
                     let titleSplit = popupActive[i].title;
                     let subjectSplit = '[' + popupActive[i].subject + ']';
+
+                    if(checkPoint){
+                        if(popupActive[i].subject.length > 10){
+                            subjectSplit = '[' + popupActive[i].subject.substring(0,10) + '...]';
+                        }
+                    }
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
