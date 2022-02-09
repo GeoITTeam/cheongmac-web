@@ -60,18 +60,18 @@
                     ?>
                         <a href="<?=URL_MENU_05?>/01.php"><span><?=$MENU_NAME_5_1?></span></a>
                         <ul class="sub-menu">
+                            <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
                             <?php
                             if($_COOKIE['checkNavi']){
                             ?>
-                                <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
+                                <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <?php
                             }else{
                             ?>
-                                <li class="point" onclick="checkNaviClick();"><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
+                                <li class="point" onclick="checkNaviClick();"><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <?php
                             }
                             ?>
-                            <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/04.php"><span><?=$MENU_NAME_5_4?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/05.php"><span><?=$MENU_NAME_5_5?></span></a></li>
                         </ul>
