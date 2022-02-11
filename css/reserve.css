@@ -3513,7 +3513,7 @@ body{
 /* 다운로드 첨부물 확인*/
 .cont_attactments{
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
 }
 .cont_attactments .attactment_name {
