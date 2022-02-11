@@ -453,7 +453,14 @@ include_once('module_reserve.php');
         $('#m_filelist').html(renderHtml);
         for(i = 0; i < files.length; i++){
             let fileNameArr = files[i].name.split('.');
-            fileNameArr[0] = fileNameArr[0].substr(0,20) + '...';
+            if(fileNameArr.length > 2){
+                for(let j = 1; j < fileNameArr.length - 1; j++ ){
+                    fileNameArr[0] += fileNameArr[j];
+                }
+            }
+            if(fileNameArr[0].length > 20){
+                fileNameArr[0] = fileNameArr[0].substr(0,20) + '...';
+            }
             renderHtml += '' +
                 '<span class="m_filelist_menu">' +
                 '<input type="text" class="m_filelist_menu_input" id="m_filelist_menu_input' + (i + 1) + '" readonly="readonly" value="'+ "[" + fileNameArr[fileNameArr.length - 1] + "] " +  fileNameArr[0] + '">' +
