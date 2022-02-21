@@ -59,19 +59,9 @@
                     }
                     ?>
                         <a href="<?=URL_MENU_05?>/01.php"><span><?=$MENU_NAME_5_1?></span></a>
-                        <ul class="sub-menu">
+                        <ul class="sub-menu" id="point_navi">
                             <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
-                            <?php
-                            if($_COOKIE['checkNavi']){
-                            ?>
-                                <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
-                            <?php
-                            }else{
-                            ?>
-                                <li class="point" onclick="checkNaviClick();"><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
-                            <?php
-                            }
-                            ?>
+                            <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/04.php"><span><?=$MENU_NAME_5_4?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/05.php"><span><?=$MENU_NAME_5_5?></span></a></li>
                         </ul>
@@ -164,6 +154,89 @@
     </div>
 </header>
 <script>
+    function naviCheck (){
+
+        let dataURL = '<?=BACKEND_PAGE2?>/stories/check/new/last';
+
+        // 백앤드 처리
+        axios
+           .get(dataURL, {
+               headers: {
+                   accept: 'application/json',
+               }
+           })
+           .then((res) => {
+                let dataActive = res.data;
+                let dataHtml = '';
+
+                if(dataActive.hasNew){
+                    switch(dataActive.type){
+                        case "notice":
+                            dataActive = 0;
+                            break;
+                        case "news":
+                            dataActive = 1;
+                            break;
+                        case "news":
+                            dataActive = 2;
+                            break;
+                        case "contribution":
+                            dataActive = 3;
+                            break;
+                        default:
+                            dataActive = 4;
+                    }
+
+                }else{
+                    dataActive = 4;
+                }
+
+                for (let i = 0; i < 4; i++) {
+                    switch (i) {
+                        //공지 사항
+                        case 0:
+                            if (i == dataActive) {
+                                dataHtml += "<li class=\"point one\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
+                            } else {
+                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
+                            }
+                            break;
+                        //연구 및 학회
+                        case 1:
+                            if (i == dataActive) {
+                                dataHtml += "<li class=\"point two\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
+                            } else {
+                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
+                            }
+                            break;
+                        //청맥 뉴스
+                        case 2:
+                            if (i == dataActive) {
+                                dataHtml += "<li class=\"point three\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
+                            } else {
+                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
+                            }
+                            break;
+                        //착한 청맥
+                        case 3:
+                            if (i == dataActive) {
+                                dataHtml += "<li class=\"point four\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
+                            } else {
+                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
+                            }
+                            break;
+                    }
+                }
+
+                $('#point_navi').html(dataHtml);
+          })
+          .catch((err) => {
+              console.log(err);
+          });
+
+    }
+</script>
+<script>
     $(document).ready(function (){
         /* **************************************** *
          * GLOBAL
@@ -174,6 +247,15 @@
         /* **************************************** *
          * INIT
          * **************************************** */
+        let checkNavi = getCookie('checkNavi');
+        if(checkNavi == ''){
+            checkNavi = false;
+        }
+
+        if(!checkNavi){
+            naviCheck();
+        }
+
         menu_layout_setting();
         menu_height_setting();
         screen_nav_hover();
@@ -299,6 +381,16 @@
                             $('#small_menu > #menu-item-1').addClass('active');
                         }
                     });
+
+                    checkNavi = getCookie('checkNavi');
+
+                    if(checkNavi == ''){
+                        checkNavi = false;
+                    }
+
+                    if(!checkNavi){
+                        naviCheck();
+                    }
 
                 } else {
                     menu_close_action();
@@ -560,11 +652,6 @@
             $('#small_menu_container').css('display','none');
         });
 
-        let checkNavi = getCookie('checkNavi');
-        if(checkNavi == ''){
-            checkNavi = false;
-        }
-
         if(checkNavi){
             $('#header li').removeClass('navi');
             $('#header li').removeClass('point');
@@ -574,8 +661,8 @@
     });
 
     // 1회성 기능 추가
-    function checkNaviClick(){
-        setCookie('checkNavi', true, 30);
+    function checkNaviClick() {
+        setCookie('checkNavi', true, 7);
     }
 
 </script>
