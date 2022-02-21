@@ -59,7 +59,7 @@
                     }
                     ?>
                         <a href="<?=URL_MENU_05?>/01.php"><span><?=$MENU_NAME_5_1?></span></a>
-                        <ul class="sub-menu" id="point_navi">
+                        <ul class="sub-menu point_navi">
                             <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/03.php"><span><?=$MENU_NAME_5_3?></span></a></li>
                             <li><a href="<?=URL_MENU_05?>/04.php"><span><?=$MENU_NAME_5_4?></span></a></li>
@@ -228,7 +228,7 @@
                     }
                 }
 
-                $('#point_navi').html(dataHtml);
+                $('.point_navi').html(dataHtml);
           })
           .catch((err) => {
               console.log(err);
@@ -382,16 +382,6 @@
                         }
                     });
 
-                    checkNavi = getCookie('checkNavi');
-
-                    if(checkNavi == ''){
-                        checkNavi = false;
-                    }
-
-                    if(!checkNavi){
-                        naviCheck();
-                    }
-
                 } else {
                     menu_close_action();
                 }
@@ -489,6 +479,16 @@
                         TweenLite.set($('#small_depth_menu > li'), {autoAlpha: 0});
                         TweenLite.to($depth_menu, .3, {autoAlpha: 1});
                     }
+
+                    checkNavi = getCookie('checkNavi');
+                    if(checkNavi == ''){
+                        checkNavi = false;
+                    }
+
+                    if(!checkNavi){
+                        naviCheck();
+                    }
+
                 } else {
                     window.location.href = $(this).find('a').attr('href');
                 }
