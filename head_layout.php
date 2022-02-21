@@ -47,17 +47,7 @@
                             <li style="letter-spacing: 1.6px"><a href="<?=URL_MENU_04?>/06.php"><span><?=$MENU_NAME_4_6?></span></a></li>
                         </ul>
                     </li>
-                    <?php
-                    if($_COOKIE['checkNavi']){
-                        ?>
-                        <li id="menu-item-5">
-                    <?php
-                    }else{
-                        ?>
-                        <li id="menu-item-5" class="navi">
-                    <?php
-                    }
-                    ?>
+                    <li class="menu-item-5" id="menu-item-5">
                         <a href="<?=URL_MENU_05?>/01.php"><span><?=$MENU_NAME_5_1?></span></a>
                         <ul class="sub-menu point_navi">
                             <li><a href="<?=URL_MENU_05?>/02.php"><span><?=$MENU_NAME_5_2?></span></a></li>
@@ -97,17 +87,7 @@
                 </ul>
             </div>
         </div>
-        <?php
-        if($_COOKIE['checkNavi']){
-        ?>
-            <div id="small_menu_btn"><i class="xi-bars"></i></div>
-        <?php
-        }else{
-        ?>
-            <div id="small_menu_btn" class="navi"><i class="xi-bars"></i></div>
-        <?php
-        }
-        ?>
+        <div id="small_menu_btn"><i class="xi-bars"></i></div>
         <div id="small_sns_btn" onclick="modal_open('new_modal_sns')"><span class="sns_icon"></span></div>
         <div id="small_menu_overlay"></div>
         <div id="small_menu_container" class="small_menu_container">
@@ -169,8 +149,12 @@
                 let dataActive = res.data;
                 let dataHtml = '';
 
-                if(dataActive.hasNew){
-                    switch(dataActive.type){
+                if(dataActive.hasNew) {
+
+                    $('.menu-item-5').addClass('navi');
+                    $('#small_menu_btn').addClass('navi');
+
+                    switch (dataActive.type) {
                         case "notice":
                             dataActive = 0;
                             break;
@@ -187,48 +171,49 @@
                             dataActive = 4;
                     }
 
-                }else{
-                    dataActive = 4;
-                }
-
-                for (let i = 0; i < 4; i++) {
-                    switch (i) {
-                        //공지 사항
-                        case 0:
-                            if (i == dataActive) {
-                                dataHtml += "<li class=\"point one\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
-                            } else {
-                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
-                            }
-                            break;
-                        //연구 및 학회
-                        case 1:
-                            if (i == dataActive) {
-                                dataHtml += "<li class=\"point two\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
-                            } else {
-                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
-                            }
-                            break;
-                        //청맥 뉴스
-                        case 2:
-                            if (i == dataActive) {
-                                dataHtml += "<li class=\"point three\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
-                            } else {
-                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
-                            }
-                            break;
-                        //착한 청맥
-                        case 3:
-                            if (i == dataActive) {
-                                dataHtml += "<li class=\"point four\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
-                            } else {
-                                dataHtml += "<li><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
-                            }
-                            break;
+                    for (let i = 0; i < 4; i++) {
+                        switch (i) {
+                            //공지 사항
+                            case 0:
+                                if (i == dataActive) {
+                                    dataHtml += "<li class=\"point one\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
+                                } else {
+                                    dataHtml += "<li><a href=\"<?=URL_MENU_05?>/02.php\"><span><?=$MENU_NAME_5_2?></span></a></li>";
+                                }
+                                break;
+                            //연구 및 학회
+                            case 1:
+                                if (i == dataActive) {
+                                    dataHtml += "<li class=\"point two\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
+                                } else {
+                                    dataHtml += "<li><a href=\"<?=URL_MENU_05?>/03.php\"><span><?=$MENU_NAME_5_3?></span></a></li>";
+                                }
+                                break;
+                            //청맥 뉴스
+                            case 2:
+                                if (i == dataActive) {
+                                    dataHtml += "<li class=\"point three\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
+                                } else {
+                                    dataHtml += "<li><a href=\"<?=URL_MENU_05?>/04.php\"><span><?=$MENU_NAME_5_4?></span></a></li>";
+                                }
+                                break;
+                            //착한 청맥
+                            case 3:
+                                if (i == dataActive) {
+                                    dataHtml += "<li class=\"point four\" onclick=\"checkNaviClick();\"><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
+                                } else {
+                                    dataHtml += "<li><a href=\"<?=URL_MENU_05?>/05.php\"><span><?=$MENU_NAME_5_5?></span></a></li>";
+                                }
+                                break;
+                        }
                     }
-                }
 
-                $('.point_navi').html(dataHtml);
+                    $('.point_navi').html(dataHtml);
+
+                }else{
+                    $('#header li').removeClass('navi');
+                    $('#small_menu_btn').removeClass('navi');
+                }
           })
           .catch((err) => {
               console.log(err);
@@ -251,7 +236,6 @@
         if(checkNavi == ''){
             checkNavi = false;
         }
-
         if(!checkNavi){
             naviCheck();
         }
@@ -379,6 +363,14 @@
                             isOpen = false;
                             $('#small_menu > #menu-item-1').trigger('click');
                             $('#small_menu > #menu-item-1').addClass('active');
+                            checkNavi = getCookie('checkNavi');
+                            if(checkNavi == ''){
+                                checkNavi = false;
+                            }
+
+                            if(!checkNavi){
+                                naviCheck();
+                            }
                         }
                     });
 
@@ -651,12 +643,6 @@
             $('#small_menu_overlay').css('display','none');
             $('#small_menu_container').css('display','none');
         });
-
-        if(checkNavi){
-            $('#header li').removeClass('navi');
-            $('#header li').removeClass('point');
-            $('#small_menu_btn').removeClass('navi');
-        }
 
     });
 
