@@ -177,7 +177,7 @@
                         case "news":
                             dataActive = 1;
                             break;
-                        case "news":
+                        case "media":
                             dataActive = 2;
                             break;
                         case "contribution":
