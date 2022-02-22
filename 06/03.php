@@ -1,6 +1,8 @@
 <?php
 include_once('../head.php');
 include_once('../page_chk.php');
+
+date_default_timezone_set('Asia/Seoul');
 ?>
 <style>
     body { background-color: #F7F7F7; }
@@ -287,7 +289,7 @@ include_once('../page_chk.php');
             url : "<?=BACKEND_PAGE2?>/base/check/holiday",
             dataType : "text",
             success : function(data){
-                if ( data == 'true' ) {
+                if ( data === 'true' ) {
                     result = '휴진일';
                     $('.holiday_chk').css('color', '#F8642A');
                 } else {
