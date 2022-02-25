@@ -111,8 +111,19 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             "<div class='other_works'></div>" +
                             "</div>" +
                             "<div class='more'>" +
-                            "<div class='more_btn' onclick='pcDetailView("+'"artists"'+")'><span class='arrow'></span></div>" +
-                            "<p>작가 보러가기</p>" +
+                            "<div class='option_box more'>" +
+                            "<div class='slide_move'>" +
+                            "<span class='btn_more_works' onclick='pcDetailView("+'"story"'+")'>" +
+                            "<img src='<?=$IMG_URL?>/btn_more_story.svg'>" +
+                            "</span>" +
+                            "<span class='all'>" +
+                            "<span class='between'> / </span>" +
+                            "</span>" +
+                            "<span class='btn_more_artists' onclick='pcDetailView("+'"artists"'+")'>" +
+                            "<img src='<?=$IMG_URL?>/btn_more_artists.svg'>" +
+                            "</span>" +
+                            "</div>" +
+                            "</div>" +
                             "</div>" +
                             "</div>" +
                             "<div class='section gallery'>" +
