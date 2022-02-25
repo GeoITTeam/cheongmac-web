@@ -137,6 +137,15 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail .option_box .slide_move .all { display: inline-block; margin: 0 24px; }
 .gallery.pc .detail .option_box .slide_move .all img { width: 90%; }
 
+.gallery.pc .detail .introduce .option_box { align-items: flex-start; width: 100% }
+.gallery.pc .detail .introduce .option_box .slide_move { width: 100%; text-align: left; }
+.gallery.pc .detail .introduce .option_box .all { margin: 0 10px; }
+.gallery.pc .detail .introduce .option_box .all .between { color: #333333; }
+.gallery.pc .detail .introduce .option_box .slide_move img { transition: all .3s; }
+.gallery.pc .detail .introduce .option_box .slide_move .btn_more_works:hover img { transform: translateX(-10%); }
+.gallery.pc .detail .introduce .option_box .slide_move .btn_more_artists:hover img { transform: translateX(10%); }
+.gallery.pc .detail .introduce .option_box .slide_move span.between, .gallery.pc .detail .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
+
 
 /* INTRO */
 .gallery.pc .intro { width: 100%; height: 100vh; flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: center; }
@@ -178,7 +187,6 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail .art .author { width: 36%; display: flex; flex-direction: column; }
 .gallery.pc .detail .art .description { position: absolute; top: 22%; right: 23%; width: 23%; text-align: left; font-size: 22px; line-height: 1.3; opacity: 0; }
 .gallery.pc .swiper-slide-active .detail  .art .description { animation: artist_description_fade_in .6s forwards linear; }
-
 .gallery.pc .view_all { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #F5F5F5; display: flex; opacity: 0; transition: opacity .5s; z-index: -1; }
 .gallery.pc .view_all.view { opacity: 1; z-index: 11; }
 .gallery.pc .view_all  h1 { font-size: 28px; font-family: adobe-myungjo-std, sans-serif; font-style: normal; margin-bottom: 80px; }
@@ -208,8 +216,6 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail .introduce .artist_list.row_8 { height: 400px; }
 .gallery.pc .detail .introduce .artist_list.row_9 { height: 450px; }
 .gallery.pc .detail .introduce .artist_list.row_10 { height: 500px; }
-
-
 .gallery.pc .detail .contentWrapper { margin: 0; width: 100%; display: none; }
 .gallery.pc .detail .contentWrapper.active { display: block; }
 .gallery.pc .detail .swiper-slide { display: flex; }
@@ -219,11 +225,6 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail .swiper-slide .introduce .other_works .item img { width: 100%; height: 100%; object-fit: cover; opacity: .5; }
 .gallery.pc .detail .swiper-slide .introduce .other_works .item:hover img { opacity: 1; }
 .gallery.pc .detail .swiper-slide .introduce .other_works .item.active img { opacity: 1; }
-
-
-
-
-
 .gallery.pc .detail .gallery { flex: 7.5; justify-content: space-between; background-color: #F5F5F5; padding: 8% 0 7%; align-items: center; position: relative; }
 .gallery.pc .detail .gallery .preview { position: relative; display: flex; flex-direction: row; justify-content: space-evenly; align-items: center; flex: 1; /*max-width: 40%; max-height: 92%;*/ overflow: hidden; margin: 0 12%; }
 .gallery.pc .detail .gallery .preview img { position: relative; z-index: 10; width: 90%; max-height: 100%; object-fit: contain; }
@@ -241,14 +242,9 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail .gallery .arrow_box span.hide { opacity: 0; pointer-events: none; }
 .gallery.pc .detail .gallery .arrow_box .prev { background: url("https://cheongmac.blob.core.windows.net/gallery/btn_prev_s.svg") no-repeat center center/cover; }
 .gallery.pc .detail .gallery .arrow_box .next { background: url("https://cheongmac.blob.core.windows.net/gallery/btn_next_s.svg") no-repeat center center/cover; }
-
 .gallery.pc .detail .gallery .preview .swiper-wrapper { height: auto; }
 .gallery.pc .detail .gallery .preview .swiper-slide:before { content: ''; position: absolute; top: 0; right: 0; width: 200%; height: 200%; z-index: 1; background-color: #F5F5F5; }
 .gallery.pc .detail .gallery .preview .swiper-button-lock { display: block; opacity: .5; cursor: not-allowed; }
-
-
-
-
 .gallery.pc .view_all.type_2 { background-color: #ffffff; }
 .gallery.pc .view_all.type_2 .return { position: relative; text-align: center; z-index: 10; }
 .gallery.pc .view_all.type_2 .return_btn { position: relative; display: inline-block; width: 90px; height: 90px; border-radius: 50%; border: 1px solid #333333; background-color: #ffffff; margin-bottom: 12px; cursor: pointer; }
@@ -271,11 +267,9 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .view_all .works .group .item.blur_preview { position: relative; }
 .gallery.pc .view_all .works .group .item.blur_preview .description { display: none; }
 .gallery.pc .view_all .works .group .item.blur_preview .blur_preview_date { position: absolute; top: 0; left: 0; width: 250px; height: 250px; background: rgba(0, 0, 0, .4); display: flex; justify-content: center; align-items: center; text-align: center; color: #ffffff; font-size: 16px; }
-
 /*.gallery.pc .view_all .works .group.col_1 .inner .item { width: 33%; }*/
 .gallery.pc .view_all .works .group .inner .item { position: relative; width: 200px; height: 200px; margin-right: 10px; }
 .gallery.pc .view_all .works .group .inner .item:nth-child(5), .gallery.pc .view_all .works .group .inner .item:nth-child(6), .gallery.pc .view_all .works .group .inner .item:nth-child(7), .gallery.pc .view_all .works .group .inner .item:nth-child(8) { margin-top: 10px; }
-
 .gallery.pc .view_all .works .group.col_2 .inner .item:last-child, .gallery.pc .view_all .works .group.col_3 .inner .item:last-child { margin-right: 0; }
 .gallery.pc .view_all .works .group.col_4 .inner .item:nth-child(4n) { margin-right: 0; }
 
@@ -295,13 +289,6 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail.story .introduce .title { font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 42px; line-height: 67px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; }
 .gallery.pc .detail.story .introduce .sub{ font-family: 'Pretendard'; font-style: normal; font-weight: 400; font-size: 24px; line-height: 28px; letter-spacing: -0.02em; color: #333333; white-space: unset; text-align: left; margin-bottom: 64px; }
 .gallery.pc .detail.story .introduce .description { font-family: 'Pretendard'; font-style: normal; font-weight: 300; font-size: 22px; line-height: 26px; letter-spacing: -0.02em; color: #000000; text-align: left; }
-.gallery.pc .detail.story .introduce .option_box { align-items: flex-start; width: 100% }
-.gallery.pc .detail.story .introduce .option_box .slide_move { width: 100%; text-align: left; }
-.gallery.pc .detail.story .introduce .option_box .all { margin: 0 10px; }
-.gallery.pc .detail.story .introduce .option_box .all .between { color: #333333; }
-.gallery.pc .detail.story .introduce .option_box .slide_move img { transition: all .3s; }
-.gallery.pc .detail.story .introduce .option_box .slide_move .btn_more_works:hover img { transform: translateX(-10%); }
-.gallery.pc .detail.story .introduce .option_box .slide_move .btn_more_artists:hover img { transform: translateX(10%); }
 .gallery.pc .detail.story .gallery { padding: 0; }
 .gallery.pc .detail.story .gallery .swiper{ width: 100%; height: 100%; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper { width: 100%; height: 100%; }
@@ -312,7 +299,6 @@ img { -webkit-user-select: none; -webkit-user-drag: none; }
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ align-items: flex-start; padding-top: 25vh; height: 100%;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide:nth-child(1){ padding-left: 0; max-width: 622px;}
 .gallery.pc .detail.story .gallery .swiper .swiper-wrapper .swiper-slide.swiper-slide-active img{opacity: 1;}
-.gallery.pc .detail.story .introduce .option_box .slide_move span.between, .gallery.pc .detail.story .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
 .gvideo_content { position: fixed; width: 100%; max-width: 1200px; visibility: hidden; padding: 0; opacity: 0; transition: .3s ease; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 99999; }
 .gvideo_content.show { visibility: visible; opacity: 1; }
 .gvideo_content iframe { width: 100%; }
