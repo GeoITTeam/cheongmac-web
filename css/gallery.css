@@ -135,6 +135,16 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .option_box .slide_move span { cursor: pointer; }
 .gallery.pc .detail .option_box .slide_move .all { display: inline-block; margin: 0 24px; }
 .gallery.pc .detail .option_box .slide_move .all img { width: 90%; }
+.gallery.pc .detail .option_box.left { left: -8px; }
+
+.gallery.pc .detail .introduce .option_box { align-items: flex-start; width: 100% }
+.gallery.pc .detail .introduce .option_box .slide_move { width: 100%; text-align: left; }
+.gallery.pc .detail .introduce .option_box .all { margin: 0 10px; }
+.gallery.pc .detail .introduce .option_box .all .between { color: #333333; }
+.gallery.pc .detail .introduce .option_box .slide_move img { transition: all .3s; }
+.gallery.pc .detail .introduce .option_box .slide_move .btn_more_works:hover img { transform: translateX(-10%); }
+.gallery.pc .detail .introduce .option_box .slide_move .btn_more_artists:hover img { transform: translateX(10%); }
+.gallery.pc .detail .introduce .option_box .slide_move span.between, .gallery.pc .detail .introduce .option_box .slide_move span#_artist_length{color: #c2c2c2;}
 
 .gallery.pc .detail .introduce .option_box { align-items: flex-start; width: 100% }
 .gallery.pc .detail .introduce .option_box .slide_move { width: 100%; text-align: left; }
