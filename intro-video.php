@@ -1,83 +1,231 @@
-<!DOCTYPE html>
-<html lang="ko">
-
 <?php
-$IMG_URL = 'https://cheongmac.blob.core.windows.net/intro-video';
+include_once ('common.php');
+include_once ('config.php');
 ?>
 
-<head>
-    <meta charset="utf-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+<meta name="description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta name="keywords" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta property="og:title" content="청맥병원"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_video_og_img.png"/>
+<meta property="og:description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<title>청맥병원 | 스마트한 혈관 관리</title>
 
-    <meta name="description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
-    <meta name="keywords" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
-    <meta property="og:title" content="청맥병원"/>
-    <meta property="og:type" content="website"/>
-    <meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_root_og_img.png"/>
-    <meta property="og:description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 
-    <title>청맥병원 | 청맥 소개</title>
+<style>
+    @font-face { font-family: 'GmarketSansMedium'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff'); font-weight: normal; font-style: normal; }
+    @font-face { font-family: 'Pretendard-Regular'; src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'GmarketSansBold'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff'); font-weight: normal; font-style: normal; }
 
-    <link rel="icon" href="https://cheongmac.blob.core.windows.net/main/ic_main_favicon.ico" />
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    img { -webkit-user-drag: none; }
+    @keyframes flipInX { 0% { transform: perspective(400px) rotateX(90deg); animation-timing-function: ease-in; opacity: 0; } 40% { transform: perspective(400px) rotateX(-20deg); animation-timing-function: ease-in; opacity: 1; } 60% { transform: perspective(400px) rotateX(10deg); opacity: 1; } 80% { transform: perspective(400px) rotateX(-5deg); opacity: 1; } to { transform: perspective(400px); opacity: 1; } }
 
-    <style>
-        body { position: relative; margin: 0; padding: 0; box-sizing: border-box; width: 100%; height: 100vh; overflow: hidden; }
-        video { width: 60%; object-fit: fill; }
+    video { width: 72%; object-fit: contain; }
 
-        #doctors { position: relative; display: flex; width: 100%; height: 100vh; }
-        #doctors .item { position: relative; flex: 1; height: 100%; display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: flex-end; }
-        #doctors .item:nth-child(even) { background-color: #f7f7f7; }
-        #doctors .item .name { position: absolute; top: 6%; left: 50%; transform: translateX(-50%); width: 72%; }
-        #doctors .item .doctor { width: 92%; object-fit: cover; }
-        #videos { position: absolute; top: 0; left: 0; z-index: -1; opacity: 0; }
-        #videos.view { opacity: 1; z-index: 1; width: 100%; height: 87%; display: flex; justify-content: center; align-items: center; }
-    </style>
-</head>
+    /* SECTION */
+    #sns_root { width: 100%; height: 100%; overflow: hidden; }
+    #videos { position: absolute; top: 0; left: 0; z-index: -1; opacity: 0; }
+    #videos.view { position: fixed; opacity: 1; z-index: 1; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; }
 
-<body>
+    /* PC GB */
+    #sns_root .m_layout { display: none; }
+    #sns_root .pc_layout { position: relative; z-index: 1; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; background: url("https://cheongmac.blob.core.windows.net/common/img_sns_root_bg.png") no-repeat center center/cover; }
+    #sns_root .pc_layout header { position: fixed; top: 0; left: 0; padding: 58px 80px 52px 86px ; width: 100%; z-index: 5; }
+    #sns_root .pc_layout header a { display: inline-block; width: 13%; }
+    #sns_root .pc_layout .title { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; margin-top: 140px; text-align: center; }
+    #sns_root .pc_layout .title h2 { padding: 0.2% 2.3%; border: 3.5px solid #111111; border-radius: 70px; color: #111111; margin-bottom: 28px; font-family: "Pretendard", sans-serif; font-size: 54px; font-weight: normal; opacity: 0; animation: flipInX forwards 1.6s; }
+    #sns_root .pc_layout .title h1 { font-size: 124px; line-height: 1; margin-bottom: 12px; font-family: "GmarketSansBold", sans-serif; color: #111111; opacity: 0; animation: flipInX forwards 1.6s; }
+    #sns_root .pc_layout .title h1.sub_title { font-size: 110px; }
+    #sns_root .pc_layout .content .menus { display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: flex-start; width: 100%; height: 546px; }
+    #sns_root .pc_layout .content .menus .item { position: relative; width: 15%; margin-right: 2%; cursor: pointer; }
+    #sns_root .pc_layout .content .menus .item:last-child { margin-right: 0; }
+    #sns_root .pc_layout .content .menus .item img { width: 100%; }
+    #sns_root .pc_layout .content .menus .item .thumbnail { transition: all .5s; }
+    #sns_root .pc_layout .content .menus .item .thumbnail:hover { transform: translateY(-10%); }
 
-<section id="doctors">
-    <div class="item" onclick="doctorSelect('park')">
-        <img class="name" src="<?=$IMG_URL?>/park_name.svg">
-        <img class="doctor" src="<?=$IMG_URL?>/park_photo.png">
+    @media screen and (max-height: 1440px) {
+        /* PC GB */
+        #sns_root .pc_layout .title h2 { font-size: 47px; margin-bottom: 36px; }
+        #sns_root .pc_layout .title h1 { font-size: 108px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 94px; }
+    }
+
+    @media screen and (max-height: 1240px) {
+        /* PC GB */
+        #sns_root .pc_layout .title { margin-top: 120px; }
+        #sns_root .pc_layout .title h2 { font-size: 43px; margin-bottom: 36px; }
+        #sns_root .pc_layout .title h1 { font-size: 102px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 88px; }
+    }
+
+    @media screen and (max-width: 1920px) {
+        /* PC GB */
+        #sns_root .pc_layout .title { margin-top: 120px; }
+        #sns_root .pc_layout .title h2 { padding: 0.15% 2.2%; font-size: 30px; margin-bottom: 36px; }
+        #sns_root .pc_layout .title h1 { font-size: 84px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 70px; }
+        #sns_root .pc_layout .content .menus { height: 452px; }
+    }
+
+    @media screen and (max-height: 980px) {
+        /* PC GB */
+        #sns_root .pc_layout .title { margin-top: 112px; }
+        #sns_root .pc_layout .title h2 { font-size: 33px; margin-bottom: 26px; }
+        #sns_root .pc_layout .title h1 { font-size: 80px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 66px; }
+        #sns_root .pc_layout .content .menus { height: 420px; }
+    }
+
+    @media screen and (max-width: 1760px) {
+        /* PC GB */
+        #sns_root .pc_layout .title { margin-top: 100px; }
+        #sns_root .pc_layout .title h2 { font-size: 30px; margin-bottom: 26px; }
+        #sns_root .pc_layout .title h1 { font-size: 80px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 66px; }
+        #sns_root .pc_layout .content .menus { height: 400px; }
+    }
+
+    @media screen and (max-width: 1600px) {
+        /* PC GB */
+        #sns_root .pc_layout .content .menus { height: 372px; }
+    }
+
+    @media screen and (max-height: 840px) {
+        /* PC GB */
+        #sns_root .pc_layout .title h2 { font-size: 23px; margin-bottom: 26px; }
+        #sns_root .pc_layout .title h1 { font-size: 72px; margin-bottom: 10px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 58px; }
+        #sns_root .pc_layout .content .menus { height: 340px; }
+    }
+
+    @media screen and (max-width: 1440px) {
+        /* PC GB */
+        #sns_root .pc_layout .title h2 { font-size: 21px; margin-bottom: 28px; }
+        #sns_root .pc_layout .title h1 { font-size: 60px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 46px; }
+        #sns_root .pc_layout .content .menus { height: 340px; }
+    }
+
+    @media screen and (max-width: 1280px) {
+        /* PC GB */
+        #sns_root .pc_layout .title h2 { font-size: 20px; margin-bottom: 26px; }
+        #sns_root .pc_layout .title h1 { font-size: 56px; }
+        #sns_root .pc_layout .title h1.sub_title { font-size: 42px; }
+        #sns_root .pc_layout .content .menus { height: 292px; }
+    }
+
+    @media screen and (max-width: 1200px) and (orientation:landscape) {
+        /* PC GB */
+        #sns_root .pc_layout .content .menus { height: 332px; }
+        #sns_root .pc_layout .content .menus .item { width: 18%; }
+    }
+
+    @media screen and (max-width: 1140px) {
+        video { width: 100%; }
+
+        /* PC GB */
+        #sns_root .pc_layout { display: none; }
+
+        /* MOBILE GB */
+        #sns_root .m_layout { padding: 52px 24px 44px; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; height: 100%; background-color: #f9f9f9; }
+        #sns_root .m_layout img { width: 100%; }
+        #sns_root .m_layout .title { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%; }
+        #sns_root .m_layout .title h1 { font-size: 37px; line-height: 1; margin-bottom: 6%; font-family: "GmarketSansBold", sans-serif; color: #000000; }
+        #sns_root .m_layout .content { margin-bottom: 8%; }
+        #sns_root .m_layout .content .item { margin-bottom: 3%; text-align: center; opacity: 0; animation: flipInX forwards .8s; }
+        #sns_root .m_layout .content .item:nth-child(2) { animation-delay: .35s; }
+        #sns_root .m_layout .content .item:nth-child(3) { animation-delay: .7s; }
+        #sns_root .m_layout .content .item:last-child { animation-delay: 1.05s; margin-bottom: 0; }
+        #sns_root .m_layout .logo { text-align: center; }
+        #sns_root .m_layout .logo img { position: relative; left: -2px; width: 46%; }
+    }
+
+    @media screen and (max-width: 1140px) and (orientation:landscape) {
+        video { width: 70%; object-fit: contain !important; }
+        #sns_root .m_layout .content { display: flex; }
+    }
+
+
+    @media screen and (max-width: 400px) {
+        #sns_root .m_layout img { width: 90%; }
+        #sns_root .m_layout .title h1 { font-size: 35px; }
+        #sns_root .m_layout .logo img { width: 46%; }
+    }
+
+    @media screen and (max-width: 320px) {
+        #sns_root .m_layout img { width: 100%; }
+        #sns_root .m_layout .title h1 { font-size: 26px; }
+        #sns_root .m_layout .logo img { width: 42%; }
+    }
+</style>
+
+<!-- SECTION -->
+<section id="sns_root">
+    <!-- PC -->
+    <div class="pc_layout">
+        <header>
+            <a href="https://www.yeshazi.com">
+                <img src="<?=ST_COMMON_URL?>/ic_header_logo.svg">
+            </a>
+        </header>
+        <div class="title">
+            <h2>스마트한 <strong>혈관관리</strong></h2>
+            <h1>하지정맥류,</h1>
+            <h1 class="sub_title">나에게 맞는 치료법?</h1>
+        </div>
+        <div class="content">
+            <div class="menus">
+                <div class="item" onclick="doctorSelect('park')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_park.svg"/>
+                </div>
+                <div class="item" onclick="doctorSelect('jeon')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon.svg"/>
+                </div>
+                <div class="item" onclick="doctorSelect('jang')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jang.svg"/>
+                </div>
+                <div class="item" onclick="doctorSelect('kim')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_kim.svg"/>
+                </div>
+            </div>
+        </div>
     </div>
-    <div class="item" onclick="doctorSelect('jeon')">
-        <img class="name" src="<?=$IMG_URL?>/jeon_name.svg">
-        <img class="doctor" src="<?=$IMG_URL?>/jeon_photo.png">
-    </div>
-    <div class="item" onclick="doctorSelect('jang')">
-        <img class="name" src="<?=$IMG_URL?>/jang_name.svg">
-        <img class="doctor" src="<?=$IMG_URL?>/jang_photo.png">
-    </div>
-    <div class="item" onclick="doctorSelect('kim')">
-        <img class="name" src="<?=$IMG_URL?>/kim_name.svg">
-        <img class="doctor" src="<?=$IMG_URL?>/kim_photo.png">
+    <!-- MOBILE -->
+    <div class="m_layout">
+        <div class="title">
+            <h1>나에게 맞는<br /><strong>하지정맥류 치료법</strong></h1>
+        </div>
+        <div class="content">
+            <div class="item" onclick="doctorSelect('park')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_park_m.svg"></div>
+            <div class="item" onclick="doctorSelect('jeon')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon_m.svg"></div>
+            <div class="item" onclick="doctorSelect('jang')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jang_m.svg"></div>
+            <div class="item" onclick="doctorSelect('kim')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_kim_m.svg"></div>
+        </div>
+        <a href="https://www.yeshazi.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
     </div>
 </section>
 
 <section id="videos">
-    <video class="park" preload="auto" controls loop><source src="<?=$IMG_URL?>/park_video.mp4" type="video/mp4"></video>
-    <video class="jeon" preload="auto" controls loop><source src="<?=$IMG_URL?>/jeon_video.mp4" type="video/mp4"></video>
-    <video class="jang" preload="auto" controls loop><source src="<?=$IMG_URL?>/jang_video.mp4" type="video/mp4"></video>
-    <video class="kim" preload="auto" controls loop><source src="<?=$IMG_URL?>/kim_video.mp4" type="video/mp4"></video>
+    <video controls loop><source src="" type="video/mp4"></video>
 </section>
 
 <script>
-    const doctorsObject = document.querySelector("#doctors");
+    const VIDEO_URL = "https://cheongmac.blob.core.windows.net/intro-video/doctor_";
+
+    const snsRootObject = document.querySelector("#sns_root");
     const videosObject = document.querySelector("#videos");
-    const videosList = videosObject.querySelectorAll("video");
+    const selectedVideo = videosObject.querySelector("video source");
 
     function doctorSelect(selectedDoctor) {
-        doctorsObject.remove();
+        snsRootObject.remove();
+        selectedVideo.src = VIDEO_URL + selectedDoctor + ".mp4";
+
         videosObject.classList.add("view");
-
-        for (let i=0; i<videosList.length; i++) {
-            if (!videosList[i].classList.contains(selectedDoctor)) {
-                videosList[i].remove();
-            }
-        }
-
         videoFullscreenAndPlay();
     }
 
@@ -94,8 +242,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/intro-video';
             currentVideo.msRequestFullscreen();
         }
 
+        currentVideo.load();
         currentVideo.play();
     }
 </script>
-</body>
-</html>

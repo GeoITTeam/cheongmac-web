@@ -90,13 +90,13 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                     "<div class='artist_list'></div>" +
                     "</div>" +
                     "<div class='more'>" +
-                    "<div class='option_box more'>" +
+                    "<div class='option_box more left'>" +
                     "<div class='slide_move'>" +
                     "<span class='btn_more_works' onclick='pcDetailView("+'"story"'+")'>" +
                     "<img src='<?=$IMG_URL?>/btn_more_story.svg'>" +
                     "</span>" +
                     "<span class='all'>" +
-                    "<span class='between'> / </span>" +
+                    "<span class='between'> | </span>" +
                     "</span>" +
                     "<span class='btn_more_artists' onclick='pcDetailView("+'"works"'+")'>" +
                     "<img src='<?=$IMG_URL?>/btn_more_works_right.svg'>" +
