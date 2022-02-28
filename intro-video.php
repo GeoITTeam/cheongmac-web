@@ -183,14 +183,14 @@ include_once ('config.php');
                 <div class="item" onclick="doctorSelect('park')">
                     <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_park.svg"/>
                 </div>
+                <div class="item" onclick="doctorSelect('jeon')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon.svg"/>
+                </div>
                 <div class="item" onclick="doctorSelect('jang')">
                     <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jang.svg"/>
                 </div>
                 <div class="item" onclick="doctorSelect('kim')">
                     <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_kim.svg"/>
-                </div>
-                <div class="item" onclick="doctorSelect('jeon')">
-                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon.svg"/>
                 </div>
             </div>
         </div>
@@ -202,9 +202,9 @@ include_once ('config.php');
         </div>
         <div class="content">
             <div class="item" onclick="doctorSelect('park')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_park_m.svg"></div>
+            <div class="item" onclick="doctorSelect('jeon')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon_m.svg"></div>
             <div class="item" onclick="doctorSelect('jang')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jang_m.svg"></div>
             <div class="item" onclick="doctorSelect('kim')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_kim_m.svg"></div>
-            <div class="item" onclick="doctorSelect('jeon')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon_m.svg"></div>
         </div>
         <a href="https://www.yeshazi.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
     </div>
