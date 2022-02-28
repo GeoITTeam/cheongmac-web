@@ -10,7 +10,7 @@ include_once ('config.php');
 <meta name="keywords" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
 <meta property="og:title" content="청맥병원"/>
 <meta property="og:type" content="website"/>
-<meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_sns_og_img.png"/>
+<meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_video_og_img.png"/>
 <meta property="og:description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
 <title>청맥병원 | 청맥 SNS</title>
 
