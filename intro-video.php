@@ -12,10 +12,9 @@ include_once ('config.php');
 <meta property="og:type" content="website"/>
 <meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_video_og_img.png"/>
 <meta property="og:description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
-<title>청맥병원 | 청맥 SNS</title>
+<title>청맥병원 | 스마트한 혈관 관리</title>
 
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
-<script type="text/javascript" src="<?=JS_URL?>/jquery-1.11.3.min.js"></script>
 
 <style>
     @font-face { font-family: 'GmarketSansMedium'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff'); font-weight: normal; font-style: normal; }
