@@ -135,6 +135,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .detail .option_box .slide_move span { cursor: pointer; }
 .gallery.pc .detail .option_box .slide_move .all { display: inline-block; margin: 0 24px; }
 .gallery.pc .detail .option_box .slide_move .all img { width: 90%; }
+.gallery.pc .detail .option_box.left { left: -8px; }
 
 .gallery.pc .detail .introduce .option_box { align-items: flex-start; width: 100% }
 .gallery.pc .detail .introduce .option_box .slide_move { width: 100%; text-align: left; }
