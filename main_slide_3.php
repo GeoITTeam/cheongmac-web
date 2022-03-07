@@ -48,10 +48,10 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num">155</span>년
+                        <span class="num" id="main3Num1"></span>년
                     </p>
                     <p class="desc">
-                        6인 전문의 총경력
+                        <span id="main3Num2"></span>인 전문의 총경력
                     </p>
                 </div>
             </div>
@@ -59,7 +59,7 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num">35,411</span>례
+                        <span class="num" id="main3Num3"></span>례
                     </p>
                     <p class="desc">
                         수술 누적건수
@@ -70,7 +70,7 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num">61,397</span>명
+                        <span class="num" id="main3Num4"></span>명
                     </p>
                     <p class="desc">
                         환자 행복지수
@@ -80,3 +80,33 @@
         </div>
     </div>
 </div>
+<script>
+    function main3NumCheck (){
+
+        let dataURL = '<?=BACKEND_PAGE2?>/companies/count';
+
+        // 백앤드 처리
+        axios
+            .get(dataURL, {
+                headers: {
+                    accept: 'application/json',
+                }
+            })
+            .then((res) => {
+                let dataActive = res.data;
+                    $('#main3Num1').html(dataActive.doctorCount.toLocaleString());
+                    $('#main3Num2').html(dataActive.doctorTotalCareer.toLocaleString());
+                    $('#main3Num3').html(dataActive.surgeryCount.toLocaleString());
+                    $('#main3Num4').html(dataActive.patientCount.toLocaleString());
+                }
+            })
+            .catch((err) => {
+                console.log(err);
+            });
+
+    }
+
+    $('document').ready(function(){
+        main3NumCheck();
+    });
+</script>
