@@ -62,7 +62,7 @@
                         <span class="num" id="main3Num3"></span>례
                     </p>
                     <p class="desc">
-                        수술 누적건수
+                        수술 누적수
                     </p>
                 </div>
             </div>
