@@ -36,7 +36,6 @@ jobs:
         with:
           name: php-app
           path: .
-          retention-days: 1
 
   deploy:
     runs-on: ubuntu-latest
@@ -57,5 +56,5 @@ jobs:
         with:
           app-name: 'CheongmacProd'
           slot-name: 'Production'
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_274B51F0D47C4019AC8DE54A7BD567CC }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_3C3C852EC90D45A595E8520381309742 }}
           package: .
