@@ -142,13 +142,14 @@ em{
     max-width: 1320px;
     margin: 0 auto;
     position: relative;
-    padding: 62px 10px;
+    padding: 92px 0 10px 46px;
     cursor: pointer;
 }
 #care_hero .data_name{
     font-weight: 500;
     font-size: 20px;
     color: #FFFFFF;
+    padding-left: 8px;
 }
 #care_hero .ic_hidden_w{
     width: 18px;
@@ -169,7 +170,7 @@ em{
 #care_hero .data_title{
     font-weight: 600;
     font-size: 32px;
-    padding: 20px 0 30px;
+    padding: 20px 0 30px 6px;
 }
 #care_hero .title_color{
     color: #FFFFFF;
