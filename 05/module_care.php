@@ -800,11 +800,18 @@
                     "<div class=\"view_text\">" +
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
-                insertData += "" +
-                    "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
-                if(checkPatientName){
+                if(dataActive.detailVideoUrl !== '') {
+
                     insertData += "" +
-                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                        "<video class=\"img_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" muted autoplay loop playsinline>";
+
+                }else {
+                    insertData += "" +
+                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    if(checkPatientName){
+                        insertData += "" +
+                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    }
                 }
                 insertData += "" +
                     "   </div>" +
@@ -823,11 +830,18 @@
                 insertData += "" +
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
-                insertData += "" +
-                    "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
-                if(checkPatientName){
+                if(dataActive.detailVideoUrl !== '') {
+
                     insertData += "" +
-                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                        "<video class=\"img_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" muted autoplay loop playsinline>";
+
+                }else{
+                    insertData += "" +
+                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    if(checkPatientName){
+                        insertData += "" +
+                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    }
                 }
                 insertData += "" +
                     "   </div>" +
