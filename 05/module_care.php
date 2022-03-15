@@ -800,18 +800,20 @@
                     "<div class=\"view_text\">" +
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
-                if(dataActive.detailVideoUrl !== '') {
+                // 임시 비디오 테스트
+                dataActive.detailVideoUrl = 'https://cheongmac.blob.core.windows.net/video/video_care_interview_8.mp4';
 
+                if(dataActive.detailVideoUrl !== '') {
                     insertData += "" +
-                        "<video class=\"img_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" muted autoplay loop playsinline>";
+                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
 
                 }else {
                     insertData += "" +
-                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
-                    if(checkPatientName){
-                        insertData += "" +
-                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
-                    }
+                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                }
+                if(checkPatientName){
+                    insertData += "" +
+                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
                 }
                 insertData += "" +
                     "   </div>" +
@@ -831,17 +833,16 @@
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
                 if(dataActive.detailVideoUrl !== '') {
-
                     insertData += "" +
-                        "<video class=\"img_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" muted autoplay loop playsinline>";
+                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
 
-                }else{
+                }else {
                     insertData += "" +
                         "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
-                    if(checkPatientName){
-                        insertData += "" +
-                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
-                    }
+                }
+                if(checkPatientName){
+                    insertData += "" +
+                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
                 }
                 insertData += "" +
                     "   </div>" +
@@ -852,37 +853,42 @@
                 }else{
                     insertData += "" +
                         "       <div class=\"cont_scroll\">" + contentsSelect + "</div>";
-                }
-                if (!loginCheck) {
-
-
-                    if(contentsSelect){
-                        insertData += "" +
-                            "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden\"></div>" +
-                            "        <div id=\"care_preview_login\" class=\"care_preview_login\">" +
-                            "            <div class=\"login_text\">이어지는 ";
-                    }else{
-                        insertData += "" +
-                            "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden down\"></div>" +
-                            "        <div id=\"care_preview_login\" class=\"care_preview_login down\">" +
-                            "            <div class=\"login_text\">이어지는 ";
-                    }
-
-                    if (nameuseCheck) {
-                        insertData += "" + nameHidden + ' 님의 ';
-                    }
-                    insertData += "" + "이야기는<br>로그인 후 확인해보세요.</div>" +
-                        "            <div class=\"login_line\"></div>" +
-                        "            <div class=\"login_button\">" +
-                        "                <button id=\"button_login\" class=\"button_login\" onclick=\"location.href='/10/02.php'\">" +
-                        "                   <span class=\"login_start\">시작 하기</span>" +
-                        "               </button>" +
-                        "                <button id=\"button_back\" class=\"button_back\" onclick=\"$(\'#care_close\').trigger(\'click\');\">뒤로 가기</button>" +
-                        "            </div>\n" +
-                        "        </div>\n" +
-                        "";
 
                 }
+                // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
+                insertData += "<p class=\"care_view_tail2\"></p>" +
+                    " <p class=\"care_view_tail1\"></p>";
+                // 확인을 위해서 임시 주석 -> 추후 풀어줘야함
+                // if (!loginCheck) {
+                //
+                //
+                //     if(contentsSelect){
+                //         insertData += "" +
+                //             "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden\"></div>" +
+                //             "        <div id=\"care_preview_login\" class=\"care_preview_login\">" +
+                //             "            <div class=\"login_text\">이어지는 ";
+                //     }else{
+                //         insertData += "" +
+                //             "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden down\"></div>" +
+                //             "        <div id=\"care_preview_login\" class=\"care_preview_login down\">" +
+                //             "            <div class=\"login_text\">이어지는 ";
+                //     }
+                //
+                //     if (nameuseCheck) {
+                //         insertData += "" + nameHidden + ' 님의 ';
+                //     }
+                //     insertData += "" + "이야기는<br>로그인 후 확인해보세요.</div>" +
+                //         "            <div class=\"login_line\"></div>" +
+                //         "            <div class=\"login_button\">" +
+                //         "                <button id=\"button_login\" class=\"button_login\" onclick=\"location.href='/10/02.php'\">" +
+                //         "                   <span class=\"login_start\">시작 하기</span>" +
+                //         "               </button>" +
+                //         "                <button id=\"button_back\" class=\"button_back\" onclick=\"$(\'#care_close\').trigger(\'click\');\">뒤로 가기</button>" +
+                //         "            </div>\n" +
+                //         "        </div>\n" +
+                //         "";
+                //
+                // }
                 insertData += "" +
                     "       <div class=\"care_prev_next\">" +
                     "           <div class=\"prev_title\">" +

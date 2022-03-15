@@ -4,7 +4,7 @@
  * File       : care.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-10-01
+ * Update : 2022-03-15
  *
  * Dependency : 치료후기 스타일
  *
@@ -20,6 +20,7 @@
  * 09) 모달뷰 스타일 및 애니메이션
  * 10) 하트바운스 스타일 및 애니메이션
  * 11) 에디터내부 스타일
+ * 12) 비디오 / 환우 문구 / 스크롤 스타일 재정
  */
 
 /* **************************************** *
@@ -1901,3 +1902,51 @@ em{
     }
 }
 
+
+/* **************************************** *
+ * 12) 비디오 / 환우 문구 추가
+ * **************************************** */
+#care_modal_wrap .video_thumbnail{
+    display: block;
+    position: relative;
+    margin: 0 auto;
+    padding: 0;
+    width: auto;
+    height: 370px;
+    object-fit: contain;
+    object-position: 50% 50%;
+}
+#care_modal_wrap .care_view_tail1{
+    position: relative;
+    width: 100%;
+    height: 75px;
+    margin-bottom: 20px;
+    background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_pc.jpg") center center/contain no-repeat;
+}
+#care_modal_wrap .care_view_tail2{
+    position: relative;
+    width: 100%;
+    height: 94px;
+    background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_pc.jpg") center center/contain no-repeat;
+}
+#care_modal_wrap .view_text{
+    padding: 0 10px;
+}
+
+@media screen and (max-width: 1140px){
+    #care_modal_wrap .video_thumbnail{
+        width: 100%;
+        height: 320px;
+    }
+    #care_modal_wrap .care_view_tail1{
+        height: 78px;
+        background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_m.jpg") center center/contain no-repeat;
+    }
+    #care_modal_wrap .care_view_tail2{
+        height: 125px;
+        background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_m.jpg") center center/contain no-repeat;
+    }
+    #care_modal_wrap .view_text{
+        padding: unset;
+    }
+}
