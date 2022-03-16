@@ -281,7 +281,7 @@
                         "                   <div class=\"icon_arrow\"></div>"+
                         "      </button>";
 
-                    if(heroDataActive[i].detailVideoUrl !== '' && loginCheck){
+                    if(heroDataActive[i].detailVideoUrl !== ''){
                         insertHeroData += "" +
                             "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
                             "   <div class=\"icon_arrow\"></div>" +
