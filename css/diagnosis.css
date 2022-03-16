@@ -17,7 +17,7 @@
  * 01) 자가진단 스타일 정보
  * **************************************** */
 #diagnosis_modal_wrap { width: 100%; height: 100%; overflow: hidden; }
-#diagnosis_modal_wrap.modal_wrap { position: fixed; z-index: 100; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .6); display: none; }
+#diagnosis_modal_wrap.modal_wrap { position: fixed; z-index: 10000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .6); display: none; }
 #diagnosis_modal_wrap.modal_wrap .modal_container { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
 #diagnosis_modal_wrap.modal_wrap .modal_container .modal_close { position: absolute; right: 28px; top: 22px; color: #333333; font-size: 40px; cursor: pointer; }
 #diagnosis_modal_wrap.modal_wrap .modal_container .modal_content { width: 400px; height: 812px; border-radius: 40px; border: 16px solid rgba(255, 255, 255, .7); overflow: hidden; }
