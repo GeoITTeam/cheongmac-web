@@ -102,7 +102,6 @@
                         }
                     }
 
-                    console.log(popupActive[i]);
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
