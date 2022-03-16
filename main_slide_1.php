@@ -89,18 +89,21 @@
 
                 for (let i = 0; i < popupActive.length; i++) {
                     let titleSplit = popupActive[i].title;
-                    let subjectSplit = '[' + popupActive[i].subject + ']';
+                    let subjectSplit = popupActive[i].subject;
+                    let attfileLink = popupActive[i].attfileLink;
+                    let subSubjectSplit = popupActive[i].subSubject;
+                    let checkHref = false;
 
                     if(checkPoint){
                         if(popupActive[i].subject.length > 10){
-                            subjectSplit = '[' + popupActive[i].subject.substring(0,10) + '...]';
+                            subjectSplit = popupActive[i].subject.substring(0,10);
                         }
                     }
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
-                    let checkHref = false;
-                    if(popupActive[i].attfileLink != ''){
+
+                    if(attfileLink != ''){
                         checkHref = true;
                     }
 
@@ -115,8 +118,14 @@
                     if(checkHref){
                         insertData += "onclick=\"location.href=\'" + popupActive[i].attfileLink + "\'\" style=\"cursor: pointer;\"";
                     }
-                    insertData += "class=\"desc\"><span class=\"point\">"+ subjectSplit  +"</span><br class=\"m_br\"><span>" + titleSplit  +"</span>\n" +
-                        "                                </div>\n" +
+                    insertData += "class=\"desc\"><div class='column'><p class=\"point\">"+ subjectSplit  +"</p>";
+
+                    if( subSubjectSplit ) {
+                        insertData += "<p class='subSubject point'>"+subSubjectSplit+"</p>";
+                    }
+
+                    insertData += "</div><div class='column'><p>" + titleSplit  +"</p></div>\n";
+                    insertData += "                                </div>\n" +
                         "                            </div>\n" +
                         "                        </div>";
                 }
