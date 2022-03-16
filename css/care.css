@@ -1084,7 +1084,7 @@ em{
     animation: s_data_btn_width 0.8s ease-out;
 }
 #care_hero .hero_data .s_data_btn:before{
-    content: '글 자세히 보기';
+    content: '글 보기';
     position: absolute;
     top: 14px;
     left: 54px;
@@ -1095,7 +1095,7 @@ em{
     margin-left: 10px;
 }
 #care_hero .hero_data .video.s_data_btn:before{
-    content: '영상 자세히 보기';
+    content: '영상 보기';
     position: absolute;
     top: 14px;
     left: 54px;
@@ -1106,7 +1106,7 @@ em{
     margin-left: 10px;
 }
 #care_list .notiBox .cont .s_data_btn:hover:before{
-    content: '글 자세히 보기';
+    content: '글 보기';
     position: absolute;
     top: 14px;
     left: 50px;
@@ -1115,7 +1115,7 @@ em{
     animation: s_data_delay1 0.8s linear;
 }
 #care_list .notiBox .cont .video.s_data_btn:hover:before{
-    content: '영상 자세히 보기';
+    content: '영상 보기';
     position: absolute;
     top: 14px;
     left: 50px;
