@@ -28,7 +28,6 @@
                 - 베나실 수술 후 부작용 사례 -
             </span>
             <img class="sub_img pc" src="<?=ST_MAIN_URL?>/img_main_winner.png">
-            <img class="sub_img mobile" src="<?=ST_MAIN_URL?>/img_main_winner_m.png">
         </div>
     </div>
         <?php
