@@ -75,10 +75,12 @@
 
                 let insertData = "";
 
-                let slidetime = []
-                slidetime[0] = 12000;
-                slidetime[1] = 4000;
-                slidetime[2] = 4000;
+                // let slidetime = []
+                // if(slidetime === undefined){
+                //     slidetime[0] = 12000;
+                //     slidetime[1] = 4000;
+                //     slidetime[2] = 4000;
+                // }
 
                 let maskWidth = window.document.body.clientWidth;
                 let checkPoint = false;
@@ -95,10 +97,12 @@
                     let checkHref = false;
 
                     if(checkPoint){
-                        if(popupActive[i].subject.length > 10){
-                            subjectSplit = popupActive[i].subject.substring(0,10);
+                        if(popupActive[i].subject.length > 16){
+                            subjectSplit = popupActive[i].subject.substring(0,16);
                         }
                     }
+
+                    console.log(popupActive[i]);
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
@@ -107,7 +111,7 @@
                         checkHref = true;
                     }
 
-                    insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + slidetime[i]+ "\">\n" +
+                    insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + popupActive[i].slidetime + "\">\n" +
                         "                            <div class=\"popup_list\">\n" +
                         "                                <img ";
                     if(checkHref){
