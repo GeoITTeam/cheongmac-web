@@ -871,8 +871,6 @@
                 }else{
                     insertData += "" +
                         "       <div class=\"cont_scroll\">" + contentsSelect + "</div>";
-
-                }
                 // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
                 insertData += "<p class=\"care_view_tail2\"></p>" +
                     " <p class=\"care_view_tail1\"></p>";
