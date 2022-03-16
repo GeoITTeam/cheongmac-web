@@ -1079,7 +1079,7 @@ em{
 }
 #care_hero .hero_data .s_data_btn:hover{
     display: block;
-    width: 206px;
+    width: 176px;
     height: 46px;
     animation: s_data_btn_width 0.8s ease-out;
 }
@@ -1088,7 +1088,7 @@ em{
     position: absolute;
     top: 14px;
     left: 54px;
-    width: 150px;
+    width: 100px;
     color: white;
     opacity: 1;
     text-align: left;
@@ -1110,7 +1110,7 @@ em{
     position: absolute;
     top: 14px;
     left: 50px;
-    width: 150px;
+    width: 100px;
     color: white;
     animation: s_data_delay1 0.8s linear;
 }
@@ -1930,13 +1930,13 @@ em{
 /* **************************************** *
  * 12) 비디오 / 환우 문구 추가
  * **************************************** */
-#care_modal_wrap .video_thumbnail{
+.video_thumbnail{
     display: block;
     position: relative;
     margin: 0 auto;
     padding: 0;
-    width: auto;
-    height: 370px;
+    width: 100%;
+    height: auto;
     object-fit: contain;
     object-position: 50% 50%;
 }
@@ -1961,9 +1961,9 @@ em{
 }
 
 @media screen and (max-width: 1140px){
-    #care_modal_wrap .video_thumbnail{
+    .video_thumbnail{
         width: 100%;
-        height: 320px;
+        height: auto;
     }
     #care_modal_wrap .care_view_tail1{
         height: 78px;
@@ -2011,6 +2011,27 @@ em{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+}
+.contents_video{
+    position: relative;
+    cursor: pointer;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.contents_video:after{
+    content:"";
+    position:absolute;
+    background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play.svg") center center/cover no-repeat;
+    width: 64px;
+    height: 64px;
+    top: calc(50% - 32px);
+    left: calc(50% - 32px);
+    transform: translate(-50%, -50%);
+    animation: breathing 5s ease-out infinite normal;
+}
+.contents_video:hover:after{
+    background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play_hover.svg") center center/cover no-repeat;
 }
 .hero_video:after{
     content:"";

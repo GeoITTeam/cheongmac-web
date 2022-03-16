@@ -259,6 +259,7 @@
                     insertHeroData += "" +
                         "   <div class=\"hero_data_mix_blend\"></div>";
                     // 비디오 모달기능 처리
+                    //임시값
                     maskWidth = window.document.body.clientWidth;
                     insertHeroData += "" +
                         "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
@@ -282,8 +283,7 @@
 
                     if(heroDataActive[i].detailVideoUrl !== ''){
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<iframe src=" + heroDataActive[i].detailVideoUrl + " >" +
-                            "</iframe>\');\">" +
+                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
@@ -823,7 +823,10 @@
                 // 비디오 기능 처리
                 if(dataActive.detailVideoUrl !== '') {
                     insertData += "" +
-                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
+                        "<a class=\"contents_video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        " onclick=\"video_open_super(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "</a>";
 
                 }else {
                     insertData += "" +
@@ -850,13 +853,17 @@
                 insertData += "" +
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
+                // 비디오 기능 처리
                 if(dataActive.detailVideoUrl !== '') {
                     insertData += "" +
-                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
+                        "<a class=\"contents_video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "<img class=\"img_thumbnail contents_video\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        " onclick=\"video_open_super(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "</a>";
 
                 }else {
                     insertData += "" +
-                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
                 }
                 if(checkPatientName){
                     insertData += "" +
@@ -871,11 +878,11 @@
                 }else{
                     insertData += "" +
                         "       <div class=\"cont_scroll\">" + contentsSelect + "</div>";
+                    // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
+                    insertData += "<p class=\"care_view_tail2\"></p>" +
+                        " <p class=\"care_view_tail1\"></p>";
                 }
-                
-                // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
-                insertData += "<p class=\"care_view_tail2\"></p>" +
-                    " <p class=\"care_view_tail1\"></p>";
+
                 if (!loginCheck) {
 
                     if(contentsSelect){
@@ -1365,14 +1372,32 @@
                 $(this).css("width", "100%");
                 $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
             });
+
+            $(".video_close_btn, .video_content_bg").click(function () {
+                $(".video_obj iframe").remove();
+                $('.video_content').removeClass('show');
+                $('.video_content_bg').removeClass('show');
+                checkVideo = false;
+            });
         }
+    }
+    function video_open_super(url) {
+
+        $(".video_obj").html(url);
+        $(".video_content").addClass('show');
+        $(".video_content_bg").addClass('show');
+
+        $("iframe").each(function () {
+            $(this).css("width", "100%");
+            $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
+        });
 
         $(".video_close_btn, .video_content_bg").click(function () {
             $(".video_obj iframe").remove();
             $('.video_content').removeClass('show');
             $('.video_content_bg').removeClass('show');
-            checkVideo = false;
         });
+
     }
 </script>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/video.css"/>
