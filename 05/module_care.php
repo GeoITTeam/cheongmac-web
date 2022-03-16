@@ -6,6 +6,9 @@
     let callbackFunction = null;
     let maskWidth  = window.document.body.clientWidth;
 
+    // 중복 모달 체크
+    let checkVideo = false;
+
     function care_close(obj){
         // 변수 관리
         let modal_wrap = document.getElementById('care_modal_wrap');
@@ -47,88 +50,88 @@
         let modal_obj = document.getElementById(obj);
 
         // 실행 및 재실행
-        if( modal_wrap.style.display == 'block'){
+        if(!checkVideo){
+            if( modal_wrap.style.display == 'block'){
 
-            modal_wrap.classList.remove('on');
-            $('.care_preview_login').removeClass('on');
-            $('.care_preview_hidden').removeClass('on');
-            $('.care_prev_next').removeClass('preview');
+                modal_wrap.classList.remove('on');
+                $('.care_preview_login').removeClass('on');
+                $('.care_preview_hidden').removeClass('on');
+                $('.care_prev_next').removeClass('preview');
 
-            modal_wrap.style.display = 'none';
-            modal_obj.style.display = 'none';
+                modal_wrap.style.display = 'none';
+                modal_obj.style.display = 'none';
 
 
-            setTimeout(function() {
+                setTimeout(function() {
+                    modal_wrap.style.display = 'block';
+                    modal_obj.style.display = 'block';
+                }, 100);
+
+
+            }else{
                 modal_wrap.style.display = 'block';
                 modal_obj.style.display = 'block';
-            }, 100);
+            }
+
+            // 뒤로가기 커스텀 이벤트 제거
+            if(maskWidth <= 1140) {
+                window.removeEventListener('popstate', callbackFunction);
+                backControl = null;
+                callbackFunction = null;
+
+                // 뒤로가기 커스텀 이벤트 처리
+                callbackFunction = function () {
+                    care_close(obj);
+                }
+
+                // 뒤로가기 커스텀 이벤트 감지
+                backControl = function (callbackFunction) {
+                    // 뒤로가기 기능 중지
+                    history.pushState({page: "saveURL"}, document.title, location.pathname);
+
+                    // 뒤로가기 커스텀 이벤트 추가
+                    window.addEventListener('popstate', callbackFunction);
+                }
+
+                // 실행
+                backControl(callbackFunction);
+            }
+
+            // 랜더링
+            setTimeout(function() {
+                modal_wrap.classList.add('on');
+            }, 300);
+            setTimeout(function() {
+                careView(seq, oddAndEven);
+            }, 300);
 
 
-        }else{
-            modal_wrap.style.display = 'block';
-            modal_obj.style.display = 'block';
-        }
+            // 기능추가: 영역외 클릭시 닫기
+            window.onclick = function(event) {
+                if (event.target == modal_wrap) {
+                    care_close(obj);
+                }
+            }
 
-        // 뒤로가기 커스텀 이벤트 제거
-        if(maskWidth <= 1140) {
-            window.removeEventListener('popstate', callbackFunction);
-            backControl = null;
-            callbackFunction = null;
-
-            // 뒤로가기 커스텀 이벤트 처리
-            callbackFunction = function () {
+            // 기능추가: 닫기
+            modal_close.onclick = function() {
                 care_close(obj);
-            }
+            };
 
-            // 뒤로가기 커스텀 이벤트 감지
-            backControl = function (callbackFunction) {
-                // 뒤로가기 기능 중지
-                history.pushState({page: "saveURL"}, document.title, location.pathname);
+            // 기능추가: 스크롤 기능 막기
+            checkCareScroll = $(document).scrollTop();
+            $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+            modal_wrap_jquery.on('scroll touchmove mousewheel', function(event) {
+                if (event.target == modal_wrap) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    return false;
+                }else{
+                    return true;
+                }
+            });
 
-                // 뒤로가기 커스텀 이벤트 추가
-                window.addEventListener('popstate', callbackFunction);
-            }
-
-            // 실행
-            backControl(callbackFunction);
         }
-
-        // 랜더링
-        setTimeout(function() {
-            modal_wrap.classList.add('on');
-        }, 300);
-        setTimeout(function() {
-            careView(seq, oddAndEven);
-        }, 300);
-
-
-        // 기능추가: 영역외 클릭시 닫기
-        window.onclick = function(event) {
-            if (event.target == modal_wrap) {
-                care_close(obj);
-            }
-        }
-
-        // 기능추가: 닫기
-        modal_close.onclick = function() {
-            care_close(obj);
-        };
-
-        // 기능추가: 스크롤 기능 막기
-        checkCareScroll = $(document).scrollTop();
-        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
-        modal_wrap_jquery.on('scroll touchmove mousewheel', function(event) {
-            if (event.target == modal_wrap) {
-                event.preventDefault();
-                event.stopPropagation();
-                return false;
-            }else{
-                return true;
-            }
-        });
-
-
-
     }
 
     let rectHeight = 16;
@@ -254,8 +257,16 @@
                     insertHeroData += "" +
                         "   <img class=\"hero_img\" src=\"" + heroDataActive[i].heroUrl + "\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
                     insertHeroData += "" +
-                        "   <div class=\"hero_data_mix_blend\"></div>" +
-                        "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
+                        "   <div class=\"hero_data_mix_blend\"></div>";
+                    // 비디오 모달기능 처리
+                    maskWidth = window.document.body.clientWidth;
+                    insertHeroData += "" +
+                        "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
+                    if( heroDataActive[i].detailVideoUrl !== '' && maskWidth <= 1140){
+                        insertHeroData += "" +
+                            "   <div class=\"hero_video\"></div>";
+                    }
+                    insertHeroData += "" +
                         "       <p class=\"data_name\">" + titleSplit[0].substr(0,1) + "<span class=\"ic_hidden_w\"></span>" + titleSplit[0].substr(2,titleSplit[1].length) +" 환자님<span class=\"ic_hidden_text\">의 이야기</span>" +
                         "      </p>"+
                         "       <h2 class=\"data_title\">" +
@@ -265,10 +276,19 @@
                         "       </h2>" +
                         "       <h3 class=\"data_contents\">" + prewviewTitle +
                         "      </h3>"+
-                        "       <button class=\"s_data_btn\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">"+
+                        "       <button class=\"s_data_btn\">"+
                         "                   <div class=\"icon_arrow\"></div>"+
-                        "      </button>"+
-                        "       <p class=\"data_notice\">" +
+                        "      </button>";
+
+                    if(heroDataActive[i].detailVideoUrl !== ''){
+                        insertHeroData += "" +
+                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<iframe src=" + heroDataActive[i].detailVideoUrl + " >" +
+                            "</iframe>\');\">" +
+                            "   <div class=\"icon_arrow\"></div>" +
+                            "</button>";
+                    }
+                    insertHeroData += "" +
+                        "       <p class=\"data_notice\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
                         "           <span class=\"notice_date\"> " + heroDataActive[i].createdAt.substr(0, 10) + "</span>" +
                         "           <span class=\"notice_bar\">|</span>"+
                         "           <span class=\"notice_hit\">조회수 "+ heroDataActive[i].ref +"</span>" +
@@ -800,8 +820,15 @@
                     "<div class=\"view_text\">" +
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
-                insertData += "" +
-                    "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                // 비디오 기능 처리
+                if(dataActive.detailVideoUrl !== '') {
+                    insertData += "" +
+                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
+
+                }else {
+                    insertData += "" +
+                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                }
                 if(checkPatientName){
                     insertData += "" +
                         "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
@@ -823,8 +850,14 @@
                 insertData += "" +
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
-                insertData += "" +
-                    "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                if(dataActive.detailVideoUrl !== '') {
+                    insertData += "" +
+                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
+
+                }else {
+                    insertData += "" +
+                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                }
                 if(checkPatientName){
                     insertData += "" +
                         "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
@@ -838,9 +871,12 @@
                 }else{
                     insertData += "" +
                         "       <div class=\"cont_scroll\">" + contentsSelect + "</div>";
-                }
-                if (!loginCheck) {
 
+                }
+                // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
+                insertData += "<p class=\"care_view_tail2\"></p>" +
+                    " <p class=\"care_view_tail1\"></p>";
+                if (!loginCheck) {
 
                     if(contentsSelect){
                         insertData += "" +
@@ -1024,7 +1060,7 @@
                         alt_modal.style.display = 'block';
 
                         alt_check.onclick = function() {
-                           alt_modal.style.display = 'none';
+                            alt_modal.style.display = 'none';
                         };
                         alt_close.onclick = function() {
                             alt_modal.style.display = 'none';
@@ -1203,7 +1239,7 @@
                         if(nameuseCheck){
                             insertData += "" +
                                 "              <p class=\"name\">" + titleSplit[0].substr(0,1) + "<span class=\"ic_hidden\"></span>" + titleSplit[0].substr(2,titleSplit[1].length)
-                                                + " <span class=\"ic_line_enter\">환자님<span class='hidden_text'>의 이야기</span></span>" +
+                                + " <span class=\"ic_line_enter\">환자님<span class='hidden_text'>의 이야기</span></span>" +
                                 "";
 
                         }else{
@@ -1315,4 +1351,33 @@
         }, 2500);
     }
 
+    function video_open(url) {
+
+        if(!checkVideo){
+
+            checkVideo = true;
+
+            $(".video_obj").html(url);
+            $(".video_content").addClass('show');
+            $(".video_content_bg").addClass('show');
+
+            $("iframe").each(function () {
+                $(this).css("width", "100%");
+                $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
+            });
+        }
+
+        $(".video_close_btn, .video_content_bg").click(function () {
+            $(".video_obj iframe").remove();
+            $('.video_content').removeClass('show');
+            $('.video_content_bg').removeClass('show');
+            checkVideo = false;
+        });
+    }
 </script>
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/video.css"/>
+<div class="care video_content">
+    <span class="video_close_btn"><img src="<?= ST_MAIN_URL ?>/btn_main_slide1_close_btn.svg"></span>
+    <div class="video_obj"></div>
+</div>
+<div class="video_content_bg"></div>
