@@ -4,7 +4,7 @@
  * File       : care.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-03-15
+ * Update : 2021-10-01
  *
  * Dependency : 치료후기 스타일
  *
@@ -20,8 +20,6 @@
  * 09) 모달뷰 스타일 및 애니메이션
  * 10) 하트바운스 스타일 및 애니메이션
  * 11) 에디터내부 스타일
- * 12) 비디오 / 환우 문구 / 스크롤 스타일 재정
- * 13) 치료후기 영상 스타일
  */
 
 /* **************************************** *
@@ -48,7 +46,7 @@
 .paging .next{margin:0 3px 0 12px;}
 
 #contents{
-    padding: 0;
+ padding: 0;
 }
 .w_wrap{
     width: unset;
@@ -61,8 +59,8 @@ em{
     width: 1320px;
 }
 #page_top .title_first{
-    text-align: left;
-    margin: 50px 20px 0;
+ text-align: left;
+ margin: 50px 20px 0;
 }
 #page_top{
     background: url('https://cheongmac.blob.core.windows.net/common/bg_root05_pagetop_care.png') center center/cover no-repeat;
@@ -118,9 +116,9 @@ em{
 }
 
 #care_hero{
-    height: 380px;
-    position: relative;
-    overflow: hidden;
+ height: 380px;
+ position: relative;
+ overflow: hidden;
 }
 
 #care_hero .like_area{
@@ -144,13 +142,14 @@ em{
     max-width: 1320px;
     margin: 0 auto;
     position: relative;
-    padding: 62px 10px;
+    padding: 92px 0 10px 46px;
     cursor: pointer;
 }
 #care_hero .data_name{
     font-weight: 500;
     font-size: 20px;
     color: #FFFFFF;
+    padding-left: 8px;
 }
 #care_hero .ic_hidden_w{
     width: 18px;
@@ -171,7 +170,7 @@ em{
 #care_hero .data_title{
     font-weight: 600;
     font-size: 32px;
-    padding: 20px 0 30px;
+    padding: 20px 0 30px 6px;
 }
 #care_hero .title_color{
     color: #FFFFFF;
@@ -750,9 +749,9 @@ em{
 /* **************************************** *
  * 04) 페이징 스타일
  * **************************************** */
-.paging{
-    padding: 40px 0;
-}
+ .paging{
+     padding: 40px 0;
+ }
 .paging span{
     width: 30px;
     height: 30px;
@@ -1062,13 +1061,12 @@ em{
     border-radius: 50px;
     margin-top: 20px;
     transition: width 1s;
-    display: block;
 }
-#care_list .notiBox .cont.s_data_btn:hover {
+#care_list .notiBox .cont:hover .s_data_btn{
     display: block;
     font-weight: 500;
     font-size: 18px;
-    text-align: left;
+    text-align: center;
     color: white;
     background: #B4AFAC;
     border-radius: 50px;
@@ -1077,53 +1075,31 @@ em{
     margin-left: 20px;
     animation: s_data_btn_width 0.8s ease-out;
 }
-#care_hero .hero_data .s_data_btn:hover{
+#care_hero .hero_data:hover .s_data_btn{
     display: block;
-    width: 206px;
+    width: 176px;
     height: 46px;
     animation: s_data_btn_width 0.8s ease-out;
 }
 #care_hero .hero_data .s_data_btn:before{
-    content: '글 보기';
+    content: '자세히 보기';
     position: absolute;
     top: 14px;
     left: 54px;
-    width: 150px;
+    width: 100px;
     color: white;
     opacity: 1;
-    text-align: left;
-    margin-left: 10px;
 }
-#care_hero .hero_data .video.s_data_btn:before{
-    content: '영상 보기';
-    position: absolute;
-    top: 14px;
-    left: 54px;
-    width: 150px;
-    color: white;
-    opacity: 1;
-    text-align: left;
-    margin-left: 10px;
-}
-#care_list .notiBox .cont .s_data_btn:hover:before{
-    content: '글 보기';
+#care_list .notiBox .cont:hover .s_data_btn:before{
+    content: '자세히 보기';
     position: absolute;
     top: 14px;
     left: 50px;
-    width: 150px;
+    width: 100px;
     color: white;
     animation: s_data_delay1 0.8s linear;
 }
-#care_list .notiBox .cont .video.s_data_btn:hover:before{
-    content: '영상 보기';
-    position: absolute;
-    top: 14px;
-    left: 50px;
-    width: 150px;
-    color: white;
-    animation: s_data_delay1 0.8s linear;
-}
-#care_hero .hero_data .s_data_btn:hover:before{
+#care_hero .hero_data:hover .s_data_btn:before{
     color: #A49A91;
     animation: s_data_delay2 0.8s linear;
 }
@@ -1150,14 +1126,14 @@ em{
     height: 2px;
     background: none;
 }
-#care_list .notiBox .cont .s_data_btn:hover .icon_arrow{
+#care_list .notiBox .cont:hover .icon_arrow{
     transform: translate(1rem, 0);
     position: absolute;
     background: #fff;
     left: 8px;
     animation: icon_arrow_move 0.65s cubic-bezier(0.65, 0, 0.076, 1);
 }
-#care_hero .hero_data .s_data_btn:hover .icon_arrow{
+#care_hero .hero_data:hover .icon_arrow{
     display: block;
     transform: translate(1rem, 0);
     position: absolute;
@@ -1926,111 +1902,3 @@ em{
     }
 }
 
-
-/* **************************************** *
- * 12) 비디오 / 환우 문구 추가
- * **************************************** */
-#care_modal_wrap .video_thumbnail{
-    display: block;
-    position: relative;
-    margin: 0 auto;
-    padding: 0;
-    width: auto;
-    height: 370px;
-    object-fit: contain;
-    object-position: 50% 50%;
-}
-#care_modal_wrap .care_view_tail1{
-    position: relative;
-    width: auto;
-    height: 75px;
-    margin-bottom: 20px;
-    background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_pc.jpg") center center/contain no-repeat;
-}
-#care_modal_wrap .care_view_tail2{
-    position: relative;
-    width: auto;
-    max-width: 660px;
-    left: 50%;
-    transform: translateX(-50%);
-    height: 94px;
-    background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_pc.jpg") center center/contain no-repeat;
-}
-#care_modal_wrap .view_text{
-    padding: 0 10px;
-}
-
-@media screen and (max-width: 1140px){
-    #care_modal_wrap .video_thumbnail{
-        width: 100%;
-        height: 320px;
-    }
-    #care_modal_wrap .care_view_tail1{
-        height: 78px;
-        background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_m.jpg") center center/contain no-repeat;
-    }
-    #care_modal_wrap .care_view_tail2{
-        height: 125px;
-        background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_m.jpg") center center/contain no-repeat;
-    }
-    #care_modal_wrap .view_text{
-        padding: unset;
-    }
-}
-
-
-/* **************************************** *
- * 13) 치료후기 영상 스타일
- * **************************************** */
-@keyframes breathing {
-    0% {
-        -webkit-transform: scale(0.9);
-        -ms-transform: scale(0.9);
-        transform: scale(0.9);
-    }
-
-    25% {
-        -webkit-transform: scale(1.25);
-        -ms-transform: scale(1.25);
-        transform: scale(1.25);
-    }
-
-    60% {
-        -webkit-transform: scale(0.9);
-        -ms-transform: scale(0.9);
-        transform: scale(0.9);
-    }
-
-    100% {
-        -webkit-transform: scale(0.9);
-        -ms-transform: scale(0.9);
-        transform: scale(0.9);
-    }
-}
-.care.video_content {
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-.hero_video:after{
-    content:"";
-    position:absolute;
-    background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play.svg") center center/cover no-repeat;
-    width: 64px;
-    height: 64px;
-    top: calc(50% - 32px);
-    left: calc(50% - 32px);
-    transform: translate(-50%, -50%);
-    animation: breathing 5s ease-out infinite normal;
-}
-.hero_video:hover:after{
-    background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play_hover.svg") center center/cover no-repeat;
-}
-
-@media screen and (max-width: 960px) {
-    .hero_video:after{
-        width: 32px;
-        height: 32px;
-        left: calc(100% - 64px);
-    }
-}
