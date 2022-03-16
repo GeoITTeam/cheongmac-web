@@ -259,8 +259,8 @@
                     insertHeroData += "" +
                         "   <div class=\"hero_data_mix_blend\"></div>";
                     // 비디오 모달기능 처리
-                    //임시값
                     maskWidth = window.document.body.clientWidth;
+                    let loginCheck = '<?=$_SESSION['ss_id']?>';
                     insertHeroData += "" +
                         "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
                     if( heroDataActive[i].detailVideoUrl !== '' && maskWidth <= 1140){
@@ -281,7 +281,7 @@
                         "                   <div class=\"icon_arrow\"></div>"+
                         "      </button>";
 
-                    if(heroDataActive[i].detailVideoUrl !== ''){
+                    if(heroDataActive[i].detailVideoUrl !== '' && loginCheck){
                         insertHeroData += "" +
                             "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
                             "   <div class=\"icon_arrow\"></div>" +
@@ -1360,7 +1360,9 @@
 
     function video_open(url) {
 
-        if(!checkVideo){
+        let loginCheck = '<?=$_SESSION['ss_id']?>';
+
+        if(!checkVideo && loginCheck){
 
             checkVideo = true;
 
@@ -1379,24 +1381,64 @@
                 $('.video_content_bg').removeClass('show');
                 checkVideo = false;
             });
+        }else{
+            alt_complate.style.display = 'block';
+            alt_fail.style.display = 'none';
+            alt_button.style.display = 'none';
+            alt_confirm.style.display = 'block';
+            alt_title.innerText="로그인 필요";
+            alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+            alt_modal.style.display = 'block';
+
+            alt_ok.onclick = function() {
+                alt_modal.style.display = 'none';
+                location.href='/10/02.php';
+            };
+            alt_cancel.onclick = function() {
+                alt_modal.style.display = 'none';
+            };
         }
     }
     function video_open_super(url) {
 
-        $(".video_obj").html(url);
-        $(".video_content").addClass('show');
-        $(".video_content_bg").addClass('show');
+        let loginCheck = '<?=$_SESSION['ss_id']?>';
 
-        $("iframe").each(function () {
-            $(this).css("width", "100%");
-            $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
-        });
+        if(loginCheck){
 
-        $(".video_close_btn, .video_content_bg").click(function () {
-            $(".video_obj iframe").remove();
-            $('.video_content').removeClass('show');
-            $('.video_content_bg').removeClass('show');
-        });
+            $(".video_obj").html(url);
+            $(".video_content").addClass('show');
+            $(".video_content_bg").addClass('show');
+
+            $("iframe").each(function () {
+                $(this).css("width", "100%");
+                $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
+            });
+
+            $(".video_close_btn, .video_content_bg").click(function () {
+                $(".video_obj iframe").remove();
+                $('.video_content').removeClass('show');
+                $('.video_content_bg').removeClass('show');
+            });
+
+        }else{
+            alt_complate.style.display = 'block';
+            alt_fail.style.display = 'none';
+            alt_button.style.display = 'none';
+            alt_confirm.style.display = 'block';
+            alt_title.innerText="로그인 필요";
+            alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+            alt_modal.style.display = 'block';
+
+            alt_ok.onclick = function() {
+                alt_modal.style.display = 'none';
+                location.href='/10/02.php';
+            };
+            alt_cancel.onclick = function() {
+                alt_modal.style.display = 'none';
+            };
+        }
 
     }
 </script>
