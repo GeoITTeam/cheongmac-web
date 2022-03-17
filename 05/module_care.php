@@ -1418,32 +1418,16 @@
 
         if(loginCheck){
 
+            $('.contents_video').addClass('hide');
+
             if(maskWidth <= 1140) {
-                if($('#img_contents1_m').hasClass('hide')){
-                    $('.contents_video').removeClass('hide');
-                    $('#img_contents1_m').removeClass('hide');
-                    $('#video_contents1_m').addClass('hide');
-                    document.getElementById("video_contents1_m").pause();
-                    document.getElementById("video_contents1_m").currentTime = 0;
-                }else{
-                    $('.contents_video').addClass('hide');
-                    $('#img_contents1_m').addClass('hide');
-                    $('#video_contents1_m').removeClass('hide');
-                    $('#video_contents1_m').get(0).play();
-                }
+                $('#img_contents1_m').addClass('hide');
+                $('#video_contents1_m').removeClass('hide');
+                $('#video_contents1_m').get(0).play();
             }else{
-                if($('#img_contents1_pc').hasClass('hide')){
-                    $('.contents_video').removeClass('hide');
-                    $('#img_contents1_pc').removeClass('hide');
-                    $('#video_contents1_pc').addClass('hide');
-                    document.getElementById("video_contents1_pc").pause();
-                    document.getElementById("video_contents1_pc").currentTime = 0;
-                }else{
-                    $('.contents_video').addClass('hide');
-                    $('#img_contents1_pc').addClass('hide');
-                    $('#video_contents1_pc').removeClass('hide');
-                    $('#video_contents1_pc').get(0).play();
-                }
+                $('#img_contents1_pc').addClass('hide');
+                $('#video_contents1_pc').removeClass('hide');
+                $('#video_contents1_pc').get(0).play();
             }
 
 
