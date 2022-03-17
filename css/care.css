@@ -1639,6 +1639,10 @@ em{
     padding: 0;
     height: 370px;
 }
+#care_modal_wrap .img_thumbnail.hide{
+    display: none;
+}
+
 #care_modal_wrap .list_likes.pulse{
     animation: heartBeat 0.8s;
 }
@@ -1940,17 +1944,28 @@ em{
     object-fit: contain;
     object-position: 50% 50%;
 }
+.video_thumbnail.contents{
+    width: auto;
+    height: 390px;
+    display: block;
+}
+.video_thumbnail.contents.hide{
+    display: none;
+}
 #care_modal_wrap .care_view_tail1{
     position: relative;
-    width: auto;
+    width: 100%;
+    max-width: 300px;
     height: 75px;
+    left: 50%;
+    transform: translateX(-50%);
     margin-bottom: 20px;
     background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_pc.jpg") center center/contain no-repeat;
 }
 #care_modal_wrap .care_view_tail2{
     position: relative;
-    width: auto;
-    max-width: 660px;
+    width: 100%;
+    max-width: 460px;
     left: 50%;
     transform: translateX(-50%);
     height: 94px;
@@ -1965,11 +1980,17 @@ em{
         width: 100%;
         height: auto;
     }
+    .video_thumbnail.contents{
+        width: 100%;
+        height: auto;
+    }
     #care_modal_wrap .care_view_tail1{
+        max-width: 200px;
         height: 78px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_m.jpg") center center/contain no-repeat;
     }
     #care_modal_wrap .care_view_tail2{
+        max-width: 300px;
         height: 125px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_m.jpg") center center/contain no-repeat;
     }
@@ -2017,7 +2038,7 @@ em{
     cursor: pointer;
     width: 100%;
     height: auto;
-    display: block;
+    display: inline-block;
 }
 .contents_video:after{
     content:"";
@@ -2033,6 +2054,9 @@ em{
 .contents_video:hover:after{
     background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play_hover.svg") center center/cover no-repeat;
 }
+.hide.contents_video:after{
+    display: none;
+}
 .hero_video:after{
     content:"";
     position:absolute;
@@ -2047,6 +2071,7 @@ em{
 .hero_video:hover:after{
     background:url("https://cheongmac.blob.core.windows.net/btn/btn_root04_Play_hover.svg") center center/cover no-repeat;
 }
+
 
 @media screen and (max-width: 960px) {
     .hero_video:after{
