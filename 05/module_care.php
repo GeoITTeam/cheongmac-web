@@ -27,6 +27,13 @@
             window.removeEventListener('popstate', callbackFunction);
             backControl = null;
             callbackFunction = null;
+            if($('#img_contents1_m').hasClass('hide')){
+                document.getElementById("video_contents1_m").pause();
+            }
+        }else{
+            if($('#img_contents1_pc').hasClass('hide')){
+                document.getElementById("video_contents1_pc").pause();
+            }
         }
 
         setTimeout(function() {
@@ -260,6 +267,7 @@
                         "   <div class=\"hero_data_mix_blend\"></div>";
                     // 비디오 모달기능 처리
                     maskWidth = window.document.body.clientWidth;
+
                     let loginCheck = '<?=$_SESSION['ss_id']?>';
                     insertHeroData += "" +
                         "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
@@ -283,7 +291,7 @@
 
                     if(heroDataActive[i].detailVideoUrl !== ''){
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
+                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video id=\\'video_modal1\\'class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
@@ -821,13 +829,13 @@
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
                 // 비디오 기능 처리
-                if(dataActive.detailVideoUrl !== '') {
+                if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<a class=\"contents_video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
-                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
-                        " onclick=\"video_open_super(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
+                        "<img id=\"img_contents1_m\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        ">" +
+                        "<video id=\"video_contents1_m\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />" +
                         "</a>";
-
                 }else {
                     insertData += "" +
                         "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
@@ -854,13 +862,13 @@
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
                 // 비디오 기능 처리
-                if(dataActive.detailVideoUrl !== '') {
+                if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<a class=\"contents_video\" onclick=\"video_open(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
-                        "<img class=\"img_thumbnail contents_video\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
-                        " onclick=\"video_open_super(\'<video class=\\'video_thumbnail\\'  src=\\'" + dataActive.detailVideoUrl + "\\' playsinline controls autoplay/>\');\">" +
+                        "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
+                        "<img id=\"img_contents1_pc\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        ">" +
+                        "<video id=\"video_contents1_pc\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />" +
                         "</a>";
-
                 }else {
                     insertData += "" +
                         "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
@@ -1361,7 +1369,6 @@
     function video_open(url) {
 
         let loginCheck = '<?=$_SESSION['ss_id']?>';
-
         if(!checkVideo && loginCheck){
 
             checkVideo = true;
@@ -1379,9 +1386,11 @@
                 $(".video_obj iframe").remove();
                 $('.video_content').removeClass('show');
                 $('.video_content_bg').removeClass('show');
+                document.getElementById("video_modal1").pause();
                 checkVideo = false;
             });
         }else{
+            checkVideo = true;
             alt_complate.style.display = 'block';
             alt_fail.style.display = 'none';
             alt_button.style.display = 'none';
@@ -1394,32 +1403,33 @@
             alt_ok.onclick = function() {
                 alt_modal.style.display = 'none';
                 location.href='/10/02.php';
+                checkVideo = false;
             };
             alt_cancel.onclick = function() {
                 alt_modal.style.display = 'none';
+                checkVideo = false;
             };
         }
     }
-    function video_open_super(url) {
+    function video_open_super() {
 
         let loginCheck = '<?=$_SESSION['ss_id']?>';
+        let maskWidth = window.document.body.clientWidth;
 
         if(loginCheck){
 
-            $(".video_obj").html(url);
-            $(".video_content").addClass('show');
-            $(".video_content_bg").addClass('show');
+            $('.contents_video').addClass('hide');
 
-            $("iframe").each(function () {
-                $(this).css("width", "100%");
-                $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
-            });
+            if(maskWidth <= 1140) {
+                $('#img_contents1_m').addClass('hide');
+                $('#video_contents1_m').removeClass('hide');
+                $('#video_contents1_m').get(0).play();
+            }else{
+                $('#img_contents1_pc').addClass('hide');
+                $('#video_contents1_pc').removeClass('hide');
+                $('#video_contents1_pc').get(0).play();
+            }
 
-            $(".video_close_btn, .video_content_bg").click(function () {
-                $(".video_obj iframe").remove();
-                $('.video_content').removeClass('show');
-                $('.video_content_bg').removeClass('show');
-            });
 
         }else{
             alt_complate.style.display = 'block';
