@@ -4,7 +4,7 @@
  * File       : video.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-11-01
+ * Update : 2022-03-18
  *
  * Dependency : 비디오 스타일
  *
@@ -31,7 +31,7 @@
 .video_content.show {
     visibility: visible;
     opacity: 1;
-    top: calc(50vh - 300px);
+    top: calc(50vh - 200px);
     border-radius: 15px;
 }
 .video_content iframe {

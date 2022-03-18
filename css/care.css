@@ -4,7 +4,7 @@
  * File       : care.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-03-15
+ * Update : 2022-03-18
  *
  * Dependency : 치료후기 스타일
  *
@@ -1955,20 +1955,22 @@ em{
 #care_modal_wrap .care_view_tail1{
     position: relative;
     width: 100%;
-    max-width: 300px;
-    height: 75px;
+    max-width: 668px;
+    height: 84px;
     left: 50%;
     transform: translateX(-50%);
-    margin-bottom: 20px;
+    margin-bottom: 118px;
     background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_pc.jpg") center center/contain no-repeat;
 }
 #care_modal_wrap .care_view_tail2{
     position: relative;
     width: 100%;
-    max-width: 460px;
+    max-width: 552px;
     left: 50%;
     transform: translateX(-50%);
-    height: 94px;
+    height: 34px;
+    margin-top: 56px;
+    margin-bottom: 28px;
     background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_pc.jpg") center center/contain no-repeat;
 }
 #care_modal_wrap .view_text{
@@ -1985,13 +1987,16 @@ em{
         height: auto;
     }
     #care_modal_wrap .care_view_tail1{
-        max-width: 200px;
-        height: 78px;
+        max-width: 316px;
+        height: 48px;
+        margin-bottom: 80px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_m.jpg") center center/contain no-repeat;
     }
     #care_modal_wrap .care_view_tail2{
-        max-width: 300px;
-        height: 125px;
+        max-width: 224px;
+        height: 34px;
+        margin-top: 14px;
+        margin-bottom: 18px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_m.jpg") center center/contain no-repeat;
     }
     #care_modal_wrap .view_text{
