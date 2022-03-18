@@ -834,8 +834,8 @@
                         "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
                         "<img id=\"img_contents1_m\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
                         ">" +
-                        "<video id=\"video_contents1_m\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />" +
-                        "</a>";
+                        "</a>" +
+                        "<video id=\"video_contents1_m\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
                     insertData += "" +
                         "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
@@ -867,8 +867,8 @@
                         "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
                         "<img id=\"img_contents1_pc\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
                         ">" +
-                        "<video id=\"video_contents1_pc\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />" +
-                        "</a>";
+                        "</a>" +
+                        "<video id=\"video_contents1_pc\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
                     insertData += "" +
                         "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
