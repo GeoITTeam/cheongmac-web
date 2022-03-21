@@ -9,6 +9,7 @@
     // 중복 모달 체크
     let checkVideo = false;
     let checkCurrentTime;
+    let checkFullScreen = false;
 
     function care_close(obj){
         // 변수 관리
@@ -1407,6 +1408,17 @@
             if (!loginCheck) {
                 checkCurrentTime = setInterval(function() {
                     if (document.getElementById('video_modal1').currentTime > limitTime) {
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
                         document.getElementById('video_modal1').pause();
                         document.getElementById('video_modal1').currentTime = limitTime
                         alt_complate.style.display = 'block';
@@ -1428,7 +1440,7 @@
                             checkVideo = false;
                         };
                     }
-                }, 1000);
+                }, 250);
             }
 
         }
@@ -1448,6 +1460,22 @@
             if(!loginCheck) {
                 checkCurrentTime = setInterval(function(){
                     if (document.getElementById('video_contents1_m').currentTime > limitTime) {
+                        if (navigator.userAgent.match(/iPhone|iPod/i)) {
+                            let vid = document.getElementById("video_contents1_m");
+                            vid.webkitExitFullscreen();
+
+                        };
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
                         document.getElementById('video_contents1_m').pause();
                         document.getElementById('video_contents1_m').currentTime = limitTime
                         alt_complate.style.display = 'block';
@@ -1467,7 +1495,7 @@
                             alt_modal.style.display = 'none';
                         };
                     }
-                }, 1000);
+                }, 250);
             }
         }else{
             $('#img_contents1_pc').addClass('hide');
@@ -1477,6 +1505,17 @@
             if(!loginCheck) {
                 checkCurrentTime = setInterval(function(){
                     if (document.getElementById('video_contents1_pc').currentTime > limitTime) {
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
                         document.getElementById('video_contents1_pc').pause();
                         document.getElementById('video_contents1_pc').currentTime = limitTime;
 
@@ -1497,7 +1536,7 @@
                             alt_modal.style.display = 'none';
                         };
                     }
-                }, 1000);
+                }, 250);
             };
         }
     }
