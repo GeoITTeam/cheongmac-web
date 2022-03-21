@@ -8,6 +8,8 @@
 
     // 중복 모달 체크
     let checkVideo = false;
+    let checkCurrentTime;
+    let checkFullScreen = false;
 
     function care_close(obj){
         // 변수 관리
@@ -27,12 +29,22 @@
             window.removeEventListener('popstate', callbackFunction);
             backControl = null;
             callbackFunction = null;
+            // 비디오 끄기
             if($('#img_contents1_m').hasClass('hide')){
                 document.getElementById("video_contents1_m").pause();
             }
+            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            if(!loginCheck){
+                clearInterval(checkCurrentTime);
+            }
         }else{
+            // 비디오 끄기
             if($('#img_contents1_pc').hasClass('hide')){
                 document.getElementById("video_contents1_pc").pause();
+            }
+            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            if(!loginCheck){
+                clearInterval(checkCurrentTime);
             }
         }
 
@@ -291,7 +303,7 @@
 
                     if(heroDataActive[i].detailVideoUrl !== ''){
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video id=\\'video_modal1\\'class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\');\">" +
+                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video id=\\'video_modal1\\'class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\'," + heroDataActive[i].detailVideoPreviewTimeS + ");\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
@@ -831,7 +843,7 @@
                 // 비디오 기능 처리
                 if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
+                        "<a class=\"contents_video\" onclick=\"video_open_super(" + dataActive.detailVideoPreviewTimeS + ");\">" +
                         "<img id=\"img_contents1_m\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
                         ">" +
                         "</a>" +
@@ -864,7 +876,7 @@
                 // 비디오 기능 처리
                 if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<a class=\"contents_video\" onclick=\"video_open_super();\">" +
+                        "<a class=\"contents_video\" onclick=\"video_open_super(" + dataActive.detailVideoPreviewTimeS + ");\">" +
                         "<img id=\"img_contents1_pc\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
                         ">" +
                         "</a>" +
@@ -1366,10 +1378,10 @@
         }, 2500);
     }
 
-    function video_open(url) {
+    function video_open(url,limitTime) {
 
         let loginCheck = '<?=$_SESSION['ss_id']?>';
-        if(!checkVideo && loginCheck){
+        if(!checkVideo){
 
             checkVideo = true;
 
@@ -1388,68 +1400,145 @@
                 $('.video_content_bg').removeClass('show');
                 document.getElementById("video_modal1").pause();
                 checkVideo = false;
+                if(!loginCheck){
+                    clearInterval(checkCurrentTime);
+                }
             });
-        }else{
-            checkVideo = true;
-            alt_complate.style.display = 'block';
-            alt_fail.style.display = 'none';
-            alt_button.style.display = 'none';
-            alt_confirm.style.display = 'block';
-            alt_title.innerText="로그인 필요";
-            alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
 
-            alt_modal.style.display = 'block';
+            if (!loginCheck) {
+                checkCurrentTime = setInterval(function() {
+                    if (document.getElementById('video_modal1').currentTime > limitTime) {
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
+                        document.getElementById('video_modal1').pause();
+                        document.getElementById('video_modal1').currentTime = limitTime
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
 
-            alt_ok.onclick = function() {
-                alt_modal.style.display = 'none';
-                location.href='/10/02.php';
-                checkVideo = false;
-            };
-            alt_cancel.onclick = function() {
-                alt_modal.style.display = 'none';
-                checkVideo = false;
-            };
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                            checkVideo = false;
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            checkVideo = false;
+                        };
+                    }
+                }, 250);
+            }
+
         }
     }
-    function video_open_super() {
+    function video_open_super(limitTime) {
 
         let loginCheck = '<?=$_SESSION['ss_id']?>';
         let maskWidth = window.document.body.clientWidth;
 
-        if(loginCheck){
+        $('.contents_video').addClass('hide');
 
-            $('.contents_video').addClass('hide');
+        if(maskWidth <= 1140) {
+            $('#img_contents1_m').addClass('hide');
+            $('#video_contents1_m').removeClass('hide');
+            $('#video_contents1_m').get(0).play();
 
-            if(maskWidth <= 1140) {
-                $('#img_contents1_m').addClass('hide');
-                $('#video_contents1_m').removeClass('hide');
-                $('#video_contents1_m').get(0).play();
-            }else{
-                $('#img_contents1_pc').addClass('hide');
-                $('#video_contents1_pc').removeClass('hide');
-                $('#video_contents1_pc').get(0).play();
+            if(!loginCheck) {
+                checkCurrentTime = setInterval(function(){
+                    if (document.getElementById('video_contents1_m').currentTime > limitTime) {
+                        if (navigator.userAgent.match(/iPhone|iPod/i)) {
+                            let vid = document.getElementById("video_contents1_m");
+                            vid.webkitExitFullscreen();
+
+                        };
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
+                        document.getElementById('video_contents1_m').pause();
+                        document.getElementById('video_contents1_m').currentTime = limitTime
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                        };
+                    }
+                }, 250);
             }
-
-
         }else{
-            alt_complate.style.display = 'block';
-            alt_fail.style.display = 'none';
-            alt_button.style.display = 'none';
-            alt_confirm.style.display = 'block';
-            alt_title.innerText="로그인 필요";
-            alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+            $('#img_contents1_pc').addClass('hide');
+            $('#video_contents1_pc').removeClass('hide');
+            $('#video_contents1_pc').get(0).play();
 
-            alt_modal.style.display = 'block';
+            if(!loginCheck) {
+                checkCurrentTime = setInterval(function(){
+                    if (document.getElementById('video_contents1_pc').currentTime > limitTime) {
+                        if(document.fullscreenElement || /* Standard syntax */
+                            document.webkitFullscreenElement || /* Safari and Opera syntax */
+                            document.msFullscreenElement /* IE11 syntax */){
+                            if (document.exitFullscreen) {
+                                document.exitFullscreen();
+                            } else if (document.webkitExitFullscreen) { /* Safari */
+                                document.webkitExitFullscreen();
+                            } else if (document.msExitFullscreen) { /* IE11 */
+                                document.msExitFullscreen();
+                            }
+                        }
+                        document.getElementById('video_contents1_pc').pause();
+                        document.getElementById('video_contents1_pc').currentTime = limitTime;
 
-            alt_ok.onclick = function() {
-                alt_modal.style.display = 'none';
-                location.href='/10/02.php';
-            };
-            alt_cancel.onclick = function() {
-                alt_modal.style.display = 'none';
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                        };
+                    }
+                }, 250);
             };
         }
-
     }
 </script>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/video.css"/>
