@@ -6,6 +6,10 @@
     let callbackFunction = null;
     let maskWidth  = window.document.body.clientWidth;
 
+    // 중복 모달 체크
+    let checkVideo = false;
+    let checkCurrentTime;
+
     function care_close(obj){
         // 변수 관리
         let modal_wrap = document.getElementById('care_modal_wrap');
@@ -24,6 +28,23 @@
             window.removeEventListener('popstate', callbackFunction);
             backControl = null;
             callbackFunction = null;
+            // 비디오 끄기
+            if($('#img_contents1_m').hasClass('hide')){
+                document.getElementById("video_contents1_m").pause();
+            }
+            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            if(!loginCheck){
+                clearInterval(checkCurrentTime);
+            }
+        }else{
+            // 비디오 끄기
+            if($('#img_contents1_pc').hasClass('hide')){
+                document.getElementById("video_contents1_pc").pause();
+            }
+            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            if(!loginCheck){
+                clearInterval(checkCurrentTime);
+            }
         }
 
         setTimeout(function() {
@@ -47,88 +68,88 @@
         let modal_obj = document.getElementById(obj);
 
         // 실행 및 재실행
-        if( modal_wrap.style.display == 'block'){
+        if(!checkVideo){
+            if( modal_wrap.style.display == 'block'){
 
-            modal_wrap.classList.remove('on');
-            $('.care_preview_login').removeClass('on');
-            $('.care_preview_hidden').removeClass('on');
-            $('.care_prev_next').removeClass('preview');
+                modal_wrap.classList.remove('on');
+                $('.care_preview_login').removeClass('on');
+                $('.care_preview_hidden').removeClass('on');
+                $('.care_prev_next').removeClass('preview');
 
-            modal_wrap.style.display = 'none';
-            modal_obj.style.display = 'none';
+                modal_wrap.style.display = 'none';
+                modal_obj.style.display = 'none';
 
 
-            setTimeout(function() {
+                setTimeout(function() {
+                    modal_wrap.style.display = 'block';
+                    modal_obj.style.display = 'block';
+                }, 100);
+
+
+            }else{
                 modal_wrap.style.display = 'block';
                 modal_obj.style.display = 'block';
-            }, 100);
+            }
+
+            // 뒤로가기 커스텀 이벤트 제거
+            if(maskWidth <= 1140) {
+                window.removeEventListener('popstate', callbackFunction);
+                backControl = null;
+                callbackFunction = null;
+
+                // 뒤로가기 커스텀 이벤트 처리
+                callbackFunction = function () {
+                    care_close(obj);
+                }
+
+                // 뒤로가기 커스텀 이벤트 감지
+                backControl = function (callbackFunction) {
+                    // 뒤로가기 기능 중지
+                    history.pushState({page: "saveURL"}, document.title, location.pathname);
+
+                    // 뒤로가기 커스텀 이벤트 추가
+                    window.addEventListener('popstate', callbackFunction);
+                }
+
+                // 실행
+                backControl(callbackFunction);
+            }
+
+            // 랜더링
+            setTimeout(function() {
+                modal_wrap.classList.add('on');
+            }, 300);
+            setTimeout(function() {
+                careView(seq, oddAndEven);
+            }, 300);
 
 
-        }else{
-            modal_wrap.style.display = 'block';
-            modal_obj.style.display = 'block';
-        }
+            // 기능추가: 영역외 클릭시 닫기
+            window.onclick = function(event) {
+                if (event.target == modal_wrap) {
+                    care_close(obj);
+                }
+            }
 
-        // 뒤로가기 커스텀 이벤트 제거
-        if(maskWidth <= 1140) {
-            window.removeEventListener('popstate', callbackFunction);
-            backControl = null;
-            callbackFunction = null;
-
-            // 뒤로가기 커스텀 이벤트 처리
-            callbackFunction = function () {
+            // 기능추가: 닫기
+            modal_close.onclick = function() {
                 care_close(obj);
-            }
+            };
 
-            // 뒤로가기 커스텀 이벤트 감지
-            backControl = function (callbackFunction) {
-                // 뒤로가기 기능 중지
-                history.pushState({page: "saveURL"}, document.title, location.pathname);
+            // 기능추가: 스크롤 기능 막기
+            checkCareScroll = $(document).scrollTop();
+            $('html, body').css({'overflow': 'hidden', 'height': '100%'});
+            modal_wrap_jquery.on('scroll touchmove mousewheel', function(event) {
+                if (event.target == modal_wrap) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    return false;
+                }else{
+                    return true;
+                }
+            });
 
-                // 뒤로가기 커스텀 이벤트 추가
-                window.addEventListener('popstate', callbackFunction);
-            }
-
-            // 실행
-            backControl(callbackFunction);
         }
-
-        // 랜더링
-        setTimeout(function() {
-            modal_wrap.classList.add('on');
-        }, 300);
-        setTimeout(function() {
-            careView(seq, oddAndEven);
-        }, 300);
-
-
-        // 기능추가: 영역외 클릭시 닫기
-        window.onclick = function(event) {
-            if (event.target == modal_wrap) {
-                care_close(obj);
-            }
-        }
-
-        // 기능추가: 닫기
-        modal_close.onclick = function() {
-            care_close(obj);
-        };
-
-        // 기능추가: 스크롤 기능 막기
-        checkCareScroll = $(document).scrollTop();
-        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
-        modal_wrap_jquery.on('scroll touchmove mousewheel', function(event) {
-            if (event.target == modal_wrap) {
-                event.preventDefault();
-                event.stopPropagation();
-                return false;
-            }else{
-                return true;
-            }
-        });
-
-
-
     }
 
     let rectHeight = 16;
@@ -254,8 +275,18 @@
                     insertHeroData += "" +
                         "   <img class=\"hero_img\" src=\"" + heroDataActive[i].heroUrl + "\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
                     insertHeroData += "" +
-                        "   <div class=\"hero_data_mix_blend\"></div>" +
-                        "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
+                        "   <div class=\"hero_data_mix_blend\"></div>";
+                    // 비디오 모달기능 처리
+                    maskWidth = window.document.body.clientWidth;
+
+                    let loginCheck = '<?=$_SESSION['ss_id']?>';
+                    insertHeroData += "" +
+                        "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
+                    if( heroDataActive[i].detailVideoUrl !== '' && maskWidth <= 1140){
+                        insertHeroData += "" +
+                            "   <div class=\"hero_video\"></div>";
+                    }
+                    insertHeroData += "" +
                         "       <p class=\"data_name\">" + titleSplit[0].substr(0,1) + "<span class=\"ic_hidden_w\"></span>" + titleSplit[0].substr(2,titleSplit[1].length) +" 환자님<span class=\"ic_hidden_text\">의 이야기</span>" +
                         "      </p>"+
                         "       <h2 class=\"data_title\">" +
@@ -265,10 +296,18 @@
                         "       </h2>" +
                         "       <h3 class=\"data_contents\">" + prewviewTitle +
                         "      </h3>"+
-                        "       <button class=\"s_data_btn\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">"+
+                        "       <button class=\"s_data_btn\">"+
                         "                   <div class=\"icon_arrow\"></div>"+
-                        "      </button>"+
-                        "       <p class=\"data_notice\">" +
+                        "      </button>";
+
+                    if(heroDataActive[i].detailVideoUrl !== ''){
+                        insertHeroData += "" +
+                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video id=\\'video_modal1\\'class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\'," + heroDataActive[i].detailVideoPreviewTimeS + ");\">" +
+                            "   <div class=\"icon_arrow\"></div>" +
+                            "</button>";
+                    }
+                    insertHeroData += "" +
+                        "       <p class=\"data_notice\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
                         "           <span class=\"notice_date\"> " + heroDataActive[i].createdAt.substr(0, 10) + "</span>" +
                         "           <span class=\"notice_bar\">|</span>"+
                         "           <span class=\"notice_hit\">조회수 "+ heroDataActive[i].ref +"</span>" +
@@ -800,13 +839,14 @@
                     "<div class=\"view_text\">" +
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
-                // 임시 비디오 테스트
-                dataActive.detailVideoUrl = 'https://cheongmac.blob.core.windows.net/video/video_care_interview_8.mp4';
-
-                if(dataActive.detailVideoUrl !== '') {
+                // 비디오 기능 처리
+                if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
-
+                        "<a class=\"contents_video\" onclick=\"video_open_super(" + dataActive.detailVideoPreviewTimeS + ");\">" +
+                        "<img id=\"img_contents1_m\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        ">" +
+                        "</a>" +
+                        "<video id=\"video_contents1_m\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
                     insertData += "" +
                         "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
@@ -832,13 +872,17 @@
                 insertData += "" +
                     "   </p>" +
                     "   <div id=\"text_img_pc\" class=\"text_img\">";
-                if(dataActive.detailVideoUrl !== '') {
+                // 비디오 기능 처리
+                if(dataActive.detailVideoUrl !== '' ){
                     insertData += "" +
-                        "<video class=\"video_thumbnail\"  src=\"" + dataActive.detailVideoUrl + "\" playsinline controls />";
-
+                        "<a class=\"contents_video\" onclick=\"video_open_super(" + dataActive.detailVideoPreviewTimeS + ");\">" +
+                        "<img id=\"img_contents1_pc\" class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\"" +
+                        ">" +
+                        "</a>" +
+                        "<video id=\"video_contents1_pc\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
                     insertData += "" +
-                        "       <img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
                 }
                 if(checkPatientName){
                     insertData += "" +
@@ -853,42 +897,40 @@
                 }else{
                     insertData += "" +
                         "       <div class=\"cont_scroll\">" + contentsSelect + "</div>";
+                    // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
+                    insertData += "<p class=\"care_view_tail2\"></p>" +
+                        " <p class=\"care_view_tail1\"></p>";
+                }
+
+                if (!loginCheck) {
+
+                    if(contentsSelect){
+                        insertData += "" +
+                            "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden\"></div>" +
+                            "        <div id=\"care_preview_login\" class=\"care_preview_login\">" +
+                            "            <div class=\"login_text\">이어지는 ";
+                    }else{
+                        insertData += "" +
+                            "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden down\"></div>" +
+                            "        <div id=\"care_preview_login\" class=\"care_preview_login down\">" +
+                            "            <div class=\"login_text\">이어지는 ";
+                    }
+
+                    if (nameuseCheck) {
+                        insertData += "" + nameHidden + ' 님의 ';
+                    }
+                    insertData += "" + "이야기는<br>로그인 후 확인해보세요.</div>" +
+                        "            <div class=\"login_line\"></div>" +
+                        "            <div class=\"login_button\">" +
+                        "                <button id=\"button_login\" class=\"button_login\" onclick=\"location.href='/10/02.php'\">" +
+                        "                   <span class=\"login_start\">시작 하기</span>" +
+                        "               </button>" +
+                        "                <button id=\"button_back\" class=\"button_back\" onclick=\"$(\'#care_close\').trigger(\'click\');\">뒤로 가기</button>" +
+                        "            </div>\n" +
+                        "        </div>\n" +
+                        "";
 
                 }
-                // 환후 문구 처리 : 추구 로그인 했을때만 나오도록 해야
-                insertData += "<p class=\"care_view_tail2\"></p>" +
-                    " <p class=\"care_view_tail1\"></p>";
-                // 확인을 위해서 임시 주석 -> 추후 풀어줘야함
-                // if (!loginCheck) {
-                //
-                //
-                //     if(contentsSelect){
-                //         insertData += "" +
-                //             "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden\"></div>" +
-                //             "        <div id=\"care_preview_login\" class=\"care_preview_login\">" +
-                //             "            <div class=\"login_text\">이어지는 ";
-                //     }else{
-                //         insertData += "" +
-                //             "    <div id=\"care_preview_hidden_up\" class=\"care_preview_hidden down\"></div>" +
-                //             "        <div id=\"care_preview_login\" class=\"care_preview_login down\">" +
-                //             "            <div class=\"login_text\">이어지는 ";
-                //     }
-                //
-                //     if (nameuseCheck) {
-                //         insertData += "" + nameHidden + ' 님의 ';
-                //     }
-                //     insertData += "" + "이야기는<br>로그인 후 확인해보세요.</div>" +
-                //         "            <div class=\"login_line\"></div>" +
-                //         "            <div class=\"login_button\">" +
-                //         "                <button id=\"button_login\" class=\"button_login\" onclick=\"location.href='/10/02.php'\">" +
-                //         "                   <span class=\"login_start\">시작 하기</span>" +
-                //         "               </button>" +
-                //         "                <button id=\"button_back\" class=\"button_back\" onclick=\"$(\'#care_close\').trigger(\'click\');\">뒤로 가기</button>" +
-                //         "            </div>\n" +
-                //         "        </div>\n" +
-                //         "";
-                //
-                // }
                 insertData += "" +
                     "       <div class=\"care_prev_next\">" +
                     "           <div class=\"prev_title\">" +
@@ -1044,7 +1086,7 @@
                         alt_modal.style.display = 'block';
 
                         alt_check.onclick = function() {
-                           alt_modal.style.display = 'none';
+                            alt_modal.style.display = 'none';
                         };
                         alt_close.onclick = function() {
                             alt_modal.style.display = 'none';
@@ -1223,7 +1265,7 @@
                         if(nameuseCheck){
                             insertData += "" +
                                 "              <p class=\"name\">" + titleSplit[0].substr(0,1) + "<span class=\"ic_hidden\"></span>" + titleSplit[0].substr(2,titleSplit[1].length)
-                                                + " <span class=\"ic_line_enter\">환자님<span class='hidden_text'>의 이야기</span></span>" +
+                                + " <span class=\"ic_line_enter\">환자님<span class='hidden_text'>의 이야기</span></span>" +
                                 "";
 
                         }else{
@@ -1335,4 +1377,134 @@
         }, 2500);
     }
 
+    function video_open(url,limitTime) {
+
+        let loginCheck = '<?=$_SESSION['ss_id']?>';
+        if(!checkVideo){
+
+            checkVideo = true;
+
+            $(".video_obj").html(url);
+            $(".video_content").addClass('show');
+            $(".video_content_bg").addClass('show');
+
+            $("iframe").each(function () {
+                $(this).css("width", "100%");
+                $(this).css("height", Math.ceil(parseInt($(this).css("width")) * 480 / 854) + "px");
+            });
+
+            $(".video_close_btn, .video_content_bg").click(function () {
+                $(".video_obj iframe").remove();
+                $('.video_content').removeClass('show');
+                $('.video_content_bg').removeClass('show');
+                document.getElementById("video_modal1").pause();
+                checkVideo = false;
+                if(!loginCheck){
+                    clearInterval(checkCurrentTime);
+                }
+            });
+
+            if (!loginCheck) {
+                checkCurrentTime = setInterval(function() {
+                    if (document.getElementById('video_modal1').currentTime > limitTime) {
+                        document.getElementById('video_modal1').pause();
+                        document.getElementById('video_modal1').currentTime = limitTime
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                            checkVideo = false;
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            checkVideo = false;
+                        };
+                    }
+                }, 1000);
+            }
+
+        }
+    }
+    function video_open_super(limitTime) {
+
+        let loginCheck = '<?=$_SESSION['ss_id']?>';
+        let maskWidth = window.document.body.clientWidth;
+
+        $('.contents_video').addClass('hide');
+
+        if(maskWidth <= 1140) {
+            $('#img_contents1_m').addClass('hide');
+            $('#video_contents1_m').removeClass('hide');
+            $('#video_contents1_m').get(0).play();
+
+            if(!loginCheck) {
+                checkCurrentTime = setInterval(function(){
+                    if (document.getElementById('video_contents1_m').currentTime > limitTime) {
+                        document.getElementById('video_contents1_m').pause();
+                        document.getElementById('video_contents1_m').currentTime = limitTime
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                        };
+                    }
+                }, 1000);
+            }
+        }else{
+            $('#img_contents1_pc').addClass('hide');
+            $('#video_contents1_pc').removeClass('hide');
+            $('#video_contents1_pc').get(0).play();
+
+            if(!loginCheck) {
+                checkCurrentTime = setInterval(function(){
+                    if (document.getElementById('video_contents1_pc').currentTime > limitTime) {
+                        document.getElementById('video_contents1_pc').pause();
+                        document.getElementById('video_contents1_pc').currentTime = limitTime;
+
+                        alt_complate.style.display = 'block';
+                        alt_fail.style.display = 'none';
+                        alt_button.style.display = 'none';
+                        alt_confirm.style.display = 'block';
+                        alt_title.innerText = "로그인 필요";
+                        alt_msg[0].innerHTML = "영상 플레이시 로그인이 필요합니다.<br> 확인을 누르면 로그인페이지로 이동합니다!<br><br>";
+
+                        alt_modal.style.display = 'block';
+
+                        alt_ok.onclick = function () {
+                            alt_modal.style.display = 'none';
+                            location.href = '/10/02.php';
+                        };
+                        alt_cancel.onclick = function () {
+                            alt_modal.style.display = 'none';
+                        };
+                    }
+                }, 1000);
+            };
+        }
+    }
 </script>
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/video.css"/>
+<div class="care video_content">
+    <span class="video_close_btn"><img src="<?= ST_MAIN_URL ?>/btn_main_slide1_close_btn.svg"></span>
+    <div class="video_obj"></div>
+</div>
+<div class="video_content_bg"></div>
