@@ -16,7 +16,7 @@ include_once ('config.php');
 
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 
-<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script type="text/javascript" src="/js/jquery-1.11.3.min.js"></script>
 
 <style>
     @font-face { font-family: 'GmarketSansBold'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff'); font-weight: normal; font-style: normal; }
