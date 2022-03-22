@@ -520,7 +520,9 @@ include_once('../page_chk.php');
             if ( patId ) {
                 doctor_detail('m', patId);
             } else {
-                doctor_detail('m', 'park', 'no');
+                const doctors = ["park", "jeon", "jang", "kim", "bae", "lee"];
+                let randomDoctorSelecter = Math.floor(Math.random()*doctors.length);
+                doctor_detail('m', doctors[randomDoctorSelecter], 'no');
             }
         } else { // pc
             if ( patId ) {
