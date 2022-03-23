@@ -16,21 +16,23 @@ include_once ('config.php');
 
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 
+<script type="text/javascript" src="/js/jquery-1.11.3.min.js"></script>
+
 <style>
-    @font-face { font-family: 'GmarketSansMedium'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff'); font-weight: normal; font-style: normal; }
-    @font-face { font-family: 'Pretendard-Regular'; src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff'); font-weight: 400; font-style: normal; }
     @font-face { font-family: 'GmarketSansBold'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff'); font-weight: normal; font-style: normal; }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
     img { -webkit-user-drag: none; }
     @keyframes flipInX { 0% { transform: perspective(400px) rotateX(90deg); animation-timing-function: ease-in; opacity: 0; } 40% { transform: perspective(400px) rotateX(-20deg); animation-timing-function: ease-in; opacity: 1; } 60% { transform: perspective(400px) rotateX(10deg); opacity: 1; } 80% { transform: perspective(400px) rotateX(-5deg); opacity: 1; } to { transform: perspective(400px); opacity: 1; } }
 
-    video { width: 72%; object-fit: contain; }
+    video { width: 100%; }
 
     /* SECTION */
     #sns_root { width: 100%; height: 100%; overflow: hidden; }
-    #videos { position: absolute; top: 0; left: 0; z-index: -1; opacity: 0; }
-    #videos.view { position: fixed; opacity: 1; z-index: 1; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; }
+    #videos { position: fixed; top: 0; left: 0; z-index: -1; opacity: 0; }
+    #videos.view { padding: 0 16%; opacity: 1; z-index: 1; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; background-color: rgba(0, 0, 0, .92) }
+    #videos .content { position: relative; width: 100%; }
+    #videos .closeBtn { position: absolute; top: -68px; right: 0; cursor: pointer; }
 
     /* PC GB */
     #sns_root .m_layout { display: none; }
@@ -126,7 +128,9 @@ include_once ('config.php');
     }
 
     @media screen and (max-width: 1140px) {
-        video { width: 100%; }
+        /* SECTION */
+        #videos.view { padding: 0; }
+        #videos .closeBtn { top: -60px; right: 8px; transform: scale(0.8); }
 
         /* PC GB */
         #sns_root .pc_layout { display: none; }
@@ -146,10 +150,9 @@ include_once ('config.php');
     }
 
     @media screen and (max-width: 1140px) and (orientation:landscape) {
-        video { width: 70%; object-fit: contain !important; }
+        video { object-fit: contain !important; }
         #sns_root .m_layout .content { display: flex; }
     }
-
 
     @media screen and (max-width: 400px) {
         #sns_root .m_layout img { width: 90%; }
@@ -211,18 +214,30 @@ include_once ('config.php');
 </section>
 
 <section id="videos">
-    <video controls loop><source src="" type="video/mp4"></video>
+    <div class="content">
+        <video controls loop><source src="" type="video/mp4"></video>
+        <div class="closeBtn" onclick="videoClose()">
+            <svg width="48" height="48" viewBox="0 0 48 48">
+                <path d="M8 40L40 8M8 8L40 40L8 8Z" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </div>
 </section>
 
 <script>
     const VIDEO_URL = "https://cheongmac.blob.core.windows.net/intro-video/doctor_";
 
-    const snsRootObject = document.querySelector("#sns_root");
     const videosObject = document.querySelector("#videos");
     const selectedVideo = videosObject.querySelector("video source");
+    const currentVideo = document.querySelector("#videos video");
 
     function doctorSelect(selectedDoctor) {
-        snsRootObject.remove();
+        history.pushState(null, null, "#Back");
+        $(window).bind("hashchange", function () {
+            videoClose();
+            history.pushState(null, null, "#Back");
+        });
+
         selectedVideo.src = VIDEO_URL + selectedDoctor + ".mp4";
 
         videosObject.classList.add("view");
@@ -230,8 +245,6 @@ include_once ('config.php');
     }
 
     function videoFullscreenAndPlay() {
-        const currentVideo = document.querySelector("#videos video");
-
         if (currentVideo.requestFullscreen) {
             currentVideo.requestFullscreen();
         } else if (currentVideo.mozRequestFullScreen) { /* Firefox */
@@ -244,5 +257,19 @@ include_once ('config.php');
 
         currentVideo.load();
         currentVideo.play();
+    }
+
+    window.addEventListener('click', (e) => {
+        e.target === videosObject ? videoClose() : false;
+    })
+
+    function videoClose() {
+        videosObject.classList.remove("view");
+        locationReset();
+    }
+
+    function locationReset() {
+        const nowUrl = window.location.href;
+        location.href = nowUrl.split('#')[0];
     }
 </script>
