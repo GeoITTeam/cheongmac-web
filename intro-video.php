@@ -17,6 +17,16 @@ include_once ('config.php');
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 
 <script type="text/javascript" src="/js/jquery-1.11.3.min.js"></script>
+<!-- s: 2021/07/26 구글 분석 스크립트 추가-->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KP5E1HXFLT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-KP5E1HXFLT');
+</script>
+<!-- e: 2021/07/26 구글 분석 스크립트 추가-->
 
 <style>
     @font-face { font-family: 'GmarketSansBold'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff'); font-weight: normal; font-style: normal; }
@@ -172,7 +182,7 @@ include_once ('config.php');
     <!-- PC -->
     <div class="pc_layout">
         <header>
-            <a href="https://www.yeshazi.com">
+            <a href="#" onclick="onLogoClick()">
                 <img src="<?=ST_COMMON_URL?>/ic_header_logo.svg">
             </a>
         </header>
@@ -231,6 +241,11 @@ include_once ('config.php');
     const selectedVideo = videosObject.querySelector("video source");
     const currentVideo = document.querySelector("#videos video");
 
+    function onLogoClick() {
+        gtag('event', 'click_intro_video_logo');
+        location.replace('https://www.yeshazi.com');
+    }
+
     function doctorSelect(selectedDoctor) {
         history.pushState(null, null, "#Back");
         $(window).bind("hashchange", function () {
@@ -242,6 +257,8 @@ include_once ('config.php');
 
         videosObject.classList.add("view");
         videoFullscreenAndPlay();
+
+        gtag('event', 'click_intro_video_' + selectedDoctor);
     }
 
     function videoFullscreenAndPlay() {
