@@ -1955,7 +1955,7 @@ em{
 #care_modal_wrap .care_view_tail1{
     position: relative;
     width: 100%;
-    max-width: 668px;
+    max-width: 488px;
     height: 84px;
     left: 50%;
     transform: translateX(-50%);
@@ -1965,12 +1965,12 @@ em{
 #care_modal_wrap .care_view_tail2{
     position: relative;
     width: 100%;
-    max-width: 552px;
+    max-width: 452px;
     left: 50%;
     transform: translateX(-50%);
     height: 34px;
     margin-top: 56px;
-    margin-bottom: 28px;
+    margin-bottom: 4px;
     background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_pc.jpg") center center/contain no-repeat;
 }
 #care_modal_wrap .view_text{
@@ -1987,7 +1987,7 @@ em{
         height: auto;
     }
     #care_modal_wrap .care_view_tail1{
-        max-width: 316px;
+        max-width: 276px;
         height: 48px;
         margin-bottom: 80px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail1_m.jpg") center center/contain no-repeat;
@@ -1996,7 +1996,7 @@ em{
         max-width: 224px;
         height: 34px;
         margin-top: 14px;
-        margin-bottom: 18px;
+        margin-bottom: 6px;
         background: url("https://cheongmac.blob.core.windows.net/common/img_care_tail2_m.jpg") center center/contain no-repeat;
     }
     #care_modal_wrap .view_text{
