@@ -235,7 +235,7 @@ include_once ('config.php');
 </section>
 
 <script>
-    const VIDEO_URL = "https://cheongmac.blob.core.windows.net/intro-video/doctor_";
+    const VIDEO_URL = "https://cheongmaccdn.azureedge.net/intro-video/doctor_";
 
     const videosObject = document.querySelector("#videos");
     const selectedVideo = videosObject.querySelector("video source");
