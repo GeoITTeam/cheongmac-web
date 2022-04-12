@@ -20,16 +20,16 @@
     <?php
     if ( $_COOKIE['main_popup'] != 'close' ) {
     ?>
-    <div class="sub_popup_wrap">
-        <div class="sub_popup_container">
+        <div class="sub_popup_wrap" id="sub_popup_wrap" >
+            <span class="sub_popup_close" onclick="document.getElementById('sub_popup_wrap').style.display = 'none';"></span>
+            <div class="sub_popup_container" onclick="location.href='/05/02.php?open=88'">
             <span class="sub_title pc">
-                <span class="white_bold">대한정맥학회 '우수상' 수상</span>
-            <br>
-                - 베나실 수술 후 부작용 사례 -
+                <span class="white_bold">'축'개원 12주년</span>
             </span>
-            <img class="sub_img pc" src="<?=ST_MAIN_URL?>/img_main_winner.png">
+                <img class="sub_img pc" src="https://cheongmac.blob.core.windows.net/popup/ic_main1_subpopup_main_20220412.png">
+                <img class="sub_img mobile" src="https://cheongmac.blob.core.windows.net/popup/ic_main1_subpopup_main_20220412_m.png">
+            </div>
         </div>
-    </div>
         <?php
     }
     ?>
