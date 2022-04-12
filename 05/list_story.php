@@ -98,7 +98,9 @@ if(empty($ss_cate)){
 if(!empty($ss_open)){
     echo "
         <script>
-            story_modal_open('story_view', $ss_open, $ss_cate);
+            setTimeout(() => {
+                story_modal_open('story_view', $ss_open, $ss_cate);
+            }, 1000);
         </script>
     ";
 }
