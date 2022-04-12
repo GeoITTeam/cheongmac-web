@@ -19,17 +19,17 @@
     ?>
     <?php
     if ( $_COOKIE['main_popup'] != 'close' ) {
-    ?>
-    <div class="sub_popup_wrap">
-        <div class="sub_popup_container">
+        ?>
+        <div class="sub_popup_wrap" id="sub_popup_wrap" >
+            <span class="sub_popup_close" onclick="document.getElementById('sub_popup_wrap').style.display = 'none';"></span>
+            <div class="sub_popup_container" onclick="location.href='/05/02.php?open=88'">
             <span class="sub_title pc">
-                <span class="white_bold">대한정맥학회 '우수상' 수상</span>
-            <br>
-                - 베나실 수술 후 부작용 사례 -
+                <span class="white_bold">'축'개원 12주년</span>
             </span>
-            <img class="sub_img pc" src="<?=ST_MAIN_URL?>/img_main_winner.png">
+                <img class="sub_img pc" src="https://cheongmac.blob.core.windows.net/popup/ic_main1_subpopup_main_20220412.png">
+                <img class="sub_img mobile" src="https://cheongmac.blob.core.windows.net/popup/ic_main1_subpopup_main_20220412_m.png">
+            </div>
         </div>
-    </div>
         <?php
     }
     ?>
@@ -75,10 +75,12 @@
 
                 let insertData = "";
 
-                let slidetime = []
-                slidetime[0] = 12000;
-                slidetime[1] = 4000;
-                slidetime[2] = 4000;
+                // let slidetime = []
+                // if(slidetime === undefined){
+                //     slidetime[0] = 12000;
+                //     slidetime[1] = 4000;
+                //     slidetime[2] = 4000;
+                // }
 
                 let maskWidth = window.document.body.clientWidth;
                 let checkPoint = false;
@@ -95,10 +97,11 @@
                     let checkHref = false;
 
                     if(checkPoint){
-                        if(popupActive[i].subject.length > 10){
-                            subjectSplit = popupActive[i].subject.substring(0,10);
+                        if(popupActive[i].subject.length > 16){
+                            subjectSplit = popupActive[i].subject.substring(0,16);
                         }
                     }
+
                     if(popupActive[i].slidetime === undefined){
                         popupActive[i].slidetime = 4000;
                     }
@@ -107,7 +110,7 @@
                         checkHref = true;
                     }
 
-                    insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + slidetime[i]+ "\">\n" +
+                    insertData += "<div class=\"swiper-slide\"  data-swiper-autoplay=\"" + popupActive[i].slidetime + "\">\n" +
                         "                            <div class=\"popup_list\">\n" +
                         "                                <img ";
                     if(checkHref){
