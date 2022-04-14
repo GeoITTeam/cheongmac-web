@@ -1,4 +1,6 @@
 <script>
+    let checkStoryScroll = $(document).scrollTop();
+
     function storyList(forum_id, num){
         // 필수 변환 인자
         let list_range = 8;
@@ -742,6 +744,8 @@
         let modal_obj = document.getElementById(obj);
 
         modal_wrap.classList.remove('on');
+        $('html, body').css({'overflow': '', 'height': ''});
+        window.scrollTo(0,checkStoryScroll);
 
         // 뒤로가기 커스텀 이벤트 제거
         if(maskWidth <= 1140){
@@ -826,7 +830,9 @@
         }
 
         // 스크롤 기능 막기
+        checkStoryScroll = $(document).scrollTop();
         let modal_wrap_id = $('#story_modal_wrap');
+        $('html, body').css({'overflow': 'hidden', 'height': '100%'});
         modal_wrap_id.on('scroll touchmove mousewheel', function(event) {
             if (event.target == modal_wrap) {
                 event.preventDefault();
