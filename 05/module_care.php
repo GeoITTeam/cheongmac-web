@@ -269,9 +269,9 @@
                         "<div class=\"swiper-slide\">" +
                         "   <div class=\"like_area\" onclick=\"InsertLike(" + heroDataActive[i].seq + ");\">" +
                         "       <span id=\"hero_like_num_" + heroDataActive[i].seq + "\" class=\"list_likes\">";
-                    insertHeroData += heartProgress(drowstyle) + heroDataActive[i].likes;
+                    insertHeroData += heartProgress(drowstyle) + "<span class=\'like_text\'>" + heroDataActive[i].likes;
                     insertHeroData += "" +
-                        "       </span>" +
+                        "       </span></span>" +
                         "   </div>";
                     insertHeroData += "" +
                         "   <img class=\"hero_img\" src=\"" + heroDataActive[i].heroUrl + "\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
