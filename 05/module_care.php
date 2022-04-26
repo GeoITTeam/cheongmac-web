@@ -241,7 +241,7 @@
                 let heroDataActive = res.data;
                 let insertHeroData = "";
 
-                for (let i = 0; i < heroDataActive.length; i++) {
+                for (let i = heroDataActive.length - 1; i >= 0; i--) {
                     // 글자 나누기
                     let titleSplit = heroDataActive[i].subject.split(']');
 
