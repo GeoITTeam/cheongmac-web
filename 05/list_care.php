@@ -232,7 +232,9 @@ $ss_open = $_GET['open'];
 if(!empty($ss_open)){
     echo "
         <script>
+          setTimeout(() => {
             care_modal_open('care_view', $ss_open);
+          }, 1000);
         </script>
     ";
 }
