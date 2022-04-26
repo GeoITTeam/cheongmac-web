@@ -34,46 +34,69 @@
                     <div class="swiper-container slide4_swiper">
                         <div class="swiper-wrapper">
                             <?php
-                            for($i = 1; $i < 6; $i++) {
-                            switch($i){
-                                case 5:
-                                    $row['seq'] = '285';
-                                    $nameLine1 = '이제는 삶이';
-                                    $nameLine2 = '즐거워요.';
-                                    break;
-                                case 2:
-                                    $row['seq'] = '289';
-                                    $nameLine1 = '수술하기 위해';
-                                    $nameLine2 = '맨해튼에서 왔어요.';
-                                    break;
-                                case 3:
-                                    $row['seq'] = '286';
-                                    $nameLine1 = '피부궤양도';
-                                    $nameLine2 = '하지정맥류였나요?';
-                                    break;
-                                case 4:
-                                    $row['seq'] = '283';
-                                    $nameLine1 = '아이들과 공놀이가';
-                                    $nameLine2 = '꿈이었어요.';
-                                    break;
-                                case 1:
-                                    $row['seq'] = '294';
-                                    $nameLine1 = '어깨결림의 원인이';
-                                    $nameLine2 = '하지정맥류였어요.';
-                                    break;
-                            }
-                            ?>
-                                <div class="swiper-slide slide_<?=$i?>" onclick="location.href='/05/06.php?open=<?=$row['seq']?>'">
+                            for($i = 5; $i < 7; $i++) {
+                                switch($i){
+                                    case 5:
+                                        $row['seq'] = '305';
+                                        $nameLine1 = '만성피로가';
+                                        $nameLine2 = '하지정맥류 증상?';
+                                        $episodeNo = '1';
+                                        break;
+                                    case 6:
+                                        $row['seq'] = '294';
+                                        $nameLine1 = '어깨결림의 원인이';
+                                        $nameLine2 = '하지정맥류였어요.';
+                                        $episodeNo = '2';
+                                        break;
+                                }
+                                ?>
+                                <div class="swiper-slide slide_<?=$episodeNo?>" onclick="location.href='/05/06.php?open=<?=$row['seq']?>'">
                                     <div class="thumbnail">
-                                        <img src="<?=ST_MAIN_URL?>/img_main_slide4_pc_slide<?=$i?>_thumbnail.png"/>
+                                        <img src="<?=ST_MAIN_URL?>4/img_main_slide4_pc_slide<?=$i?>_thumnail.png"/>
                                         <div class="title">
-                                            <span>Episode <?=$i?></span>
+                                            <span>Episode <?=$episodeNo?></span>
                                             <p><?=$nameLine1?>
                                                 <?=$nameLine2?></p>
                                         </div>
                                     </div>
                                 </div>
+                                <?php
+                            }
+                            ?>
                             <?php
+                            for($i = 2; $i < 5; $i++) {
+                                switch($i){
+                                    case 2:
+                                        $row['seq'] = '289';
+                                        $nameLine1 = '수술하기 위해';
+                                        $nameLine2 = '맨해튼에서 왔어요.';
+                                        $episodeNo = '3';
+                                        break;
+                                    case 3:
+                                        $row['seq'] = '286';
+                                        $nameLine1 = '피부궤양도';
+                                        $nameLine2 = '하지정맥류였나요?';
+                                        $episodeNo = '4';
+                                        break;
+                                    case 4:
+                                        $row['seq'] = '283';
+                                        $nameLine1 = '아이들과 공놀이가';
+                                        $nameLine2 = '꿈이었어요.';
+                                        $episodeNo = '5';
+                                        break;
+                                }
+                                ?>
+                                <div class="swiper-slide slide_<?=$episodeNo?>" onclick="location.href='/05/06.php?open=<?=$row['seq']?>'">
+                                    <div class="thumbnail">
+                                        <img src="<?=ST_MAIN_URL?>4/img_main_slide4_pc_slide<?=$i?>_thumnail.png"/>
+                                        <div class="title">
+                                            <span>Episode <?=$episodeNo?></span>
+                                            <p><?=$nameLine1?>
+                                                <?=$nameLine2?></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <?php
                             }
                             ?>
                         </div>
