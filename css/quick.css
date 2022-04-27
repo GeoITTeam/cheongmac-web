@@ -578,13 +578,15 @@
 /* **************************************** *
  * 03) 퀵의료진모달 스타일
  * **************************************** */
-
 .doctors_modal_wrap { position: fixed; z-index: 10000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .6); justify-content: center; align-items: center; overflow: hidden; display: none; }
 .doctors_modal_wrap .doctors_modal_container { position: relative; }
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_clost_btn { position: absolute; top: 22px; right: 28px; color: #333333; font-size: 40px; cursor: pointer; z-index: 1; }
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_content { overflow: hidden; }
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.recommendation { width: 400px; height: 812px; border-radius: 40px; border: 16px solid rgba(255, 255, 255, .7); }
-.doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { position: relative; width: 1540px; height: 960px; background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_career_bg.png") no-repeat right center/cover; }
+.doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { position: relative; max-width: 1340px; width: 100%; }
+.doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .cheongmacCarrer_pc { display: block; }
+.doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .cheongmacCarrer_m { display: none; }
+
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .title { padding: 40px 32px 32px; font-family: "Noto Sans KR", sans-serif; font-size: 28px; font-weight: bold; line-height: 1; }
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap { padding: 0 32px; display: flex; justify-content: space-between; }
 .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap .content_container { width: 49%; }
@@ -601,7 +603,7 @@
 @media screen and (max-width: 1600px) {
     /* 의료진 모달 */
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_clost_btn { right: 24px; font-size: 32px; }
-    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { width: 1309px; height: 816px; }
+
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .title { padding: 28px 28px 20px; font-size: 23px; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap { padding: 0 28px; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap .content_container .item { padding: 14px 6px; }
@@ -613,7 +615,7 @@
 @media screen and (max-width: 1440px) {
     /* 의료진 모달 */
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.recommendation { width: 340px; height: 690px; }
-    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { width: 1123px; height: 700px; }
+
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .title { padding: 28px 24px 20px; font-size: 22px; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap .content_container .item { padding: 8px 0; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap .content_container .item div { font-size: 14px; }
@@ -625,10 +627,12 @@
     /* 의료진 모달 */
     .doctors_modal_wrap { position: fixed; }
     .doctors_modal_wrap .doctors_modal_container { top: 47%; width: 90%; height: 90%; transform: translateY(-50%); }
-    .doctors_modal_wrap .doctors_modal_container .doctors_modal_clost_btn { top: -36px; right: 0; font-size: 32px; color: #ffffff; }
+    .doctors_modal_wrap .doctors_modal_container .doctors_modal_clost_btn { top: -40px; right: 0; font-size: 32px; color: #ffffff !important; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content { width: 100%; height: 100%; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.recommendation {width: 100%; height: 100%; }
-    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { width: 100%; height: 100%; background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_career_bg.png") no-repeat center center/cover; overflow-y: scroll; }
+    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career { width: 100%; height: 100%; overflow-y: scroll; }
+    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .cheongmacCarrer_pc { display: none; }
+    .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .cheongmacCarrer_m { display: block; width: 100%; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .title { padding: 24px 20px; font-size: 20px; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap { padding: 0 20px; flex-direction: column; }
     .doctors_modal_wrap .doctors_modal_container .doctors_modal_content.career .content_wrap .content_container { width: 100%; }
