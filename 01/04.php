@@ -9,16 +9,53 @@ include_once('../page_chk.php');
         include_once('../page_top.php');
         ?>
         <div class="layout">
+            <!-- current -->
+            <div class="item full_width align_left">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_10.png">
+                    </div>
+                </div>
+                <div class="content now">
+                    <h1 class="txt-ani"><span class="point">2022</span></h1>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>75회 혈관외과 학회 라이브 수술
+                                '클라리베인 치료의 실체'</li>
+                            <li>75회 혈관외과 학회 발표
+                                '하지정맥류 베나실 수술 후 알레르기 반응'</li>
+                            <li>42회 대한정맥학회 발표 ' LAST 치료의 유용성'</li>
+                            <li>42회 대한정맥학회 '패널' 참여</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <br />
+
+            <!-- 2022 Update 예정 (현재는 자리만 잡고 있음) -->
+            <div class="item mt-260 comingSoon" style="opacity: 0">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_10.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani"><span class="point">2022</span></h1>
+                </div>
+            </div>
             <!-- 2021 -->
-            <div class="item full_width">
+            <div class="item align_left">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_9.png">
                     </div>
                 </div>
-                <div class="content now">
+
+                <div class="content">
                     <h1 class="txt-ani"><span class="point">2021</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술 <span class="point">33,333례</span> 달성!</h2>
+                    <h2 class="txt-ani">하지정맥류 수술
+                        <span class="point">33,333례</span> 돌파!</h2>
                     <ul>
                         <div class="month">11월</div>
                         <div class="list">
@@ -55,7 +92,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2020 -->
-            <div class="item mt-260">
+            <div class="item mt-480">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_8.png">
@@ -127,7 +164,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2018 -->
-            <div class="item mt-600">
+            <div class="item mt-640">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_6.png">
