@@ -211,6 +211,21 @@ include_once('../page_chk.php');
                         <div class="anti_drag"></div>
                         <div class="swiper doctor_career_slide">
                             <div class="swiper-wrapper">
+                                <!-- 2022 -->
+                                <div class="swiper-slide" data-swiper-autoplay="6000">
+                                    <div class="career_images">
+                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2022_v.png" /></div>
+                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2022_h.png" /></div>
+                                    </div>
+                                    <div class="row">
+                                        <h1 class="year">2022</h1>
+                                        <p class="career_list">· 4월 대한혈관외과학회 춘계학술대회 - '라이브수술’ : 클라리베인 치료의 실체</p>
+                                        <p class="career_list">· 4월 대한혈관외과학회 춘계학술대회
+                                            : 하지정맥류 베나실 수술 후 베나실 알레르기 반응</p>
+                                        <p class="career_list">· 4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</p>
+                                        <p class="career_list">· 4월 대한정맥학회 춘계학술대회 - '패널' 참여</p>
+                                    </div>
+                                </div>
                                 <!-- 2021 -->
                                 <div class="swiper-slide" data-swiper-autoplay="6000">
                                     <div class="career_images">
@@ -319,7 +334,7 @@ include_once('../page_chk.php');
                             </div>
                         </div>
                         <div class="additional_bar">
-                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now"></span><span class="count_all"> / 6</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
+                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now"></span><span class="count_all"> / 7</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
                             <div class="more_btn" onclick="doctors_modal_open('career')">
                                 이력 전체보기 <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_more.svg">
                             </div>
@@ -474,7 +489,19 @@ include_once('../page_chk.php');
                 <div class="row">
                     <div class="more_btn" onclick="doctors_modal_open('career')">발표이력 전체보기 <i class="xi-plus-circle-o"></i></div>
                     <div class="title">
-                        <h1>2021<span>(최근 발표 이력)</span></h1>
+                        <h1>2022<span>(최근 발표 이력)</span></h1>
+                    </div>
+                    <div class="career_list">
+                        <p><b>4월 대한혈관외과학회 춘계학술대회 '라이브수술'</b>
+                            : 클라리베인 치료의 실체</p>
+                        <p><b>4월 대한혈관외과학회 춘계학술대회</b>
+                            : 하지정맥류 베나실 수술 후 베나실 알레르기 반응</p>
+                        <p><b>4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</b></p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="title">
+                        <h1>2021<span>(주요 발표 이력)</span></h1>
                     </div>
                     <div class="career_list">
                         <p><b>11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상</b>
@@ -487,21 +514,6 @@ include_once('../page_chk.php');
                             : 베나실 치료 후 호전되지 않는 지연성 과민반응 증례보고</p>
                         <p><b>4월 대한정맥학회 춘계학술대회</b>
                             : 하지정맥류 고위결찰술에 대한 고찰 (근본수술의 장단점)</p>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="title">
-                        <h1>~ 2020<span>(주요 발표 이력)</span></h1>
-                    </div>
-                    <div class="career_list">
-                        <p><b>2020년 10월 ASVS 아시아혈관외과학회(Korea) - LAST(라스트)</b>
-                            : laser assisted sclero therapy '열화학적 복재정맥폐쇄술' 발표. 은상 수상</p>
-                        <p><b>2019년 ASVS (아시아혈관외과학회) 발표 3개, 라이브수술 1건</b></p>
-                        <p><b>2018년 2월 호주 멜버른 세계정맥학회(UIP)</b>
-                            cryostripping for SSV incompetence : In special case</p>
-                        <p><b>2017년 ASVS(쿠알라룸푸르 아시아혈관외과학회)</b></p>
-                        <p><b>2016년 UIP(로마 세계정맥학회)</b>
-                            : MISS with PP method</p>
                     </div>
                 </div>
             </div>
