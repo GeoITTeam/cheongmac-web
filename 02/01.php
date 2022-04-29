@@ -219,11 +219,11 @@ include_once('../page_chk.php');
                                     </div>
                                     <div class="row">
                                         <h1 class="year">2022</h1>
-                                        <p class="career_list">· 4월 대한혈관외과학회 춘계학술대회 - '라이브수술’ : 클라리베인 치료의 실체</p>
-                                        <p class="career_list">· 4월 대한혈관외과학회 춘계학술대회
-                                            : 하지정맥류 베나실 수술 후 베나실 알레르기 반응</p>
-                                        <p class="career_list">· 4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</p>
-                                        <p class="career_list">· 4월 대한정맥학회 춘계학술대회 - '패널' 참여</p>
+                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 - '라이브수술’ : 클라리베인 치료의 실체</p>
+                                        <p class="career_list lineHeightException">4월 대한혈관외과학회 춘계학술대회
+                                            <span class="light">: 하지정맥류 베나실 수술 후 베나실 알레르기 반응</span></p>
+                                        <p class="career_list">4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</p>
+                                        <p class="career_list">4월 대한정맥학회 춘계학술대회 - '패널' 참여</p>
                                     </div>
                                 </div>
                                 <!-- 2021 -->
