@@ -145,6 +145,7 @@
 .history_wrap .history_container .item .content h1 span.point::after { content: ''; position: absolute; right: -52px; top: 30px; width: 40px; height: 37px; background: url("https://cheongmac.blob.core.windows.net/contents/page_1_4_point.svg") no-repeat center center/cover; }
 .history_wrap .history_container .item .content.now h1 span::after { right: -68px; top: 38px; width: 54px; height: 50px; }
 .history_wrap .history_container .item .content h2 { font-size: 40px; padding: 20px 0 28px; margin-bottom: 8px; white-space: pre-line; color: #000000; }
+.history_wrap .history_container .item .content h2.whiteSpaceUnset { white-space: unset; }
 .history_wrap .history_container .item .content h2 span.point { position: relative; }
 .history_wrap .history_container .item .content h2 span.point::after { content: ''; position: absolute; right: -6px; top: 11px; width: 162px; height: 43px; background: url("https://cheongmac.blob.core.windows.net/contents/page_1_4_circle mark.svg") no-repeat center center/cover; z-index: -1; }
 .history_wrap .history_container .item .content ul { display: flex; font-size: 20px; color: #000000; margin-bottom: 18px; letter-spacing: -0.02em; }
@@ -280,7 +281,9 @@
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .year { font-size: 72px; line-height: 1; margin-bottom: 20px; opacity: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list { position: relative; white-space: pre-line; font-size: 20px; font-weight: 100; line-height: 1.1; letter-spacing: 1px; margin-bottom: 12px; padding-left: 20px; opacity: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list:before { content: ''; position: absolute; top: 9px; left: 2px; width: 4px; height: 4px; border-radius: 4px; background-color: #ffffff; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list:last-child { margin-bottom: 0;}
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list:last-child { margin-bottom: 0; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list.lineHeightException { line-height: 1.35; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list .light { font-family: "NanumSquareL", sans-serif; color: rgba(255, 255, 255, 0.8); }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .additional_bar { margin-top: 20px; display: flex; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .additional_bar .count_box { font-size: 18px; overflow: hidden; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .additional_bar .count_box img { position: relative; top: -4px; cursor: pointer; z-index: 100; }

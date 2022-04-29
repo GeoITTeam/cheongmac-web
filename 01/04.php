@@ -54,7 +54,7 @@ include_once('../page_chk.php');
 
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2021</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
                         <span class="point">33,333례</span> 돌파!</h2>
                     <ul>
                         <div class="month">11월</div>
@@ -100,7 +100,7 @@ include_once('../page_chk.php');
                 </div>
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2020</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
                         <span class="point">30,000례</span> 돌파!</h2>
                     <ul>
                         <div class="month">10월</div>
@@ -172,7 +172,7 @@ include_once('../page_chk.php');
                 </div>
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2018</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
                         <span class="point">20,000례</span> 돌파!</h2>
                     <ul>
                         <div class="month">07월</div>
@@ -223,7 +223,7 @@ include_once('../page_chk.php');
                 </div>
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2014</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
                         <span class="point">10,000례</span> 돌파!</h2>
                     <ul>
                         <div class="month">11월</div>
