@@ -249,11 +249,11 @@ function slide1_setCookie(cookie_name, value, days) {
 
 function slide4_episode_slide() {
     let episode_division = "Episode";
-    let episode_1_title = "만성피로가 하지정맥류 증상?";
+    let episode_1_title = "지팡이 없이도 걸어 다닙니다.";
     let episode_1_desc = "";
     // let episode_1_desc = "지인이 청맥병원에 하지정맥류 검사를 받으러 갔는데, 다리 총므파 후\n" +
     //     "전신용 혈관CT 검사를 했는데 암이 발견되었대요. 아주 초기라 너무 작아서...";
-    let episode_2_title = "어깨결림의 원인이 하지정맥류였어요.";
+    let episode_2_title = "만성피로가 하지정맥류 증상?";
     let episode_2_desc = "";
     // let episode_5_desc = "수술하기 전에는 정신병원에서 입원하라 했어요. 집에 가도 재미없고 회사 가도 재미없고,\n" +
     //     "모든 삶이 솔직히 안 좋았어요. 그리고 막 불안하고 초조해 하면 가족들이 또 뭐라고...";
