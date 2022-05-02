@@ -37,15 +37,15 @@
                             for($i = 5; $i < 7; $i++) {
                                 switch($i){
                                     case 5:
-                                        $row['seq'] = '305';
-                                        $nameLine1 = '만성피로가';
-                                        $nameLine2 = '하지정맥류 증상?';
+                                        $row['seq'] = '306';
+                                        $nameLine1 = '지팡이 없이도';
+                                        $nameLine2 = '걸어 다닙니다.';
                                         $episodeNo = '1';
                                         break;
                                     case 6:
-                                        $row['seq'] = '294';
-                                        $nameLine1 = '어깨결림의 원인이';
-                                        $nameLine2 = '하지정맥류였어요.';
+                                        $row['seq'] = '305';
+                                        $nameLine1 = '만성피로가';
+                                        $nameLine2 = '하지정맥류 증상?';
                                         $episodeNo = '2';
                                         break;
                                 }
