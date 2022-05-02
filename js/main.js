@@ -2,7 +2,7 @@
  * File       : main.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-10-27
+ * Update : 2022-04-25
  *
  * SUMMARY:
  * 01) INIT
@@ -15,6 +15,7 @@
  * 01) INIT
  * **************************************** */
 $("#header").addClass("transparent");
+
 
 /* **************************************** *
  * 02) ON LOAD
@@ -200,8 +201,9 @@ function pc_content_append() {
 
     /* (pc) slide 4 _ bg */
     let slide4_obj_cnt = $('.thumbnail_bg').children().length;
+    let slide4_order = [5,6,2,3,4];
     for (let i=1; i <= slide4_obj_cnt; i++) {
-        $('#thumbnail_bg_' + i).append('<img src="https://cheongmac.blob.core.windows.net/main/bg_main_slide4_pc_slide' + i + '_bg.png"/>');
+        $('#thumbnail_bg_' + i).append('<img src="https://cheongmac.blob.core.windows.net/main4/img_main_slide4_pc_slide' + slide4_order[i - 1] + '_bg.png"/>');
     }
 }
 
@@ -211,8 +213,9 @@ function m_content_append() {
 
     /* (m) slide 4 _ bg */
     let slide4_obj_cnt = $('.thumbnail_bg').children().length;
+    let slide4_order = [5,6,2,3,4];
     for (let i=1; i <= slide4_obj_cnt; i++) {
-        $('#thumbnail_bg_' + i).append('<img src="https://cheongmac.blob.core.windows.net/main/bg_main_slide4_m_slide' + i + '_bg.png"/>');
+        $('#thumbnail_bg_' + i).append('<img src="https://cheongmac.blob.core.windows.net/main4/img_main_slide4_m_slide' + slide4_order[i - 1] + '_bg.png"/>');
     }
 }
 
@@ -246,21 +249,26 @@ function slide1_setCookie(cookie_name, value, days) {
 
 function slide4_episode_slide() {
     let episode_division = "Episode";
-    let episode_5_title = "초조하고 불안했던 삶이 이제 즐거워요.";
-    let episode_5_desc = "수술하기 전에는 정신병원에서 입원하라 했어요. 집에 가도 재미없고 회사 가도 재미없고,\n" +
-        "모든 삶이 솔직히 안 좋았어요. 그리고 막 불안하고 초조해 하면 가족들이 또 뭐라고...";
-    let episode_2_title = "수술을 위해 맨해튼에서 왔어요.";
-    let episode_2_desc = "미국 엄마들이 한국에 대한 정보를 얻을 때 알아보는 곳이 있어요.\n" +
-        "“미스 USA”라고 거기서 많은 정보를 검색하는데 거기에 찾아봤어요...";
-    let episode_3_title = "피부궤양도 하지정맥류였나요?";
-    let episode_3_desc = "어느 날 갑자기 피부가 파고 들어가서 염증이 발생했는데 그것이 심해져서\n" +
-        "피부궤양이 와버렸어요.그래서 딸이 청맥병원에 가 보라고 추천했어요...";
-    let episode_4_title = "아이들과 하는 공놀이가 꿈이었어요.";
-    let episode_4_desc = "이전에 다른 병원에서 수술했던 것에 부작용이 발생했습니다. 다리에 심한\n" +
-        "염증이 생겨 병원을 바꿀 수 밖에 없었고 그러다 청맥병원을 알게 되었습니다...";
-    let episode_1_title = "어깨결림의 원인이 하지정맥류였어요..";
-    let episode_1_desc = "지인이 청맥병원에 하지정맥류 검사를 받으러 갔는데, 다리 총므파 후\n" +
-        "전신용 혈관CT 검사를 했는데 암이 발견되었대요. 아주 초기라 너무 작아서...";
+    let episode_1_title = "지팡이 없이도 걸어 다닙니다.";
+    let episode_1_desc = "";
+    // let episode_1_desc = "지인이 청맥병원에 하지정맥류 검사를 받으러 갔는데, 다리 총므파 후\n" +
+    //     "전신용 혈관CT 검사를 했는데 암이 발견되었대요. 아주 초기라 너무 작아서...";
+    let episode_2_title = "만성피로가 하지정맥류 증상?";
+    let episode_2_desc = "";
+    // let episode_5_desc = "수술하기 전에는 정신병원에서 입원하라 했어요. 집에 가도 재미없고 회사 가도 재미없고,\n" +
+    //     "모든 삶이 솔직히 안 좋았어요. 그리고 막 불안하고 초조해 하면 가족들이 또 뭐라고...";
+    let episode_3_title = "수술을 위해 맨해튼에서 왔어요.";
+    let episode_3_desc = "";
+    // let episode_2_desc = "미국 엄마들이 한국에 대한 정보를 얻을 때 알아보는 곳이 있어요.\n" +
+    //    "“미스 USA”라고 거기서 많은 정보를 검색하는데 거기에 찾아봤어요...";
+    let episode_4_title = "피부궤양도 하지정맥류였나요?";
+    let episode_4_desc = "";
+    // let episode_3_desc = "어느 날 갑자기 피부가 파고 들어가서 염증이 발생했는데 그것이 심해져서\n" +
+    //    "피부궤양이 와버렸어요.그래서 딸이 청맥병원에 가 보라고 추천했어요...";
+    let episode_5_title = "아이들과 하는 공놀이가 꿈이었어요.";
+    let episode_5_desc = "";
+    // let episode_4_desc = "이전에 다른 병원에서 수술했던 것에 부작용이 발생했습니다. 다리에 심한\n" +
+    //     "염증이 생겨 병원을 바꿀 수 밖에 없었고 그러다 청맥병원을 알게 되었습니다...";
 
     let slide4_swiper = new Swiper(".slide4_swiper", {
         loop: true,
