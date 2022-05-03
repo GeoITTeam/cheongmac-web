@@ -4,7 +4,7 @@
  * File       : care.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-04-22
+ * Update : 2022-05-03
  *
  * Dependency : 치료후기 스타일
  *
@@ -900,6 +900,8 @@ em{
     overflow: hidden;
     background: transparent;
     transform: scale(1);
+    top: 0;
+    left: 0;
 }
 .heart .wave-one {
     width: 66px;
@@ -916,6 +918,8 @@ em{
     height: 16px;
     position: absolute;
     background: url("/css/svg/ic_root05_care_heart_border.svg") top center/cover no-repeat;
+    top: 0;
+    left: 0;
 }
 
 /* **************************************** *
@@ -1866,16 +1870,16 @@ em{
  * **************************************** */
 @keyframes bounceCustom {
     0%, 20%, 53%, 100% {
-        top: 6px;
+        top: 0px;
     }
     40%, 43% {
-        top: 1px;
+        top: -6px;
     }
     70% {
-        top: 3px;
+        top: -3px;
     }
     80% {
-        top: 6px;
+        top: 0px;
     }
 }
 
@@ -1884,8 +1888,8 @@ em{
 }
 #care_modal_wrap .text_data .heart{
     display: inline-block;
-    top: 6px;
-    margin: 0 15px;
+    top: 0px;
+    margin: 0 6px;
     animation: bounceCustom 1s linear 1s infinite;
 }
 
