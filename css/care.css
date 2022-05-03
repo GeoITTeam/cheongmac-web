@@ -1888,7 +1888,7 @@ em{
 }
 #care_modal_wrap .text_data .heart{
     display: inline-block;
-    top: -11px;
+    top: 0px;
     margin: 0 6px;
     animation: bounceCustom 1s linear 1s infinite;
 }
