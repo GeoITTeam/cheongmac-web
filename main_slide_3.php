@@ -95,8 +95,8 @@
             .then((res) => {
                 let dataActive = res.data;
 
-                $('#main3Num1').html(dataActive.doctorCount.toLocaleString());
-                $('#main3Num2').html(dataActive.doctorTotalCareer.toLocaleString());
+                $('#main3Num1').html(dataActive.doctorTotalCareer.toLocaleString());
+                $('#main3Num2').html(dataActive.doctorCount.toLocaleString());
                 $('#main3Num3').html(dataActive.surgeryCount.toLocaleString());
                 $('#main3Num4').html(dataActive.patientCount.toLocaleString());
 
