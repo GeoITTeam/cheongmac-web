@@ -15,7 +15,7 @@
                     <li>#지내고보니</li>
                     <br>
                     <li class="mb_0">#어느새</li>
-                    <li class="mb_0">#11년째</li>
+                    <li class="mb_0">#12년째</li>
                 </div>
 
                 <div class="view_m">
@@ -23,7 +23,7 @@
                     <li>#하루하루</li>
                     <br>
                     <li class="mb_0">#지내고보니</li>
-                    <li class="mb_0">#어느새11년째</li>
+                    <li class="mb_0">#어느새12년째</li>
                 </div>
             </ul>
         </div>
@@ -95,8 +95,8 @@
             .then((res) => {
                 let dataActive = res.data;
 
-                $('#main3Num1').html(dataActive.doctorCount.toLocaleString());
-                $('#main3Num2').html(dataActive.doctorTotalCareer.toLocaleString());
+                $('#main3Num1').html(dataActive.doctorTotalCareer.toLocaleString());
+                $('#main3Num2').html(dataActive.doctorCount.toLocaleString());
                 $('#main3Num3').html(dataActive.surgeryCount.toLocaleString());
                 $('#main3Num4').html(dataActive.patientCount.toLocaleString());
 
