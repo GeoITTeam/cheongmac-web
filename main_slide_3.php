@@ -59,10 +59,10 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num" id="main3Num3"></span>례
+                        <span class="num" id="main3Num3"></span>
                     </p>
                     <p class="desc">
-                        수술 누적수
+                        수술 누적가닥
                     </p>
                 </div>
             </div>
@@ -70,10 +70,10 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num" id="main3Num4"></span>명
+                        <span class="num" id="main3Num4"></span>
                     </p>
                     <p class="desc">
-                        환자 행복지수
+                        행복한 환자수
                     </p>
                 </div>
             </div>
