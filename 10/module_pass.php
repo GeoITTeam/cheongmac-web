@@ -8,7 +8,7 @@
 
         switch(type){
             case "naver":
-                    window.open('', 'NAVERwindow', 'width=450, height=500, resizable=0, scrollbars=yes, status=0, titlebar=0, toolbar=0, left=300, top=200' );
+                window.open('', 'NAVERwindow', 'width=450, height=500, resizable=0, scrollbars=yes, status=0, titlebar=0, toolbar=0, left=300, top=200' );
                 document.reqNAVERForm.action = 'https://yeshazi.com/rest/rest_auth_naver.php';
                 document.reqNAVERForm.target = 'NAVERwindow';
                 document.reqNAVERForm.submit();
@@ -527,7 +527,7 @@
         if(code.length == 6){
             let frm = document.join_form;
             let hp = $('#hphone1').val() + '-' + $('#hphone2').val() + '-' + $('#hphone3').val();
-            dataURL = '<?=BACKEND_PAGE2?>/Verifications/check/hp';
+            dataURL = '<?=BACKEND_PAGE2?>/verifications/check/hp';
             data = {
                 toHP: hp,
                 code: code
@@ -601,10 +601,10 @@
     function joinCode(type = 0){
         switch(type){
             case 0:
-                dataURL = '<?=BACKEND_PAGE2?>/Verifications/hp';
+                dataURL = '<?=BACKEND_PAGE2?>/verifications/hp';
                 break;
             case 1:
-                dataURL = '<?=BACKEND_PAGE2?>/Verifications/hp/signUp';
+                dataURL = '<?=BACKEND_PAGE2?>/verifications/hp/signUp';
         }
         let hp = $('#hphone1').val() + '-' + $('#hphone2').val() + '-' + $('#hphone3').val();
 
