@@ -9,16 +9,53 @@ include_once('../page_chk.php');
         include_once('../page_top.php');
         ?>
         <div class="layout">
+            <!-- current -->
+            <div class="item full_width align_left">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_10.png">
+                    </div>
+                </div>
+                <div class="content now">
+                    <h1 class="txt-ani"><span class="point">2022</span></h1>
+                    <ul>
+                        <div class="month">04월</div>
+                        <div class="list">
+                            <li>75회 혈관외과 학회 라이브 수술
+                                '클라리베인 치료의 실체'</li>
+                            <li>75회 혈관외과 학회 발표
+                                '하지정맥류 베나실 수술 후 알레르기 반응'</li>
+                            <li>42회 대한정맥학회 발표 ' LAST 치료의 유용성'</li>
+                            <li>42회 대한정맥학회 '패널' 참여</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <br />
+
+            <!-- 2022 Update 예정 (현재는 자리만 잡고 있음) -->
+            <div class="item mt-260 comingSoon" style="opacity: 0">
+                <div class="anime_img_wrap">
+                    <div class="anime_img_container">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_10.png">
+                    </div>
+                </div>
+                <div class="content">
+                    <h1 class="txt-ani"><span class="point">2022</span></h1>
+                </div>
+            </div>
             <!-- 2021 -->
-            <div class="item full_width">
+            <div class="item align_left mt-120">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_9.png">
                     </div>
                 </div>
-                <div class="content now">
+
+                <div class="content">
                     <h1 class="txt-ani"><span class="point">2021</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술 <span class="point">33,333례</span> 달성!</h2>
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
+                        <span class="point">33,333가닥</span> 돌파!</h2>
                     <ul>
                         <div class="month">11월</div>
                         <div class="list">
@@ -32,7 +69,7 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">07월</div>
                         <div class="list">
-                            <li class="point">하지정맥류 라스트수술 3,000례 달성
+                            <li class="point">하지정맥류 라스트수술 3,000가닥 달성
                                 (Laser Assisted Sclero Therapy)
                             </li>
                         </div>
@@ -40,7 +77,7 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">05월</div>
                         <div class="list">
-                            <li class="point">하지정맥류 수술 33,333례 달성</li>
+                            <li class="point">하지정맥류 수술 33,333가닥 달성</li>
                             <li>클라리베인 부산교육센터</li>
                         </div>
                     </ul>
@@ -55,7 +92,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2020 -->
-            <div class="item mt-260">
+            <div class="item mt-800">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_8.png">
@@ -63,12 +100,12 @@ include_once('../page_chk.php');
                 </div>
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2020</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
-                        <span class="point">30,000례</span> 돌파!</h2>
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
+                        <span class="point">30,000가닥</span> 돌파!</h2>
                     <ul>
                         <div class="month">10월</div>
                         <div class="list">
-                            <li class="point">하지정맥류 수술건수 30,000례</li>
+                            <li class="point">하지정맥류 수술건수 30,000가닥</li>
                             <li class="point">ASVS 아시아혈관외과학회(Korea) - LAST(라스트)
                                 : laser assisted sclero therapy
                                 '열화학적 복재정맥폐쇄술' 발표. 은상 수상
@@ -79,7 +116,7 @@ include_once('../page_chk.php');
                         <div class="month">04월</div>
                         <div class="list">
                             <li>스타메드에서 선정한 고주파 정맥내막 폐쇄술
-                                VENISTAR 100례 달성 및
+                                VENISTAR 100가닥 달성 및
                                 “부산, 경남지역 최우수센터”</li>
                         </div>
                     </ul>
@@ -104,20 +141,20 @@ include_once('../page_chk.php');
                     <ul class="mt40">
                         <div class="list">
                             <li>메드트로닉 코리아에서 선정한 베나실 수술
-                                2,000례 달성 및 “베나실 수술 최우수 기관”
+                                2,000가닥 달성 및 “베나실 수술 최우수 기관”
                             </li>
                             <li>유펙스메드에서 선정한 정맥폐쇄술
-                                클라리베인 200례 달성 및 클라리베인 전문 의료기관
+                                클라리베인 200가닥 달성 및 클라리베인 전문 의료기관
                             </li>
                             <li>메드트로닉 코리아에서 선정한
-                                베나실 수술 500례 달성 및 “최우수 의료기관”
+                                베나실 수술 500가닥 달성 및 “최우수 의료기관”
                             </li>
                             <li>혈관전용 CT기 도입</li>
                             <li>혈관조영기 Canon Angiography System 도입</li>
                             <li>초음파 진단장비 PHILIPS 사의 System 도입</li>
                             <li>분당 서울대병원, 강남성모병원 출장교육</li>
-                            <li>대한혈관외과 학회 라이브 수술 3례</li>
-                            <li>아시아 혈관외과 학회 공식 초청 라이브 수술 2례</li>
+                            <li>대한혈관외과 학회 라이브 수술 3가닥</li>
+                            <li>아시아 혈관외과 학회 공식 초청 라이브 수술 2가닥</li>
                             <li>대한정맥학회(베나실) 초청 라이브 수술</li>
                             <li>고위결찰술, 새로운 MOCA 학회 발표</li>
                             <li>동정맥루, 말초삽입형 중심정맥관 진료과목 확장</li>
@@ -127,7 +164,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2018 -->
-            <div class="item mt-600">
+            <div class="item mt-1200">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_6.png">
@@ -136,11 +173,11 @@ include_once('../page_chk.php');
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2018</span></h1>
                     <h2 class="txt-ani">하지정맥류 수술
-                        <span class="point">20,000례</span> 돌파!</h2>
+                        <span class="point">20,000가닥</span> 돌파!</h2>
                     <ul>
                         <div class="month">07월</div>
                         <div class="list">
-                            <li class="point">하지정맥류 수술건수 20,000례</li>
+                            <li class="point">하지정맥류 수술건수 20,000가닥</li>
                         </div>
                     </ul>
                     <ul>
@@ -152,10 +189,13 @@ include_once('../page_chk.php');
                     </ul>
                 </div>
             </div>
+            <!-- 더미 -->
+            <div class="item">
+            </div>
             <!-- 2015 -->
-            <div class="item align_left">
+            <div class="item mt-520">
                 <div class="anime_img_wrap">
-                    <div class="anime_img_container">
+                    <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_5.png">
                     </div>
                 </div>
@@ -178,23 +218,26 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2014 -->
-            <div class="item mt-520">
+            <div class="item align_left mt-120">
                 <div class="anime_img_wrap">
-                    <div class="anime_img_container align_right">
+                    <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_4.png">
                     </div>
                 </div>
                 <div class="content">
                     <h1 class="txt-ani"><span class="point">2014</span></h1>
-                    <h2 class="txt-ani">하지정맥류 수술
-                        <span class="point">10,000례</span> 돌파!</h2>
+                    <h2 class="txt-ani whiteSpaceUnset">하지정맥류 수술
+                        <span class="point">10,000가닥</span> 돌파!</h2>
                     <ul>
                         <div class="month">11월</div>
                         <div class="list">
-                            <li class="point">하지정맥류 수술건수 10,000례</li>
+                            <li class="point">하지정맥류 수술건수 10,000가닥</li>
                         </div>
                     </ul>
                 </div>
+            </div>
+            <!-- 더미 -->
+            <div class="item">
             </div>
             <!-- 2012 -->
             <div class="item align_left">
@@ -214,7 +257,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2011 -->
-            <div class="item mt-400">
+            <div class="item mt-1200">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_2.png">
@@ -231,14 +274,17 @@ include_once('../page_chk.php');
                     </ul>
                 </div>
             </div>
+            <!-- 더미 -->
+            <div class="item">
+            </div>
             <!-- 2010 -->
-            <div class="item align_left mb_0">
+            <div class="item mb_0 mt-600">
                 <div class="anime_img_wrap">
-                    <div class="anime_img_container">
+                    <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_1.png">
                     </div>
                 </div>
-                <div class="content">
+                <div class="content custom_width">
                     <h1 class="txt-ani">2010</h1>
                     <ul class="mt40">
                         <div class="month">12월</div>
