@@ -4,7 +4,7 @@
  * File       : sub.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-10-15
+ * Update : 2022-05-23
  *
  * Dependency : -
  *
@@ -124,7 +124,10 @@
 .history_wrap .history_container { display: inline-block; max-width: 1920px; width: 100%; }
 .history_wrap .history_container .layout { position: relative; z-index: 1; display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; margin-top: 28px; }
 .history_wrap .history_container .item { width: 48%; margin-bottom: 180px; }
-.history_wrap .history_container .item.full_width { width: 88%; /* margin-left: 12%; */ margin-bottom: 20px; }
+.history_wrap .history_container .item.full_width { width: 100%; /* width: 88%; margin-left: 12%; */ margin-bottom: 20px; }
+.history_wrap .history_container .item.full_width .img_body { text-align: center }
+/*.history_wrap .history_container .item.full_width img { width: 100%; }*/
+.history_wrap .history_container .item.mt-120 { margin-top: -120px; }
 .history_wrap .history_container .item.mt-260 { margin-top: -260px; }
 .history_wrap .history_container .item.mt-340 { margin-top: -340px; }
 .history_wrap .history_container .item.mt-400 { margin-top: -400px; }
@@ -132,10 +135,18 @@
 .history_wrap .history_container .item.mt-520 { margin-top: -520px; }
 .history_wrap .history_container .item.mt-600 { margin-top: -600px; }
 .history_wrap .history_container .item.mt-640 { margin-top: -640px; }
+.history_wrap .history_container .item.mt-720 { margin-top: -720px; }
+.history_wrap .history_container .item.mt-800 { margin-top: -800px; }
+.history_wrap .history_container .item.mt-980 { margin-top: -980px; }
+.history_wrap .history_container .item.mt-1200 { margin-top: -1200px; }
+.history_wrap .history_container .item .content.custom_width{ margin-left: 72%;}
+@media screen and (max-width: 1560px){
+    .history_wrap .history_container .item .content.custom_width{ margin-left: 50%;}
+}
+
 .history_wrap .history_container .item.mb_0 { margin-bottom: 0; }
 .history_wrap .history_container .item.align_left { text-align: left; }
 .history_wrap .history_container .item img { -webkit-user-drag: none; }
-.history_wrap .history_container .item.full_width img { width: 100%; }
 .history_wrap .history_container .item .content { display: inline-block; text-align: left; margin-top: -68px; margin-left: 12px; letter-spacing: -0.02em; }
 .history_wrap .history_container .item .content.now { display: inline-block; text-align: left; margin-top: -78px; letter-spacing: -0.02em; }
 .history_wrap .history_container .item .content h1, h2 { display: block; padding: 0; font-weight: bold; line-height: 1; width: auto; letter-spacing: inherit; }
@@ -147,7 +158,7 @@
 .history_wrap .history_container .item .content h2 { font-size: 40px; padding: 20px 0 28px; margin-bottom: 8px; white-space: pre-line; color: #000000; }
 .history_wrap .history_container .item .content h2.whiteSpaceUnset { white-space: unset; }
 .history_wrap .history_container .item .content h2 span.point { position: relative; }
-.history_wrap .history_container .item .content h2 span.point::after { content: ''; position: absolute; right: -6px; top: 11px; width: 162px; height: 43px; background: url("https://cheongmac.blob.core.windows.net/contents/page_1_4_circle mark.svg") no-repeat center center/cover; z-index: -1; }
+.history_wrap .history_container .item .content h2 span.point::after { content: ''; position: absolute; left: 0; top: 11px; width: 162px; height: 43px; background: url("https://cheongmac.blob.core.windows.net/contents/page_1_4_circle mark.svg") no-repeat center center/cover; z-index: -1; }
 .history_wrap .history_container .item .content ul { display: flex; font-size: 20px; color: #000000; margin-bottom: 18px; letter-spacing: -0.02em; }
 .history_wrap .history_container .item .content ul.mt40 { margin-top: 40px; }
 .history_wrap .history_container .item .content ul .month { margin-right: 12px; }
@@ -169,6 +180,9 @@
 .history_wrap .history_container .active .img_overlap { height: 0; }
 .history_wrap .history_container .anime_img_container { position: relative; }
 .history_wrap .history_container .anime_img_container.align_right .img_body { text-align: right; }
+@media screen and (max-width: 1140px){
+    .history_wrap .history_container .anime_img_container.align_right .img_body { text-align: left; }
+}
 .history_wrap .history_container .sub-title { color: #333; font-size: 52px; font-weight: 700; }
 .history_wrap .history_container .sub-title strong { display: block; font-size: 16px; color: #333; margin-bottom: 15px; font-weight: 400; font-style: italic; }
 .history_wrap .history_container .sub-title .color-cc { font-size: 32px; }
@@ -831,7 +845,8 @@
     .history_wrap .history_container .item { width: 100%; }
     .history_wrap .history_container .item { margin-bottom: 80px; }
     .history_wrap .history_container .item.comingSoon { display: none; }
-    .history_wrap .history_container .item.mt-260, .history_wrap .history_container .item.mt-340, .history_wrap .history_container .item.mt-400, .history_wrap .history_container .item.mt-480, .history_wrap .history_container .item.mt-520, .history_wrap .history_container .item.mt-600, .history_wrap .history_container .item.mt-640 { margin-top: 0; }
+    .history_wrap .history_container .item .content.custom_width{ margin-left: 12px;}
+    .history_wrap .history_container .item.mt-120, .history_wrap .history_container .item.mt-260, .history_wrap .history_container .item.mt-340, .history_wrap .history_container .item.mt-400, .history_wrap .history_container .item.mt-480, .history_wrap .history_container .item.mt-520, .history_wrap .history_container .item.mt-600, .history_wrap .history_container .item.mt-640, .history_wrap .history_container .item.mt-720, .history_wrap .history_container .item.mt-800, .history_wrap .history_container .item.mt-980, .history_wrap .history_container .item.mt-1200 { margin-top: 0; }
     .history_wrap .history_container .item.full_width { margin-left: 0; width: 100%; }
     .history_wrap .history_container .item.full_width .content { margin-left: 0; }
     .history_wrap .history_container .item .content h1, .history_wrap .history_container .item .content.now h1 { font-size: 44px; }
