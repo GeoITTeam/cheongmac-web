@@ -3276,7 +3276,7 @@ body{
         height: 100%;
         padding: 0 12px;
     }
-    #counseling #tel .m_reserve_tel_view_contents_detail_inputbox input::placeholder{
+    #counseling #tel .m_reserve_tel_view_contents_detail_inputbox placeholder{
         font-family: 'Noto Sans KR';
         font-style: normal;
         font-weight: 500;
