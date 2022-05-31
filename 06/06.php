@@ -190,12 +190,12 @@ $para_val = $_GET['category'];
                                             <td>혈관-사지혈관 도플러초음파-하지정맥류 검사</td>
                                             <td></td>
                                             <td>50,000</td>
-                                            <td></td>
-                                            <td></td>
+                                            <td>30,000</td>
+                                            <td>50,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2018.04.03</td>
+                                            <td>2021.12.24</td>
                                         </tr>
                                         <tr>
                                             <td>초음파 검사료</td>
@@ -302,12 +302,12 @@ $para_val = $_GET['category'];
                                             <td>유도초음파 1</td>
                                             <td></td>
                                             <td>30,000</td>
-                                            <td></td>
-                                            <td></td>
+                                            <td>10,000</td>
+                                            <td>30,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2019.09.01</td>
+                                            <td>2022.01.01</td>
                                         </tr>
                                         <tr>
                                             <td>초음파 검사료</td>
@@ -371,12 +371,12 @@ $para_val = $_GET['category'];
                                             <td>고주파정맥내막폐쇄술 [유도료 포함](교통정맥결찰술을 동반한 경우)</td>
                                             <td></td>
                                             <td></td>
-                                            <td>3,000,000</td>
+                                            <td>3,350,000</td>
                                             <td>5,410,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.17</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -390,7 +390,7 @@ $para_val = $_GET['category'];
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.17</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -400,11 +400,11 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td></td>
                                             <td>2,650,000</td>
-                                            <td>7,110,000</td>
+                                            <td>5,710,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.17</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -414,11 +414,11 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td></td>
                                             <td>1,650,000</td>
-                                            <td>7,880,000</td>
+                                            <td>5,710,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.17</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -428,11 +428,11 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td></td>
                                             <td>150,000</td>
-                                            <td>400,000</td>
+                                            <td>200,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2019.01.01</td>
+                                            <td>2021.12.16</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -446,7 +446,7 @@ $para_val = $_GET['category'];
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.21</td>
                                         </tr>
                                         </tbody>
                                     </table>
