@@ -6,12 +6,12 @@ include_once ('config.php');
 <meta charset="utf-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
-<meta name="description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
-<meta name="keywords" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta name="description" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta name="keywords" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
 <meta property="og:title" content="청맥병원"/>
 <meta property="og:type" content="website"/>
 <meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_video_og_img.png"/>
-<meta property="og:description" content="서면역2번출구, 1:1 전문의진료, 하지정맥류, LAST치료법, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta property="og:description" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
 <title>청맥병원 | 스마트한 혈관 관리</title>
 
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
