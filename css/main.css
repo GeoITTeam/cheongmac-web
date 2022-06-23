@@ -153,6 +153,7 @@
     width: 270px;
     height: auto;
     cursor: pointer;
+    display: none;
 }
 #fullpage .sct1 .sub_popup_wrap .sub_title{
     font-family: 'Noto Sans';
