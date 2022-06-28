@@ -164,7 +164,7 @@ body.anti_scroll { overflow: hidden; }
 .gallery.pc .menu div h1, .gallery.pc .menu div p { position: relative; z-index: 1; opacity: 0; }
 .gallery.pc .menu div h1 { font-size: 48px; margin-bottom: 28px; transition: all .5s ease; }
 .gallery.pc .menu div p { font-size: 20px; white-space: pre-line; line-height: 1.5; }
-.gallery.pc .menu div .more_btn { position: relative; top: 44px; z-index: 1; width: 136px; height: 44px; background: url("https://cheongmac.blob.core.windows.net/gallery/intro_gb_more_btn.svg") no-repeat center center/cover; opacity: 0; }
+.gallery.pc .menu div .more_btn { position: relative; top: 44px; z-index: 1; opacity: 0; }
 .gallery.pc .menu div .bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: all .5s ease; opacity: 0; }
 .gallery.pc .menu div.story .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_story.png") no-repeat top left/cover; }
 .gallery.pc .menu div.works .bg { background: url("https://cheongmac.blob.core.windows.net/gallery/bg_works.png") no-repeat center center/cover; }
@@ -364,7 +364,7 @@ body.anti_scroll { overflow: hidden; }
     .gallery.pc .intro .title { width: 36%; }
     .gallery.pc .menu div h1 { font-size: 38px; }
     .gallery.pc .menu div p { font-size: 18px; }
-    .gallery.pc .menu div .more_btn { width: 120px; height: 39px; }
+    .gallery.pc .menu div .more_btn { width: 120px; }
 
     /* STORY */
     .gallery.pc .detail.story .introduce .subtitle { font-size: 20px;}

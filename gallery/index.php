@@ -26,7 +26,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <h1>STORY</h1>
                             <p>청맥은 다양한 문화가치를
                                 환우분들과 공유하고자 합니다.</p>
-                            <span class="more_btn"></span>
+                            <img class="more_btn" src="https://cheongmac.blob.core.windows.net/gallery/intro_gb_more_btn.svg" />
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
                         </div>
@@ -34,7 +34,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <h1>WORKS</h1>
                             <p>현재 전시 중인 작품과
                                 작품해설을 안내드립니다.</p>
-                            <span class="more_btn"></span>
+                            <img class="more_btn" src="https://cheongmac.blob.core.windows.net/gallery/intro_gb_more_btn.svg" />
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
                         </div>
@@ -42,7 +42,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                             <h1>ARTISTS</h1>
                             <p>청맥갤러리와
                                 함께하는 작가들을 소개합니다.</p>
-                            <span class="more_btn"></span>
+                            <img class="more_btn" src="https://cheongmac.blob.core.windows.net/gallery/intro_gb_more_btn.svg" />
                             <span class="bg"></span>
                             <span class="bg_darkly"></span>
                         </div>
@@ -111,6 +111,12 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     $(document).ready(function () {
         $('#header').addClass('transparent');
 
+        // desktop init
+        if ( deviceType === 'pc' ) {
+            // 1. make menu swiper slide
+            pcMakeMenuSwiper();
+        }
+
         // init ( m )
         if ( deviceType === 'm' ) {
             mIosDeviceCheck();
@@ -128,10 +134,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     $(window).load(function() {
         // desktop init
         if ( deviceType === 'pc' ) {
-            // 1. make menu swiper slide
-            pcMakeMenuSwiper();
-
-            // 2. menu desc height match
+            // 1. menu desc height match
             pcMenuDescriptionHeightMatch();
         }
 
