@@ -279,6 +279,8 @@ date_default_timezone_set('Asia/Seoul');
     var timer = null;
     var isVisible = false;
 
+    let timerPause = false;
+
     // init
     $(document).ready(function() {
         // holiday check
@@ -382,8 +384,10 @@ date_default_timezone_set('Asia/Seoul');
             isVisible = true;
 
             setTimeout(function () {
-                step_by_step('1');
-                }, 1900);
+                if (!timer) {
+                    step_by_step('1');
+                }
+            }, 1900);
         }
     });
     function checkVisible(elm, eval) {
@@ -400,14 +404,19 @@ date_default_timezone_set('Asia/Seoul');
     // process mouse hover event
     $('.process_step .item').mouseenter(function () {
         clearTimeout(timer);
+        timerPause = true;
 
         var step_num = $(this).attr('step');
         step_by_step(step_num);
     });
 
     // process mouse leave event
-    $('.medical_container li').mouseleave(function () {
-        $('.arrow_box').removeClass('move');
+    $('.process_step .item').mouseleave(function () {
+        clearTimeout(timer);
+        timerPause = false;
+
+        var step_num = $(this).attr('step');
+        step_by_step(step_num);
     });
 
     // process select event
@@ -453,16 +462,17 @@ date_default_timezone_set('Asia/Seoul');
         $('.desc_box .desc').text(desc);
 
         // autoplay (interval)
-        timer = setTimeout(function () {
-            var now_step = $('.process_step .item.active').attr('step');
-            if ( now_step >= item_cnt ) {
-                now_step = 1;
-            } else {
-                now_step++;
-            }
-            step_by_step(now_step);
-        }, interval_cycle);
-
+        if (!timerPause) {
+            timer = setTimeout(function () {
+                var now_step = $('.process_step .item.active').attr('step');
+                if ( now_step >= item_cnt ) {
+                    now_step = 1;
+                } else {
+                    now_step++;
+                }
+                step_by_step(now_step);
+            }, interval_cycle);
+        }
     }
 
     // map

@@ -62,7 +62,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             getWithMain();
         }
 
-        // get data ( desktop )
+        // get data ( mobile )
         if ( deviceType === 'm' ) {
             getWithWorks();
         }
@@ -75,84 +75,96 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
     $(window).load(function() {
         // desktop init
         if ( deviceType === 'pc' ) {
-            // 1. artist count & data input (init)
-            for (var i=0; i<dataWithMain.length; i++) {
-                $('.gallery.pc .pc_artist_slide .swiper-wrapper').append(
-                    "<div class='swiper-slide'>" +
-                    "<div class='content detail artist'>" +
+            setTimeout(function (){
+                // 1. artist count & data input (init)
+                for (let i=0; i<dataWithMain.length; i++) {
+                    $('.gallery.pc .pc_artist_slide .swiper-wrapper').append(
+                        "<div class='swiper-slide'>" +
+                        "<div class='content detail artist'>" +
 
-                    "<div class='section introduce'>" +
-                    "<div class='info'>" +
-                    "<h3 class='orange'>ARTIST</h3>" +
-                    "<h1 class='font_adobe'>"+dataWithMain[i].name+"<br/>"+dataWithMain[i].nameEnglish+"</h1>" +
-                    "<h3 class='gray font_noto distance'>"+dataWithMain[i].info+"</h3>" +
-                    "<h3 class='orange'>OTHER</h3>" +
-                    "<div class='artist_list'></div>" +
-                    "</div>" +
-                    "<div class='more'>" +
-                    "<div class='option_box more left'>" +
-                    "<div class='slide_move'>" +
-                    "<span class='btn_more_works' onclick='pcDetailView("+'"story"'+")'>" +
-                    "<img src='<?=$IMG_URL?>/btn_more_story.svg'>" +
-                    "</span>" +
-                    "<span class='all'>" +
-                    "<span class='between'> | </span>" +
-                    "</span>" +
-                    "<span class='btn_more_artists' onclick='pcDetailView("+'"works"'+")'>" +
-                    "<img src='<?=$IMG_URL?>/btn_more_works_right.svg'>" +
-                    "</span>" +
-                    "</div>" +
-                    "</div>" +
-                    "</div>" +
-                    "</div>" +
-                    "<div class='section art gradient_divier'>" +
-                    "<div class='preview'>" +
-                    "<div class='author division_line'>" +
-                    "<img src='"+dataWithMain[i].imageUrl+"'>" +
-                    "</div>" +
-                    "<div class='representative division_line'>" +
-                    "<img src='"+dataWithMain[i].work.imageUrl+"'>" +
-                    "</div>" +
-                    "<p class='description'>"+dataWithMain[i].descriptionPreview+"</p>" +
-                    "</div>" +
-                    "</div>" +
-                    "</div>" +
-                    "</div>"
-                );
-            }
+                        "<div class='section introduce'>" +
+                        "<div class='info'>" +
+                        "<h3 class='orange'>ARTIST</h3>" +
+                        "<h1 class='font_adobe'>"+dataWithMain[i].name+"<br/>"+dataWithMain[i].nameEnglish+"</h1>" +
+                        "<h3 class='gray font_noto distance'>"+dataWithMain[i].info+"</h3>" +
+                        "<h3 class='orange'>OTHER</h3>" +
+                        "<div class='artist_list'></div>" +
+                        "</div>" +
+                        "<div class='more'>" +
+                        "<div class='option_box more left'>" +
+                        "<div class='slide_move'>" +
+                        "<span class='btn_more_works' onclick='pcDetailView("+'"story"'+")'>" +
+                        "<img src='<?=$IMG_URL?>/btn_more_story.svg'>" +
+                        "</span>" +
+                        "<span class='all'>" +
+                        "<span class='between'> | </span>" +
+                        "</span>" +
+                        "<span class='btn_more_artists' onclick='pcDetailView("+'"works"'+")'>" +
+                        "<img src='<?=$IMG_URL?>/btn_more_works_right.svg'>" +
+                        "</span>" +
+                        "</div>" +
+                        "</div>" +
+                        "</div>" +
+                        "</div>" +
+                        "<div class='section art gradient_divier'>" +
+                        "<div class='preview'>" +
+                        "<div class='author division_line'>" +
+                        "<img src='"+dataWithMain[i].imageUrl+"'>" +
+                        "</div>" +
+                        "<div class='representative division_line'>" +
+                        "<img src='"+dataWithMain[i].work.imageUrl+"'>" +
+                        "</div>" +
+                        "<p class='description'>"+dataWithMain[i].descriptionPreview+"</p>" +
+                        "</div>" +
+                        "</div>" +
+                        "</div>" +
+                        "</div>"
+                    );
+                }
 
-            // 2. artists list append (init)
-            for (var j=0; j<dataWithMain.length; j++) {
-                $('.gallery.pc .detail .introduce .artist_list').append(
-                    "<div class='item _"+j+"' onclick='pcArtistClickSwiperChange("+dataWithMain[j].id+")'>"+dataWithMain[j].name+"</div>"
-                );
-            }
+                // 2. artists list append (init)
+                for (var j=0; j<dataWithMain.length; j++) {
+                    $('.gallery.pc .detail .introduce .artist_list').append(
+                        "<div class='item _"+j+"' onclick='pcArtistClickSwiperChange("+dataWithMain[j].id+")'>"+dataWithMain[j].name+"</div>"
+                    );
+                }
 
-            // 2-1. artists list height fix (init)
-            var rowNum = Math.ceil(dataWithMain.length / 2);
-            $('.gallery.pc .detail .introduce .artist_list').addClass('row_' + rowNum);
+                // 2-1. artists list height fix (init)
+                var rowNum = Math.ceil(dataWithMain.length / 2);
+                $('.gallery.pc .detail .introduce .artist_list').addClass('row_' + rowNum);
 
-            // 3. swiper slide add (init)
-            pcMakeArtistSwiper();
+                // 3. swiper slide add (init)
+                pcMakeArtistSwiper();
+            }, 1000)
         }
 
         // mobile init
         if ( deviceType === 'm' ) {
-            // 1. top artists append
-            for (var i=0; i<dataWithWorks.length; i++) {
-                $('.gallery.m .section.artist_list').append(
-                    "<div class='item _"+i+"' onclick='mArtistArtistListClickDataChange("+i+")'>"+dataWithWorks[i].name+"</div>"
-                );
+            function mDataCreate() {
+                // 1. top artists append
+                for (var i=0; i<dataWithWorks.length; i++) {
+                    $('.gallery.m .section.artist_list').append(
+                        "<div class='item _"+i+"' onclick='mArtistArtistListClickDataChange("+i+")'>"+dataWithWorks[i].name+"</div>"
+                    );
+                }
+
+                // 1-2. top artists select scroll event
+                mArtistsListScrollXMove('artists', currentIndex);
+
+                // 2. bottom other works append
+                mArtistsOtherWorksDataChange();
+
+                // 3. data input (init)
+                mArtistDataChange();
             }
 
-            // 1-2. top artists select scroll event
-            mArtistsListScrollXMove('artists', currentIndex);
-
-            // 2. bottom other works append
-            mArtistsOtherWorksDataChange();
-
-            // 3. data input (init)
-            mArtistDataChange();
+            try {
+                mDataCreate();
+            } catch {
+                setTimeout(function (){
+                    mDataCreate();
+                },500)
+            }
         }
     });
 
@@ -227,7 +239,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             $(".m_other_work_slide .swiper-wrapper").append(
                 "<div class='swiper-slide'>" +
                 "<div class='item _"+i+"' onclick='mWorksDetailView("+i+")'>" +
-                "<img class='thumbnail' src='"+dataWithWorks[currentIndex].works[i].imageUrl+"'/>" +
+                "<img class='thumbnail' src='"+dataWithWorks[currentIndex].works[i].imageUrlMobile+"'/>" +
                 "<p class='work_name'>"+dataWithWorks[currentIndex].works[i].name+"</p>" +
                 "<p class='name'>"+dataWithWorks[currentIndex].name+" 作</p>" +
                 "</div>" +
