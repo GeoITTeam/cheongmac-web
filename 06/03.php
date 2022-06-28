@@ -416,7 +416,7 @@ date_default_timezone_set('Asia/Seoul');
         timerPause = false;
 
         var step_num = $(this).attr('step');
-        step_by_step(step_num);
+        step_by_step(1);
     });
 
     // process select event
@@ -425,7 +425,7 @@ date_default_timezone_set('Asia/Seoul');
             desc = '',
             speech_bubble_left_position = '',
             item_cnt = 5,
-            interval_cycle = 5000;
+            interval_cycle = 3000;
 
         if ( num == '1' ) {
             title = '1. 진료 예약';
