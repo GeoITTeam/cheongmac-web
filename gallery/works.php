@@ -172,26 +172,36 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
 
                 // 3. description hover event (init)
                 pcMouseEventOn();
-            }, 500);
+            }, 1000);
         }
 
         // mobile init
         if ( deviceType === 'm' ) {
-            // 1. top artists append
-            for (var i=0; i<dataWithWorks.length; i++) {
-                $('.gallery.m .section.artist_list').append(
-                    "<div class='item _"+i+"' onclick='mWorksAristListClickDataChange("+i+")'>"+dataWithWorks[i].name+"作</div>"
-                );
+            function mDataCreate() {
+                // 1. top artists append
+                for (var i=0; i<dataWithWorks.length; i++) {
+                    $('.gallery.m .section.artist_list').append(
+                        "<div class='item _"+i+"' onclick='mWorksAristListClickDataChange("+i+")'>"+dataWithWorks[i].name+"作</div>"
+                    );
+                }
+
+                // 1-2. top artists select scroll event
+                mArtistsListScrollXMove('works', currentIndex);
+
+                // 2. bottom other works append
+                mWorksOtherWorksDataChange();
+
+                // 3. data input (init)
+                mWorksDataChange();
             }
 
-            // 1-2. top artists select scroll event
-            mArtistsListScrollXMove('works', currentIndex);
-
-            // 2. bottom other works append
-            mWorksOtherWorksDataChange();
-
-            // 3. data input (init)
-            mWorksDataChange();
+            try {
+                mDataCreate();
+            } catch {
+                setTimeout(function () {
+                    mDataCreate();
+                },700)
+            }
         }
     });
 

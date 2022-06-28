@@ -171,6 +171,7 @@ function pc_cover_remove() {
   }, 900);
 
   setTimeout(function () {
+    $('.content.detail').addClass('view');
     $('.cover').remove();
   }, 2200);
 }
