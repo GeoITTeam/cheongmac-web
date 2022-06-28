@@ -345,7 +345,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             $(".m_other_work_slide .swiper-wrapper").append(
                 "<div class='swiper-slide'>" +
                 "<div class='item _"+i+"' onclick='mWorksOtherWorkClickDataChange("+i+")'>" +
-                "<img class='thumbnail' src='"+dataWithWorks[currentIndex].works[i].imageUrl+"'/>" +
+                "<img class='thumbnail' src='"+dataWithWorks[currentIndex].works[i].imageUrlMobile+"'/>" +
                 "<p class='work_name'>"+dataWithWorks[currentIndex].works[i].name+"</p>" +
                 "<p class='name'>"+dataWithWorks[currentIndex].name+" 作</p>" +
                 "</div>" +
