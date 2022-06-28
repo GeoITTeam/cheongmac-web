@@ -151,7 +151,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 $(".m_slide_intro_works .swiper-wrapper").append(
                     "<div class='swiper-slide'>" +
                     "<div class='item' onclick='mDetailView("+'"works", '+i+")'>" +
-                    "<img class='thumbnail' src='"+dataWorksPreview[i].imageUrl+"'>" +
+                    "<img class='thumbnail' src='"+dataWorksPreview[i].imageUrlMobile+"'>" +
                     "<span class='bg_darkly'></span>" +
                     "<p class='desc'>"+dataWorksPreview[i].artist.name+" 作</p>" +
                     "<p class='name'>"+dataWorksPreview[i].name+"</p>" +
@@ -167,7 +167,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 $(".m_slide_intro_artist .swiper-wrapper").append(
                     "<div class='swiper-slide'>" +
                     "<div class='item' onclick='mDetailView("+'"artists", '+j+")'>" +
-                    "<img class='thumbnail' src='"+dataArtistsPreview[j].imageUrl+"'>" +
+                    "<img class='thumbnail' src='"+dataArtistsPreview[j].imageUrlMobile+"'>" +
                     "<span class='bg_darkly'></span>" +
                     "<p class='desc'>"+dataArtistsPreview[j].name+"</p>" +
                     "<p class='name'>"+dataArtistsPreview[j].nameEnglish+"</p>" +
