@@ -335,7 +335,7 @@ include_once ('config.php');
         #videos .timelineToggleBtn .timelineOffBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOnBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOffBtn { display: block; }
-        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; height: 19%; padding: 6px 20px; display: flex; flex-direction: column; gap: 4px; overflow-y: scroll; }
+        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; padding: 6px 20px 10px; display: flex; flex-direction: column; gap: 4px; overflow-y: scroll; }
         #videos .mobileTimeline p { color: #ffffff; font-size: 17px; }
         #videos .mobileTimeline p a { position: relative; margin-right: 8px; color: #3ea6ff; }
     }
@@ -412,7 +412,7 @@ include_once ('config.php');
 
 <section id="videos">
     <div class="content">
-        <video controls loop><source src="" type="video/mp4"></video>
+        <video controls loop playsinline><source src="" type="video/mp4"></video>
         <div class="closeBtn" onclick="videoClose()">
             <svg width="48" height="48" viewBox="0 0 48 48">
                 <path d="M8 40L40 8M8 8L40 40L8 8Z" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
