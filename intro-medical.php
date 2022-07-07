@@ -28,6 +28,12 @@ include_once ('config.php');
 </script>
 <!-- e: 2021/07/26 구글 분석 스크립트 추가-->
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
+
 <script>
     const timelineData = [
         // 박용범 원장님
@@ -42,33 +48,33 @@ include_once ('config.php');
                 },
                 {
                     "id": 2,
-                    "toSeconds" : 113,
-                    "timeline": "01:53",
+                    "toSeconds" : 112,
+                    "timeline": "01:52",
                     "title": "혈관 크기 분류 (대,중,소)"
                 },
                 {
                     "id": 3,
-                    "toSeconds" : 201,
-                    "timeline": "03:21",
+                    "toSeconds" : 200,
+                    "timeline": "03:20",
                     "title": "혈관 (중) - 레이저, 고주파"
                 },
                 {
                     "id": 4,
-                    "toSeconds" : 238,
-                    "timeline": "03:58",
+                    "toSeconds" : 237,
+                    "timeline": "03:57",
                     "title": "혈관 (소) - 주사치료"
                 },
                 {
                     "id": 5,
-                    "toSeconds" : 256,
-                    "timeline": "04:16",
+                    "toSeconds" : 244,
+                    "timeline": "04:04",
                     "title": "모든혈관 - 복합치료"
                 },
                 {
                     "id": 6,
-                    "toSeconds" : 346,
-                    "timeline": "05:46",
-                    "title": "마취과전문의 - 안전한 수면유도"
+                    "toSeconds" : 328,
+                    "timeline": "05:28",
+                    "title": "마취과전문의 안정성"
                 }
             ]
         },
@@ -79,39 +85,39 @@ include_once ('config.php');
             lines: [
                 {
                     "id": 1,
-                    "toSeconds" : 99,
-                    "timeline": "01:39",
+                    "toSeconds" : 73,
+                    "timeline": "01:13",
                     "title": "하지정맥류의 치료방법"
                 },
                 {
                     "id": 2,
-                    "toSeconds" : 105,
-                    "timeline": "01:45",
+                    "toSeconds" : 104,
+                    "timeline": "01:44",
                     "title": "수술치료 - 혈관발거술"
                 },
                 {
                     "id": 3,
-                    "toSeconds" : 113,
-                    "timeline": "01:53",
+                    "toSeconds" : 112,
+                    "timeline": "01:52",
                     "title": "열치료 - 레이저, 고주파"
                 },
                 {
                     "id": 4,
-                    "toSeconds" : 126,
-                    "timeline": "02:06",
+                    "toSeconds" : 125,
+                    "timeline": "02:05",
                     "title": "약물치료 - 경화요법"
                 },
                 {
                     "id": 5,
-                    "toSeconds" : 138,
-                    "timeline": "02:18",
+                    "toSeconds" : 137,
+                    "timeline": "02:17",
                     "title": "혈관크기 맞춤 치료법"
                 },
                 {
                     "id": 6,
-                    "toSeconds" : 181,
-                    "timeline": "03:01",
-                    "title": "마취과전문의 - 안전한 수면유도"
+                    "toSeconds" : 180,
+                    "timeline": "03:00",
+                    "title": "마취과전문의 안정성"
                 }
             ]
         },
@@ -128,20 +134,20 @@ include_once ('config.php');
                 },
                 {
                     "id": 2,
-                    "toSeconds" : 43,
-                    "timeline": "00:43",
+                    "toSeconds" : 36,
+                    "timeline": "00:36",
                     "title": "하지정맥류 복합치료"
                 },
                 {
                     "id": 3,
-                    "toSeconds" : 102,
-                    "timeline": "01:42",
+                    "toSeconds" : 109,
+                    "timeline": "01:49",
                     "title": "하지정맥류 수술의 원칙"
                 },
                 {
                     "id": 4,
-                    "toSeconds" : 127,
-                    "timeline": "02:07",
+                    "toSeconds" : 126,
+                    "timeline": "02:06",
                     "title": "하지정맥류 마취가 중요한 이유"
                 },
                 {
@@ -159,27 +165,27 @@ include_once ('config.php');
             lines: [
                 {
                     "id": 1,
-                    "toSeconds" : 48,
-                    "timeline": "00:48",
-                    "title": "하지정맥류 근본치료"
+                    "toSeconds" : 70,
+                    "timeline": "01:10",
+                    "title": "경화요법 - 모세혈관"
                 },
                 {
                     "id": 2,
-                    "toSeconds" : 71,
-                    "timeline": "01:11",
-                    "title": "경화요법"
+                    "toSeconds" : 100,
+                    "timeline": "01:40",
+                    "title": "혈관발거술 - 건강보험수술"
                 },
                 {
                     "id": 3,
-                    "toSeconds" : 122,
-                    "timeline": "02:02",
-                    "title": "2세대 치료법 - 레이저, 고주파"
+                    "toSeconds" : 125,
+                    "timeline": "02:05",
+                    "title": "레이저, 고주파 - 열치료"
                 },
                 {
                     "id": 4,
                     "toSeconds" : 144,
                     "timeline": "02:24",
-                    "title": "3세대 치료법 - 비열치료법"
+                    "title": "클라리베인, 베나실 - 비열치료법"
                 },
                 {
                     "id": 5,
@@ -189,8 +195,8 @@ include_once ('config.php');
                 },
                 {
                     "id": 6,
-                    "toSeconds" : 178,
-                    "timeline": "02:58",
+                    "toSeconds" : 180,
+                    "timeline": "03:00",
                     "title": "마취전문의 안전한 치료 추구"
                 }
             ]
@@ -335,9 +341,9 @@ include_once ('config.php');
         #videos .timelineToggleBtn .timelineOffBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOnBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOffBtn { display: block; }
-        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; padding: 6px 20px 10px; display: flex; flex-direction: column; gap: 4px; overflow-y: scroll; }
-        #videos .mobileTimeline p { color: #ffffff; font-size: 17px; }
-        #videos .mobileTimeline p a { position: relative; margin-right: 8px; color: #3ea6ff; }
+        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; padding: 6px 20px 12px; display: flex; flex-direction: column; gap: 4px; overflow-y: scroll; }
+        #videos .mobileTimeline p { color: #ffffff; font-size: 17px; font-family: 'Nanum Gothic', sans-serif; letter-spacing: -0.02em; margin-bottom: 4px; }
+        #videos .mobileTimeline p a { position: relative; margin-right: 6px; color: #3ea6ff; display: inline-block; width: 46px; }
     }
 
     @media screen and (max-width: 1140px) and (orientation:landscape) {
@@ -472,7 +478,6 @@ include_once ('config.php');
             $('.mobileTimeline').append("<p onclick='timelineMove("+e.toSeconds+")'><a>"+e.timeline+"</a><span>"+e.title+"</span></p>")
         });
 
-
         // gtag
         gtag('event', 'click_intro_video_' + selectedDoctor);
     }
@@ -487,7 +492,9 @@ include_once ('config.php');
     })
 
     function videoClose() {
+        // video pause
         currentVideo.pause();
+
         videosObject.classList.remove("view");
         timelineBox.classList.remove('view');
         timelineToggleBtn.classList.remove('on');
