@@ -341,8 +341,8 @@ include_once ('config.php');
         #videos .timelineToggleBtn .timelineOffBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOnBtn { display: none; }
         #videos .timelineToggleBtn.on .timelineOffBtn { display: block; }
-        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; padding: 6px 20px 12px; display: flex; flex-direction: column; gap: 4px; overflow-y: scroll; }
-        #videos .mobileTimeline p { color: #ffffff; font-size: 17px; font-family: 'Nanum Gothic', sans-serif; letter-spacing: -0.02em; margin-bottom: 4px; }
+        #videos .mobileTimeline { position: absolute; bottom: 0; left: 0; width: 100%; padding: 6px 20px 12px; display: block; }
+        #videos .mobileTimeline p { color: #ffffff; font-size: 17px; font-family: 'Nanum Gothic', sans-serif; letter-spacing: -0.02em; margin-bottom: 8px; }
         #videos .mobileTimeline p a { position: relative; margin-right: 6px; color: #3ea6ff; display: inline-block; width: 46px; }
     }
 
@@ -355,6 +355,10 @@ include_once ('config.php');
         #sns_root .m_layout img { width: 90%; }
         #sns_root .m_layout .title h1 { font-size: 35px; }
         #sns_root .m_layout .logo img { width: 46%; }
+    }
+
+    @media screen and (max-width: 375px) {
+        #videos .mobileTimeline p { margin-bottom: 7px; }
     }
 
     @media screen and (max-width: 320px) {
