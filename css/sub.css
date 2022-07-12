@@ -348,21 +348,22 @@
 .info_wrap .info_video_bg { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #000; }
 .info_wrap .info_video_bg video { width: 100vw; height: 56.25vw; min-width: 177.77vh; pointer-events: none; opacity: 0.5; }
 .info_video_bg video { position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; min-height: 100%; min-width: 110vh; -webkit-transform: translate(-50%, -50%); -ms-transform: translate(-50%, -50%); transform: translate(-50%, -50%); }
-.info_wrap .info_container { position: relative; text-align: center; z-index: 999; right: 0; max-width: 1320px; width: 100%; padding: 40px 60px 0; }
+.info_wrap .info_container { position: relative; z-index: 999; width: 1280px; }
 .info_wrap .info_container .info_title { display: inline-block; width: 100%; text-align: left; }
 .info_wrap .info_container .info_title p { padding: 0 35px; height: 100px; font-size: 48px; color: #ffffff; line-height: 1; }
-.info_wrap .info_container li { color: #fff; text-align: left; padding: 40px 35px; cursor: pointer; }
+.info_wrap .info_container ul { position: relative; }
+.info_wrap .info_container li { display: inline-block; color: #fff; text-align: left; padding: 40px 35px; cursor: pointer; }
 .info_wrap .info_container li:last-child {margin-bottom: 0;}
-.info_wrap .info_container li a { position: relative; display: inline-block; width: 20%; }
-.info_wrap .info_container li p { position: relative; font-size: 17px; padding-bottom: 24px; border-bottom: 2px solid transparent; margin-bottom: 30px; padding-left: 4px; }
+.info_wrap .info_container li a { position: relative; display: inline-block; width: 100%; }
+.info_wrap .info_container li p { position: relative; font-size: 16px; border-bottom: 2px solid transparent; margin-bottom: 28px; padding: 0 4px 14px; }
 .info_wrap .info_container li p::before { content: ''; position: absolute; left: 0; bottom: -3px; width: 100%; height: 2px; background-color: #ffffff}
-.info_wrap .info_container li h2 { padding: 0; line-height: 1; font-size: 29px; font-weight: 600; display: block; padding-left: 4px; }
+.info_wrap .info_container li h2 { padding: 0 4px; line-height: 1; font-size: 29px; font-weight: 600; width: 100%; }
 .info_wrap .info_container li:nth-child(1):hover { background: rgba(0, 147, 255, 0.8); }
 .info_wrap .info_container li:nth-child(2):hover { background: rgba(228, 15, 94, 0.8); }
 .info_wrap .info_container li:nth-child(3):hover { background: rgba(254, 172, 13, 0.8); }
 .info_wrap .info_container li:nth-child(4):hover { background: rgba(58, 178, 141, 0.8); }
 .info_wrap .info_container li:nth-child(5):hover { background: rgba(251, 92, 47, 0.8); }
-.info_wrap .info_container .info_play_btn { display: inline-block; margin-top: 52px; padding: 10px 40px; color:#fff; font-size:16px; border:1px solid #fff; border-radius:50px;width:auto;cursor: pointer; }
+.info_wrap .info_container .info_play_btn { position: absolute; top: 106%; left: 50%; transform: translateX(-50%); display: inline-block; padding: 10px 40px; color: #ffffff; font-size: 16px; border: 1px solid #fff; border-radius: 50px; cursor: pointer; }
 .info_wrap .info_container .info_play_btn:hover { background-color: #e05f2d; border:1px solid #e05f2d; }
 .info_wrap .info_container .info_play_btn img {display: inline-block; vertical-align: top; margin-top: 2.5px; margin-left: 4px; cursor: pointer;}
 .info_wrap .info_image_bg { position: absolute; z-index: 9; left: 0; top: 0; width: 100%; height: 100%; min-width: 100%; min-height: 100%; }
@@ -553,11 +554,11 @@
      * **************************************** */
 
     /* ROOT */
-    .info_wrap .info_container { padding: 60px 60px 0; }
+    .info_wrap .info_container .info_title p { padding: 0 28px; height: 80px; font-size: 36px; }
     .info_wrap .info_container li { padding: 32px 28px; }
     .info_wrap .info_container li h2 { font-size: 26px; }
-    .info_wrap .info_container .info_title p { padding: 0 28px; height: 80px; font-size: 38px; }
-    .info_wrap .info_container .info_play_btn { margin-top: 40px; }
+    .info_wrap .info_container .info_play_btn { padding: 8px 32px; font-size: 15px; }
+
 
     /* **************************************** *
      * 04) 시설및장비 (루트)
@@ -662,12 +663,12 @@
     * **************************************** */
 
     /* ROOT */
-    .info_wrap .info_container { margin-top: 40px; padding: 0; width: 60%; }
+    .info_wrap .info_container { padding: 0; width: 60%; }
     .info_wrap .info_container li { padding: 28px; }
-    .info_wrap .info_container li p { padding-bottom: 12px; margin-bottom: 15px; font-size: 15px; }
-    .info_wrap .info_container li h2 { font-size: 20px; }
-    .info_wrap .info_container .info_title p { font-size: 30px; }
-    .info_wrap .info_container .info_play_btn { margin-top: 16px; padding: 8px 24px; font-size: 14px; }
+    .info_wrap .info_container li p { padding-bottom: 8px; margin-bottom: 15px; font-size: 14px; }
+    .info_wrap .info_container li h2 { font-size: 21px; }
+    .info_wrap .info_container .info_title p { height: 64px; font-size: 30px; }
+    .info_wrap .info_container .info_play_btn { padding: 8px 24px; font-size: 14px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -798,7 +799,7 @@
     .info_wrap .info_container li p { padding-bottom: 6px; margin-bottom: 12px; font-size: 13px; }
     .info_wrap .info_container li h2 { font-size: 18px; }
     .info_wrap .info_container .info_title p { padding: 0 24px; height: 42px; font-size: 24px; }
-    .info_wrap .info_container .info_play_btn { margin-top: 8px; padding: 6px 16px; font-size: 13px; }
+    .info_wrap .info_container .info_play_btn { padding: 6px 16px; font-size: 13px; }
 
 
 
@@ -972,11 +973,11 @@
     /* ROOT */
     .info_wrap .info_container { margin: 0; padding: 27% 28px 26%; width: 100%; height: 100vh; display: flex; flex-direction: column; }
     .info_wrap .info_container .info_title p { padding: 0; height: auto; }
-    .info_wrap .info_container li a { width: auto; }
-    .info_wrap .info_container ul { display: flex; flex-direction: column; flex: 1; }
+    .info_wrap .info_container ul { display: flex; flex-direction: column; flex: 1; padding-bottom: 10%; }
     .info_wrap .info_container ul li { padding: 0; flex: 1; }
-    .info_wrap .info_container .info_play_btn { margin: 0; }
+    .info_wrap .info_container li a { height: 100%; }
     .info_wrap .info_container br { display: none; }
+    .info_wrap .info_container .info_play_btn { top: 90%; width: 100%; text-align: center; }
 
 
     /* **************************************** *
