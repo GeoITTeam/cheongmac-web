@@ -14,19 +14,21 @@ include_once('../head.php');
                     <h2>하지정맥류</h2>
                 </a>
             </li>
+            <br/>
             <li info_div="info_bg_2">
                 <a href="<?=URL_MENU_03?>/04.php">
                     <p>Atherosclerosis</p>
                     <h2>동맥 질환</h2>
                 </a>
             </li>
+            <br/>
             <li info_div="info_bg_3">
                 <a href="<?=URL_MENU_03?>/05.php">
                     <p>Dialysis</p>
                     <h2>투석 질환</h2>
                 </a>
             </li>
-            <br>
+            <br/>
             <a class="info_play_btn">"우리 몸의 뿌리, 하지정맥류" 전체 영상 <img src="<?=ST_BTN_URL?>/btn_root03_video_play_in.png"></a>
         </ul>
     </div>
@@ -55,6 +57,12 @@ include_once('../head.php');
 
     $(function () {
         $('#header').addClass('transparent');
+
+        const menuItemWidth = $(".info_container ul li").map(function () {
+            return $(this).width();
+        }).get();
+        let widthValue = Math.max.apply(Math, menuItemWidth) + 2;
+        $(".info_container ul li").width(widthValue);
 
         resizeYoutube();
     });
