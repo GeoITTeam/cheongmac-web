@@ -6,55 +6,40 @@
     @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
     
     /* keyframe */
-    @keyframes goodVesselValveTopLeft {
-        0% { d: path('M18.4757 89.7942C18.4757 89.7942 51.4223 88.4246 61.8383 70.8146C72.2544 53.2047 84.3483 64.5398 63.8623 82.4011C41.0091 102.327 16 110 16 110L18.4757 89.7942Z') }
-        100% { d: path('M17.9302 89.7942C17.9302 89.7942 43.6174 88.4246 51.7384 70.8146C59.8594 53.2047 69.2885 64.5398 53.3164 82.4011C35.4986 102.327 16 110 16 110L17.9302 89.7942Z') }
-    }
-    @keyframes goodVesselValveBottomLeft {
-        0% { d: path('M25.084 211.629C25.084 211.629 58.7815 210.327 69.304 188.299C78.5265 168.989 89.299 181.794 71.8415 200.799C52.3615 222.004 28.5365 234.984 28.5365 234.984L25.084 211.629Z') }
-        100% { d: path('M25 211.757C25 211.757 50.8435 210.461 58.9135 188.538C65.9864 169.321 74.2482 182.065 60.8595 200.979C45.9198 222.082 27.6478 235 27.6478 235L25 211.757Z') }
-    }
-    @keyframes goodVesselValveTopRight {
-        0% { d: path('M131.404 88.3325C131.404 88.3325 99.639 89.7494 88.2653 70.7672C76.8917 51.7849 67.0469 65.6216 87.6438 84.0179C110.624 104.544 133.123 110.074 133.123 110.074L131.404 88.3325Z') }
-        100% { d: path('M131.45 88.7541C131.45 88.7541 105.452 89.5889 95.805 70.8138C86.1579 52.0387 78.3334 65.4093 95.5261 83.7712C114.708 104.259 133.235 110.062 133.235 110.062L131.45 88.7541Z') }
-    }
-    @keyframes goodVesselValveBottomRight {
-        0% { d: path('M137.489 211.878C137.489 211.878 103.886 210.763 93.2687 188.548C83.9312 169.01 73.1837 182.005 90.7312 201.048C110.389 222.38 137.489 235.968 137.489 235.968V211.878Z') }
-        100% { d: path('M137 211.38C137 211.38 109.466 210.287 100.766 188.505C93.1154 169.349 84.309 182.09 98.6872 200.761C114.794 221.678 137 235 137 235V211.38Z') }
-    }
-    @keyframes badVesselValveTopLeft {
-        0% { d: path('M21.9545 71.4883C21.9545 71.4883 29.822 78.0633 39.992 82.9958C50.162 87.9283 57.167 95.9783 58.9895 101.406C61.0995 107.698 62.4445 116.808 55.5345 107.133C48.6245 97.4583 27.7095 82.8008 15.8145 87.2058L21.9545 71.4883Z') }
-        100% { d: path('M22.9776 71C22.9776 71 31.9184 78.0909 43.4757 83.4105C55.0331 88.7301 62.9937 97.4117 65.0648 103.265C67.4626 110.051 68.9911 119.876 61.1385 109.442C53.2858 99.0079 29.5177 83.2002 16 87.9509L22.9776 71Z') }
-    }
-    @keyframes badVesselValveBottomRight {
-        0% { d: path('M119.214 158.043C119.214 158.043 110.781 162.868 102.511 168.55C91.019 176.448 88.4965 182.385 85.9865 188.71C82.9615 196.338 84.8515 204.303 90.4465 194.438C96.9365 182.993 113.881 168.943 126.854 170.528L119.214 158.043Z') }
-        100% { d: path('M119.956 158C119.956 158 112.182 164.121 104.557 171.33C93.9616 181.349 91.636 188.881 89.3219 196.905C86.5329 206.582 88.2754 216.686 93.4338 204.171C99.4173 189.652 115.04 171.828 127 173.839L119.956 158Z') }
-    }
-    @keyframes badVesselValveTopRight {
-        0% { d: path('M131.569 65.0918C131.569 65.0918 123.137 69.9168 114.867 75.5993C103.374 83.4968 100.852 89.4343 98.342 95.7593C95.317 103.387 97.207 111.352 102.802 101.487C109.292 90.0418 126.237 75.9918 139.209 77.5768L131.569 65.0918Z') }
-        100% { d: path('M131.053 65C131.053 65 122.282 70.7679 113.68 77.5609C101.726 87.0018 99.1021 94.0997 96.4913 101.661C93.3449 110.779 95.3108 120.3 101.13 108.508C107.881 94.8259 125.507 78.0302 139 79.9249L131.053 65Z') }
-    }
-    @keyframes badVesselValveBottomLeft {
-        0% { d: path('M34.3069 165.432C34.3069 165.432 41.0469 172.007 49.7594 176.939C58.4719 181.872 64.4719 189.922 66.0344 195.349C67.8419 201.642 68.9944 210.752 63.0744 201.077C57.1544 191.402 39.2394 176.742 29.0469 181.147L34.3069 165.432Z') }
-        100% { d: path('M34.3357 165C34.3357 165 41.1728 172.915 50.0108 178.854C58.8487 184.792 64.9352 194.483 66.5202 201.017C68.3537 208.592 69.5228 219.56 63.5175 207.912C57.5123 196.265 39.3393 178.616 29 183.919L34.3357 165Z') }
-    }
-    @keyframes arrowUp {
-        0% { opacity: 1; transform: translateY(0); }
-        70% { opacity: 0; transform: translateY(-32%); }
-        100% { opacity: 0; transform: translateY(-32%); }
-    }
-    @keyframes arrowReturn {
-        0% { opacity: 1; }
-        70% { opacity: 0; }
-        100% { opacity: 0; }
-    }
+    @keyframes goodVesselValveTopLeft { 0% { d: path('M20.1162 160.727C20.1162 160.727 59.5374 155.141 73.1343 131.891C86.7313 108.641 97.8828 123.114 76.7222 148.454C53.1101 176.727 17.5586 185.397 17.5586 185.397L20.1162 160.727Z') } 100% { d: path('M18.5632 159.063C18.5632 159.063 50.5541 153.723 61.5874 131.497C72.6207 109.27 81.6692 123.107 64.4965 147.33C45.3359 174.357 16.4844 182.643 16.4844 182.643L18.5632 159.063Z') } }
+    @keyframes goodVesselValveBottomLeft { 0% { d: path('M30.5215 319.58C30.5215 319.58 69.176 316.567 84.1215 288.473C96.2488 265.68 106.446 278.177 87.8033 305.807C69.1578 333.447 34.7063 350.72 34.7063 350.72L30.5215 319.58Z') } 100% { d: path('M28.0586 321.48C28.0586 321.48 58.2253 318.65 69.8889 292.273C79.3525 270.87 87.3101 282.603 72.7616 308.55C58.2101 334.503 31.3222 350.723 31.3222 350.723L28.0586 321.48Z') } }
+    @keyframes goodVesselValveBottomRight { 0% { d: path('M166.773 319.914C166.773 319.914 126.043 318.427 113.173 288.807C101.855 262.757 89.6428 280.337 109.794 306.807C130.222 333.641 166.773 352.034 166.773 352.034V319.914Z') } 100% { d: path('M170.013 322.177C170.013 322.177 133.643 320.854 122.152 294.537C112.046 271.387 103.449 285.09 119.134 310.534C134.407 335.304 170.013 350.724 170.013 350.724V322.177Z') } }
+    @keyframes goodVesselValveTopRight { 0% { d: path('M154.725 160.53C154.725 160.53 117.959 156.347 104.21 132.223C90.8585 108.797 79.7676 122.813 100.616 148.467C123.877 177.09 154.025 183.817 154.025 183.817L154.725 160.53Z') } 100% { d: path('M155 158.764C155 158.764 126.37 154.85 115.715 131.744C105.367 109.307 96.6969 122.78 112.879 147.337C130.933 174.737 154.403 181.107 154.403 181.107L155 158.764Z') } }
+    @keyframes badVesselValveTopLeft { 0% { d: path('M26.6123 140.422C26.6123 140.422 36.1487 149.189 48.476 155.765C60.8032 162.342 69.2942 173.075 71.5033 180.312C74.0608 188.702 75.6911 200.849 67.3154 187.949C58.9396 175.049 33.5911 155.502 19.1699 161.375L26.6123 140.422Z') } 100% { d: path('M26.6123 140.422C26.6123 140.422 36.1487 150.602 48.476 158.239C60.8032 165.875 69.2942 178.339 71.5033 186.742C74.0608 196.482 75.6911 210.589 67.3154 195.612C58.9427 180.635 33.5911 157.935 19.1699 164.755L26.6123 140.422Z') } }
+    @keyframes badVesselValveBottomRight { 0% { d: path('M144.504 255.826C144.504 255.826 134.283 262.26 124.258 269.836C110.328 280.366 107.271 288.283 104.228 296.716C100.561 306.886 102.852 317.506 109.634 304.353C117.501 289.093 138.04 270.36 153.765 272.473L144.504 255.826Z') } 100% { d: path('M145.857 255.826C145.857 255.826 137.13 263.75 128.572 273.08C116.678 286.05 114.066 295.8 111.472 306.186C108.342 318.71 110.296 331.793 116.087 315.593C122.803 296.8 140.342 273.726 153.766 276.33L145.857 255.826Z') } }
+    @keyframes badVesselValveTopRight { 0% { d: path('M159.479 131.891C159.479 131.891 149.257 138.324 139.233 145.901C125.303 156.431 122.245 164.347 119.203 172.781C115.536 182.951 117.827 193.571 124.609 180.417C132.475 165.157 153.015 146.424 168.739 148.537L159.479 131.891Z') } 100% { d: path('M159.479 131.891C159.479 131.891 149.257 139.151 139.233 147.704C125.303 159.591 122.245 168.527 119.203 178.047C115.536 189.527 117.827 201.517 124.609 186.671C132.475 169.447 153.015 148.301 168.739 150.684L159.479 131.891Z') } }
+    @keyframes badVesselValveBottomLeft { 0% { d: path('M41.5847 265.68C41.5847 265.68 49.7544 274.446 60.315 281.023C70.8756 287.6 78.1484 298.333 80.0423 305.57C82.2332 313.96 83.6302 326.106 76.4544 313.206C69.2817 300.306 47.5635 280.76 35.209 286.633L41.5847 265.68Z') } 100% { d: path('M41.5847 265.68C41.5847 265.68 49.7544 275.806 60.315 283.4C70.8756 290.993 78.1484 303.393 80.0423 311.753C82.2332 321.443 83.6302 335.473 76.4544 320.576C69.2817 305.68 47.5635 283.1 35.209 289.883L41.5847 265.68Z') } }
+    @keyframes arrowUp { 0% { opacity: 1; transform: translateY(0); } 70% { transform: translateY(-32%); } 100% { opacity: 0; transform: translateY(-32%); } }
+    @keyframes arrowReturn { 0% { opacity: 1; } 70% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes arrowDown { 0% { opacity: 1; transform: translateY(0) rotate(180deg) scaleX(-1); } 70% { transform: translateY(32%) rotate(180deg) scaleX(-1); } 100% { opacity: 0; transform: translateY(32%) rotate(180deg) scaleX(-1); } }
+    @keyframes goodCell1 { 0% { opacity: 1; transform: translate(0, 0) rotate(28deg); } 60% { opacity: 1; transform: translate(120%, -120%) rotate(28deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(120%, -240%) rotate(28deg); } }
+    @keyframes goodCell2 { 0% { opacity: 1; transform: translate(0, 0) rotate(-36deg); } 60% { opacity: 1; transform: translate(140%, -330%) rotate(-36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(140%, -660%) rotate(-36deg); } }
+    @keyframes goodCell3 { 0% { opacity: 1; transform: translate(0, 0) rotate(40deg); } 50% { opacity: 1; transform: translate(170%, -400%) rotate(40deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(170%, -800%) rotate(40deg); } }
+    @keyframes goodCell4 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(-120%, 110%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(80%, -900%); } }
+    @keyframes goodCell5 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(0, -900%); } }
+    @keyframes goodCell6 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(80%, -200%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(60%, -1320%); } }
+    @keyframes goodCell7 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-180%, -390%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-180%, -780%); } }
+    @keyframes goodCell8 { 0% { opacity: 1; transform: translate(0, 0); } 40% { opacity: 1; transform: translate(180%, 190%); } 60% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-70%, -680%); } }
+    @keyframes badCell1 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(170%, -240%);} }
+    @keyframes badCell2 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(170%, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(180%, -820%); } }
+    @keyframes badCell3 { 0% { opacity: 1; transform: translate(0, 0); } 50% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(50%, -800%); } }
+    @keyframes badCell4 { 0% { opacity: 1; transform: translate(0, 0); } 30% { opacity: 1; transform: translate(135%, 220%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(135%, 900%); } }
+    @keyframes badCell5 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-6%, 1000%); } }
+    @keyframes badCell6 {  0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-20%, 420%); } }
+    @keyframes badCell7 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-120%, -220%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-120%, -780%); } }
+    @keyframes badCell8 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-100%, 420%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-124%, 880%); } }
 
     /* reset */
     h1, h2, h3, h4, p, b { line-height: 1; }
     b { font-weight: 700; }
     img { width: 100%; }
     button { background: unset; outline: unset; }
-    .underline { text-decoration: underline; }
+    .underline { text-decoration: underline; text-underline-position: under; }
 
     /* fieldIndex */
     .fieldIndex { position: relative; z-index: 1; }
@@ -73,14 +58,15 @@
     .medicalField section .title h1:after { content: ''; position: absolute; bottom: -5px; right: 0; width: 72px; height: 5px; background-color: #333333; }
     .medicalField section .content { padding: 0 17%; width: 100%; min-height: 320px; border-radius: 12px; }
     .medicalField section .content .desc { margin-bottom: 80px; }
-    .medicalField section .content .desc h1 { position: relative; margin-bottom: 42px; display: inline-block; font-size: 28px; font-weight: bold; color: #000000; }
+    .medicalField section .content .desc h1 { position: relative; left: -1px; margin-bottom: 42px; display: inline-block; font-size: 28px; font-weight: bold; color: #000000; }
     .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { content: ''; position: absolute; width: 20px; height: 20px; background: url("https://cheongmac.blob.core.windows.net/common/ic_reset_comma.svg") no-repeat center center; filter: opacity(0.5) drop-shadow(0 0 0 black) brightness(0.5); }
     .medicalField section .content .desc h1:before { top: -12px; left: -24px; }
     .medicalField section .content .desc h1:after { top: -10px; right: -24px; transform: rotate(-180deg); }
     .medicalField section .content .desc p { margin-bottom: 12px; font-size: 20px; letter-spacing: -0.02em; }
+    .medicalField section .content .desc p.leftSpacing { padding-left: 1px; }
     .medicalField section .content .desc p b { margin-right: 2px; font-size: 21px; }
-    .medicalField section .content .detail { width: 85%; }
-    .medicalField section .imgContent { position: relative; max-width: 1280px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.12); border-radius: 12px; }
+    .medicalField section .content .detail { width: 88%; }
+    /* .medicalField section .imgContent { position: relative; max-width: 1280px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.12); border-radius: 12px; } */
 
     /* section 1 */
     .medicalField #section1 .bg { background-image: url('../images/03/03_section1_bg.png'); }
@@ -92,25 +78,39 @@
     /* section 2 */
     .medicalField #section2 .bg { background-image: url('../images/03/03_section2_bg.png'); }
     .medicalField #section2 .detail { display: flex; align-items: center; gap: 16px; }
-    .medicalField #section2 .detail .vessel { position: relative; display: flex; width: 16%; overflow: hidden; }
-    .medicalField #section2 .detail .vessel_detail { flex: 1; margin-right: 1%; }
+    .medicalField #section2 .detail .vessel { position: relative; display: flex; width: 14%; overflow: hidden; }
+    .medicalField #section2 .detail .vessel_detail { margin-right: 2%; width: 50%; }
     .medicalField #section2 .detail .vessel_detail img { height: 100%; object-fit: contain; }
-
-    .medicalField #section2 .detail .vessel .good path:nth-child(2) { d: path('M18.4757 89.7942C18.4757 89.7942 51.4223 88.4246 61.8383 70.8146C72.2544 53.2047 84.3483 64.5398 63.8623 82.4011C41.0091 102.327 16 110 16 110L18.4757 89.7942Z'); animation: goodVesselValveTopLeft 3s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .good path:nth-child(3) { d: path('M25.084 211.629C25.084 211.629 58.7815 210.327 69.304 188.299C78.5265 168.989 89.299 181.794 71.8415 200.799C52.3615 222.004 28.5365 234.984 28.5365 234.984L25.084 211.629Z'); animation: goodVesselValveBottomLeft 3s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .good path:nth-child(4) { d: path('M131.404 88.3325C131.404 88.3325 99.639 89.7494 88.2653 70.7672C76.8917 51.7849 67.0469 65.6216 87.6438 84.0179C110.624 104.544 133.123 110.074 133.123 110.074L131.404 88.3325Z'); animation: goodVesselValveBottomRight 3s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .good path:nth-child(5) { d: path('M137.489 211.878C137.489 211.878 103.886 210.763 93.2687 188.548C83.9312 169.01 73.1837 182.005 90.7312 201.048C110.389 222.38 137.489 235.968 137.489 235.968V211.878Z'); animation: goodVesselValveTopRight 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .good path:nth-child(3), .medicalField #section2 .detail .vessel .good path:nth-child(4), .medicalField #section2 .detail .vessel .good path:nth-child(5), .medicalField #section2 .detail .vessel .good path:nth-child(6) { fill: #94D8F5; }
+    .medicalField #section2 .detail .vessel .good path:nth-child(3) { d: path('M20.1162 160.727C20.1162 160.727 59.5374 155.141 73.1343 131.891C86.7313 108.641 97.8828 123.114 76.7222 148.454C53.1101 176.727 17.5586 185.397 17.5586 185.397L20.1162 160.727Z'); animation: goodVesselValveTopLeft 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .good path:nth-child(4) { d: path('M30.5215 319.58C30.5215 319.58 69.176 316.567 84.1215 288.473C96.2488 265.68 106.446 278.177 87.8033 305.807C69.1578 333.447 34.7063 350.72 34.7063 350.72L30.5215 319.58Z'); animation: goodVesselValveBottomLeft 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .good path:nth-child(5) { d: path('M166.773 319.914C166.773 319.914 126.043 318.427 113.173 288.807C101.855 262.757 89.6428 280.337 109.794 306.807C130.222 333.641 166.773 352.034 166.773 352.034V319.914Z'); animation: goodVesselValveBottomRight 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .good path:nth-child(6) { d: path('M154.725 160.53C154.725 160.53 117.959 156.347 104.21 132.223C90.8585 108.797 79.7676 122.813 100.616 148.467C123.877 177.09 154.025 183.817 154.025 183.817L154.725 160.53Z'); animation: goodVesselValveTopRight 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .bad path:nth-child(3), .medicalField #section2 .detail .vessel .bad path:nth-child(4), .medicalField #section2 .detail .vessel .bad path:nth-child(5), .medicalField #section2 .detail .vessel .bad path:nth-child(6) { fill: #94D8F5; }
+    .medicalField #section2 .detail .vessel .bad path:nth-child(3) { d: path('M26.6123 140.422C26.6123 140.422 36.1487 149.189 48.476 155.765C60.8032 162.342 69.2942 173.075 71.5033 180.312C74.0608 188.702 75.6911 200.849 67.3154 187.949C58.9396 175.049 33.5911 155.502 19.1699 161.375L26.6123 140.422Z'); animation: badVesselValveTopLeft 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .bad path:nth-child(4) { d: path('M144.504 255.826C144.504 255.826 134.283 262.26 124.258 269.836C110.328 280.366 107.271 288.283 104.228 296.716C100.561 306.886 102.852 317.506 109.634 304.353C117.501 289.093 138.04 270.36 153.765 272.473L144.504 255.826Z'); animation: badVesselValveBottomRight 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .bad path:nth-child(5) { d: path('M159.479 131.891C159.479 131.891 149.257 138.324 139.233 145.901C125.303 156.431 122.245 164.347 119.203 172.781C115.536 182.951 117.827 193.571 124.609 180.417C132.475 165.157 153.015 146.424 168.739 148.537L159.479 131.891Z'); animation: badVesselValveTopRight 3s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .bad path:nth-child(6) { d: path('M41.5847 265.68C41.5847 265.68 49.7544 274.446 60.315 281.023C70.8756 287.6 78.1484 298.333 80.0423 305.57C82.2332 313.96 83.6302 326.106 76.4544 313.206C69.2817 300.306 47.5635 280.76 35.209 286.633L41.5847 265.68Z'); animation: badVesselValveBottomLeft 3s infinite; animation-delay: 4s; }
 
     /* arrow */
     .medicalField #section2 .detail .vessel .goodArrowUp { position: absolute; width: 7%; }
     .medicalField #section2 .detail .vessel .goodArrowUp path { d: path('M14 15.3L8.56 0L0 19.11C0 19.11 2.37 14.87 6.25 13.84L5.53 32H12.57L8.4 13.61C11.97 13.67 14 15.3 14 15.3Z'); fill: #ffffff; }
-    .medicalField #section2 .detail .vessel .goodArrowUp._1 { left: 41%; top: 10%; animation: arrowUp 1.5s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .goodArrowUp._2 { left: 39%; top: 38%; animation: arrowUp 1.5s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .goodArrowUp._3 { left: 51%; bottom: 15%; animation: arrowUp 1.5s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .goodArrowUp._1, .medicalField #section2 .detail .vessel .goodArrowUp._2, .medicalField #section2 .detail .vessel .goodArrowUp._3 { animation: arrowUp 1.5s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .goodArrowUp._1 { left: 41%; top: 16%; }
+    .medicalField #section2 .detail .vessel .goodArrowUp._2 { left: 38%; top: 49%; }
+    .medicalField #section2 .detail .vessel .goodArrowUp._3 { left: 46%; bottom: 13%; }
     .medicalField #section2 .detail .vessel .goodArrowReturn { position: absolute; width: 14%; }
     .medicalField #section2 .detail .vessel .goodArrowReturn path { d: path('M17.34 18.22L5.56 0L24.67 8.89C24.67 8.89 21.09 8.87 18.69 10.27C21.03 11.63 27.21 15.66 27.93 20.75C28.8 26.99 22.53 30.41 17.6 31.38C13.13 32.26 6.3 32.74 0 28.97L3.22 26.93C3.22 26.93 7.03 29.67 12.27 29.37C17.51 29.07 20.73 28.41 23.35 25.42C25.97 22.43 25.22 19.02 22.04 15.57C20.4 13.79 18.59 12.44 17.23 11.56C17.23 11.54 15.17 13.71 17.34 18.22Z'); fill: #ffffff; }
-    .medicalField #section2 .detail .vessel .goodArrowReturn._1 { left: 20%; bottom: 40%; transform: scaleX(-1); animation: arrowReturn 1.5s infinite; animation-delay: 4s; }
-    .medicalField #section2 .detail .vessel .goodArrowReturn._2 { right: 27%; bottom: 41%; animation: arrowReturn 1.5s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .goodArrowReturn._1, .medicalField #section2 .detail .vessel .goodArrowReturn._2 { animation: arrowReturn 1.5s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .goodArrowReturn._1 { left: 19%; bottom: 29%; transform: scaleX(-1); }
+    .medicalField #section2 .detail .vessel .goodArrowReturn._2 { right: 26%; bottom: 29%; }
+
+    .medicalField #section2 .detail .vessel .badArrowUp { position: absolute; width: 7%; }
+    .medicalField #section2 .detail .vessel .badArrowUp path { d: path('M14 15.3L8.56 0L0 19.11C0 19.11 2.37 14.87 6.25 13.84L5.53 32H12.57L8.4 13.61C11.97 13.67 14 15.3 14 15.3Z'); fill: #ffffff; }
+    .medicalField #section2 .detail .vessel .badArrowUp._1, .medicalField #section2 .detail .vessel .badArrowUp._2, .medicalField #section2 .detail .vessel .badArrowUp._3 { transform: rotate(180deg) scaleX(-1); animation: arrowDown 1.5s infinite; animation-delay: 4s; }
+    .medicalField #section2 .detail .vessel .badArrowUp._1 { left: 38%; top: 24%; }
+    .medicalField #section2 .detail .vessel .badArrowUp._2 { left: 47%; bottom: 39%; }
+    .medicalField #section2 .detail .vessel .badArrowUp._3 { left: 43%; bottom: 11%; }
 
     /* cell */
     .medicalField #section2 .detail .vessel .goodCell { position: absolute; width: 10%; }
@@ -120,31 +120,57 @@
     .medicalField #section2 .detail .vessel .goodCell path:nth-child(4) { d: path('M2.78922 5.54039C2.977 5.54039 3.12922 5.39712 3.12922 5.22039C3.12922 5.04366 2.977 4.90039 2.78922 4.90039C2.60144 4.90039 2.44922 5.04366 2.44922 5.22039C2.44922 5.39712 2.60144 5.54039 2.78922 5.54039Z'); fill: #D82028; }
     .medicalField #section2 .detail .vessel .goodCell path:nth-child(5) { d: path('M15.09 7.74937C15.2778 7.74937 15.43 7.60611 15.43 7.42937C15.43 7.25264 15.2778 7.10938 15.09 7.10938C14.9022 7.10938 14.75 7.25264 14.75 7.42937C14.75 7.60611 14.9022 7.74937 15.09 7.74937Z'); fill: #EE3031; }
     .medicalField #section2 .detail .vessel .goodCell path:nth-child(6) { d: path('M15.6896 6.79039C15.8774 6.79039 16.0296 6.64712 16.0296 6.47039C16.0296 6.29366 15.8774 6.15039 15.6896 6.15039C15.5018 6.15039 15.3496 6.29366 15.3496 6.47039C15.3496 6.64712 15.5018 6.79039 15.6896 6.79039Z'); fill: #D82028; }
-    .medicalField #section2 .detail .vessel .goodCell._1 { top: 15%; left: 25%; }
-    .medicalField #section2 .detail .vessel .goodCell._2 { top: 36%; left: 26%; }
-    .medicalField #section2 .detail .vessel .goodCell._3 { top: 45%; left: 21%; }
-    .medicalField #section2 .detail .vessel .goodCell._4 { top: 62%; left: 21%; }
-    .medicalField #section2 .detail .vessel .goodCell._5 { top: 52%; left: 42%; }
-    .medicalField #section2 .detail .vessel .goodCell._6 { bottom: 20%; left: 36%; }
-    .medicalField #section2 .detail .vessel .goodCell._7 { top: 40%; right: 32%; }
-    .medicalField #section2 .detail .vessel .goodCell._8 { bottom: 35%; right: 26%; }
+    .medicalField #section2 .detail .vessel .goodCell._1 { top: 20%; left: 28%; transform: rotate(28deg); animation: goodCell1 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._2 { top: 45%; left: 26%; transform: rotate(-36deg); animation: goodCell2 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._3 { top: 55%; left: 21%; transform: rotate(40deg); animation: goodCell3 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._4 { top: 65%; left: 30%; transform: rotate(-14deg); animation: goodCell4 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._5 { top: 53%; right: 41%; transform: rotate(20deg); /* animation: goodCell5 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._6 { bottom: 11%; left: 34%; transform: rotate(-48deg); /* animation: goodCell6 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._7 { top: 47%; right: 32%; transform: rotate(36deg); /* animation: goodCell7 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._8 { bottom: 8%; right: 31%; transform: rotate(26deg); /* animation: goodCell8 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._9 { top: 40%; right: 48%; /* animation: goodCell9 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._10 { top: 16%; right: 36%; transform: rotate(-36deg); /* animation: goodCell10 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._11 { top: 25%; right: 29%; transform: rotate(16deg); /* animation: goodCell11 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._12 { bottom: 36%; right: 38%; transform: rotate(-24deg); /* animation: goodCell12 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._13 { top: 28%; left: 18%; transform: rotate(-12deg); /* animation: goodCell13 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._1, .medicalField #section2 .detail .vessel .goodCell._2, .medicalField #section2 .detail .vessel .goodCell._3,
+    .medicalField #section2 .detail .vessel .goodCell._4, .medicalField #section2 .detail .vessel .goodCell._5, .medicalField #section2 .detail .vessel .goodCell._6,
+    .medicalField #section2 .detail .vessel .goodCell._7, .medicalField #section2 .detail .vessel .goodCell._8, .medicalField #section2 .detail .vessel .goodCell._9,
+    .medicalField #section2 .detail .vessel .goodCell._10, .medicalField #section2 .detail .vessel .goodCell._11, .medicalField #section2 .detail .vessel .goodCell._12,
+    .medicalField #section2 .detail .vessel .goodCell._13 { animation-delay: 4s; }
 
-
-    .medicalField #section2 .detail .vessel .bad path:nth-child(2) { animation: badVesselValveTopLeft 3s infinite; }
-    .medicalField #section2 .detail .vessel .bad path:nth-child(3) { animation: badVesselValveBottomRight 3s infinite; }
-    .medicalField #section2 .detail .vessel .bad path:nth-child(4) { animation: badVesselValveTopRight 3s infinite; }
-    .medicalField #section2 .detail .vessel .bad path:nth-child(5) { animation: badVesselValveBottomLeft 3s infinite; }
-
+    .medicalField #section2 .detail .vessel .badCell { position: absolute; width: 10%; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(1) { d: path('M9 10.0309C4.56 10.0309 0.87 7.84094 0.14 4.96094C0.05 5.30094 0 5.64094 0 6.00094C0 9.31094 4.03 12.0009 9 12.0009C13.97 12.0009 18 9.31094 18 6.00094C18 5.64094 17.95 5.30094 17.86 4.96094C17.13 7.84094 13.44 10.0309 9 10.0309Z'); fill: #EE3031; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(2) { d: path('M9.00062 10.03C13.4406 10.03 17.1306 7.84 17.8606 4.96C17.1306 2.14 13.4406 0 9.00062 0C4.56062 0 0.870625 2.14 0.140625 4.96C0.870625 7.84 4.56062 10.03 9.00062 10.03Z'); fill: #F05757; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(3) { d: path('M9.01914 7.20953C11.5873 7.20953 13.6691 5.99175 13.6691 4.48953C13.6691 2.98732 11.5873 1.76953 9.01914 1.76953C6.45102 1.76953 4.36914 2.98732 4.36914 4.48953C4.36914 5.99175 6.45102 7.20953 9.01914 7.20953Z'); fill: #D82028; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(4) { d: path('M2.78922 5.54039C2.977 5.54039 3.12922 5.39712 3.12922 5.22039C3.12922 5.04366 2.977 4.90039 2.78922 4.90039C2.60144 4.90039 2.44922 5.04366 2.44922 5.22039C2.44922 5.39712 2.60144 5.54039 2.78922 5.54039Z'); fill: #D82028; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(5) { d: path('M15.09 7.74937C15.2778 7.74937 15.43 7.60611 15.43 7.42937C15.43 7.25264 15.2778 7.10938 15.09 7.10938C14.9022 7.10938 14.75 7.25264 14.75 7.42937C14.75 7.60611 14.9022 7.74937 15.09 7.74937Z'); fill: #EE3031; }
+    .medicalField #section2 .detail .vessel .badCell path:nth-child(6) { d: path('M15.6896 6.79039C15.8774 6.79039 16.0296 6.64712 16.0296 6.47039C16.0296 6.29366 15.8774 6.15039 15.6896 6.15039C15.5018 6.15039 15.3496 6.29366 15.3496 6.47039C15.3496 6.64712 15.5018 6.79039 15.6896 6.79039Z'); fill: #D82028; }
+    .medicalField #section2 .detail .vessel .badCell._1 { top: 18%; left: 48%; transform: rotate(28deg); /* animation: badCell1 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._2 { top: 32%; left: 25%; transform: rotate(-36deg); /* animation: badCell2 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._3 { bottom: 43%; left: 33%; transform: rotate(40deg); /* animation: badCell3 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._4 { bottom: 35%; left: 28%; transform: rotate(-14deg); /* animation: badCell4 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._5 { bottom: 28%; left: 42%; transform: rotate(20deg); /* animation: badCell5 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._6 { bottom: 15%; left: 23%; transform: rotate(-48deg); /* animation: badCell6 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._7 { top: 46%; right: 18%; transform: rotate(36deg); /* animation: badCell7 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._8 { bottom: 38%; right: 32%; transform: rotate(26deg); /* animation: badCell8 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._9 { bottom: 14%; right: 30%; transform: rotate(-14deg); /* animation: badCell9 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._10 { top: 28%; right: 36%; transform: rotate(-36deg); /* animation: badCell10 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._11 { top: 40%; right: 45%; transform: rotate(16deg); /* animation: badCell11 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._12 { bottom: 46%; right: 34%; transform: rotate(-24deg); /* animation: badCell12 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._13 { bottom: 48%; left: 21%; transform: rotate(-12deg); /* animation: badCell13 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._14 { top: 22%; left: 27%; /* animation: badCell14 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._15 { bottom: 7%; left: 31%; transform: rotate(20deg); /* animation: badCell15 3s linear infinite; animation-delay: 4s; */ }
 
     /* section 3 */
     .medicalField #section3 .bg { background-image: url('../images/03/03_section3_bg.png'); }
-    .medicalField #section3 .cause { margin-top: 72px; display: flex; }
-    .medicalField #section3 .cause .item { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; transition: all .3s; }
-    .medicalField #section3 .cause .item:after { content: ''; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: rgba(0, 0, 0, .08); }
-    .medicalField #section3 .cause .item:last-child:after { content: unset; }
-    .medicalField #section3 .cause .item img { width: 66%; aspect-ratio: 1/1; border-radius: 50%; border: 1px solid #ebebeb; }
-    .medicalField #section3 .cause .item h1 { margin-top: 16px; font-size: 20px; font-weight: bold; }
-    .medicalField #section3 .cause .item p { margin-top: 12px; line-break: anywhere; padding: 0 24px; text-align: center; line-height: 1.3; font-size: 16px; color: #333333; }
+    .medicalField #section3 .detail { margin-top: 72px; display: flex; }
+    .medicalField #section3 .detail .item { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; transition: all .3s; }
+    .medicalField #section3 .detail .item:after { content: ''; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: rgba(0, 0, 0, .08); }
+    .medicalField #section3 .detail .item:last-child:after { content: unset; }
+    .medicalField #section3 .detail .item img { width: 66%; aspect-ratio: 1/1; border-radius: 50%; border: 1px solid #ebebeb; }
+    .medicalField #section3 .detail .item h1 { margin-top: 16px; font-size: 20px; font-weight: bold; }
+    .medicalField #section3 .detail .item p { margin-top: 12px; line-break: anywhere; padding: 0 24px; text-align: center; line-height: 1.3; font-size: 16px; color: #333333; }
 
     /* section 4 */
     .medicalField #section4 .bg { background-image: url('../images/03/03_section4_bg.png'); }
@@ -156,22 +182,22 @@
     .medicalField #section4 .symptomBox { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); justify-items: stretch; gap: 12px; }
     .medicalField #section4 .symptomBox .question { padding: 20px; border: 1px solid rgba(0, 0, 0, 0.2); border-radius: 12px; }
     .medicalField #section4 .symptomBox .question span { margin-bottom: 8px; display: inline-block; width: 20px; height: 20px; background: url("../images/03/03_section4_icon1.svg") no-repeat center center/cover; }
-    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 16px; line-height: 1.3; color: #333333; }
+    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 17px; line-height: 1.3; color: #333333; }
     .medicalField #section4 .symptomBox .question.on { border: 1px solid #000000; background-color: #f7f7f7; }
     .medicalField #section4 .symptomBox .question.on p { font-weight: 900; }
     .medicalField #section4 .symptomBox .question.on span { background: url("../images/03/03_section4_icon2.svg") no-repeat center center/cover; }
 
     /* section 5 */
     .medicalField #section5 { padding: 0; min-height: unset; }
+    .medicalField #section5 .content .desc p b { letter-spacing: 1px; }
+    .medicalField #section5 .content .desc h1 { margin-bottom: 36px; }
     .medicalField #section5 .partition { position: relative; padding: 12vh 0; width: 100%; display: flex; align-items: center; flex-direction: column; justify-content: center; }
     .medicalField #section5 .part1 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/c8029b0fff3ff.png'); }
     .medicalField #section5 .part2 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/fe6e196897c42.png'); }
     .medicalField #section5 .part3 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/c8029b0fff3ff.png'); }
-    .medicalField #section5 .part4 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/fe6e196897c42.png'); }
 
     /* section 6 */
-    .medicalField #section6 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/c8029b0fff3ff.png'); }
-
+    .medicalField #section6 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/fe6e196897c42.png'); }
 
     @media screen and (max-width: 1920px) {
         /* fieldIndex */
@@ -190,8 +216,8 @@
         .medicalField #section1 .introduce p b { font-size: 21px; }
 
         /* section 3 */
-        .medicalField #section3 .cause .item h1 { font-size: 19px; }
-        .medicalField #section3 .cause .item p { font-size: 15px; }
+        .medicalField #section3 .detail .item h1 { font-size: 19px; }
+        .medicalField #section3 .detail .item p { font-size: 15px; }
 
         /* section 4 */
         .medicalField #section4 #noticeBox { padding: 18px; font-size: 22px; }
@@ -215,8 +241,8 @@
         .medicalField #section1 .introduce p b { font-size: 20px; }
 
         /* section 3 */
-        .medicalField #section3 .cause .item h1 { font-size: 16px; }
-        .medicalField #section3 .cause .item p { margin-top: 10px; font-size: 13px; }
+        .medicalField #section3 .detail .item h1 { font-size: 16px; }
+        .medicalField #section3 .detail .item p { margin-top: 10px; font-size: 13px; }
     }
 
     @media screen and (max-width: 1440px) {
@@ -234,7 +260,7 @@
         .medicalField #section1 .introduce p { font-size: 17px; }
 
         /* section 3 */
-        .medicalField #section3 .cause .item h1 { font-size: 15px; }
+        .medicalField #section3 .detail .item h1 { font-size: 15px; }
     }
 
     @media screen and (max-width: 1280px) {
@@ -251,7 +277,7 @@
         .medicalField #section1 .introduce p { font-size: 15px; }
 
         /* section 3 */
-        .medicalField #section3 .cause .item p { padding: 0 18px; font-size: 12px; }
+        .medicalField #section3 .detail .item p { padding: 0 18px; font-size: 12px; }
     }
 
     @media screen and (max-width: 1140px) {
@@ -294,47 +320,34 @@
             </div>
             <div class="detail">
                 <div class="vessel">
-                    <svg viewBox="0 0 165 300" class="good">
-                        <path d="M139.494 35.4475C139.494 35.4475 129.344 18.975 90.842 9.13498C52.3395 -0.705025 18.837 35.4475 18.837 35.4475C18.837 35.4475 -2.368 170.985 29.932 261.3C29.932 261.3 42.1795 290.545 93.7945 292.19C145.412 293.835 152.479 261.3 152.479 261.3C152.479 261.3 122.069 181.775 139.494 35.4475Z" fill="url(#paint0_linear_9212_259)"/>
-                        <path fill="#94D8F5"/>
-                        <path fill="#94D8F5"/>
-                        <path fill="#94D8F5"/>
-                        <path fill="#94D8F5"/>
-                        <path d="M143.231 74.9584C145.406 41.9559 147.054 35.4484 147.054 35.4484C147.054 35.4484 124.371 1.5709 78.2963 0.913396C32.2213 0.255896 11.1938 35.4484 11.1938 35.4484C11.1938 35.4484 1.67884 85.8084 2.73634 147.451C3.79634 209.096 11.1913 238.548 21.0563 261.301C21.0563 261.301 32.3163 299.096 88.5363 299.096C155.276 299.096 162.344 261.301 162.344 261.301C143.231 197.506 140.274 119.836 143.231 74.9584ZM91.6988 282.053C50.7038 281.341 41.0288 261.301 41.0288 261.301C41.0288 261.301 30.6738 239.176 26.2338 202.436C21.7963 165.696 15.8788 141.816 26.7213 35.4459C26.7213 35.4459 46.7838 13.9684 78.2963 14.7984C109.809 15.6284 130.781 35.4459 130.781 35.4459C130.781 35.4459 124.371 59.4209 124.124 126.243C123.876 193.066 142.096 261.298 142.096 261.298C142.096 261.298 130.304 282.726 91.6988 282.053Z" fill="#94D8F5"/>
+                    <svg viewBox="0 0 200 400" class="good">
+                        <path d="M160.11 84.6742C160.11 84.6742 150.613 38.4875 106.783 30.9009C40.5256 19.4342 23.8589 84.6742 23.8589 84.6742C23.8589 84.6742 1.43165 255.828 46.2226 385.261H176.271C173.501 376.868 137.823 221.598 160.11 84.6742Z" fill="url(#paint0_linear_9220_347)"/>
+                        <path d="M31.9184 307.324C28.2911 279.43 15.1214 225.164 28.2638 83.3402C28.2638 83.3402 33.5275 70.5169 43.7972 57.7902C47.4032 53.3202 51.6638 48.8636 56.8032 44.9769C66.3032 37.7902 78.8093 32.5536 95.7396 32.7936C113.955 33.0502 125.843 40.4136 135.103 49.5102C150.537 64.6769 156.518 84.6736 156.518 84.6736C156.518 84.6736 150.87 116.64 150.57 205.737C150.285 290.817 170.406 377.61 172.221 385.264H196.749C173.718 300.307 170.152 197.064 173.73 137.354C176.367 93.3502 176.546 83.0069 176.546 83.0069C176.546 83.0069 158.04 10.7402 95.0184 10.7402C61.9002 10.7402 42.5456 27.3169 29.382 43.9369C14.3214 62.9536 7.92444 82.3402 7.92444 82.3402C7.92444 82.3402 2.15171 151.817 3.43656 234.01C4.71232 315.707 13.579 355 25.4275 385.26H49.6244C47.9093 381.024 37.7638 352.31 31.9184 307.324Z" fill="#94D8F5"/>
+                        <path />
+                        <path />
+                        <path />
+                        <path />
                         <defs>
-                            <linearGradient id="paint0_linear_9212_259" x1="12.0041" y1="149.844" x2="152.481" y2="149.844" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#7498BA"/>
-                                <stop offset="0.0538" stop-color="#6984A3"/>
-                                <stop offset="0.186" stop-color="#55627B"/>
-                                <stop offset="0.3087" stop-color="#474C62"/>
-                                <stop offset="0.4171" stop-color="#3E4055"/>
+                            <linearGradient id="paint0_linear_9220_347" x1="18.2427" y1="207.405" x2="176.444" y2="207.405" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#82A7C7"/>
+                                <stop offset="0.1584" stop-color="#63748D"/>
+                                <stop offset="0.3083" stop-color="#4D536A"/>
+                                <stop offset="0.4272" stop-color="#404257"/>
                                 <stop offset="0.5" stop-color="#3B3B50"/>
-                                <stop offset="0.5829" stop-color="#3E4055"/>
-                                <stop offset="0.6914" stop-color="#474C62"/>
-                                <stop offset="0.814" stop-color="#55627B"/>
-                                <stop offset="0.9462" stop-color="#6984A3"/>
-                                <stop offset="1" stop-color="#7498BA"/>
+                                <stop offset="0.5728" stop-color="#404257"/>
+                                <stop offset="0.6917" stop-color="#4D536A"/>
+                                <stop offset="0.8416" stop-color="#63748D"/>
+                                <stop offset="1" stop-color="#82A7C7"/>
                             </linearGradient>
                         </defs>
                     </svg>
-                    <!-- arrow -->
-                    <svg viewBox="0 0 14 32" class="goodArrowUp _1">
-                        <path />
-                    </svg>
-                    <svg viewBox="0 0 14 32" class="goodArrowUp _2">
-                        <path />
-                    </svg>
-                    <svg viewBox="0 0 14 32" class="goodArrowUp _3">
-                        <path />
-                    </svg>
-                    <svg viewBox="0 0 28 32" class="goodArrowReturn _1">
-                        <path />
-                    </svg>
-                    <svg viewBox="0 0 28 32" class="goodArrowReturn _2">
-                        <path />
-                    </svg>
 
-                    <!-- cell -->
+                    <svg viewBox="0 0 14 32" class="goodArrowUp _1"><path /></svg>
+                    <svg viewBox="0 0 14 32" class="goodArrowUp _2"><path /></svg>
+                    <svg viewBox="0 0 14 32" class="goodArrowUp _3"><path /></svg>
+                    <svg viewBox="0 0 28 32" class="goodArrowReturn _1"><path /></svg>
+                    <svg viewBox="0 0 28 32" class="goodArrowReturn _2"><path /></svg>
+
                     <svg viewBox="0 0 18 12" class="goodCell _1"><path /><path /><path /><path /><path /><path /></svg>
                     <svg viewBox="0 0 18 12" class="goodCell _2"><path /><path /><path /><path /><path /><path /></svg>
                     <svg viewBox="0 0 18 12" class="goodCell _3"><path /><path /><path /><path /><path /><path /></svg>
@@ -343,38 +356,59 @@
                     <svg viewBox="0 0 18 12" class="goodCell _6"><path /><path /><path /><path /><path /><path /></svg>
                     <svg viewBox="0 0 18 12" class="goodCell _7"><path /><path /><path /><path /><path /><path /></svg>
                     <svg viewBox="0 0 18 12" class="goodCell _8"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="goodCell _9"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="goodCell _10"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="goodCell _11"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="goodCell _12"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="goodCell _13"><path /><path /><path /><path /><path /><path /></svg>
                 </div>
-
 
                 <div class="vessel_detail">
                     <img src="../images/03/03_section2_leg.png" />
                 </div>
 
-
                 <div class="vessel">
-                    <svg viewBox="0 0 165 300" class="bad">
-                        <path d="M133.921 199.03C109.101 175.68 125.371 159.18 135.561 145.7C145.751 132.22 160.391 117.08 155.591 96.0603C151.621 78.6903 138.451 72.7503 125.701 55.9503C114.891 41.7103 125.041 29.6703 125.041 29.6703C125.041 29.6703 116.171 7.89029 80.9108 7.66029C43.1808 7.41029 27.7308 29.6803 27.7308 29.6803C27.7308 29.6803 21.8108 62.5303 12.9408 80.6103C3.14079 100.58 14.9108 119.05 25.7608 133.37C36.6108 147.68 31.0208 160.83 27.7308 175.13C24.4408 189.43 2.4108 229.9 13.2608 255.53C13.2608 255.53 31.9208 288.18 79.4008 291.58C136.061 295.63 155.591 255.53 155.591 255.53C155.591 255.53 158.751 222.38 133.921 199.03Z" fill="url(#paint0_linear_9207_224)"/>
-                        <path d="M21.9505 71.4902C21.9505 71.4902 29.8205 78.0702 39.9905 83.0002C50.1605 87.9302 57.1705 95.9802 58.9905 101.41C61.1005 107.7 62.4405 116.81 55.5405 107.14C48.6405 97.4702 27.7105 82.8002 15.8105 87.2002L21.9505 71.4902Z" fill="#94D8F5"/>
-                        <path d="M119.221 158.039C119.221 158.039 110.791 162.859 102.521 168.549C91.0308 176.449 88.5008 182.379 86.0008 188.709C82.9808 196.339 84.8708 204.299 90.4608 194.439C96.9508 182.999 113.891 168.939 126.871 170.529L119.221 158.039Z" fill="#94D8F5"/>
-                        <path d="M131.57 65.0898C131.57 65.0898 123.14 69.9098 114.87 75.5998C103.38 83.4998 100.85 89.4298 98.3504 95.7598C95.3304 103.39 97.2204 111.35 102.81 101.49C109.3 90.0498 126.24 75.9898 139.22 77.5798L131.57 65.0898Z" fill="#94D8F5"/>
-                        <path d="M34.311 165.43C34.311 165.43 41.051 172.01 49.761 176.94C58.471 181.87 64.471 189.92 66.031 195.35C67.841 201.64 68.991 210.75 63.071 201.08C57.151 191.41 39.231 176.74 29.041 181.15L34.311 165.43Z" fill="#94D8F5"/>
-                        <path d="M154.141 216.72C145.701 197.97 131.781 191.24 128.171 179.08C124.561 166.92 150.201 136.01 154.641 128.12C159.081 120.23 166.151 110.37 161.871 93.2695C157.591 76.1695 135.731 56.4495 128.991 46.0895C122.251 35.7295 133.431 29.6795 133.431 29.6795C133.431 29.6795 120.021 1.28951 78.6009 0.919511C37.1709 0.549511 20.8309 29.6795 20.8309 29.6795C20.8309 29.6795 20.3409 41.1595 11.7909 60.0695C3.24092 78.9695 -1.03908 98.1995 3.90092 111.52C8.84092 124.84 17.8709 129.11 20.8309 137.82C23.7909 146.53 24.6109 152.78 21.6509 170.53C18.6909 188.28 1.81092 221.41 2.58092 237.76C2.58092 237.76 -4.15908 299.08 82.6709 299.07C82.6709 299.07 192.611 302.21 154.141 216.72ZM82.9009 283.71C13.5909 286.48 17.7009 231.84 17.7009 231.84C18.0309 221.98 20.6609 212.28 24.2809 203.57C27.9009 194.86 36.1209 175.62 38.0909 156.23C40.0609 136.83 30.5309 126.97 26.7509 122.37C22.9709 117.77 13.6009 107.9 17.3809 91.9595C21.1609 76.0195 35.3009 54.8595 34.9709 29.6795C34.9709 29.6795 53.8609 12.9995 78.9109 13.4195C105.711 13.8695 117.161 29.6795 117.161 29.6795C117.161 29.6795 114.531 45.2695 115.021 50.8595C115.511 56.4495 117.981 60.2295 124.721 66.3095C131.461 72.3895 140.991 80.2795 147.081 94.2595C153.161 108.23 140.501 124.51 135.241 133.22C129.981 141.93 114.361 157.22 113.381 173.09C112.391 188.96 121.931 194.21 135.741 211.14C135.731 211.13 186.611 279.57 82.9009 283.71Z" fill="#94D8F5"/>
+                    <svg viewBox="0 0 200 400" class="bad">
+                        <path d="M158.149 313.628C128.006 282.561 143.097 260.238 155.452 242.264C167.806 224.291 187.709 201.548 182.34 173.534C178.773 154.938 165.103 145.258 148.433 123.948C138.252 110.931 144.361 83.0212 143.697 84.6712C143.697 84.6712 148.264 27.7878 96.0093 29.5478C47.5668 31.1778 33.6184 84.6712 33.6184 84.6712C33.6184 84.6712 30.2941 130.448 20.6881 158.808C12.6062 182.671 19.1214 196.205 35.5153 218.011C47.8638 234.438 43.2941 258.088 39.3093 277.158C35.3456 296.124 6.00926 343.181 24.0668 385.261H181.67C181.982 380.115 192 348.521 158.149 313.628Z" fill="url(#paint0_linear_9220_355)"/>
+                        <path d="M71.2758 40.6316C77.8425 37.0883 83.7728 34.2549 92.9334 33.5049C109.279 32.1683 118.606 35.3449 127.743 44.1316C142.891 58.7016 140.491 82.3416 140.491 82.3416C140.491 82.3416 138.818 105.465 139.415 112.915C140.012 120.368 143.003 125.408 151.17 133.518C159.339 141.628 170.897 152.148 178.267 170.778C185.639 189.408 170.297 211.108 163.921 222.725C157.546 234.342 138.615 254.725 137.421 275.885C136.224 297.045 147.782 304.038 164.518 326.615C164.518 326.615 185.827 358.148 177.855 385.265H196.303C197.839 371.615 195.312 354.798 186.833 334.068C176.606 309.065 159.736 300.095 155.352 283.875C150.967 267.655 182.052 226.452 187.43 215.928C192.809 205.408 201.379 192.258 196.197 169.462C191.015 146.665 165.279 123.982 157.403 109.968C154.885 105.488 153.221 101.558 152.894 98.2483C152.121 90.4016 152.633 86.6716 152.633 86.6716C152.633 86.6716 161.149 14.7383 104.882 14.7383C40.2425 14.7383 20.388 84.6716 20.388 84.6716C20.388 84.6716 24.6395 99.9816 14.2789 125.185C3.91825 150.392 -1.26357 176.035 4.71522 193.788C10.694 211.542 21.6516 217.242 25.2395 228.858C28.8273 240.475 29.8213 248.805 26.2364 272.475C22.6486 296.145 2.18491 340.308 3.12431 362.118C3.12431 362.118 2.11825 372.188 5.36067 385.258H27.1546C20.4304 369.222 21.4546 354.225 21.4546 354.225C21.8546 341.075 25.0425 328.142 29.4243 316.525C33.8091 304.908 43.7698 279.265 46.1607 253.402C48.5516 227.538 36.994 214.388 32.4122 208.252C27.8304 202.115 16.4728 188.965 21.0546 167.705C25.6364 146.445 36.7122 117.238 36.3152 83.6683C36.3152 83.6683 39.9849 70.2616 52.3425 56.695C52.3485 56.7016 59.397 47.0416 71.2758 40.6316Z" fill="#94D8F5"/>
+                        <path />
+                        <path />
+                        <path />
+                        <path />
                         <defs>
-                            <linearGradient id="paint0_linear_9207_224" x1="9.27119" y1="149.76" x2="156.535" y2="149.76" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#7498BA"/>
-                                <stop offset="0.0538" stop-color="#6984A3"/>
-                                <stop offset="0.186" stop-color="#55627B"/>
-                                <stop offset="0.3087" stop-color="#474C62"/>
-                                <stop offset="0.4171" stop-color="#3E4055"/>
+                            <linearGradient id="paint0_linear_9220_355" x1="17.2203" y1="207.385" x2="183.291" y2="207.385" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#82A7C7"/>
+                                <stop offset="0.1584" stop-color="#63748D"/>
+                                <stop offset="0.3083" stop-color="#4D536A"/>
+                                <stop offset="0.4272" stop-color="#404257"/>
                                 <stop offset="0.5" stop-color="#3B3B50"/>
-                                <stop offset="0.5829" stop-color="#3E4055"/>
-                                <stop offset="0.6914" stop-color="#474C62"/>
-                                <stop offset="0.814" stop-color="#55627B"/>
-                                <stop offset="0.9462" stop-color="#6984A3"/>
-                                <stop offset="1" stop-color="#7498BA"/>
+                                <stop offset="0.5728" stop-color="#404257"/>
+                                <stop offset="0.6917" stop-color="#4D536A"/>
+                                <stop offset="0.8416" stop-color="#63748D"/>
+                                <stop offset="1" stop-color="#82A7C7"/>
                             </linearGradient>
                         </defs>
                     </svg>
+
+                    <svg viewBox="0 0 14 32" class="badArrowUp _1"><path /></svg>
+                    <svg viewBox="0 0 14 32" class="badArrowUp _2"><path /></svg>
+                    <svg viewBox="0 0 14 32" class="badArrowUp _3"><path /></svg>
+
+                    <svg viewBox="0 0 18 12" class="badCell _1"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _2"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _3"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _4"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _5"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _6"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _7"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _8"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _9"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _10"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _11"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _12"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _13"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _14"><path /><path /><path /><path /><path /><path /></svg>
+                    <svg viewBox="0 0 18 12" class="badCell _15"><path /><path /><path /><path /><path /><path /></svg>
                 </div>
             </div>
         </div>
@@ -392,7 +426,7 @@
                 <p><b>선천적인 영향</b>도 있지만 호르몬, 생활습관 등 <b>후천적으로도 나타날 수 있습니다.</b></p>
                 <p>하지정맥류의 대표적인 원인은 다음과 같습니다.</p>
             </div>
-            <div class="detail cause">
+            <div class="detail">
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?family" />
                     <h1>가족력</h1>
@@ -440,11 +474,11 @@
                     </button>
                     <button class="question" onclick="questionSelect(this)">
                         <span></span>
-                        <p>다리에 혈관이 꾸불꾸불하게 불거져 올라왔다.</p>
+                        <p>다리에 구불구불한 혈관이 도드라져 보인다.</p>
                     </button>
                     <button class="question" onclick="questionSelect(this)">
                         <span></span>
-                        <p>다리에 푸르거나 붉은 핏줄이 선명하게 보인다.</p>
+                        <p>다리에 푸르거나 붉은 핏줄이 보인다.</p>
                     </button>
                     <button class="question" onclick="questionSelect(this)">
                         <span></span>
@@ -452,7 +486,7 @@
                     </button>
                     <button class="question" onclick="questionSelect(this)">
                         <span></span>
-                        <p>10분만 서있거나 걸어도 다리가 무겁고 피곤하다.</p>
+                        <p>오래 서있거나 걸으면 다리가 무겁고 피곤하다.</p>
                     </button>
                     <button class="question" onclick="questionSelect(this)">
                         <span></span>
@@ -480,56 +514,74 @@
         <div class="partition part1">
             <div class="bg"></div>
             <div class="title">
-                <h1>청맥병원은 <b>이렇게 진료</b>합니다.</h1>
+                <h1><b>하지정맥류 치료법</b>은 이런 것이 있습니다.</h1>
             </div>
-            <img class="imgContent" src="../images/03/03_section5_img1.png" />
+            <div class="content">
+                <div class="desc">
+                    <p>하지정맥류는 원인과 증상이 다양한 만큼 치료 방법 역시 진행 정도에 따라 달라집니다.</p>
+                    <p>하지정맥류 치료법은 크게 증상 완화를 위한 보존적 치료와 근본 문제 해결을 위한 수술적 치료로 나뉩니다.</p>
+                    <p>청맥병원은 세밀한 검사를 바탕으로 환자의 상태에 맞는 적합한 치료를 진행합니다.<p/>
+                    <br />
+                    <p>보존적 치료</p>
+                    <p>: 정맥순환개선제 복용, 의료용 압박스타킹 착용, 생활 습관 교정 등</p>
+                    <p>: 하지정맥류 증상이 경미할 때 이를 완화하고 진행속도를 늦추기 위한 보조 수단</p>
+                    <br />
+                    <p>수술 치료</p>
+                    <p>발거술 : 문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 가장 기본적인 근본 치료법</p>
+                    <p>레이저 : 혈관 전용 레이저를 이용해 문제 혈관을 폐쇄해 정상적인 혈류를 찾게 하는 방법</p>
+                    <p>고주파 : 레이저와 유사한 원리로 열을 이용한 정맥 폐쇄 치료 방법</p>
+                    <br />
+                    <p>비수술 치료</p>
+                    <p>베나실 : 혈관 내 생체 접착제를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법</p>
+                    <p>클라리베인 : 회전식 카테터를 삽입한 후 자극을 주면서 약물을 주입해 혈관을 폐쇄하는 방법</p>
+                    <p>혈관경화요법 : 작은 관통정맥류 치료 시 사용하는 방법으로 혈관에 직접 경화제 주사를 놓아 단단하게 굳혀 섬유화시키는 시술</p>
+                </div>
+            </div>
         </div>
         <div class="partition part2">
             <div class="bg"></div>
             <div class="title">
-                <h1><b>청맥병원만의 치료법을</b> 소개합니다.</h1>
+                <h1>청맥병원의 <b>차별화된 치료법</b>을 소개합니다.</h1>
             </div>
-            <img class="imgContent" src="../images/03/03_section5_img2.png" />
+            <div class="content">
+                <div class="desc">
+                    <p>-하지정맥류 치료의 핵심은 '맞춤'에 있습니다.</p>
+                        <p>사람마다 각기 다른 증상, 혈관을 가지고 있어</p>
+                    <p>한 가지의 치료만으로는 한계가 생길 수 있습니다.</p>
+                    <p>그래서 청맥병원은 복합적으로 생각합니다.</p>
+                    <p>부위별 혈관 크기에 따라 그에 맞는 치료법을 병행해</p>
+                    <p>각 치료의 장점은 극대화하고 단점은 최소화합니다.</p>
+                </div>
+            </div>
         </div>
         <div class="partition part3">
             <div class="bg"></div>
             <div class="title">
-                <h1>청맥병원은 <b>무엇이 다를</b>까요?</h1>
+                <h1><b>청맥병원의 다른 점</b>은 무엇일까요?</h1>
             </div>
             <div class="content">
-                <p>
-                    청맥병원 복합치료 & 발본색원 등 청맥만의 차별점 설명
-                </p>
-            </div>
-        </div>
-        <div class="partition part4">
-            <div class="bg"></div>
-            <div class="title">
-                <h1>굳이, 왜 <b>청맥병원이어야</b>할까요?</h1>
-            </div>
-            <div class="content">
-                <p>
-                    왜 청맥이어야 하는지 설명
-                </p>
+                <div class="desc">
+                    <p>청맥병원은 이렇게 진료합니다.</p>
+                    <p>환자와 약속을 지키기 위해 두 가지를 준수합니다.</p>
+                    <p>하나. 전문의 책임 진료</p>
+                    <p>청맥은, 오직 전문의가 상담에서 진료까지 직접 책임집니다.</p>
+                    <p>하나. 정확한 초음파 진단</p>
+                    <p>청맥은, 혈관 초음파 검사 후 하지정맥류 진단을 내립니다.</p>
+                    <br />
+                    <p>“환자를 늘 우선으로 생각하는 청맥”</p>
+                    <p>하지정맥류는 생명에 직접적인 영향을 주진 않지만, 삶의 질과는 연관성이 높습니다.</p>
+                    <p>그래서 청맥은 환자분들의 편안한 내일을 위해 언제나 최선을 다합니다.</p>
+                    <p>환자들이 한 번의 방문으로 하지정맥류 고민을 해결할 수 있도록 재발 없는 치료에 앞장섭니다.</p>
+                    <p>그리고 환자들이 더 나은 선택을 할 수 있도록 청맥은 어떤 유혹에도 흔들리지 않고 하지정맥류의 올바른 길잡이가 되겠습니다.</p>
+                    <p>마취과 전문의 상주, 첨단 진단 장비 보유, 한 번의 방문으로도 재발 없는 치료 가능</p>
+                    <p>세부 내용 : 의료인으로서 지키는 부분들(ex, 대리수술X / 과잉청구 X / 의사 양성을 위한 무료 연수 / 녹산공단 의료봉사 / 꾸준한 학회 참여 및 케이스 공유 등)</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- section 6 -->
-    <section id="section6" class="indexTarget" data-indexname="청맥병원은 나아갑니다.">
-        <div class="bg"></div>
-        <div class="title">
-            <h1><b>정직한 속도와 방향</b>으로 나아가겠습니다.</h1>
-        </div>
-        <div class="content">
-            <p>
-                ...
-            </p>
-        </div>
-    </section>
-
-    <!-- section 7 -->
-    <section id="section7" class="indexTarget" data-indexname="궁금하신 내용이 있으신가요?">
+    <section id="section6" class="indexTarget" data-indexname="궁금하신 내용이 있으신가요?">
         <div class="bg"></div>
         <div class="title">
             <h1>혹시 <b>궁금하신 내용</b>이 있으신가요?</h1>
