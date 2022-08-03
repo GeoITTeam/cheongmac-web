@@ -19,20 +19,32 @@
     @keyframes arrowDown { 0% { opacity: 1; transform: translateY(0) rotate(180deg) scaleX(-1); } 70% { transform: translateY(32%) rotate(180deg) scaleX(-1); } 100% { opacity: 0; transform: translateY(32%) rotate(180deg) scaleX(-1); } }
     @keyframes goodCell1 { 0% { opacity: 1; transform: translate(0, 0) rotate(28deg); } 60% { opacity: 1; transform: translate(120%, -120%) rotate(28deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(120%, -240%) rotate(28deg); } }
     @keyframes goodCell2 { 0% { opacity: 1; transform: translate(0, 0) rotate(-36deg); } 60% { opacity: 1; transform: translate(140%, -330%) rotate(-36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(140%, -660%) rotate(-36deg); } }
-    @keyframes goodCell3 { 0% { opacity: 1; transform: translate(0, 0) rotate(40deg); } 50% { opacity: 1; transform: translate(170%, -400%) rotate(40deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(170%, -800%) rotate(40deg); } }
-    @keyframes goodCell4 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(-120%, 110%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(80%, -900%); } }
-    @keyframes goodCell5 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(0, -900%); } }
-    @keyframes goodCell6 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(80%, -200%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(60%, -1320%); } }
-    @keyframes goodCell7 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-180%, -390%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-180%, -780%); } }
-    @keyframes goodCell8 { 0% { opacity: 1; transform: translate(0, 0); } 40% { opacity: 1; transform: translate(180%, 190%); } 60% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-70%, -680%); } }
-    @keyframes badCell1 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(170%, -240%);} }
-    @keyframes badCell2 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(170%, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(180%, -820%); } }
-    @keyframes badCell3 { 0% { opacity: 1; transform: translate(0, 0); } 50% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(50%, -800%); } }
-    @keyframes badCell4 { 0% { opacity: 1; transform: translate(0, 0); } 30% { opacity: 1; transform: translate(135%, 220%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(135%, 900%); } }
-    @keyframes badCell5 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-6%, 1000%); } }
-    @keyframes badCell6 {  0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-20%, 420%); } }
-    @keyframes badCell7 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-120%, -220%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-120%, -780%); } }
-    @keyframes badCell8 { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-100%, 420%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-124%, 880%); } }
+    @keyframes goodCell3 { 0% { opacity: 1; transform: translate(0, 0) rotate(40deg); } 50% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(200%, -800%) rotate(40deg); } }
+    @keyframes goodCell4 { 0% { opacity: 1; transform: translate(0, 0); } 25% { opacity: 1; transform: translate(-110%, 160%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(120%, -1080%); } }
+    @keyframes goodCell5 { 0% { opacity: 1; transform: translate(0, 0) rotate(20deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-130%, -1060%) rotate(20deg); } }
+    @keyframes goodCell6 { 0% { opacity: 1; transform: translate(0, 0) rotate(-48deg); } 25% { opacity: 1; transform: translate(92%, -200%) rotate(-48deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(92%, -1320%) rotate(-48deg); } }
+    @keyframes goodCell7 { 0% { opacity: 1; transform: translate(0, 0) rotate(36deg); } 60% { opacity: 1; transform: translate(-200%, -500%) rotate(36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-200%, -1020%) rotate(36deg); } }
+    @keyframes goodCell8 { 0% { opacity: 1; transform: translate(0, 0) rotate(26deg); } 25% { opacity: 1; transform: translate(-165%, -148%) rotate(26deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-165%, -1220%) rotate(26deg); } }
+    @keyframes goodCell9 { 0% { opacity: 1; transform: translate(0, 0); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-60%, -660%); } }
+    @keyframes goodCell10 { 0% { opacity: 1; transform: translate(0, 0) rotate(-36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-80%, -140%) rotate(-36deg); } }
+    @keyframes goodCell11 { 0% { opacity: 1; transform: translate(0, 0) rotate(16deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-280%, -400%) rotate(16deg); } }
+    @keyframes goodCell12 { 0% { opacity: 1; transform: translate(0, 0) rotate(-24deg); } 40% { opacity: 1; transform: translate(120%, 220%) rotate(-24deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-120%, -820%) rotate(-24deg); } }
+    @keyframes goodCell13 { 0% { opacity: 1; transform: translate(0, 0) rotate(-12deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(280%, -400%) rotate(-12deg); } }
+    @keyframes badCell1 { 0% { opacity: 1; transform: translate(0, 0) rotate(28deg); } 20% { transform: translate(-30%, 190%) rotate(28deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-60%, 1460%) rotate(28deg); } }
+    @keyframes badCell2 { 0% { opacity: 1; transform: translate(0, 0) rotate(-36deg); } 20% { transform: translate(120%, 260%) rotate(-36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(150%, 1200%) rotate(-36deg); } }
+    @keyframes badCell3 { 0% { opacity: 1; transform: translate(0, 0) rotate(40deg); } 20% { transform: translate(20%, 360%) rotate(40deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(200%, 1200%) rotate(40deg); } }
+    @keyframes badCell4 { 0% { opacity: 1; transform: translate(0, 0) rotate(-14deg); } 20% { transform: translate(20%, 60%) rotate(-14deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(160%, 460%) rotate(-14deg); } }
+    @keyframes badCell5 { 0% { opacity: 1; transform: translate(0, 0) rotate(20deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-10%, 600%) rotate(20deg); } }
+    @keyframes badCell6 { 0% { opacity: 1; transform: translate(0, 0) rotate(-48deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(220%, 240%) rotate(-48deg); } }
+    @keyframes badCell7 { 0% { opacity: 1; transform: translate(0, 0) rotate(36deg); } 40% { transform: translate(-180%, 460%) rotate(36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-320%, 1040%) rotate(36deg); } }
+    @keyframes badCell8 { 0% { opacity: 1; transform: translate(0, 0) rotate(26deg); } 40% { transform: translate(-120%, 300%) rotate(26deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-170%, 920%) rotate(26deg); } }
+    @keyframes badCell9 { 0% { opacity: 1; transform: translate(0, 0) rotate(-14deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-170%, 240%) rotate(-14deg); } }
+    @keyframes badCell10 { 0% { opacity: 1; transform: translate(0, 0) rotate(-36deg); } 20% { transform: translate(-50%, 260%) rotate(-36deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-120%, 1800%) rotate(-36deg); } }
+    @keyframes badCell11 { 0% { opacity: 1; transform: translate(0, 0) rotate(16deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-10%, 1440%) rotate(16deg); } }
+    @keyframes badCell12 { 0% { opacity: 1; transform: translate(0, 0) rotate(-24deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-170%, 1100%) rotate(-24deg); } }
+    @keyframes badCell13 { 0% { opacity: 1; transform: translate(0, 0) rotate(-12deg); } 40% { transform: translate(100%, 460%) rotate(-12deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(300%, 1140%) rotate(-12deg); } }
+    @keyframes badCell14 { 0% { opacity: 1; transform: translate(0, 0); } 30% { transform: translate(120%, 500%); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(150%, 1800%); } }
+    @keyframes badCell15 { 0% { opacity: 1; transform: translate(0, 0) rotate(20deg); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(120%, 70%) rotate(20deg); } }
 
     /* reset */
     h1, h2, h3, h4, p, b { line-height: 1; }
@@ -62,9 +74,10 @@
     .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { content: ''; position: absolute; width: 20px; height: 20px; background: url("https://cheongmac.blob.core.windows.net/common/ic_reset_comma.svg") no-repeat center center; filter: opacity(0.5) drop-shadow(0 0 0 black) brightness(0.5); }
     .medicalField section .content .desc h1:before { top: -12px; left: -24px; }
     .medicalField section .content .desc h1:after { top: -10px; right: -24px; transform: rotate(-180deg); }
-    .medicalField section .content .desc p { margin-bottom: 12px; font-size: 20px; letter-spacing: -0.02em; }
+    .medicalField section .content .desc h1 .smaller { font-size: 16px; font-weight: normal; }
+    .medicalField section .content .desc p { margin-bottom: 12px; font-size: 22px; letter-spacing: -0.02em; }
     .medicalField section .content .desc p.leftSpacing { padding-left: 1px; }
-    .medicalField section .content .desc p b { margin-right: 2px; font-size: 21px; }
+    .medicalField section .content .desc p b { margin-right: 2px; font-size: 23px; }
     .medicalField section .content .detail { width: 88%; }
     /* .medicalField section .imgContent { position: relative; max-width: 1280px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.12); border-radius: 12px; } */
 
@@ -124,15 +137,15 @@
     .medicalField #section2 .detail .vessel .goodCell._2 { top: 45%; left: 26%; transform: rotate(-36deg); animation: goodCell2 3s linear infinite; }
     .medicalField #section2 .detail .vessel .goodCell._3 { top: 55%; left: 21%; transform: rotate(40deg); animation: goodCell3 3s linear infinite; }
     .medicalField #section2 .detail .vessel .goodCell._4 { top: 65%; left: 30%; transform: rotate(-14deg); animation: goodCell4 3s linear infinite; }
-    .medicalField #section2 .detail .vessel .goodCell._5 { top: 53%; right: 41%; transform: rotate(20deg); /* animation: goodCell5 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._6 { bottom: 11%; left: 34%; transform: rotate(-48deg); /* animation: goodCell6 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._7 { top: 47%; right: 32%; transform: rotate(36deg); /* animation: goodCell7 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._8 { bottom: 8%; right: 31%; transform: rotate(26deg); /* animation: goodCell8 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._9 { top: 40%; right: 48%; /* animation: goodCell9 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._10 { top: 16%; right: 36%; transform: rotate(-36deg); /* animation: goodCell10 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._11 { top: 25%; right: 29%; transform: rotate(16deg); /* animation: goodCell11 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._12 { bottom: 36%; right: 38%; transform: rotate(-24deg); /* animation: goodCell12 3s linear infinite; */ }
-    .medicalField #section2 .detail .vessel .goodCell._13 { top: 28%; left: 18%; transform: rotate(-12deg); /* animation: goodCell13 3s linear infinite; */ }
+    .medicalField #section2 .detail .vessel .goodCell._5 { top: 53%; right: 41%; transform: rotate(20deg); animation: goodCell5 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._6 { bottom: 11%; left: 34%; transform: rotate(-48deg); animation: goodCell6 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._7 { top: 47%; right: 32%; transform: rotate(36deg); animation: goodCell7 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._8 { bottom: 8%; right: 31%; transform: rotate(26deg); animation: goodCell8 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._9 { top: 40%; right: 48%; animation: goodCell9 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._10 { top: 16%; right: 36%; transform: rotate(-36deg); animation: goodCell10 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._11 { top: 25%; right: 29%; transform: rotate(16deg); animation: goodCell11 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._12 { bottom: 36%; right: 38%; transform: rotate(-24deg); animation: goodCell12 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .goodCell._13 { top: 28%; left: 18%; transform: rotate(-12deg); animation: goodCell13 3s linear infinite; }
     .medicalField #section2 .detail .vessel .goodCell._1, .medicalField #section2 .detail .vessel .goodCell._2, .medicalField #section2 .detail .vessel .goodCell._3,
     .medicalField #section2 .detail .vessel .goodCell._4, .medicalField #section2 .detail .vessel .goodCell._5, .medicalField #section2 .detail .vessel .goodCell._6,
     .medicalField #section2 .detail .vessel .goodCell._7, .medicalField #section2 .detail .vessel .goodCell._8, .medicalField #section2 .detail .vessel .goodCell._9,
@@ -146,21 +159,26 @@
     .medicalField #section2 .detail .vessel .badCell path:nth-child(4) { d: path('M2.78922 5.54039C2.977 5.54039 3.12922 5.39712 3.12922 5.22039C3.12922 5.04366 2.977 4.90039 2.78922 4.90039C2.60144 4.90039 2.44922 5.04366 2.44922 5.22039C2.44922 5.39712 2.60144 5.54039 2.78922 5.54039Z'); fill: #D82028; }
     .medicalField #section2 .detail .vessel .badCell path:nth-child(5) { d: path('M15.09 7.74937C15.2778 7.74937 15.43 7.60611 15.43 7.42937C15.43 7.25264 15.2778 7.10938 15.09 7.10938C14.9022 7.10938 14.75 7.25264 14.75 7.42937C14.75 7.60611 14.9022 7.74937 15.09 7.74937Z'); fill: #EE3031; }
     .medicalField #section2 .detail .vessel .badCell path:nth-child(6) { d: path('M15.6896 6.79039C15.8774 6.79039 16.0296 6.64712 16.0296 6.47039C16.0296 6.29366 15.8774 6.15039 15.6896 6.15039C15.5018 6.15039 15.3496 6.29366 15.3496 6.47039C15.3496 6.64712 15.5018 6.79039 15.6896 6.79039Z'); fill: #D82028; }
-    .medicalField #section2 .detail .vessel .badCell._1 { top: 18%; left: 48%; transform: rotate(28deg); /* animation: badCell1 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._2 { top: 32%; left: 25%; transform: rotate(-36deg); /* animation: badCell2 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._3 { bottom: 43%; left: 33%; transform: rotate(40deg); /* animation: badCell3 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._4 { bottom: 35%; left: 28%; transform: rotate(-14deg); /* animation: badCell4 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._5 { bottom: 28%; left: 42%; transform: rotate(20deg); /* animation: badCell5 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._6 { bottom: 15%; left: 23%; transform: rotate(-48deg); /* animation: badCell6 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._7 { top: 46%; right: 18%; transform: rotate(36deg); /* animation: badCell7 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._8 { bottom: 38%; right: 32%; transform: rotate(26deg); /* animation: badCell8 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._9 { bottom: 14%; right: 30%; transform: rotate(-14deg); /* animation: badCell9 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._10 { top: 28%; right: 36%; transform: rotate(-36deg); /* animation: badCell10 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._11 { top: 40%; right: 45%; transform: rotate(16deg); /* animation: badCell11 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._12 { bottom: 46%; right: 34%; transform: rotate(-24deg); /* animation: badCell12 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._13 { bottom: 48%; left: 21%; transform: rotate(-12deg); /* animation: badCell13 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._14 { top: 22%; left: 27%; /* animation: badCell14 3s linear infinite; animation-delay: 4s; */ }
-    .medicalField #section2 .detail .vessel .badCell._15 { bottom: 7%; left: 31%; transform: rotate(20deg); /* animation: badCell15 3s linear infinite; animation-delay: 4s; */ }
+    .medicalField #section2 .detail .vessel .badCell._1 { top: 18%; left: 48%; transform: rotate(28deg); animation: badCell1 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._2 { top: 32%; left: 25%; transform: rotate(-36deg); animation: badCell2 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._3 { bottom: 43%; left: 33%; transform: rotate(40deg); animation: badCell3 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._4 { bottom: 35%; left: 28%; transform: rotate(-14deg); animation: badCell4 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._5 { bottom: 28%; left: 42%; transform: rotate(20deg); animation: badCell5 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._6 { bottom: 15%; left: 23%; transform: rotate(-48deg); animation: badCell6 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._7 { top: 46%; right: 18%; transform: rotate(36deg); animation: badCell7 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._8 { bottom: 38%; right: 32%; transform: rotate(26deg); animation: badCell8 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._9 { bottom: 14%; right: 30%; transform: rotate(-14deg); animation: badCell9 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._10 { top: 28%; right: 36%; transform: rotate(-36deg); animation: badCell10 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._11 { top: 40%; right: 45%; transform: rotate(16deg); animation: badCell11 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._12 { bottom: 46%; right: 34%; transform: rotate(-24deg); animation: badCell12 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._13 { bottom: 48%; left: 21%; transform: rotate(-12deg); animation: badCell13 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._14 { top: 22%; left: 27%; animation: badCell14 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._15 { bottom: 7%; left: 31%; transform: rotate(20deg); animation: badCell15 3s linear infinite; }
+    .medicalField #section2 .detail .vessel .badCell._1, .medicalField #section2 .detail .vessel .badCell._2, .medicalField #section2 .detail .vessel .badCell._3,
+    .medicalField #section2 .detail .vessel .badCell._4, .medicalField #section2 .detail .vessel .badCell._5, .medicalField #section2 .detail .vessel .badCell._6,
+    .medicalField #section2 .detail .vessel .badCell._7, .medicalField #section2 .detail .vessel .badCell._8, .medicalField #section2 .detail .vessel .badCell._9,
+    .medicalField #section2 .detail .vessel .badCell._10, .medicalField #section2 .detail .vessel .badCell._11, .medicalField #section2 .detail .vessel .badCell._12,
+    .medicalField #section2 .detail .vessel .badCell._13, .medicalField #section2 .detail .vessel .badCell._14, .medicalField #section2 .detail .vessel .badCell._15 { animation-delay: 4s; }
 
     /* section 3 */
     .medicalField #section3 .bg { background-image: url('../images/03/03_section3_bg.png'); }
@@ -182,7 +200,7 @@
     .medicalField #section4 .symptomBox { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); justify-items: stretch; gap: 12px; }
     .medicalField #section4 .symptomBox .question { padding: 20px; border: 1px solid rgba(0, 0, 0, 0.2); border-radius: 12px; }
     .medicalField #section4 .symptomBox .question span { margin-bottom: 8px; display: inline-block; width: 20px; height: 20px; background: url("../images/03/03_section4_icon1.svg") no-repeat center center/cover; }
-    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 17px; line-height: 1.3; color: #333333; }
+    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 17px; line-height: 1.3; color: #000000; }
     .medicalField #section4 .symptomBox .question.on { border: 1px solid #000000; background-color: #f7f7f7; }
     .medicalField #section4 .symptomBox .question.on p { font-weight: 900; }
     .medicalField #section4 .symptomBox .question.on span { background: url("../images/03/03_section4_icon2.svg") no-repeat center center/cover; }
@@ -192,12 +210,12 @@
     .medicalField #section5 .content .desc p b { letter-spacing: 1px; }
     .medicalField #section5 .content .desc h1 { margin-bottom: 36px; }
     .medicalField #section5 .partition { position: relative; padding: 12vh 0; width: 100%; display: flex; align-items: center; flex-direction: column; justify-content: center; }
-    .medicalField #section5 .part1 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/c8029b0fff3ff.png'); }
-    .medicalField #section5 .part2 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/fe6e196897c42.png'); }
-    .medicalField #section5 .part3 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/c8029b0fff3ff.png'); }
+    .medicalField #section5 .part1 .bg { background-image: url('../images/03/test_1.jpg'); }
+    .medicalField #section5 .part2 .bg { background-image: url('../images/03/test_7.png'); }
+    .medicalField #section5 .part3 .bg { background-image: url('../images/03/test_12.png'); }
 
     /* section 6 */
-    .medicalField #section6 .bg { background-image: url('https://cdn.imweb.me/thumbnail/20220307/fe6e196897c42.png'); }
+    .medicalField #section6 .bg { background-image: url('../images/03/03_section5_4_bg.png'); }
 
     @media screen and (max-width: 1920px) {
         /* fieldIndex */
@@ -518,23 +536,35 @@
             </div>
             <div class="content">
                 <div class="desc">
-                    <p>하지정맥류는 원인과 증상이 다양한 만큼 치료 방법 역시 진행 정도에 따라 달라집니다.</p>
-                    <p>하지정맥류 치료법은 크게 증상 완화를 위한 보존적 치료와 근본 문제 해결을 위한 수술적 치료로 나뉩니다.</p>
-                    <p>청맥병원은 세밀한 검사를 바탕으로 환자의 상태에 맞는 적합한 치료를 진행합니다.<p/>
-                    <br />
-                    <p>보존적 치료</p>
-                    <p>: 정맥순환개선제 복용, 의료용 압박스타킹 착용, 생활 습관 교정 등</p>
-                    <p>: 하지정맥류 증상이 경미할 때 이를 완화하고 진행속도를 늦추기 위한 보조 수단</p>
-                    <br />
-                    <p>수술 치료</p>
-                    <p>발거술 : 문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 가장 기본적인 근본 치료법</p>
-                    <p>레이저 : 혈관 전용 레이저를 이용해 문제 혈관을 폐쇄해 정상적인 혈류를 찾게 하는 방법</p>
-                    <p>고주파 : 레이저와 유사한 원리로 열을 이용한 정맥 폐쇄 치료 방법</p>
-                    <br />
-                    <p>비수술 치료</p>
-                    <p>베나실 : 혈관 내 생체 접착제를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법</p>
-                    <p>클라리베인 : 회전식 카테터를 삽입한 후 자극을 주면서 약물을 주입해 혈관을 폐쇄하는 방법</p>
-                    <p>혈관경화요법 : 작은 관통정맥류 치료 시 사용하는 방법으로 혈관에 직접 경화제 주사를 놓아 단단하게 굳혀 섬유화시키는 시술</p>
+                    <p>하지정맥류 치료법은 크게 증상 완화를 위한 <b>치료</b>와 근본 문제 해결을 위한 <b>수술</b>로 나뉩니다.</p>
+                    <p>환자마다 원인과 증상, 혈관 크기, 진행 정도가 다르기 때문에 치료 방법은 <b>개인마다 달라질 수 있습니다.</b></p>
+                    <p><b>청맥병원은</b> 하지정맥류 진단의 기본이 되는 <b>혈관 초음파 검사를 통해 '환자 맞춤형 치료'를 시행합니다.</b></p>
+                    <br /><br /><br />
+                    <h1>보존적 치료</h1>
+                    <p>하지정맥류 증상은 있으나 역류 소견은 보이지 않을 때 혹은 수술 치료를 받기 어려운 상황(임신 계획 / 임신 중 / 기저질환자)에 진행합니다.</p>
+                    <p>근본적인 치료 방법은 아니며 하지정맥류 증상을 완화하고 진행 속도를 늦추기 위한 보조적 치료법입니다.</p>
+                    <p>정맥순환개선제</p>
+                    <p>정맥 기능 개선을 촉진해 정맥 순환을 회복시키는 데 도움을 주는 약물로 증상 완화를 기대할 수 있음</p>
+                    <p>의료용 압박스타킹</p>
+                    <p>착용 시 발부터 허벅지까지 부위별로 다른 압력을 가해 혈액순환을 촉진해 하지정맥류 진행을 더디게 함</p>
+                    <p>생활습관 개선</p>
+                    <p>체중 감량, 스트레칭, 가벼운 운동(걷기, 수영 등) 등 혈액순환을 돕는 습관을 기르는 방법</p>
+                    <br /><br />
+                    <h1>수술 치료</h1>
+                    <p>발거술</p>
+                    <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 가장 기본적인 근본 치료법. 절개가 필요해 흉터가 발생하며 수술 후 멍듦, 통증이 있을 수 있음.</p>
+                    <p>레이저(EVLT)</p>
+                    <p>혈관 전용 레이저를 이용해 문제 혈관을 폐쇄함으로써 정상적인 혈류를 찾게 하는 방법. 발거술에 비해 흉터 자국과 통증이 적은 장점이 있으나 일시적인 통증, 멍, 근육 당김 등 부작용이 있음.</p>
+                    <p>고주파(RFA)</p>
+                    <p>문제 혈관에 고주파 카테터를 삽입한 후 일정한 열을 360도 전달해 혈관의 열 손상 및 섬유화 반응을 유도해 폐쇄하는 방식. 일시적인 통증과 멍, 감각 이상 등이 생길 수 있음.</p>
+                    <br /><br />
+                    <h1>비수술 치료</h1>
+                    <p>베나실</p>
+                    <p>혈관 내 생체 접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법. 열 손상과 물리적 손상이 없으며 기존의 방법에 비해 통증이 적음. 그러나 일시적인 알레르기 반응이 보고되고 있음.</p>
+                    <p>클라리베인</p>
+                    <p>혈관 내벽에 회전식 카테터를 삽입한 후 물리적인 자극을 주면서 STS(소듐 테트라데실 설페이트) 용액을 주입해 혈관을 폐쇄하는 방법. 주입하는 용액 용량의 한계가 있으며 혈관염, 피부 착색 등의 부작용이 있음.</p>
+                    <p>혈관경화요법</p>
+                    <p>직경 4mm 이하의 작은 정맥류, 관통정맥류, 모세혈관 확장증 치료 시 사용하는 방법. 혈관에 직접 경화제(STS용액) 주사를 놓아 단단하게 굳혀 섬유화시키는 시술. 직경이 크거나 복재정맥에는 사용하기 어려운 방법으로 반드시 혈관 초음파 검사 후 적절한 혈관에 시도해야 함.</p>
                 </div>
             </div>
         </div>
@@ -545,12 +575,17 @@
             </div>
             <div class="content">
                 <div class="desc">
-                    <p>-하지정맥류 치료의 핵심은 '맞춤'에 있습니다.</p>
-                        <p>사람마다 각기 다른 증상, 혈관을 가지고 있어</p>
-                    <p>한 가지의 치료만으로는 한계가 생길 수 있습니다.</p>
-                    <p>그래서 청맥병원은 복합적으로 생각합니다.</p>
+                    <h1>하이브리드형 드림치료 <span class="smaller">: 두 가지 이상을 하나로 합침</span></h1>
+                    <br />
+                    <p>모든 혈관을 치료할 수 있는 단 하나의 방법은 찾기 어렵습니다.</p>
+                    <p>청맥은 각기 다른 혈관 크기에 맞는 치료법을 복합적으로 적용해</p>
+                    <p>한 번의 치료로 재발 없는 탄탄한 혈관을 드립니다.</p>
+                    <br />
+                    <p>하이브리드형 드림 치료의 핵심은 '맞춤'에 있습니다.</p>
+                    <br /><br />
                     <p>부위별 혈관 크기에 따라 그에 맞는 치료법을 병행해</p>
-                    <p>각 치료의 장점은 극대화하고 단점은 최소화합니다.</p>
+                    <p>각 치료의 효과는 높이고 부작용을 최소화하는 치료법입니다.</p>
+                    <img src="../images/03/03_section5_2_imageContent.png" style="width: 50%; margin-top: 40px;" />
                 </div>
             </div>
         </div>
@@ -561,20 +596,24 @@
             </div>
             <div class="content">
                 <div class="desc">
-                    <p>청맥병원은 이렇게 진료합니다.</p>
-                    <p>환자와 약속을 지키기 위해 두 가지를 준수합니다.</p>
-                    <p>하나. 전문의 책임 진료</p>
-                    <p>청맥은, 오직 전문의가 상담에서 진료까지 직접 책임집니다.</p>
-                    <p>하나. 정확한 초음파 진단</p>
+                    <h1>무엇보다 환자를 우선으로 생각합니다</h1>
+                    <p>청맥은 환자를 위한 하지정맥류 치료의 올바른 길잡이가 되겠습니다.</p>
+                    <p>한 번의 방문으로 재발 없는 치료에 앞장섭니다.</p>
+                    <br /><br />
+                    <p><b>하나. 전문의 책임 진료</b></p>
+                    <p>청맥은, 전문의가 상담에서 치료까지 직접 책임집니다.</p>
+                    <br />
+                    <p><b>하나. 정확한 초음파 진단</b></p>
                     <p>청맥은, 혈관 초음파 검사 후 하지정맥류 진단을 내립니다.</p>
                     <br />
-                    <p>“환자를 늘 우선으로 생각하는 청맥”</p>
-                    <p>하지정맥류는 생명에 직접적인 영향을 주진 않지만, 삶의 질과는 연관성이 높습니다.</p>
-                    <p>그래서 청맥은 환자분들의 편안한 내일을 위해 언제나 최선을 다합니다.</p>
-                    <p>환자들이 한 번의 방문으로 하지정맥류 고민을 해결할 수 있도록 재발 없는 치료에 앞장섭니다.</p>
-                    <p>그리고 환자들이 더 나은 선택을 할 수 있도록 청맥은 어떤 유혹에도 흔들리지 않고 하지정맥류의 올바른 길잡이가 되겠습니다.</p>
-                    <p>마취과 전문의 상주, 첨단 진단 장비 보유, 한 번의 방문으로도 재발 없는 치료 가능</p>
-                    <p>세부 내용 : 의료인으로서 지키는 부분들(ex, 대리수술X / 과잉청구 X / 의사 양성을 위한 무료 연수 / 녹산공단 의료봉사 / 꾸준한 학회 참여 및 케이스 공유 등)</p>
+                    <p><b>하나. 마취과 전문의 상주</b></p>
+                    <p>청맥은, 모든 수술 과정에 마취과 전문의가 상주로 안전한 수술을 책임집니다.</p>
+                    <br />
+                    <p><b>하나. 첨단 진단 장비</b></p>
+                    <p>청맥은, 첨단 특수 장비의 검사결과로 정밀한 진단부터 안전한 치료까지 보장합니다.</p>
+                    <br />
+                    <p><b>하나. 교육하는 병원</b></p>
+                    <p>청맥은, 꾸준히 학회에 참여하고, 다양한 케이스를 공유하며 의사 양성을 위한 무료 연수를 진행하고 있습니다.</p>
                 </div>
             </div>
         </div>
@@ -587,9 +626,17 @@
             <h1>혹시 <b>궁금하신 내용</b>이 있으신가요?</h1>
         </div>
         <div class="content">
-            <p>
-                ...
-            </p>
+            <div class="desc">
+                <p>하지정맥류는 꼭 수술을 해야 하나요?</p>
+                <p>하지정맥류는 한 번 발생하면 자연적으로 낫지 않는 진행성 질환입니다. 따라서 보존적 치료만으로도 충분한 초기 단계가 아니라면 증상을 조절하거나 질환의 진행을 늦추기 어렵습니다. 정맥 내 혈액 역류가 0.5초 이상 지속되거나 합병증이 동반된 경우에는 적극적인 시술 및 수술을 통한 근본 치료가 필요합니다.</p>
+                <p>하지정맥류는 재발이 잘 되는 질환인가요?</p>
+                <p>많은 분들이 ‘하지정맥류는 재발이 잘 되는 질병’이라고 오해합니다. 하지만 문제가 되는 근본 혈관을 충분히 치료했다면 하지정맥류는 거의 재발하지 않습니다. 전 세계적으로 하지정맥류 수술 후 재발률은 약 5% 정도로 보고되기 때문에 대부분 재발되지 않는다고 생각하셔도 됩니다.</p>
+                <p>그럼에도 ‘치료 후 하지정맥류가 재발했다’라고 말하는 것은 당시 치료 기관에서 정확한 진단이 이뤄지지 않아 문제 혈관이 아닌 육안으로 보이는 혈관만을 일부 치료하는 등 치료 과정에서의 문제가 있었기 때문이라 생각합니다. 그래서 증상은 그대로 남아있고 시간이 지나면서 다시 재발한 것처럼 보이는 것입니다.</p>
+                <p>하지정맥류 초기 증상은 어떤 게 있나요?</p>
+                <p>하지정맥류가 있는 경우 나타나는 증상은 매우 다양합니다. 사람에 따라 느끼는 증상도 다르고 전형적인 증상부터 그렇지 않은 것까지 있기 때문입니다. 많은 분들이 호소하는 대표적인 하지정맥류 초기 증상은 다리 부종 / 통증 / 무거움 / 저림 / 쥐(경련) 등이 있습니다. 이런 증상이 반복적으로 나타난다면 혈관 초음파 검사를 통해 진단을 받아보고 적절한 치료를 하는 것이 좋습니다.</p>
+                <p>하지정맥류 수술 후 회복은 어느 정도 걸리나요?</p>
+                <p>수술 후 회복은 개인마다 차이가 있으며 치료 방법에 따라 퇴원 시기도 달라집니다. 수술 후 바로 움직이는 것도 가능하며 당일 퇴원도 할 수 있습니다. 가볍게 걷기는 물론 출근도 가능하며 무리하지 않는 선에서 일상생활을 하시면 됩니다. 간단한 샤워는 수술 다음날부터 할 수 있고 목욕이나 반신욕 등은 멍이 사라진 후에 가능합니다. 수술 당일에는 압박 스타킹을 신고 주무셔야 하고 다음날부터는 아침에 착용해 일상생활을 해주시면 됩니다.</p>
+            </div>
         </div>
     </section>
 </div>
