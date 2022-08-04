@@ -50,7 +50,7 @@
     h1, h2, h3, h4, p, b { line-height: 1; }
     b { font-weight: 700; }
     img { width: 100%; }
-    button { background: unset; outline: unset; }
+    button { background: unset; outline: unset; font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
     .underline { text-decoration: underline; text-underline-position: under; }
 
     /* fieldIndex */
@@ -69,17 +69,15 @@
     .medicalField section .title h1 { position: relative; margin-bottom: 80px; padding-left: 17%; padding-bottom: 6px; border-bottom: 1px solid #333333; font-size: 48px; color: #000000; }
     .medicalField section .title h1:after { content: ''; position: absolute; bottom: -5px; right: 0; width: 72px; height: 5px; background-color: #333333; }
     .medicalField section .content { padding: 0 17%; width: 100%; min-height: 320px; border-radius: 12px; }
-    .medicalField section .content .desc { margin-bottom: 80px; }
     .medicalField section .content .desc h1 { position: relative; left: -1px; margin-bottom: 42px; display: inline-block; font-size: 28px; font-weight: bold; color: #000000; }
     .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { content: ''; position: absolute; width: 20px; height: 20px; background: url("https://cheongmac.blob.core.windows.net/common/ic_reset_comma.svg") no-repeat center center; filter: opacity(0.5) drop-shadow(0 0 0 black) brightness(0.5); }
     .medicalField section .content .desc h1:before { top: -12px; left: -24px; }
     .medicalField section .content .desc h1:after { top: -10px; right: -24px; transform: rotate(-180deg); }
-    .medicalField section .content .desc h1 .smaller { font-size: 16px; font-weight: normal; }
+    .medicalField section .content .desc h1 .smaller { font-size: 16px; font-weight: 200; }
     .medicalField section .content .desc p { margin-bottom: 12px; font-size: 22px; letter-spacing: -0.02em; }
     .medicalField section .content .desc p.leftSpacing { padding-left: 1px; }
     .medicalField section .content .desc p b { margin-right: 2px; font-size: 23px; }
-    .medicalField section .content .detail { width: 88%; }
-    /* .medicalField section .imgContent { position: relative; max-width: 1280px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.12); border-radius: 12px; } */
+    .medicalField section .content .detail { margin-top: 80px; width: 88%; }
 
     /* section 1 */
     .medicalField #section1 .bg { background-image: url('../images/03/03_section1_bg.png'); }
@@ -104,8 +102,6 @@
     .medicalField #section2 .detail .vessel .bad path:nth-child(4) { d: path('M144.504 255.826C144.504 255.826 134.283 262.26 124.258 269.836C110.328 280.366 107.271 288.283 104.228 296.716C100.561 306.886 102.852 317.506 109.634 304.353C117.501 289.093 138.04 270.36 153.765 272.473L144.504 255.826Z'); animation: badVesselValveBottomRight 3s infinite; animation-delay: 4s; }
     .medicalField #section2 .detail .vessel .bad path:nth-child(5) { d: path('M159.479 131.891C159.479 131.891 149.257 138.324 139.233 145.901C125.303 156.431 122.245 164.347 119.203 172.781C115.536 182.951 117.827 193.571 124.609 180.417C132.475 165.157 153.015 146.424 168.739 148.537L159.479 131.891Z'); animation: badVesselValveTopRight 3s infinite; animation-delay: 4s; }
     .medicalField #section2 .detail .vessel .bad path:nth-child(6) { d: path('M41.5847 265.68C41.5847 265.68 49.7544 274.446 60.315 281.023C70.8756 287.6 78.1484 298.333 80.0423 305.57C82.2332 313.96 83.6302 326.106 76.4544 313.206C69.2817 300.306 47.5635 280.76 35.209 286.633L41.5847 265.68Z'); animation: badVesselValveBottomLeft 3s infinite; animation-delay: 4s; }
-
-    /* arrow */
     .medicalField #section2 .detail .vessel .goodArrowUp { position: absolute; width: 7%; }
     .medicalField #section2 .detail .vessel .goodArrowUp path { d: path('M14 15.3L8.56 0L0 19.11C0 19.11 2.37 14.87 6.25 13.84L5.53 32H12.57L8.4 13.61C11.97 13.67 14 15.3 14 15.3Z'); fill: #ffffff; }
     .medicalField #section2 .detail .vessel .goodArrowUp._1, .medicalField #section2 .detail .vessel .goodArrowUp._2, .medicalField #section2 .detail .vessel .goodArrowUp._3 { animation: arrowUp 1.5s infinite; animation-delay: 4s; }
@@ -117,15 +113,12 @@
     .medicalField #section2 .detail .vessel .goodArrowReturn._1, .medicalField #section2 .detail .vessel .goodArrowReturn._2 { animation: arrowReturn 1.5s infinite; animation-delay: 4s; }
     .medicalField #section2 .detail .vessel .goodArrowReturn._1 { left: 19%; bottom: 29%; transform: scaleX(-1); }
     .medicalField #section2 .detail .vessel .goodArrowReturn._2 { right: 26%; bottom: 29%; }
-
     .medicalField #section2 .detail .vessel .badArrowUp { position: absolute; width: 7%; }
     .medicalField #section2 .detail .vessel .badArrowUp path { d: path('M14 15.3L8.56 0L0 19.11C0 19.11 2.37 14.87 6.25 13.84L5.53 32H12.57L8.4 13.61C11.97 13.67 14 15.3 14 15.3Z'); fill: #ffffff; }
     .medicalField #section2 .detail .vessel .badArrowUp._1, .medicalField #section2 .detail .vessel .badArrowUp._2, .medicalField #section2 .detail .vessel .badArrowUp._3 { transform: rotate(180deg) scaleX(-1); animation: arrowDown 1.5s infinite; animation-delay: 4s; }
     .medicalField #section2 .detail .vessel .badArrowUp._1 { left: 38%; top: 24%; }
     .medicalField #section2 .detail .vessel .badArrowUp._2 { left: 47%; bottom: 39%; }
     .medicalField #section2 .detail .vessel .badArrowUp._3 { left: 43%; bottom: 11%; }
-
-    /* cell */
     .medicalField #section2 .detail .vessel .goodCell { position: absolute; width: 10%; }
     .medicalField #section2 .detail .vessel .goodCell path:nth-child(1) { d: path('M9 10.0309C4.56 10.0309 0.87 7.84094 0.14 4.96094C0.05 5.30094 0 5.64094 0 6.00094C0 9.31094 4.03 12.0009 9 12.0009C13.97 12.0009 18 9.31094 18 6.00094C18 5.64094 17.95 5.30094 17.86 4.96094C17.13 7.84094 13.44 10.0309 9 10.0309Z'); fill: #EE3031; }
     .medicalField #section2 .detail .vessel .goodCell path:nth-child(2) { d: path('M9.00062 10.03C13.4406 10.03 17.1306 7.84 17.8606 4.96C17.1306 2.14 13.4406 0 9.00062 0C4.56062 0 0.870625 2.14 0.140625 4.96C0.870625 7.84 4.56062 10.03 9.00062 10.03Z'); fill: #F05757; }
@@ -151,7 +144,6 @@
     .medicalField #section2 .detail .vessel .goodCell._7, .medicalField #section2 .detail .vessel .goodCell._8, .medicalField #section2 .detail .vessel .goodCell._9,
     .medicalField #section2 .detail .vessel .goodCell._10, .medicalField #section2 .detail .vessel .goodCell._11, .medicalField #section2 .detail .vessel .goodCell._12,
     .medicalField #section2 .detail .vessel .goodCell._13 { animation-delay: 4s; }
-
     .medicalField #section2 .detail .vessel .badCell { position: absolute; width: 10%; }
     .medicalField #section2 .detail .vessel .badCell path:nth-child(1) { d: path('M9 10.0309C4.56 10.0309 0.87 7.84094 0.14 4.96094C0.05 5.30094 0 5.64094 0 6.00094C0 9.31094 4.03 12.0009 9 12.0009C13.97 12.0009 18 9.31094 18 6.00094C18 5.64094 17.95 5.30094 17.86 4.96094C17.13 7.84094 13.44 10.0309 9 10.0309Z'); fill: #EE3031; }
     .medicalField #section2 .detail .vessel .badCell path:nth-child(2) { d: path('M9.00062 10.03C13.4406 10.03 17.1306 7.84 17.8606 4.96C17.1306 2.14 13.4406 0 9.00062 0C4.56062 0 0.870625 2.14 0.140625 4.96C0.870625 7.84 4.56062 10.03 9.00062 10.03Z'); fill: #F05757; }
@@ -182,7 +174,7 @@
 
     /* section 3 */
     .medicalField #section3 .bg { background-image: url('../images/03/03_section3_bg.png'); }
-    .medicalField #section3 .detail { margin-top: 72px; display: flex; }
+    .medicalField #section3 .detail { display: flex; }
     .medicalField #section3 .detail .item { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; transition: all .3s; }
     .medicalField #section3 .detail .item:after { content: ''; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: rgba(0, 0, 0, .08); }
     .medicalField #section3 .detail .item:last-child:after { content: unset; }
@@ -193,6 +185,7 @@
     /* section 4 */
     .medicalField #section4 .bg { background-image: url('../images/03/03_section4_bg.png'); }
     .medicalField #section4 .bg.sad { background-image: url('../images/03/03_section4_sad_bg.png'); }
+    .medicalField #section4 .detail { margin-top: 0; }
     .medicalField #section4 #noticeBox { text-align: center; padding: 20px; font-size: 24px; background-color: #f7f7f7; border-radius: 120px; line-height: 1.3; box-shadow: 0 0 6px rgba(0, 0, 0, .12); }
     .medicalField #section4 #noticeBox .sub { color: #333333; font-size: 19px; }
     .medicalField #section4 #noticeBox .sub b { font-size: 20px; }
@@ -200,9 +193,9 @@
     .medicalField #section4 .symptomBox { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); justify-items: stretch; gap: 12px; }
     .medicalField #section4 .symptomBox .question { padding: 20px; border: 1px solid rgba(0, 0, 0, 0.2); border-radius: 12px; }
     .medicalField #section4 .symptomBox .question span { margin-bottom: 8px; display: inline-block; width: 20px; height: 20px; background: url("../images/03/03_section4_icon1.svg") no-repeat center center/cover; }
-    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 17px; line-height: 1.3; color: #000000; }
+    .medicalField #section4 .symptomBox .question p { text-align: center; font-size: 18px; line-height: 1.3; color: #000000; letter-spacing: -0.02em; }
     .medicalField #section4 .symptomBox .question.on { border: 1px solid #000000; background-color: #f7f7f7; }
-    .medicalField #section4 .symptomBox .question.on p { font-weight: 900; }
+    .medicalField #section4 .symptomBox .question.on p { font-weight: 700; }
     .medicalField #section4 .symptomBox .question.on span { background: url("../images/03/03_section4_icon2.svg") no-repeat center center/cover; }
 
     /* section 5 */
@@ -210,28 +203,33 @@
     .medicalField #section5 .content .desc p b { letter-spacing: 1px; }
     .medicalField #section5 .content .desc h1 { margin-bottom: 36px; }
     .medicalField #section5 .partition { position: relative; padding: 12vh 0; width: 100%; display: flex; align-items: center; flex-direction: column; justify-content: center; }
-    .medicalField #section5 .part1 .bg { background-image: url('../images/03/test_1.jpg'); }
-    .medicalField #section5 .part2 .bg { background-image: url('../images/03/test_7.png'); }
-    .medicalField #section5 .part3 .bg { background-image: url('../images/03/test_12.png'); }
+    .medicalField #section5 .part1 .bg { background-image: url('../images/03/03_section5_1_bg.png'); }
+    .medicalField #section5 .part2 .bg { background-image: url('../images/03/03_section5_2_bg.png'); }
+    .medicalField #section5 .part3 .bg { background-image: url('../images/03/03_section5_3_bg.png'); }
 
     /* section 6 */
     .medicalField #section6 .bg { background-image: url('../images/03/03_section5_4_bg.png'); }
+    .medicalField #section6 .detail { margin-top: 0; display: flex; flex-direction: column; gap: 20px; }
+    .medicalField #section6 .list .q { cursor: pointer; width: 100%; transition: 0.4s; font-size: 23px; }
+    .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 24px; font-weight: bold; }
+    .medicalField #section6 .list .a { padding: 0 32px; max-height: 0; overflow: hidden; transition: all 0.3s ease-out; display: inline-flex; flex-direction: column; gap: 10px; font-size: 20px; border-radius: 12px; background: rgba(255, 255, 255, 0.7); }
+    .medicalField #section6 .list .a p { font-size: 20px; letter-spacing: -0.01em; }
+
 
     @media screen and (max-width: 1920px) {
         /* fieldIndex */
         .fieldIndex .outer { transform: scale(0.86) translateX(-6%); }
 
         /* global */
-        .medicalField section .title h1 { margin-bottom: 72px; font-size: 45px; }
-        .medicalField section .content .desc { margin-bottom: 72px; }
-        .medicalField section .content .desc h1 { font-size: 24px; }
-        .medicalField section .content .desc p { font-size: 19px; }
-        .medicalField section .content .desc p b { font-size: 21px; }
+        .medicalField section .title h1 { margin-bottom: 72px; font-size: 42px; }
+        .medicalField section .content .desc h1 { font-size: 27px; }
+        .medicalField section .content .desc p { font-size: 21px; }
+        .medicalField section .content .desc p b { font-size: 22px; }
 
         /* section 1 */
         .medicalField #section1 .introduce h1 { font-size: 48px; line-height: 1.16; }
-        .medicalField #section1 .introduce p { font-size: 20px; }
-        .medicalField #section1 .introduce p b { font-size: 21px; }
+        .medicalField #section1 .introduce p { font-size: 22px; }
+        .medicalField #section1 .introduce p b { font-size: 23px; }
 
         /* section 3 */
         .medicalField #section3 .detail .item h1 { font-size: 19px; }
@@ -242,7 +240,13 @@
         .medicalField #section4 #noticeBox .sub { font-size: 18px; }
         .medicalField #section4 #noticeBox .sub b { font-size: 19px; }
         .medicalField #section4 #noticeBox .sub a { font-size: 21px; }
+
+        /* section 6 */
+        .medicalField #section6 .list .q { font-size: 22px; }
+        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 23px; }
+        .medicalField #section6 .list .a p { font-size: 19px; }
     }
+
 
     @media screen and (max-width: 1600px) {
         /* fieldIndex */
@@ -269,7 +273,6 @@
 
         /* global */
         .medicalField section .title h1 { margin-bottom: 52px; font-size: 35px; }
-        .medicalField section .content .desc { margin-bottom: 64px; }
         .medicalField section .content .desc p { font-size: 16px; }
         .medicalField section .content .desc p b { font-size: 18px; }
 
@@ -541,30 +544,46 @@
                     <p><b>청맥병원은</b> 하지정맥류 진단의 기본이 되는 <b>혈관 초음파 검사를 통해 '환자 맞춤형 치료'를 시행합니다.</b></p>
                     <br /><br /><br />
                     <h1>보존적 치료</h1>
-                    <p>하지정맥류 증상은 있으나 역류 소견은 보이지 않을 때 혹은 수술 치료를 받기 어려운 상황(임신 계획 / 임신 중 / 기저질환자)에 진행합니다.</p>
+                    <p>하지정맥류 증상은 있으나 역류 소견은 보이지 않을 때</p>
+                    <p>혹은 수술 치료를 받기 어려운 상황(임신 계획 / 임신 중 / 기저질환자)에 진행합니다.</p>
                     <p>근본적인 치료 방법은 아니며 하지정맥류 증상을 완화하고 진행 속도를 늦추기 위한 보조적 치료법입니다.</p>
-                    <p>정맥순환개선제</p>
+                    <br />
+                    <p><b>정맥순환개선제</b></p>
                     <p>정맥 기능 개선을 촉진해 정맥 순환을 회복시키는 데 도움을 주는 약물로 증상 완화를 기대할 수 있음</p>
-                    <p>의료용 압박스타킹</p>
+                    <br />
+                    <p><b>의료용 압박스타킹</b></p>
                     <p>착용 시 발부터 허벅지까지 부위별로 다른 압력을 가해 혈액순환을 촉진해 하지정맥류 진행을 더디게 함</p>
-                    <p>생활습관 개선</p>
+                    <br />
+                    <p><b>생활습관 개선</b></p>
                     <p>체중 감량, 스트레칭, 가벼운 운동(걷기, 수영 등) 등 혈액순환을 돕는 습관을 기르는 방법</p>
-                    <br /><br />
+                    <br /><br /><br /><br />
                     <h1>수술 치료</h1>
-                    <p>발거술</p>
-                    <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 가장 기본적인 근본 치료법. 절개가 필요해 흉터가 발생하며 수술 후 멍듦, 통증이 있을 수 있음.</p>
-                    <p>레이저(EVLT)</p>
-                    <p>혈관 전용 레이저를 이용해 문제 혈관을 폐쇄함으로써 정상적인 혈류를 찾게 하는 방법. 발거술에 비해 흉터 자국과 통증이 적은 장점이 있으나 일시적인 통증, 멍, 근육 당김 등 부작용이 있음.</p>
-                    <p>고주파(RFA)</p>
-                    <p>문제 혈관에 고주파 카테터를 삽입한 후 일정한 열을 360도 전달해 혈관의 열 손상 및 섬유화 반응을 유도해 폐쇄하는 방식. 일시적인 통증과 멍, 감각 이상 등이 생길 수 있음.</p>
-                    <br /><br />
+                    <p><b>발거술</b></p>
+                    <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 가장 기본적인 근본 치료법.</p>
+                    <p>절개가 필요해 흉터가 발생하며 수술 후 멍듦, 통증이 있을 수 있음.</p>
+                    <br />
+                    <p><b>레이저(EVLT)</b></p>
+                    <p>혈관 전용 레이저를 이용해 문제 혈관을 폐쇄함으로써 정상적인 혈류를 찾게 하는 방법.</p>
+                    <p>발거술에 비해 흉터 자국과 통증이 적은 장점이 있으나 일시적인 통증, 멍, 근육 당김 등 부작용이 있음.</p>
+                    <br />
+                    <p><b>고주파(RFA)</b></p>
+                    <p>문제 혈관에 고주파 카테터를 삽입한 후 일정한 열을 360도 전달해 혈관의 열 손상 및 섬유화 반응을 유도해 폐쇄하는 방식.</p>
+                    <p>일시적인 통증과 멍, 감각 이상 등이 생길 수 있음.</p>
+                    <br /><br /><br /><br />
                     <h1>비수술 치료</h1>
-                    <p>베나실</p>
-                    <p>혈관 내 생체 접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법. 열 손상과 물리적 손상이 없으며 기존의 방법에 비해 통증이 적음. 그러나 일시적인 알레르기 반응이 보고되고 있음.</p>
-                    <p>클라리베인</p>
-                    <p>혈관 내벽에 회전식 카테터를 삽입한 후 물리적인 자극을 주면서 STS(소듐 테트라데실 설페이트) 용액을 주입해 혈관을 폐쇄하는 방법. 주입하는 용액 용량의 한계가 있으며 혈관염, 피부 착색 등의 부작용이 있음.</p>
-                    <p>혈관경화요법</p>
-                    <p>직경 4mm 이하의 작은 정맥류, 관통정맥류, 모세혈관 확장증 치료 시 사용하는 방법. 혈관에 직접 경화제(STS용액) 주사를 놓아 단단하게 굳혀 섬유화시키는 시술. 직경이 크거나 복재정맥에는 사용하기 어려운 방법으로 반드시 혈관 초음파 검사 후 적절한 혈관에 시도해야 함.</p>
+                    <p><b>베나실</b></p>
+                    <p>혈관 내 생체 접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법.</p>
+                    <p>열 손상과 물리적 손상이 없으며 기존의 방법에 비해 통증이 적음.</p>
+                    <p>그러나 일시적인 알레르기 반응이 보고되고 있음.</p>
+                    <br />
+                    <p><b>클라리베인</b></p>
+                    <p>혈관 내벽에 회전식 카테터를 삽입한 후 물리적인 자극을 주면서 STS(소듐 테트라데실 설페이트) 용액을 주입해 혈관을 폐쇄하는 방법.</p>
+                    <p>주입하는 용액 용량의 한계가 있으며 혈관염, 피부 착색 등의 부작용이 있음.</p>
+                    <br />
+                    <p><b>혈관경화요법</b></p>
+                    <p>직경 4mm 이하의 작은 정맥류, 관통정맥류, 모세혈관 확장증 치료 시 사용하는 방법.</p>
+                    <p>혈관에 직접 경화제(STS용액) 주사를 놓아 단단하게 굳혀 섬유화시키는 시술.</p>
+                    <p>직경이 크거나 복재정맥에는 사용하기 어려운 방법으로 반드시 혈관 초음파 검사 후 적절한 혈관에 시도해야 함.</p>
                 </div>
             </div>
         </div>
@@ -626,16 +645,58 @@
             <h1>혹시 <b>궁금하신 내용</b>이 있으신가요?</h1>
         </div>
         <div class="content">
-            <div class="desc">
-                <p>하지정맥류는 꼭 수술을 해야 하나요?</p>
-                <p>하지정맥류는 한 번 발생하면 자연적으로 낫지 않는 진행성 질환입니다. 따라서 보존적 치료만으로도 충분한 초기 단계가 아니라면 증상을 조절하거나 질환의 진행을 늦추기 어렵습니다. 정맥 내 혈액 역류가 0.5초 이상 지속되거나 합병증이 동반된 경우에는 적극적인 시술 및 수술을 통한 근본 치료가 필요합니다.</p>
-                <p>하지정맥류는 재발이 잘 되는 질환인가요?</p>
-                <p>많은 분들이 ‘하지정맥류는 재발이 잘 되는 질병’이라고 오해합니다. 하지만 문제가 되는 근본 혈관을 충분히 치료했다면 하지정맥류는 거의 재발하지 않습니다. 전 세계적으로 하지정맥류 수술 후 재발률은 약 5% 정도로 보고되기 때문에 대부분 재발되지 않는다고 생각하셔도 됩니다.</p>
-                <p>그럼에도 ‘치료 후 하지정맥류가 재발했다’라고 말하는 것은 당시 치료 기관에서 정확한 진단이 이뤄지지 않아 문제 혈관이 아닌 육안으로 보이는 혈관만을 일부 치료하는 등 치료 과정에서의 문제가 있었기 때문이라 생각합니다. 그래서 증상은 그대로 남아있고 시간이 지나면서 다시 재발한 것처럼 보이는 것입니다.</p>
-                <p>하지정맥류 초기 증상은 어떤 게 있나요?</p>
-                <p>하지정맥류가 있는 경우 나타나는 증상은 매우 다양합니다. 사람에 따라 느끼는 증상도 다르고 전형적인 증상부터 그렇지 않은 것까지 있기 때문입니다. 많은 분들이 호소하는 대표적인 하지정맥류 초기 증상은 다리 부종 / 통증 / 무거움 / 저림 / 쥐(경련) 등이 있습니다. 이런 증상이 반복적으로 나타난다면 혈관 초음파 검사를 통해 진단을 받아보고 적절한 치료를 하는 것이 좋습니다.</p>
-                <p>하지정맥류 수술 후 회복은 어느 정도 걸리나요?</p>
-                <p>수술 후 회복은 개인마다 차이가 있으며 치료 방법에 따라 퇴원 시기도 달라집니다. 수술 후 바로 움직이는 것도 가능하며 당일 퇴원도 할 수 있습니다. 가볍게 걷기는 물론 출근도 가능하며 무리하지 않는 선에서 일상생활을 하시면 됩니다. 간단한 샤워는 수술 다음날부터 할 수 있고 목욕이나 반신욕 등은 멍이 사라진 후에 가능합니다. 수술 당일에는 압박 스타킹을 신고 주무셔야 하고 다음날부터는 아침에 착용해 일상생활을 해주시면 됩니다.</p>
+            <div class="detail">
+                <div class="list">
+                    <p class="q">Q. 하지정맥류는 <b>꼭 수술을</b> 해야 하나요?</p>
+                    <div class="a">
+                        <p>하지정맥류는 한 번 발생하면 자연적으로 낫지 않는 진행성 질환입니다.</p>
+                        <p>따라서 보존적 치료만으로도 충분한 초기 단계가 아니라면 증상을 조절하거나 질환의 진행을 늦추기 어렵습니다.</p>
+                        <p>정맥 내 혈액 역류가 0.5초 이상 지속되거나 합병증이 동반된 경우에는 적극적인 시술 및 수술을 통한 근본 치료가 필요합니다.</p>
+                    </div>
+                </div>
+
+                <div class="list">
+                    <p class="q">Q. 하지정맥류는 <b>재발이 잘 되는</b> 질환인가요?</p>
+                    <div class="a">
+                        <p>많은 분들이 ‘하지정맥류는 재발이 잘 되는 질병’이라고 오해합니다.</p>
+                        <p>하지만 문제가 되는 근본 혈관을 충분히 치료했다면 하지정맥류는 거의 재발하지 않습니다.</p>
+                        <p>전 세계적으로 하지정맥류 수술 후 재발률은 약 5% 정도로 보고되기 때문에 대부분 재발되지 않는다고 생각하셔도 됩니다.</p>
+                        <p>그럼에도 ‘치료 후 하지정맥류가 재발했다’라고 말하는 것은 당시 치료 기관에서 정확한 진단이 이뤄지지 않아</p>
+                        <p>문제 혈관이 아닌 육안으로 보이는 혈관만을 일부 치료하는 등 치료 과정에서의 문제가 있었기 때문이라 생각합니다.</p>
+                        <p>그래서 증상은 그대로 남아있고 시간이 지나면서 다시 재발한 것처럼 보이는 것입니다.</p>
+                    </div>
+                </div>
+
+                <div class="list">
+                    <p class="q">Q. 하지정맥류 <b>초기 증상</b>은 어떤 게 있나요?</p>
+                    <div class="a">
+                        <p>하지정맥류가 있는 경우 나타나는 증상은 매우 다양합니다.</p>
+                        <p>사람에 따라 느끼는 증상도 다르고 전형적인 증상부터 그렇지 않은 것까지 있기 때문입니다.</p>
+                        <p>많은 분들이 호소하는 대표적인 하지정맥류 초기 증상은 다리 부종 / 통증 / 무거움 / 저림 / 쥐(경련) 등이 있습니다.</p>
+                        <p>이런 증상이 반복적으로 나타난다면 혈관 초음파 검사를 통해 진단을 받아보고 적절한 치료를 하는 것이 좋습니다.</p>
+                    </div>
+                </div>
+
+                <div class="list">
+                    <p class="q">Q. 하지정맥류 <b>합병증</b>에는 어떤 것이 있나요?</p>
+                    <div class="a">
+                        <p>하지정맥류는 한 번 생기면 자연적으로 낫지 않는 진행성 질환이자 만성질환입니다.</p>
+                        <p>하지만 환자들이 느끼는 증상은 없거나 경미한 수준이어서 초기 신호를 놓치거나</p>
+                        <p>하지정맥류가 아닌 다른 질환으로 착각해 치료 시기가 늦어지는 경우가 있습니다.</p>
+                        <p>이렇게 질환 발생 후 방치하게 되면 피부색 변화, 피부 궤양, 피부 괴사, 혈전증 등 다양한 합병증을 유발하게 됩니다.</p>
+                    </div>
+                </div>
+
+                <div class="list">
+                    <p class="q">Q. 하지정맥류 수술 후 <b>회복은 어느 정도</b> 걸리나요?</p>
+                    <div class="a">
+                        <p>수술 후 회복은 개인마다 차이가 있으며 치료 방법에 따라 퇴원 시기도 달라집니다.</p>
+                        <p>수술 후 바로 움직이는 것도 가능하며 당일 퇴원도 할 수 있습니다.</p>
+                        <p>가볍게 걷기는 물론 출근도 가능하며 무리하지 않는 선에서 일상생활을 하시면 됩니다.</p>
+                        <p>간단한 샤워는 수술 다음날부터 할 수 있고 목욕이나 반신욕 등은 멍이 사라진 후에 가능합니다.</p>
+                        <p>수술 당일에는 압박 스타킹을 신고 주무셔야 하고 다음날부터는 아침에 착용해 일상생활을 해주시면 됩니다.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -779,6 +840,25 @@
         } else {
             sectionFourBg.classList.remove('sad');
         }
+    }
+
+    // q&a
+    const acc = document.getElementsByClassName("q");
+    for (let i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling;
+            console.log(panel);
+            if (panel.style.maxHeight) {
+                panel.style.maxHeight = null;
+                panel.style.padding = null;
+                panel.style.margin = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + 48 + "px";
+                panel.style.padding = "24px 32px";
+                panel.style.margin = "12px 0 20px";
+            }
+        });
     }
 </script>
 
