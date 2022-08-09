@@ -52,6 +52,7 @@
     img { width: 100%; }
     button { background: unset; outline: unset; font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
     .underline { text-decoration: underline; text-underline-position: under; }
+    .m_br { display: none; }
 
     /* fieldIndex */
     .fieldIndex { position: relative; z-index: 1; }
@@ -65,12 +66,12 @@
     .medicalField { margin-top: 74px; width: 100%; font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
     .medicalField section { position: relative; padding: 12vh 0; min-height: 72vh; display: flex; align-items: center; flex-direction: column; justify-content: center; }
     .medicalField section .bg { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; background-position: 100% 100%; }
-    .medicalField section .title { position: relative; padding: 6px 0; width: 100%; display: flex; }
+    .medicalField section .title { position: relative; width: 100%; display: flex; }
     .medicalField section .title h1 { position: relative; margin-bottom: 80px; padding-left: 17%; padding-bottom: 6px; border-bottom: 1px solid #333333; font-size: 48px; color: #000000; }
     .medicalField section .title h1:after { content: ''; position: absolute; bottom: -5px; right: 0; width: 72px; height: 5px; background-color: #333333; }
-    .medicalField section .content { padding: 0 17%; width: 100%; min-height: 320px; border-radius: 12px; }
+    .medicalField section .content { padding: 0 17%; width: 100%; border-radius: 12px; }
     .medicalField section .content .desc h1 { position: relative; left: -1px; margin-bottom: 42px; display: inline-block; font-size: 28px; font-weight: bold; color: #000000; }
-    .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { content: ''; position: absolute; width: 20px; height: 20px; background: url("https://cheongmac.blob.core.windows.net/common/ic_reset_comma.svg") no-repeat center center; filter: opacity(0.5) drop-shadow(0 0 0 black) brightness(0.5); }
+    .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { content: ''; position: absolute; width: 20px; height: 20px; background: url("https://cheongmac.blob.core.windows.net/common/ic_reset_comma.svg") no-repeat center center/cover; filter: opacity(0.5) drop-shadow(0 0 0 black) brightness(0.5); }
     .medicalField section .content .desc h1:before { top: -12px; left: -24px; }
     .medicalField section .content .desc h1:after { top: -10px; right: -24px; transform: rotate(-180deg); }
     .medicalField section .content .desc h1 .smaller { font-size: 16px; font-weight: 200; }
@@ -78,6 +79,7 @@
     .medicalField section .content .desc p.leftSpacing { padding-left: 1px; }
     .medicalField section .content .desc p b { margin-right: 2px; font-size: 23px; }
     .medicalField section .content .detail { margin-top: 80px; width: 88%; }
+    .medicalField section .content .imageContent { margin-top: 40px; width: 50%; }
 
     /* section 1 */
     .medicalField #section1 .bg { background-image: url('../images/03/03_section1_bg.png'); }
@@ -179,6 +181,7 @@
     .medicalField #section3 .detail .item:after { content: ''; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: rgba(0, 0, 0, .08); }
     .medicalField #section3 .detail .item:last-child:after { content: unset; }
     .medicalField #section3 .detail .item img { width: 66%; aspect-ratio: 1/1; border-radius: 50%; border: 1px solid #ebebeb; }
+    .medicalField #section3 .detail .item div { display: flex; flex-direction: column; align-items: center; }
     .medicalField #section3 .detail .item h1 { margin-top: 16px; font-size: 20px; font-weight: bold; }
     .medicalField #section3 .detail .item p { margin-top: 12px; line-break: anywhere; padding: 0 24px; text-align: center; line-height: 1.3; font-size: 16px; color: #333333; }
 
@@ -208,10 +211,12 @@
     .medicalField #section5 .part3 .bg { background-image: url('../images/03/03_section5_3_bg.png'); }
 
     /* section 6 */
-    .medicalField #section6 .bg { background-image: url('../images/03/03_section5_4_bg.png'); }
+    .medicalField #section6 .bg { background-image: url('../images/03/03_section6_bg.png'); }
     .medicalField #section6 .detail { margin-top: 0; display: flex; flex-direction: column; gap: 20px; }
-    .medicalField #section6 .list .q { cursor: pointer; width: 100%; transition: 0.4s; font-size: 23px; }
+    .medicalField #section6 .list .q { padding-left: 24px; position: relative; cursor: pointer; width: 100%; transition: 0.4s; font-size: 23px; }
+    .medicalField #section6 .list .q:before { content: ''; position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 16px; height: 16px; background: url("../images/03/03_section6_chevron.svg") no-repeat center center/cover; transition: all .3s; }
     .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 24px; font-weight: bold; }
+    .medicalField #section6 .list .q.active:before { transform: translateY(-50%) rotate(180deg); }
     .medicalField #section6 .list .a { padding: 0 32px; max-height: 0; overflow: hidden; transition: all 0.3s ease-out; display: inline-flex; flex-direction: column; gap: 10px; font-size: 20px; border-radius: 12px; background: rgba(255, 255, 255, 0.7); }
     .medicalField #section6 .list .a p { font-size: 20px; letter-spacing: -0.01em; }
 
@@ -225,6 +230,7 @@
         .medicalField section .content .desc h1 { font-size: 27px; }
         .medicalField section .content .desc p { font-size: 21px; }
         .medicalField section .content .desc p b { font-size: 22px; }
+        .medicalField section .content .imageContent { width: 66%; }
 
         /* section 1 */
         .medicalField #section1 .introduce h1 { font-size: 48px; line-height: 1.16; }
@@ -242,29 +248,45 @@
         .medicalField #section4 #noticeBox .sub a { font-size: 21px; }
 
         /* section 6 */
-        .medicalField #section6 .list .q { font-size: 22px; }
-        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 23px; }
-        .medicalField #section6 .list .a p { font-size: 19px; }
+        .medicalField #section6 .list .q { font-size: 21px; }
+        .medicalField #section6 .list .q:before { width: 15px; height: 15px; }
+        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 22px; }
+        .medicalField #section6 .list .a { padding: 0 28px; }
+        .medicalField #section6 .list .a p { font-size: 18px; }
     }
-
 
     @media screen and (max-width: 1600px) {
         /* fieldIndex */
         .fieldIndex .outer { transform: scale(0.76) translateX(-14%); padding: 16px 8px; }
 
         /* global */
-        .medicalField section .title h1 { margin-bottom: 62px; font-size: 38px; }
-        .medicalField section .content .desc p { font-size: 17px; }
-        .medicalField section .content .desc p b { font-size: 19px; }
+        .medicalField section .title h1 { margin-bottom: 68px; font-size: 36px; }
+        .medicalField section .content .desc h1 { font-size: 25px; }
+        .medicalField section .content .desc p { font-size: 19px; }
+        .medicalField section .content .desc p b { font-size: 20px; }
 
         /* section 1 */
-        .medicalField #section1 .introduce h1 { font-size: 44px; }
-        .medicalField #section1 .introduce p { font-size: 19px; }
-        .medicalField #section1 .introduce p b { font-size: 20px; }
+        .medicalField #section1 .introduce h1 { font-size: 41px; line-height: 1.15; }
+        .medicalField #section1 .introduce p { font-size: 20px; }
+        .medicalField #section1 .introduce p b { font-size: 21px; }
 
         /* section 3 */
-        .medicalField #section3 .detail .item h1 { font-size: 16px; }
-        .medicalField #section3 .detail .item p { margin-top: 10px; font-size: 13px; }
+        .medicalField #section3 .detail .item h1 { font-size: 18px; }
+        .medicalField #section3 .detail .item p { font-size: 14px; }
+
+        /* section 4 */
+        .medicalField #section4 #noticeBox { padding: 16px; font-size: 20px; }
+        .medicalField #section4 #noticeBox .sub { font-size: 18px; }
+        .medicalField #section4 #noticeBox .sub b { font-size: 19px; }
+        .medicalField #section4 #noticeBox .sub a { font-size: 20px; }
+        .medicalField #section4 .symptomBox .question p { font-size: 17px; }
+
+        /* section 6 */
+        .medicalField #section6 .list .q { padding-left: 22px; font-size: 19px; }
+        .medicalField #section6 .list .q:before { width: 14px; height: 14px; }
+        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 20px; }
+        .medicalField #section6 .list .a { padding: 0 25px; }
+        .medicalField #section6 .list .a p { font-size: 16px; }
     }
 
     @media screen and (max-width: 1440px) {
@@ -272,16 +294,37 @@
         .fieldIndex .outer { transform: scale(0.66) translateX(-22%); }
 
         /* global */
-        .medicalField section .title h1 { margin-bottom: 52px; font-size: 35px; }
-        .medicalField section .content .desc p { font-size: 16px; }
+        .medicalField section .title h1 { margin-bottom: 60px; font-size: 34px; }
+        .medicalField section .content .desc h1 { font-size: 23px; }
+        .medicalField section .content .desc p { font-size: 17px; }
         .medicalField section .content .desc p b { font-size: 18px; }
+        .medicalField section .content .detail { margin-top: 60px; }
 
         /* section 1 */
-        .medicalField #section1 .introduce h1 { font-size: 40px; }
+        .medicalField #section1 .introduce h1 { font-size: 35px; line-height: 1.14; }
         .medicalField #section1 .introduce p { font-size: 17px; }
+        .medicalField #section1 .introduce p b { font-size: 18px; }
 
         /* section 3 */
-        .medicalField #section3 .detail .item h1 { font-size: 15px; }
+        .medicalField #section3 .detail .item h1 { font-size: 16px; }
+        .medicalField #section3 .detail .item p { margin-top: 8px; font-size: 13px; }
+
+        /* section 4 */
+        .medicalField #section4 #noticeBox { font-size: 19px; }
+        .medicalField #section4 #noticeBox .sub { font-size: 16px; }
+        .medicalField #section4 #noticeBox .sub b { font-size: 17px; }
+        .medicalField #section4 #noticeBox .sub a { font-size: 18px; }
+        .medicalField #section4 .symptomBox .question { padding: 16px; }
+        .medicalField #section4 .symptomBox .question p { font-size: 16px; }
+
+        /* section 5 */
+        .medicalField section .content .desc h1 .smaller { font-size: 14px; }
+
+        /* section 6 */
+        .medicalField #section6 .list .q { font-size: 18px; }
+        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 19px; }
+        .medicalField #section6 .list .a { padding: 0 24px; }
+        .medicalField #section6 .list .a p { font-size: 16px; }
     }
 
     @media screen and (max-width: 1280px) {
@@ -289,23 +332,89 @@
         .fieldIndex .outer { transform: scale(0.56) translateX(-33%); }
 
         /* global */
-        .medicalField section .title h1 { margin-bottom: 44px; font-size: 32px; }
+        .medicalField section .title h1 { margin-bottom: 52px; font-size: 27px; }
+        .medicalField section .content .desc h1 { margin-bottom: 36px; font-size: 19px; }
         .medicalField section .content .desc p { font-size: 15px; }
-        .medicalField section .content .desc p b { font-size: 17px; }
+        .medicalField section .content .desc p b { font-size: 16px; }
 
         /* section 1 */
-        .medicalField #section1 .introduce h1 { font-size: 36px; }
-        .medicalField #section1 .introduce p { font-size: 15px; }
+        .medicalField #section1 .introduce h1 { margin-bottom: 20px; font-size: 29px; }
+        .medicalField #section1 .introduce p { font-size: 16px; }
+        .medicalField #section1 .introduce p b { font-size: 17px; }
 
         /* section 3 */
-        .medicalField #section3 .detail .item p { padding: 0 18px; font-size: 12px; }
+        .medicalField #section3 .detail .item h1 { font-size: 14px; }
+        .medicalField #section3 .detail .item p { font-size: 12px; }
+
+        /* section 4 */
+        .medicalField #section4 #noticeBox { font-size: 18px; }
+        .medicalField #section4 #noticeBox .sub { font-size: 15px; }
+        .medicalField #section4 #noticeBox .sub b { font-size: 16px; }
+        .medicalField #section4 #noticeBox .sub a { font-size: 17px; }
+        .medicalField #section4 .symptomBox .question p { font-size: 15px; }
+
+        /* section 5 */
+        .medicalField #section5 .content .desc h1 { margin-bottom: 32px; }
+        .medicalField section .content .desc h1 .smaller { font-size: 12px; }
+
+        /* section 6 */
+        .medicalField #section6 .detail { gap: 16px; }
+        .medicalField #section6 .list .q { padding-left: 18px; font-size: 15px; }
+        .medicalField #section6 .list .q:before { width: 11px; height: 12px; }
+        .medicalField #section6 .list .active, .medicalField #section6 .list .q:hover { font-size: 16px; }
+        .medicalField #section6 .list .a { padding: 0 20px; }
+        .medicalField #section6 .list .a p { font-size: 14px; }
     }
 
     @media screen and (max-width: 1140px) {
+        /* reset */
+        .m_br { display: block; }
+
+        /* fieldIndex */
         .fieldIndex { display: none; }
+
+        /* global */
+        .medicalField { margin-top: 70px; }
+        .medicalField section { padding: 7vh 0; min-height: unset; justify-content: flex-start; }
+        .medicalField section .bg { background-attachment: unset; }
+        .medicalField section .content { padding: 0 24px; }
+        .medicalField section .content .desc h1 { padding-left: 16px; }
+        .medicalField section .content .desc h1:before, .medicalField section .content .desc h1:after { width: 12px; height: 12px; }
+        .medicalField section .content .desc h1:before { top: -8px; left: 0; }
+        .medicalField section .content .desc h1:after { top: -8px; right: -16px; }
+        .medicalField section .content .desc p { line-height: 1.4; }
+        .medicalField section .content .detail { margin-top: 40px; width: 100%; }
+        .medicalField section .title h1 { margin-bottom: 32px; padding-left: 24px; font-size: 24px; }
+        .medicalField section .title h1:after { bottom: -4px; width: 42px; height: 4px; }
+
+        /* section 1 */
+        .medicalField #section1 { min-height: 460px; }
+        .medicalField #section1 .bg { background-image: url('../images/03/03_section1_bg_m.png'); }
+        .medicalField #section1 .introduce { padding: 0 24px; }
+        .medicalField #section1 .introduce h1 { font-size: 27px; }
+        .medicalField #section1 .introduce p { margin-bottom: 6px; line-height: 1.3; }
+
+        /* section 2 */
+        .medicalField #section2 .detail { max-height: 240px; }
+
+        /* section 3 */
+        .medicalField #section3 .detail { flex-direction: column; gap: 24px; }
+        .medicalField #section3 .detail .item { flex-direction: row; gap: 16px; }
+        .medicalField #section3 .detail .item:after { content: unset; }
+        .medicalField #section3 .detail .item img { width: 80px; }
+        .medicalField #section3 .detail .item div { align-items: flex-start; gap: 6px; }
+        .medicalField #section3 .detail .item h1 { margin: 0; font-size: 15px; }
+        .medicalField #section3 .detail .item p { margin: 0; padding: 0; text-align: left; font-size: 14px; }
+
+        /* section 4 */
+        .medicalField #section4 #noticeBox { border-radius: 8px; font-size: 16px; }
+        .medicalField #section4 .symptomBox { grid-template-columns: repeat(1, 1fr); }
+        .medicalField #section4 .symptomBox .question { display: flex; gap: 10px; }
+        .medicalField #section4 .symptomBox .question div { height: 100%; display: flex; align-items: center; }
+        .medicalField #section4 .symptomBox .question span { margin: 0; }
+        .medicalField #section4 .symptomBox .question p { text-align: left; }
     }
 </style>
-
 
 <div class="fieldIndex"><div class="outer"><div id="inner"></div></div></div>
 
@@ -321,7 +430,7 @@
             </h1>
             <div>
                 <p><b>행복한 삶,</b> 청맥은 사람에게서 찾습니다.</p>
-                <p><b>함께 더 멀리,</b> 환자분의 삶까지 고려하며 가족의 마음으로 치료하겠습니다.</p>
+                <p><b>함께 더 멀리,</b> 환자분의 삶까지 고려하며 <br class="m_br"/>가족의 마음으로 치료하겠습니다.</p>
             </div>
         </div>
     </section>
@@ -450,28 +559,38 @@
             <div class="detail">
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?family" />
-                    <h1>가족력</h1>
-                    <p>하지정맥류 환자의 70~80%에서 유전적 요인이 발견됨</p>
+                    <div>
+                        <h1>가족력</h1>
+                        <p>하지정맥류 환자의 70~80%에서 유전적 요인이 발견됨</p>
+                    </div>
                 </div>
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?senior" />
-                    <h1>노화</h1>
-                    <p>나이가 들면 혈관의 탄력성이 떨어지고 판막이 약해짐</p>
+                    <div>
+                        <h1>노화</h1>
+                        <p>나이가 들면 혈관의 탄력성이 떨어지고 판막이 약해짐</p>
+                    </div>
                 </div>
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?pregnancy" />
-                    <h1>임신</h1>
-                    <p>임신 중 호르몬의 변화 및 높아진 복압이 혈액순환을 방해</p>
+                    <div>
+                        <h1>임신</h1>
+                        <p>임신 중 호르몬의 변화 및 높아진 복압이 혈액순환을 방해</p>
+                    </div>
                 </div>
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?obesity" />
-                    <h1>비만</h1>
-                    <p>다리 혈관이 받게되는 하중이 커져 판막이 망가지기 쉬움</p>
+                    <div>
+                        <h1>비만</h1>
+                        <p>다리 혈관이 받게되는 하중이 커져 판막이 망가지기 쉬움</p>
+                    </div>
                 </div>
                 <div class="item">
                     <img src="https://source.unsplash.com/300x300/?exercise" />
-                    <h1>생활습관</h1>
-                    <p>오래 서 있거나 앉아있는 직업군, 다리의 압력을 높이는 습관과 패션</p>
+                    <div>
+                        <h1>생활습관</h1>
+                        <p>오래 서 있거나 앉아있는 직업군, 다리의 압력을 높이는 습관과 패션</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -490,7 +609,7 @@
                 </p>
                 <div class="symptomBox">
                     <button class="question" onclick="questionSelect(this)">
-                        <span></span>
+                        <div><span></span></div>
                         <p>가족 중에 하지정맥류 치료 경험자가 있다.</p>
                     </button>
                     <button class="question" onclick="questionSelect(this)">
@@ -604,7 +723,7 @@
                     <br /><br />
                     <p>부위별 혈관 크기에 따라 그에 맞는 치료법을 병행해</p>
                     <p>각 치료의 효과는 높이고 부작용을 최소화하는 치료법입니다.</p>
-                    <img src="../images/03/03_section5_2_imageContent.png" style="width: 50%; margin-top: 40px;" />
+                    <img src="../images/03/03_section5_2_imageContent.png" class="imageContent" />
                 </div>
             </div>
         </div>
@@ -647,7 +766,7 @@
         <div class="content">
             <div class="detail">
                 <div class="list">
-                    <p class="q">Q. 하지정맥류는 <b>꼭 수술을</b> 해야 하나요?</p>
+                    <p class="q">하지정맥류는 <b>꼭 수술을</b> 해야 하나요?</p>
                     <div class="a">
                         <p>하지정맥류는 한 번 발생하면 자연적으로 낫지 않는 진행성 질환입니다.</p>
                         <p>따라서 보존적 치료만으로도 충분한 초기 단계가 아니라면 증상을 조절하거나 질환의 진행을 늦추기 어렵습니다.</p>
@@ -656,7 +775,7 @@
                 </div>
 
                 <div class="list">
-                    <p class="q">Q. 하지정맥류는 <b>재발이 잘 되는</b> 질환인가요?</p>
+                    <p class="q">하지정맥류는 <b>재발이 잘 되는</b> 질환인가요?</p>
                     <div class="a">
                         <p>많은 분들이 ‘하지정맥류는 재발이 잘 되는 질병’이라고 오해합니다.</p>
                         <p>하지만 문제가 되는 근본 혈관을 충분히 치료했다면 하지정맥류는 거의 재발하지 않습니다.</p>
@@ -668,7 +787,7 @@
                 </div>
 
                 <div class="list">
-                    <p class="q">Q. 하지정맥류 <b>초기 증상</b>은 어떤 게 있나요?</p>
+                    <p class="q">하지정맥류 <b>초기 증상</b>은 어떤 게 있나요?</p>
                     <div class="a">
                         <p>하지정맥류가 있는 경우 나타나는 증상은 매우 다양합니다.</p>
                         <p>사람에 따라 느끼는 증상도 다르고 전형적인 증상부터 그렇지 않은 것까지 있기 때문입니다.</p>
@@ -678,7 +797,7 @@
                 </div>
 
                 <div class="list">
-                    <p class="q">Q. 하지정맥류 <b>합병증</b>에는 어떤 것이 있나요?</p>
+                    <p class="q">하지정맥류 <b>합병증</b>에는 어떤 것이 있나요?</p>
                     <div class="a">
                         <p>하지정맥류는 한 번 생기면 자연적으로 낫지 않는 진행성 질환이자 만성질환입니다.</p>
                         <p>하지만 환자들이 느끼는 증상은 없거나 경미한 수준이어서 초기 신호를 놓치거나</p>
@@ -688,7 +807,7 @@
                 </div>
 
                 <div class="list">
-                    <p class="q">Q. 하지정맥류 수술 후 <b>회복은 어느 정도</b> 걸리나요?</p>
+                    <p class="q">하지정맥류 수술 후 <b>회복은 어느 정도</b> 걸리나요?</p>
                     <div class="a">
                         <p>수술 후 회복은 개인마다 차이가 있으며 치료 방법에 따라 퇴원 시기도 달라집니다.</p>
                         <p>수술 후 바로 움직이는 것도 가능하며 당일 퇴원도 할 수 있습니다.</p>
@@ -851,11 +970,13 @@
             console.log(panel);
             if (panel.style.maxHeight) {
                 panel.style.maxHeight = null;
-                panel.style.padding = null;
+                panel.style.paddingTop = null;
+                panel.style.paddingBottom = null;
                 panel.style.margin = null;
             } else {
                 panel.style.maxHeight = panel.scrollHeight + 48 + "px";
-                panel.style.padding = "24px 32px";
+                panel.style.paddingTop = "24px";
+                panel.style.paddingBottom = "24px";
                 panel.style.margin = "12px 0 20px";
             }
         });
