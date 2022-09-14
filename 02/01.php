@@ -803,9 +803,9 @@ include_once('../page_chk.php');
     $(function () {
         // init
         $('.bg_item').removeClass('view');
-        $('.pc_layout .doctors_wrap .content li:nth-child(2) div.item').addClass('current');
-        $('.bg_item:nth-child(2)').addClass('view');
-        $('.introduce_item:nth-child(2)').addClass('view');
+        $('.pc_layout .doctors_wrap .content li:nth-child(1) div.item').addClass('current'); // defalut left tab
+        $('.bg_item:nth-child(1)').addClass('view'); // defalut background
+        $('.introduce_item:nth-child(1)').addClass('view'); // defalut content
 
         $('.pc_layout .doctors_wrap .content li div.item h1').mouseenter(function () {
             $('.pc_layout .doctors_wrap .content li div.item').removeClass('current');
