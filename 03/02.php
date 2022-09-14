@@ -1,45 +1,45 @@
 <?php
 // 기본 코드
-    include_once('../head.php');
-    include_once('../page_chk.php');
-    include_once('../modal_alert.php');
-    include_once('../module_start.php');
+include_once('../head.php');
+include_once('../page_chk.php');
+include_once('../modal_alert.php');
+include_once('../module_start.php');
 
 // 추가코드
-    include_once('module_medical.php');
-    include_once('modal_medical.php');
-    include_once('module_diagnosis.php');
-    include_once('modal_diagnosis.php');
+include_once('module_medical.php');
+include_once('modal_medical.php');
+include_once('module_diagnosis.php');
+include_once('modal_diagnosis.php');
 
 // Q&A넣기
-    $totalNum = 4;
+$totalNum = 4;
 
-    $q_1 =
-        '
+$q_1 =
+    '
                         하지정맥류 수술을 꼭 해야 하나요?
                         ';
-    $q_2 =
-        '
+$q_2 =
+    '
                        하지정맥류 치료 기간은 어떻게 되나요?
                         ';
-    $q_3 =
-        '
+$q_3 =
+    '
                         치료 후 재발할 수도 있나요?
                         ';
-    $q_4 =
-        '
+$q_4 =
+    '
                         하지정맥류 수술은 아프지 않은가요?
                         ';
-    $a_1 =
-        '
+$a_1 =
+    '
                          하지정맥류 증상이 경미하고 초기단계때에는 증상을 완화하고 진행속도를 늦춰주는 보존적 치료만으로 충분할 수 있습니다.
                          <br>
                          생활습관의 교정을 바탕으로 필요시 의료용 압박스타킹이나 비니페라 계통의 정맥작용 약물을 복용해주는게 도움이 됩니다.
                          <br>
                          하지만 이런 치료 만으로 증상을 조절할 수 없거나 진행을 늦추지 못하는 경우, 합병증이 동반된 경우에서는 반드시 적극적인 시술 및 수술을 통한 근본치료가 필요합니다.
                         ';
-    $a_2 =
-        '
+$a_2 =
+    '
                         하지정맥류는 질병 명 때문에 단순 다리에 국한된 질환이라 오인될 수 있지만, 혈액의 흐름에 따라 몸 전체와 연결되어 있는 전신순환의 혈관 질환입니다.
                         <br>
                         여러 원인에 의해 다리에서 혈액이 역류해 정체가 되면, 다리의 부종, 무거움, 피로감, 저림, 야간 경련, 통증, 가려움 등의 증상이 생깁니다.
@@ -48,16 +48,16 @@
                         <br>
                         의심이 되면 조기에 진단하고 적절한 치료를 통한 예방하는 것만이 다른 합병증을 막을 수 있는 유일한 방법입니다.
                         ';
-    $a_3 =
-        '
+$a_3 =
+    '
                         ‘하지정맥류는 재발을 잘한다…’라고 환자 및 보호자들이 오해를 많이 하고 있는 부분이 있습니다.
                         <br>
                         이러한 가장 큰 이유는 많은 클리닉 들에서 근본혈관을 치료하지 않고, 도드라지고, 육안적으로 보이는 혈관만을 일부 치료하거나 근본혈관의 치료가 충분하지 않았기 때문이라 생각됩니다.
                         <br>
                         그렇기 때문에 증상은 그대로 남아있고, 시간이 지나면서 혈관이 다시 도드라져 재발한 것처럼 보이는 것입니다.
                         ';
-    $a_4 =
-        '
+$a_4 =
+    '
                         눈에 보이지 않더라도 초음파 검사 시 혈액 역류가 있는 경우, 잠복성 하지정맥류라고 명칭하기도 합니다.
                         <br>
                         눈에 보이고 도드라져 있는 혈관(흔히 손등이나 발등에서 많이 관찰됩니다)이라도 초음파 검사상 역류가 없는 경우가 있고, 눈에 보이지 않더라도 초음파 검사상 혈액의 역류가 관찰되는 경우가 있습니다.
@@ -76,7 +76,7 @@
     <div id="contents">
         <?php
         // 페이지탑 처리
-            include_once('../page_top.php');
+        include_once('../page_top.php');
         ?>
         <!-- S -- 페이지 앵커 -->
         <div class="outer_tab">
@@ -304,7 +304,7 @@
                 </div>
                 <div class="tab_ment">
                     <div class="ment_box">
-                         <span class="detail_mag">대복재정맥<span class="detail_dot"></span></span> 전체를 제거하여 정맥의 흐름을 막아내는 <br>
+                        <span class="detail_mag">대복재정맥<span class="detail_dot"></span></span> 전체를 제거하여 정맥의 흐름을 막아내는 <br>
                         하지정맥류 수술 중 가장 전통적인 방법
                     </div>
                 </div>
@@ -327,33 +327,33 @@
                 </div>
                 <div class="tab_box">
                     <?php
-                        if ($q_1 != '') {
-                            echo '<div class="box_faqs">';
-                                echo '<dl class="faqs_list">';
+                    if ($q_1 != '') {
+                        echo '<div class="box_faqs">';
+                        echo '<dl class="faqs_list">';
 
-                                for ($i=1; $i<=$totalNum; $i++) {
-                                    if (${'q_'.$i} != '' && ${'a_'.$i} != '') {
-                                        ?>
-                                    <dt>
-                                        <div class="list_head">Q.
-                                            <span>
+                        for ($i=1; $i<=$totalNum; $i++) {
+                            if (${'q_'.$i} != '' && ${'a_'.$i} != '') {
+                                ?>
+                                <dt>
+                                    <div class="list_head">Q.
+                                        <span>
                                                 <?=${'q_'.$i}?>
                                             </span>
-                                        </div>
-                                        <div class="list_body">A.
-                                            <p>
-                                                <?=${'a_'.$i}?>
-                                            </p>
-                                        </div>
-                                    </dt>
-                                    <?php
-                                  }
-                                }
+                                    </div>
+                                    <div class="list_body">A.
+                                        <p>
+                                            <?=${'a_'.$i}?>
+                                        </p>
+                                    </div>
+                                </dt>
+                                <?php
+                            }
                         }
-                        if ($q_1 != '') {
-                            echo '</dl>';
-                            echo '</div>';
-                        }
+                    }
+                    if ($q_1 != '') {
+                        echo '</dl>';
+                        echo '</div>';
+                    }
                     ?>
                 </div>
             </section>
@@ -366,6 +366,5 @@
 <!-- e: 랩 코드 -->
 <?php
 // 풋터 코드
-    include_once('../footer.php');
+include_once('../footer.php');
 ?>
-
