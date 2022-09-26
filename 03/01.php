@@ -11,69 +11,24 @@ include_once('../head.php');
             <li info_div="info_bg_1">
                 <a href="<?=URL_MENU_03?>/02.php">
                     <p>Varicose vein</p>
-                    <h2><b>하지<br>정맥류</b>정확한 진단으로 혈관에 맞는 수술을 진행합니다.</h2>
-                    <div style="width: 100%; position: relative">
-                        <div class="info_bg_1 arrow_box left">
-                            <span class="arrow"></span>
-                        </div>
-                        <span class="opa_item target"></span>
-                        <span class="opa_item title"></span>
-                    </div>
+                    <h2>하지정맥류</h2>
                 </a>
             </li>
+            <br/>
             <li info_div="info_bg_2">
                 <a href="<?=URL_MENU_03?>/04.php">
                     <p>Atherosclerosis</p>
-                    <h2><b>동맥<br>질환</b>초음파 검사 혈관 CT등 최신장비와 함께합니다.</h2>
-                    <div style="width: 100%; position: relative">
-                        <div class="info_bg_2 arrow_box left">
-                            <span class="arrow"></span>
-                        </div>
-                        <span class="opa_item target"></span>
-                        <span class="opa_item title"></span>
-                    </div>
+                    <h2>동맥 질환</h2>
                 </a>
             </li>
+            <br/>
             <li info_div="info_bg_3">
                 <a href="<?=URL_MENU_03?>/05.php">
                     <p>Dialysis</p>
-                    <h2><b>투석<br>질환</b>국소 마취와 최소 침습으로 신체부담을 최소화합니다.</h2>
-                    <div style="width: 100%; position: relative">
-                        <div class="info_bg_3 arrow_box left">
-                            <span class="arrow"></span>
-                        </div>
-                        <span class="opa_item target"></span>
-                        <span class="opa_item title"></span>
-                    </div>
+                    <h2>투석 질환</h2>
                 </a>
             </li>
-            <li info_div="info_bg_4">
-                <a href="<?=URL_MENU_03?>/06.php">
-                    <p>Blood vessel</p>
-                    <h2><b>혈관<br>질환</b>3D CT 장비로 미세 혈관 질환을 정확하게 촬영합니다.</h2>
-                    <div style="width: 100%; position: relative">
-                        <div class="info_bg_4 arrow_box left">
-                            <span class="arrow"></span>
-                        </div>
-                        <span class="opa_item target"></span>
-                        <span class="opa_item title"></span>
-                    </div>
-                </a>
-            </li>
-            <li info_div="info_bg_5">
-                <a href="<?=URL_MENU_03?>/07.php">
-                    <p>Myoma uteri</p>
-                    <h2><b>자궁근종<br>색전술</b>자궁의 손상없이 근종만 제거하는 치료를 진행합니다.</h2>
-                    <div style="width: 100%; position: relative">
-                        <div class="info_bg_5 arrow_box left">
-                            <span class="arrow"></span>
-                        </div>
-                        <span class="opa_item target"></span>
-                        <span class="opa_item title"></span>
-                    </div>
-                </a>
-            </li>
-            <br>
+            <br/>
             <a class="info_play_btn">"우리 몸의 뿌리, 하지정맥류" 전체 영상 <img src="<?=ST_BTN_URL?>/btn_root03_video_play_in.png"></a>
         </ul>
     </div>
@@ -103,19 +58,13 @@ include_once('../head.php');
     $(function () {
         $('#header').addClass('transparent');
 
+        const menuItemWidth = $(".info_container ul li").map(function () {
+            return $(this).width();
+        }).get();
+        let widthValue = Math.max.apply(Math, menuItemWidth) + 2;
+        $(".info_container ul li").width(widthValue);
+
         resizeYoutube();
-
-        let h2_height_array = $(".info_wrap .info_container ul li h2").map(function () {
-            return $(this).height();
-        }).get();
-        let p_height_array = $(".info_wrap .info_container ul li p").map(function () {
-            return $(this).height();
-        }).get();
-        let h2_max_height = Math.max.apply(Math, h2_height_array);
-        $(".info_wrap .info_container ul li h2").height(h2_max_height);
-        let p_max_height = Math.max.apply(Math, p_height_array);
-        $(".info_wrap .info_container ul li p").height(p_max_height);
-
     });
 
     function resizeYoutube() {
