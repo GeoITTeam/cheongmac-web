@@ -302,8 +302,22 @@ $para_val = $_GET['category'];
                                             <td>유도초음파 1</td>
                                             <td></td>
                                             <td>30,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>X</td>
+                                            <td>X</td>
+                                            <td>급여 인정기준 외 실시한 경우 비급여</td>
+                                            <td>2022.01.01</td>
+                                        </tr>
+                                        <tr>
+                                            <td>초음파 검사료</td>
+                                            <td>초음파 검사료</td>
+                                            <td>EB402</td>
+                                            <td>단순초음파 2</td>
+                                            <td></td>
                                             <td>10,000</td>
-                                            <td>30,000</td>
+                                            <td></td>
+                                            <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
@@ -316,12 +330,12 @@ $para_val = $_GET['category'];
                                             <td>수술 중 초음파</td>
                                             <td></td>
                                             <td></td>
-                                            <td>200,000</td>
+                                            <td>650,000</td>
                                             <td>800,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td></td>
-                                            <td>2021.05.10</td>
+                                            <td>2021.12.16</td>
                                         </tr>
                                         </tbody>
                                     </table>
@@ -371,7 +385,7 @@ $para_val = $_GET['category'];
                                             <td>고주파정맥내막폐쇄술 [유도료 포함](교통정맥결찰술을 동반한 경우)</td>
                                             <td></td>
                                             <td></td>
-                                            <td>3,350,000</td>
+                                            <td>3,000,000</td>
                                             <td>5,410,000</td>
                                             <td>O</td>
                                             <td>O</td>
