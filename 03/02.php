@@ -2,109 +2,7 @@
     include_once('../head.php');
 ?>
 
-<style>
-    @import url('http://fonts.googleapis.com/earlyaccess/notosanskr.css');
-
-    /* reset */
-    * { font-family: "Noto Sans KR", Sans-serif; }
-    h1, h2, h3, h4, p, b { line-height: 1; }
-    b { font-weight: 700; }
-    img { width: 100%; }
-    button { background: unset; outline: unset; }
-    p { white-space: pre-line; line-height: 120%; text-align: center; }
-
-    /* global */
-    .medicalField { padding: 140px 0; display: flex; flex-direction: column; gap: 240px; align-items: center; color: #333333; /* background-color: rgba(0, 0, 0, 0.1); */ }
-    .medicalField section { position: relative; width: 100%; display: flex; justify-content: center; }
-    .medicalField .content { padding: 40px 0; max-width: 1320px; width: 100%; display: flex; flex-direction: column; align-items: center; /* background-color: rgba(0, 0, 0, 0.1); */ }
-    .medicalField .mainTitle { margin-bottom: 52px; display: flex; flex-direction: column; align-items: center; }
-    .medicalField .mainTitle h2 { font-size: 14px; font-weight: 600; color: #000000; }
-    .medicalField .mainTitle h1 { margin-top: 16px; font-size: 48px; }
-    .medicalField .mainTitle p { margin-top: 24px; font-size: 24px; }
-    .medicalField .description { width: 100%; }
-    .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; }
-    .medicalField .subTitle h1 { font-size: 32px; font-weight: 600; }
-    .medicalField .subTitle p { max-width: 56%; text-align: left; font-size: 24px; font-weight: 400; }
-    .medicalField .detail { display: flex; width: 100%; }
-    .medicalField .detail .item { flex: 1; }
-    .medicalField .detail h1, p { color: #000000; }
-    .medicalField .detail h1 { margin-top: 16px; font-size: 20px; font-weight: 600; }
-    .medicalField .detail p { margin-top: 24px; font-size: 16px; font-weight: 400; text-align: left; }
-
-    /* varicoseVein: 하지정맥류란? */
-    .varicoseVein { flex-direction: column; justify-content: center; align-items: center; }
-    .varicoseVein .description { position: relative; background-color: #F1F2F6; text-align: center; }
-    .varicoseVein .description::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
-    .varicoseVein .description::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
-    .varicoseVein img { position: relative; max-width: 666px; width: 100%; z-index: 1; cursor: pointer; }
-
-        /* mainCause: 하지정맥류의 원인 */
-    .mainCause .description { margin-top: 24px; display: flex; }
-    .mainCause .description .item { position: relative; flex: 1; margin-bottom: 12px; display: flex; flex-direction: column; align-items: center; }
-    .mainCause .description .item::after { content: ''; position: absolute; top: 50%; right: 0; transform: translateY(-50%); width: 4px; height: 32%; border-radius: 4px; background-color: #E2E2E2; }
-    .mainCause .description .item:last-child::after { content: unset; }
-    .mainCause .description .item img { max-width: 160px; width: 100%; }
-    .mainCause .description .item h1 { font-size: 24px; font-weight: 600; }
-    .mainCause .description .item p { margin-top: 12px; font-size: 16px; font-weight: 400; }
-
-    /* medicalTreatment: 하지정맥류 치료법 */
-    .medicalTreatment .description { display: flex; flex-direction: column; gap: 160px; }
-    .medicalTreatment .description .detail._1 { gap: 10%; }
-    .medicalTreatment .description .detail._1 .item { display: flex; flex-direction: column; }
-    .medicalTreatment .description .detail._1 .item:nth-child(2) { margin-top: 120px; }
-    .medicalTreatment .description .detail._1 .item:nth-child(3) { margin-top: 240px; }
-    .medicalTreatment .description .detail._2 { gap: 4%; }
-    .medicalTreatment .description .detail._2 img { width: 100%; aspect-ratio: 2 / 1.25; object-fit: cover; }
-    .medicalTreatment .description .detail._3 { flex-direction: column; }
-    .medicalTreatment .description .detail._3 .column:first-child { display: flex; justify-content: space-between; }
-    .medicalTreatment .description .detail._3 .item { flex: unset; }
-    .medicalTreatment .description .detail._3 .item._1 { width: 34%; }
-    .medicalTreatment .description .detail._3 .item._2 { width: 28%; margin-top: 32%; }
-    .medicalTreatment .description .detail._3 .item._3 { width: 52%; margin-top: 6%; }
-
-    /* slogan: 하지정맥류 치료법 */
-    .slogan { width: 100%; overflow: hidden; background: url("/images/03/temp_11.png"); background-size: cover; background-repeat: no-repeat; background-attachment: fixed; background-position: 100% 100%; }
-    .slogan h1 { position: relative; padding: 10% 0; font-size: 48px; font-weight: 600; color: #FFFFFF; z-index: 1; }
-    .slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); }
-
-    /* differentiatedTreatment: 청맥병원의 차별화된 치료법 */
-    .differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
-    .differentiatedTreatment .description img { width: 80%; }
-
-    /* differenceOfCheongmac : 청맥병원의 다른 점 */
-    .differenceOfCheongmac { padding-bottom: 80px; background-color: #F5F5F5; }
-    .differenceOfCheongmac::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 24%; background-color: #FFFFFF; }
-    .differenceOfCheongmac .detail { margin-top: 120px; width: 100%; display: flex; gap: 5%; }
-    .differenceOfCheongmac .detail .column { flex: 1; display: flex; flex-direction: column; gap: 80px; }
-    .differenceOfCheongmac .detail .column:nth-child(2) { margin-top: 120px; }
-    .differenceOfCheongmac .detail .column:nth-child(3) { margin-top: 52px; }
-
-    /* selfDiagnosis : 하지정맥류 자가 진단 */
-    .selfDiagnosis .detail { margin-top: 32px; gap: 4%; }
-    .selfDiagnosis .detail .column { flex: 1; }
-    .selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
-    .selfDiagnosis .detail .column:first-child button { padding-left: 32px; position: relative; font-size: 20px; color: #000000;  }
-    .selfDiagnosis .detail .column:first-child button::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; background: url("/images/03/icon_check.svg") no-repeat center center/cover; }
-
-    @media screen and (max-width: 1920px) {
-        .medicalField { padding: 120px 0; gap: 60px; }
-        .medicalField section .content { transform: scale(0.85); }
-    }
-
-    @media screen and (max-width: 1600px) {
-    }
-
-    @media screen and (max-width: 1440px) {
-        .medicalField section .content { transform: scale(0.8); }
-    }
-
-    @media screen and (max-width: 1280px) {
-    }
-
-    @media screen and (max-width: 1140px) {
-    }
-</style>
-
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
     <!-- varicoseVein: 하지정맥류란? -->
@@ -176,7 +74,9 @@
                 <p>하지정맥류 치료법은 크게 증상 완화를 위한 치료와 근본 문제 해결을 위한 수술로 나뉩니다.
                     청맥병원은 하지정맥류 진단의 기본이 되는 혈관 초음파 검사를 통해 '환자 맞춤형 치료'를 시행합니다.</p>
             </div>
-            <div class="description">
+        </div>
+        <div class="description bgColor _1">
+            <div class="content">
                 <div class="column">
                     <div class="subTitle">
                         <h1>보존적 치료</h1>
@@ -200,6 +100,10 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+        <div class="content">
+            <div class="description">
                 <div class="column">
                     <div class="subTitle">
                         <h1>비수술 치료</h1>
@@ -223,6 +127,10 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+        <div class="description bgColor _2">
+            <div class="content">
                 <div class="column">
                     <div class="subTitle">
                         <h1>수술 치료</h1>
@@ -347,18 +255,7 @@
     </section>
 </div>
 
-<script>
-    const buttonObj = document.querySelectorAll('.selfDiagnosis button');
-    buttonObj.forEach((ele) => {
-        ele.addEventListener('click', (e) => {
-            e.preventDefault();
-            alert('클릭 이벤트 준비 중.');
-        });
-    });
-
-    const animationObj = document.querySelector('.varicoseVein img');
-    animationObj.addEventListener('click', () => confirm('https://my.spline.design/untitled-cde5ff20922e2e8e1cd076cee9830494/'));
-</script>
+<script type="text/javascript" src="<?=JS_URL?>/medical.js"></script>
 
 <?php
     include_once('../footer.php');
