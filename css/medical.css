@@ -183,6 +183,11 @@
 
 
 @media screen and (max-width: 1920px) {
+=======
+@media screen and (max-width: 1920px) {
+    /* 임시 CSS */
+    .medicalField { padding: 120px 0; gap: 60px; }
+    .medicalField section .content { transform: scale(0.85); }
 }
 
 @media screen and (max-width: 1600px) {

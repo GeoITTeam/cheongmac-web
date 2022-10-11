@@ -12,5 +12,3 @@ $(document).ready(function () {
         slidesPerView: 3,
       },
     },
-  });
-});
