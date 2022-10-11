@@ -5,61 +5,163 @@ include_once('../head.php');
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
-    <!-- varicoseVein: 하지정맥류란? -->
-    <section class="varicoseVein">
+    <!-- varicoseVein: 혈관질환이란? -->
+    <section>
         <div class="content">
             <div class="mainTitle">
-                <h2>Varicose vein</h2>
-                <h1>하지정맥류란?</h1>
-                <p>하지정맥류는 판막 손상으로 인해 심장방향
-                    으로 가야 할 혈액이 다리 쪽으로 역류해
-                    발생하는 혈관질환 입니다.</p>
+                <h2>Blood vessel</h2>
+                <?php
+                ?>
+                <h1>혈관질환이란?</h1>
+                <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등
+                    모든 혈관질환을 진단합니다.</p>
             </div>
-        </div>
-        <div class="description">
-            <img src="../images/03/temp_01.png" alt="temp_01">
+            <div class="collapsedContentContainer">
+                <img class="left" src="/images/03/temp_02.png" alt="temp_01">
+                <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+            </div>
         </div>
     </section>
 
-    <!-- mainCause: 하지정맥류의 원인 -->
-    <section class="mainCause">
+     <!-- varicoseVein: 투석이란? -->
+    <section class="bgGray">
         <div class="content">
             <div class="mainTitle">
-                <h2>Main Cause</h2>
-                <h1>하지정맥류의 원인</h1>
-                <p>하지정맥류는 선천적인 영향도 있지만 호르몬,생활습관 등 후천적으로도 나타날 수 있습니다.
-                    하지정맥류의 주요 원인은 다음과 같습니다.</p>
+                <h2>Dialysis</h2>
+                <h1>투석이란?</h1>
+                <p>콩팥 기능이 저하되거나 없는 상태가 되면, 팔에 있는 동맥과 정맥을 연결
+                    하는동정맥루 수술을 통해 혈액투석용 혈관 통로를 만들어 진행합니다.</p>
             </div>
-            <div class="description">
-                <div class="item">
-                    <img src="../images/03/icon_family.svg" alt="가족력 이미지">
-                    <h1>가족력</h1>
-                    <p>하지정맥류 환자의70~80%에서
-                        유전적 요인이 발견됨</p>
+            <div class="collapsedContentContainer">
+                <img class="left" src="/images/03/temp_02.png" alt="temp_01">
+                <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+            </div>
+            <div class="subTitle">
+                <h1>수술방법</h1>
+                <p>하지정맥류 증상을 완화하고 진행 속도를 늦추기 위한 보조적 치료법</p>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
                 </div>
-                <div class="item">
-                    <img src="../images/03/icon_habbit.svg" alt="생활습관 이미지">
-                    <h1>생활습관</h1>
-                    <p>오래 서 있거나 앉아있는 직업군,
-                        다리의 압력을 높이는 습관과 패션</p>
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
                 </div>
-                <div class="item">
-                    <img src="../images/03/icon_elder.svg" alt="노화 이미지">
-                    <h1>노화</h1>
-                    <p>나이가 들면 혈관의 탄력성이
-                        떨어지고 판막이 약해짐</p>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
                 </div>
-                <div class="item">
-                    <img src="../images/03/icon_preagnant.svg" alt="임신 이미지">
-                    <h1>임신</h1>
-                    <p>임신 중 호르몬의 변화 및 높아진
-                        복압이 혈액순환을 방해</p>
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
                 </div>
-                <div class="item">
-                    <img src="../images/03/icon_obesity.svg" alt="비만 이미지">
-                    <h1>비만</h1>
-                    <p>다리 혈관이 받게되는 하중이
-                        커져 판막이 망가지기 쉬움</p>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
+                </div>
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- varicoseVein: 동맥경화란? -->
+    <section class="atherosclerosis">
+        <div class="content">
+            <div class="mainTitle">
+                <h2>Atherosclerosis</h2>
+                <h1>동맥경화란?</h1>
+                <p>혈관 내벽에 생성되어 점차 혈관을 좁아지게 하는 것으로 혈관이 있는
+                    모든 곳에 발병 가능성이 있는 질환</p>
+            </div>
+            <div class="collapsedContentContainer">
+                <img class="left" src="/images/03/temp_02.png" alt="temp_01">
+                <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+            </div>
+            <div class="subTitle">
+                <h1>동맥경화 원인</h1>
+                <p>동맥경화의 주요 원인은 다음과 같습니다.</p>
+            </div>
+            <div class="swiper atherosclerosis_slide">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img class="causeImage" src="/images/03/temp_02.png" alt="cause_01">
+                        <p class="causeTitle">고지혈증</p>
+                        <p class="causeDesc">혈액 속에 지방량이 많아져 혈관벽에 쌓이는 상태</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="causeImage" src="/images/03/temp_02.png" alt="cause_02">
+                        <p class="causeTitle">고혈압</p>
+                        <p class="causeDesc">심혈관 발생위험 평균 2배 이상</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="causeImage" src="/images/03/temp_02.png" alt="cause_03">
+                        <p class="causeTitle">가족력</p>
+                        <p class="causeDesc">가족성이 강해 가족 중 해당 질환이 있다면 주의가 필요</p>
+                    </div>
+                </div>
+            </div>
+            <div class="subTitle">
+                <h1>동맥경화 진행</h1>
+                <p>심근경색, 뇌졸중, 대동맥박리로 발전할 경우 급사의 원인이 되기에
+                    위험한 질환으로 발전하는 추세</p>
+            </div>
+            <div class="processContainer">
+                <div class="processCircle">
+                    <p>혈관 내
+                        지방침착,
+                        축적
+                    </p>
+                </div>
+                <div class="processCircle">
+                    <p>섬유성
+                        플라크
+                    </p>
+                </div>
+                <div class="processCircle">
+                    <p>플라크 진행</p>
+                </div>
+            </div>
+            <div class="subTitle">
+                <h1>검사방법</h1>
+                <p>하지정맥류 증상을 완화하고 진행 속도를 늦추기 위한 보조적 치료법</p>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
+                </div>
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
+                </div>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
+                </div>
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
+                </div>
+            </div>
+            <div class="surgeryMethodContainer">
+                <div class="imageContainer">
+                    <div class="viewDetail">자세히 보기</div>
+                </div>
+                <div class="method">
+                    <h2>Blood vessel</h2>
+                    <h1>혈관질환이란</h1>
+                    <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
                 </div>
             </div>
         </div>

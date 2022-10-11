@@ -1,10 +1,14 @@
-const animationObj = document.querySelector('.varicoseVein img');
-animationObj.addEventListener('click', () => confirm('https://my.spline.design/untitled-cde5ff20922e2e8e1cd076cee9830494/'));
-
-const question = document.querySelectorAll('.selfDiagnosis button');
-question.forEach((ele) => {
-  ele.addEventListener('click', (e) => {
-    e.preventDefault();
-    alert('클릭 이벤트 준비 중.');
-  });
-});
+$(document).ready(function () {
+  const atherosclerosis_slide = new Swiper(".atherosclerosis_slide", {
+    initialSlide: 0,
+    loop: false,
+    allowTouchMove: true,
+    grabCursor: true,
+    breakpoints: {
+      1141: {
+        slidesPerView: 2.5,
+      },
+      1441: {
+        slidesPerView: 3,
+      },
+    },
