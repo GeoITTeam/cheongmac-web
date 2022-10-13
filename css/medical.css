@@ -51,6 +51,7 @@
 /* **************************************** *
  * 03) global style
  * **************************************** */
+.mb-72 { margin-bottom: 72px !important; }
 .medicalField { padding: 140px 0; width: 100%; display: flex; flex-direction: column; gap: 220px; align-items: center; color: #333333; /* background-color: rgba(0, 0, 0, 0.1); */ }
 .medicalField .m_layout { display: none !important; width: 100%; }
 .medicalField section { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
@@ -186,17 +187,17 @@
 /* **************************************** *
  * 13) 진료분야-혈관질환-투석이란?
  * **************************************** */
+.surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; }
 .surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 0 0 100px 0; }
 .surgeryMethodContainer .imageContainer { display: flex; justify-content: center; align-items: center; background: url("/images/03/temp_11.png"); width: 60%; aspect-ratio: 1.7 / 1;  }
 .surgeryMethodContainer .imageContainer ._1 { background: url("/images/03/temp_11.png"); }
 .surgeryMethodContainer .imageContainer ._2 { background: url("/images/03/temp_11.png"); }
 .surgeryMethodContainer .imageContainer ._3 { background: url("/images/03/temp_11.png"); }
-.surgeryMethodContainer .imageContainer .viewDetail { border: 1px solid #000; color: #000; padding: 8px 12px; font-size: 20px; }
+.surgeryMethodContainer .imageContainer .viewDetail { border: 2px solid #000; color: #000; padding: 8px 12px; font-size: 20px; font-weight: 500; cursor: grab }
 .surgeryMethodContainer .method { width: 30%; }
 .surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
-.surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 32px; text-align: left; }
+.surgeryMethodContainer .method h1 { margin-top: 8px; font-weight: 500; font-size: 32px; text-align: left; }
 .surgeryMethodContainer .method p { margin-top: 24px; font-size: 16px; text-align: unset; }
-/* .surgeryMethodContainer div:last-child { text-align: right; } */
 
 
 /* **************************************** *
@@ -394,4 +395,31 @@
      * 03) global style
      * **************************************** */
     .medicalField .content { max-width: unset; }
+
+
+    /* **************************************** *
+     * 13) 진료분야-혈관질환-투석이란?
+     * **************************************** */
+    .surgeryMethodContainer { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; width: 100%; padding: 0 0 40px 0 }
+    .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
+    .surgeryMethodContainer .imageContainer { width: 100%; aspect-ratio: 1.7 / 1;  }
+    .surgeryMethodContainer .imageContainer .viewDetail { border: 1px solid #000; color: #000; padding: 8px 12px; font-size: 16px; }
+    .surgeryMethodContainer .method { width: 100%; }
+    .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
+    .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
+    .surgeryMethodContainer .method p { margin-top: 12px; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 14) 진료분야-동맥경화란
+     * **************************************** */
+    .atherosclerosis .atherosclerosis_slide { margin-bottom: 80px; }
+    .atherosclerosis .causeImage { width: 246px; height: 178px; object-fit: cover; }
+    .atherosclerosis .causeTitle { font-weight: 400; text-align: center; margin-right: 12px; } /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
+    .atherosclerosis .causeDesc { text-align: center; margin-right: 12px; }  /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
+    .atherosclerosis .processContainer { position: relative; display: flex; align-items: center; justify-content: center; }
+    .atherosclerosis .processContainer::before { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #F5F5F5; z-index: -1; }
+    .atherosclerosis .processCircle { width: 92px; height: 92px; }
+    .atherosclerosis .processCircle:nth-child(2) { margin: 0 40px; }
+    .atherosclerosis .processCircle p { font-size: 14px; }
 }
