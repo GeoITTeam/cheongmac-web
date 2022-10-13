@@ -164,7 +164,6 @@
 .selfDiagnosis .detail .column:first-child button.selfCheck { color: #FF7549; }
 .selfDiagnosis .detail .column:first-child button.selfCheck::before { background: url("/images/03/icon_checkOn.svg") no-repeat center center/cover; }
 
-
 /* **************************************** *
  * 11) 진료분야-하지정맥류-자주하는 질문
  * **************************************** */
@@ -212,11 +211,6 @@
 .atherosclerosis .processCircle:nth-child(2) { margin: 0 100px; }
 .atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #333; }
 
-@media screen and (max-width: 1920px) {
-    /* 임시 CSS */
-    .medicalField { padding: 120px 0; gap: 60px; }
-    .medicalField section .content { transform: scale(0.85); }
-}
 
 @media screen and (max-width: 1600px) {
     /* **************************************** *
