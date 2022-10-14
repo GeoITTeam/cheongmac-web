@@ -96,7 +96,7 @@ include_once('./modal_medical.php');
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
                             <img class="causeImage" src="/images/03/temp_02.png" alt="cause_01">
-                            <p class="causeTitle">고지혈증</p>
+                            <p class="causeTitle">고지혈증222</p>
                             <p class="causeDesc">혈액 속에 지방량이 많아져 혈관벽에 쌓이는 상태</p>
                         </div>
                         <div class="swiper-slide">
