@@ -190,9 +190,12 @@
 .surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; }
 .surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 0 0 100px 0; }
 .surgeryMethodContainer .imageContainer { display: flex; justify-content: center; align-items: center; background: url("/images/03/temp_11.png"); width: 60%; aspect-ratio: 1.7 / 1;  }
-.surgeryMethodContainer .imageContainer ._1 { background: url("/images/03/temp_11.png"); }
-.surgeryMethodContainer .imageContainer ._2 { background: url("/images/03/temp_11.png"); }
-.surgeryMethodContainer .imageContainer ._3 { background: url("/images/03/temp_11.png"); }
+.surgeryMethodContainer .imageContainer ._1 { background: url("/images/03/temp_03_05.png"); }
+.surgeryMethodContainer .imageContainer ._2 { background: url("/images/03/temp_03_06.png"); }
+.surgeryMethodContainer .imageContainer ._3 { background: url("/images/03/temp_03_07.png"); }
+.surgeryMethodContainer .imageContainer ._4 { background: url("/images/03/temp_03_13.png"); }
+.surgeryMethodContainer .imageContainer ._5 { background: url("/images/03/temp_03_14.png"); }
+.surgeryMethodContainer .imageContainer ._6 { background: url("/images/03/temp_03_15.png"); }
 .surgeryMethodContainer .imageContainer .viewDetail { border: 2px solid #000; color: #000; padding: 8px 12px; font-size: 20px; font-weight: 500; cursor: grab }
 .surgeryMethodContainer .method { width: 30%; }
 .surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
