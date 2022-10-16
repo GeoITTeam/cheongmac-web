@@ -16,8 +16,8 @@ include_once('./modal_medical.php');
                         모든 혈관질환을 진단합니다.</p>
                 </div>
                 <div class="collapsedContentContainer">
-                    <img class="left" src="/images/03/temp_02.png" alt="temp_01">
-                    <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+                    <img class="left" src="/images/03/temp_03_01.png" alt="temp_01">
+                    <img class="right" src="/images/03/temp_03_02.png" alt="temp_02">
                 </div>
             </div>
         </section>
@@ -32,8 +32,8 @@ include_once('./modal_medical.php');
                         하는동정맥루 수술을 통해 혈액투석용 혈관 통로를 만들어 진행합니다.</p>
                 </div>
                 <div class="collapsedContentContainer">
-                    <img class="left" src="/images/03/temp_02.png" alt="temp_01">
-                    <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+                    <img class="left" src="/images/03/temp_03_03.png" alt="temp_01">
+                    <img class="right" src="/images/03/temp_03_04.png" alt="temp_02">
                 </div>
                 <div class="subTitle mb-72">
                     <h1>수술방법</h1>
@@ -85,8 +85,8 @@ include_once('./modal_medical.php');
                         모든 곳에 발병 가능성이 있는 질환</p>
                 </div>
                 <div class="collapsedContentContainer">
-                    <img class="left" src="/images/03/temp_02.png" alt="temp_01">
-                    <img class="right" src="/images/03/temp_02.png" alt="temp_02">
+                    <img class="left" src="/images/03/temp_03_08.png" alt="temp_01">
+                    <img class="right" src="/images/03/temp_03_09.png" alt="temp_02">
                 </div>
                 <div class="subTitle mb-72">
                     <h1>동맥경화 원인</h1>
@@ -95,17 +95,17 @@ include_once('./modal_medical.php');
                 <div class="swiper atherosclerosis_slide">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <img class="causeImage" src="/images/03/temp_02.png" alt="cause_01">
+                            <img class="causeImage" src="/images/03/temp_03_10.png" alt="cause_01">
                             <p class="causeTitle">고지혈증</p>
                             <p class="causeDesc">혈액 속에 지방량이 많아져 혈관벽에 쌓이는 상태</p>
                         </div>
                         <div class="swiper-slide">
-                            <img class="causeImage" src="/images/03/temp_02.png" alt="cause_02">
+                            <img class="causeImage" src="/images/03/temp_03_11.png" alt="cause_02">
                             <p class="causeTitle">고혈압</p>
                             <p class="causeDesc">심혈관 발생위험 평균 2배 이상</p>
                         </div>
                         <div class="swiper-slide">
-                            <img class="causeImage" src="/images/03/temp_02.png" alt="cause_03">
+                            <img class="causeImage" src="/images/03/temp_03_12.png" alt="cause_03">
                             <p class="causeTitle">가족력</p>
                             <p class="causeDesc">가족성이 강해 가족 중 해당 질환이 있다면 주의가 필요</p>
                         </div>
