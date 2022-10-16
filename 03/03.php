@@ -41,7 +41,7 @@ include_once('./modal_medical.php');
                 </div>
                 <div class="surgeryMethodWrapper">
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer">
+                        <div class="imageContainer _1">
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
@@ -56,12 +56,12 @@ include_once('./modal_medical.php');
                             <h1>투석혈관 조성술</h1>
                             <p>협착으로 투석혈관이 제대로 발달되지 않아 동맥만 보이고 정맥은 막혀있는 상태일 때 용이한 치료법</p>
                         </div>
-                        <div class="imageContainer">
+                        <div class="imageContainer _2">
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                     </div>
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer">
+                        <div class="imageContainer _3">
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
@@ -138,7 +138,7 @@ include_once('./modal_medical.php');
                 </div>
                 <div class="surgeryMethodWrapper">
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer">
+                        <div class="imageContainer _4">
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
@@ -155,12 +155,12 @@ include_once('./modal_medical.php');
                             <p>다리관절, 발목 위 팔과 다리의 혈압비율로 하지동맥협착이나
                                 폐색을 나타내는 지표가 되는 검사</p>
                         </div>
-                        <div class="imageContainer">
+                        <div class="imageContainer _5">
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                     </div>
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer">
+                        <div class="imageContainer _6">
                             <div class="viewDetail" onclick="modalOpen('.item._1')">자세히 보기</div>
                         </div>
                         <div class="method">
