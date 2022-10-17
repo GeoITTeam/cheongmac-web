@@ -11,23 +11,17 @@ include_once('../head.php');
             <li info_div="info_bg_1">
                 <a href="<?=URL_MENU_03?>/02.php">
                     <p>Varicose vein</p>
-                    <h2>하지정맥류</h2>
+                    <h2><?=$MENU_NAME_3_2?></h2>
                 </a>
             </li>
             <br/>
             <li info_div="info_bg_2">
-                <a href="<?=URL_MENU_03?>/04.php">
+                <a href="<?=URL_MENU_03?>/03.php">
                     <p>Atherosclerosis</p>
-                    <h2>동맥 질환</h2>
+                    <h2><?=$MENU_NAME_3_3?></h2>
                 </a>
             </li>
             <br/>
-            <li info_div="info_bg_3">
-                <a href="<?=URL_MENU_03?>/05.php">
-                    <p>Dialysis</p>
-                    <h2>투석 질환</h2>
-                </a>
-            </li>
             <br/>
             <a class="info_play_btn">"우리 몸의 뿌리, 하지정맥류" 전체 영상 <img src="<?=ST_BTN_URL?>/btn_root03_video_play_in.png"></a>
         </ul>
@@ -40,9 +34,6 @@ include_once('../head.php');
     <div class="info_image_bg">
         <div class="info_bg_1 info_bg_wrap" id="info_bg_1"></div>
         <div class="info_bg_2 info_bg_wrap" id="info_bg_2"></div>
-        <div class="info_bg_3 info_bg_wrap" id="info_bg_3"></div>
-        <div class="info_bg_4 info_bg_wrap" id="info_bg_4"></div>
-        <div class="info_bg_5 info_bg_wrap" id="info_bg_5"></div>
     </div>
 </div>
 <div class="info_video_window">

@@ -11,7 +11,7 @@ $MENU_NAME_2_2 = "의료진소개";
 
 $MENU_NAME_3_1 = "진료 분야";
 $MENU_NAME_3_2 = "하지정맥류";
-$MENU_NAME_3_3 = "정맥 질환";
+$MENU_NAME_3_3 = "혈관 질환";
 $MENU_NAME_3_4 = "동맥 질환";
 $MENU_NAME_3_5 = "투석 질환";
 $MENU_NAME_3_6 = "혈관 질환";
