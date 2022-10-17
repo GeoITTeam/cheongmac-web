@@ -210,10 +210,13 @@
 .atherosclerosis .causeTitle { padding-top: 12px; font-size: 18px; font-weight: 500; text-align: start; }
 .atherosclerosis .causeDesc { padding-top: 12px; font-size: 16px; text-align: start; }
 .atherosclerosis .processContainer { position: relative; display: flex; align-items: center; justify-content: center; }
-.atherosclerosis .processContainer::before { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #F5F5F5; z-index: -1; }
+.atherosclerosis .processContainer::before { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #E97633; z-index: -1; }
 .atherosclerosis .processCircle { display: flex; align-items: center; justify-content: center; border-radius: 99px; background-color: #F5F5F5; width: 160px; height: 160px; }
+.atherosclerosis .processCircle._1 { background-color: #ECAE5D; }
+.atherosclerosis .processCircle._2 { background-color: #E97633; }
+.atherosclerosis .processCircle._3 { background-color: #E75026; }
 .atherosclerosis .processCircle:nth-child(2) { margin: 0 100px; }
-.atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #333; }
+.atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #fff; }
 
 
 @media screen and (max-width: 1600px) {
