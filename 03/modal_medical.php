@@ -5,13 +5,13 @@
     .modalMedical { position: fixed; z-index: -10; left: 0; top: 0; width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; opacity: 0; transition: background-color 1s; }
     .modalMedical * { font-family: "Noto Sans KR", Sans-serif !important; }
     .modalMedical h1, .modalMedical h2, .modalMedical h3, .modalMedical p, .modalMedical span { line-height: 130%; word-break: break-word; white-space: pre-line; }
-    .modalMedical .outer { position: relative; max-width: 1320px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
-    .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 80%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
-    .modalMedical .inner::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 60px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.2) 20%, rgba(255, 255, 255, 1) 100%); }
-    .modalMedical .content { order: 1; position: relative; overflow-y: scroll; }
-    .modalMedical .pcModalClose { order: 0; padding: 24px; display: flex; justify-content: flex-end; background-color: #F96E37; }
-    .modalMedical .pcModalCloseBtn { width: 24px; aspect-ratio: 1 / 1; background: url("/images/03/icon_close.svg") no-repeat center center/cover; }
-    .modalMedical .item { display: none; padding: 30px 48px 92px; letter-spacing: -0.02em; gap: 40px; }
+    .modalMedical .outer { position: relative; max-width: 966px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
+    .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 72%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
+    .modalMedical .content { position: relative; overflow-y: scroll; }
+    .modalMedical .modalClose { position: relative; padding-bottom: 36px; display: flex; justify-content: center; }
+    .modalMedical .modalClose::before { content: ''; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); width: calc(100% - ( 48px * 2 )); height: 104px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 80%); }
+    .modalMedical .modalCloseBtn { padding: 10px 72px; font-size: 22px; border-radius: 108px; background-color: #F8642A; color: #FFFFFF; }
+    .modalMedical .item { display: none; padding: 40px 48px 92px; letter-spacing: -0.02em; gap: 40px; }
     .modalMedical .item.view { display: flex; flex-direction: column; }
     .modalMedical .item .title h1 { margin-top: 8px; font-size: 40px; font-weight: 700; }
     .modalMedical .item .title h2 { font-size: 22px; }
@@ -27,7 +27,6 @@
     .modalMedical .item ul li { flex: 1; font-size: 22px; }
     .modalMedical.open { z-index: 10000; opacity: 1; background-color: rgba(0, 0, 0, 0.35); }
     .modalMedical.open .outer { animation: backInUp .6s cubic-bezier(.52, .08, .18, 1) forwards; }
-    .modalMedical .mModalClose { display: none; }
 
     @media screen and (max-width: 1920px) {
         .modalMedical .inner { transform: scale(0.95); }
@@ -45,11 +44,10 @@
         .modalMedical .outer { padding: 0 36px; }
         .modalMedical .inner { max-height: 76%; height: unset; box-shadow: 0 1px 4px rgba(0, 0, 0, .05); border-radius: unset; transform: unset; }
         .modalMedical .inner::after { content: unset; }
-        .modalMedical .mModalClose { order: 2; position: relative; padding-bottom: 24px; display: flex; justify-content: center; }
-        .modalMedical .mModalClose::before { content: ''; position: absolute; bottom: 100%; left: 0; width: 100%; height: 52px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 80%); }
-        .modalMedical .mModalCloseBtn { padding: 8px 40px; font-size: 14px; border-radius: 100px; background-color: #F8642A; color: #FFFFFF; }
-        .modalMedical .pcModalClose { display: none; /* right: 20px; width: 60px; font-size: 32px; */ }
-        .modalMedical .item { padding: 24px 24px 48px 24px; gap: 16px; }
+        .modalMedical .modalClose { padding-bottom: 24px; }
+        .modalMedical .modalClose::before {  width: calc(100% - ( 24px * 2 )); height: 52px; }
+        .modalMedical .modalCloseBtn { padding: 8px 40px; font-size: 14px; }
+        .modalMedical .item { padding: 24px 24px 44px 24px; gap: 16px; }
         .modalMedical .item .title h1 { margin-top: 4px; font-size: 28px; }
         .modalMedical .item .title h2 { font-size: 12px; }
         .modalMedical .item .detail h1 { margin: 16px 0 8px; font-size: 14px; }
@@ -320,11 +318,9 @@
                 </div>
                 <!-- E -- 혈관질환 -->
             </div>
-            <div class="pcModalClose">
-                <button class="pcModalCloseBtn" onclick="modalClose()"></button>
-            </div>
-            <div class="mModalClose">
-                <button class="mModalCloseBtn" onclick="modalClose()">닫기</button>
+
+            <div class="modalClose">
+                <button class="modalCloseBtn" onclick="modalClose()">닫기</button>
             </div>
         </div>
     </div>
