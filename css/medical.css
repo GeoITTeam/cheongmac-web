@@ -93,10 +93,11 @@
  * 05) 진료분야-하지정맥류-하지정맥류의 원인
  * **************************************** */
 .mainCause .description { margin-top: 24px; display: flex; }
-.mainCause .description .item { position: relative; flex: 1; margin-bottom: 12px; display: flex; flex-direction: column; align-items: center; }
+.mainCause .description .item { position: relative; flex: 1; margin-bottom: 12px; padding: 0 1rem; display: flex; flex-direction: column; align-items: center; }
 .mainCause .description .item::after { content: ''; position: absolute; top: 50%; right: 0; transform: translateY(-50%); width: 4px; height: 32%; border-radius: 4px; background-color: #E2E2E2; }
 .mainCause .description .item:last-child::after { content: unset; }
-.mainCause .description .item img { max-width: 160px; width: 100%; }
+.mainCause .description .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
+.mainCause .description .item h1 { margin-top: 28px; }
 .mainCause .description .item p { margin-top: 12px; font-size: 16px; }
 
 
@@ -157,13 +158,22 @@
 /* **************************************** *
  * 10) 진료분야-하지정맥류-하지정맥류 자가 진단
  * **************************************** */
+@keyframes rainDrop { 0% { transform: translate(-50%, -81%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
+@keyframes thunderDrop { 0% { transform: translate(-50%, -74.8%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
 .selfDiagnosis .detail { margin-top: 32px; gap: 4%; }
-.selfDiagnosis .detail .column { flex: 1; }
+.selfDiagnosis .detail .column { flex: 1; position: relative; }
 .selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
 .selfDiagnosis .detail .column:first-child button { padding-left: 32px; position: relative; font-size: 20px; }
 .selfDiagnosis .detail .column:first-child button::before { content: ''; position: absolute; left: 0; top: 54%; transform: translateY(-50%); width: 28px; aspect-ratio: 1 / 1; background: url("/images/03/icon_checkOff.svg") no-repeat center center/cover; }
 .selfDiagnosis .detail .column:first-child button.selfCheck { color: #FF7549; }
 .selfDiagnosis .detail .column:first-child button.selfCheck::before { background: url("/images/03/icon_checkOn.svg") no-repeat center center/cover; }
+.selfDiagnosis .detail img { position: absolute; max-width: 66%; top: 50%; left: 50%; transform: translate(-50%, -50%); transition: all .6s; }
+.selfDiagnosis .detail img:nth-child(1), .selfDiagnosis .detail img:nth-child(3), .selfDiagnosis .detail img:nth-child(4) { z-index: 1; }
+.selfDiagnosis .detail img:nth-child(2), .selfDiagnosis .detail img:nth-child(3), .selfDiagnosis .detail img:nth-child(4) { opacity: 0; }
+.selfDiagnosis .detail img:nth-child(2) { z-index: 2; }
+.selfDiagnosis .detail .weatherRain.active { animation: rainDrop ease 1.6s infinite; }
+.selfDiagnosis .detail .weatherThunder.active { animation: thunderDrop ease 1.6s infinite; }
+
 
 /* **************************************** *
  * 11) 진료분야-하지정맥류-자주하는 질문
@@ -250,7 +260,7 @@
      * **************************************** */
     .mainCause .description .item::after { width: 2px; }
     .mainCause .description .item img { max-width: 120px; }
-    .mainCause .description .item h1 { margin-top: 8px; }
+    .mainCause .description .item h1 { margin-top: 16px; }
     .mainCause .description .item p { margin-top: 12px; font-size: 16px; }
 
 
@@ -333,11 +343,11 @@
      * 05) 진료분야-하지정맥류-하지정맥류의 원인
      * **************************************** */
     .mainCause .description { padding: 0 5%; flex-wrap: wrap; justify-content: space-between; }
-    .mainCause .description .item { margin-bottom: 46px; flex: unset; width: 42%; text-align: left; }
+    .mainCause .description .item { margin-bottom: 46px; padding: 0; flex: unset; width: 42%; text-align: left; }
     .mainCause .description .item::after { content: unset; }
     .mainCause .description .item:last-child { margin-bottom: 0; }
-    .mainCause .description .item h1 { width: 100%; font-size: 20px; }
-    .mainCause .description .item p { text-align: inherit; font-size: 14px; }
+    .mainCause .description .item h1 { padding: 0 8px; width: 100%; font-size: 20px; text-align: left; }
+    .mainCause .description .item p { padding: 0 8px; text-align: inherit; font-size: 14px; }
 
 
     /* **************************************** *
@@ -350,7 +360,7 @@
     .medicalTreatment .description .detail._1 .item img { aspect-ratio: unset; }
     .medicalTreatment .description .detail._3 .column:first-child { flex-direction: column; }
     .medicalTreatment .description .detail._3 .item._1 { width: 70%; }
-    .medicalTreatment .description .detail._3 .item._2 { margin-top: 32px; margin-left: 52%; width: 48%; }
+    .medicalTreatment .description .detail._3 .item._2 { margin-top: 32px; margin-left: 56%; width: 44%; }
     .medicalTreatment .description .detail._3 .item._3 { margin-top: 56px; width: 100%; }
 
 
@@ -385,6 +395,7 @@
     .selfDiagnosis .detail .column:first-child { margin-top: 32px; width: 100%; gap: 16px; }
     .selfDiagnosis .detail .column:first-child button { padding-left: 30px; font-size: 16px; text-align: left; }
     .selfDiagnosis .detail .column:first-child button::before { top: 56%; width: 20px; }
+    .selfDiagnosis .detail .column:last-child { margin-top: 8px; width: 100%; aspect-ratio: 1 / 0.76; overflow: hidden; }
 
 
     /* **************************************** *

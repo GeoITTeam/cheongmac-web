@@ -54,31 +54,36 @@
             </div>
             <div class="description">
                 <div class="item">
-                    <img src="../images/03/icon_family.svg" alt="가족력 이미지">
+<!--                    <img src="../images/03/icon_family.svg" alt="가족력 이미지">-->
+                    <img src="https://source.unsplash.com/300x300/?family" />
                     <h1>가족력</h1>
                     <p>하지정맥류 환자의 70~80%에서
                         유전적 요인이 발견됨</p>
                 </div>
                 <div class="item">
-                    <img src="../images/03/icon_habbit.svg" alt="생활습관 이미지">
+<!--                    <img src="../images/03/icon_habbit.svg" alt="생활습관 이미지">-->
+                    <img src="https://source.unsplash.com/300x300/?habit" />
                     <h1>생활습관</h1>
                     <p>오래 서 있거나 앉아있는 직업군,
                         다리의 압력을 높이는 습관과 패션</p>
                 </div>
                 <div class="item">
-                    <img src="../images/03/icon_elder.svg" alt="노화 이미지">
+<!--                    <img src="../images/03/icon_elder.svg" alt="노화 이미지">-->
+                    <img src="https://source.unsplash.com/300x300/?senior" />
                     <h1>노화</h1>
                     <p>나이가 들면 혈관의 탄력성이
                         떨어지고 판막이 약해짐</p>
                 </div>
                 <div class="item">
-                    <img src="../images/03/icon_preagnant.svg" alt="임신 이미지">
+<!--                    <img src="../images/03/icon_preagnant.svg" alt="임신 이미지">-->
+                    <img src="https://source.unsplash.com/300x300/?pregnancy" />
                     <h1>임신</h1>
                     <p>임신 중 호르몬의 변화 및 높아진
                         복압이 혈액순환을 방해</p>
                 </div>
                 <div class="item">
-                    <img src="../images/03/icon_obesity.svg" alt="비만 이미지">
+<!--                    <img src="../images/03/icon_obesity.svg" alt="비만 이미지">-->
+                    <img src="https://source.unsplash.com/300x300/?obesity" />
                     <h1>비만</h1>
                     <p>다리 혈관이 받게되는 하중이
                         커져 판막이 망가지기 쉬움</p>
@@ -329,7 +334,10 @@
                     <button>종아리가 당기면서 통증이 있다.</button>
                 </div>
                 <div class="column">
-                    <img src="/images/03/temp_18.png" alt="자가진단 상태">
+                    <img src="/images/03/temp_sun.png" class="weatherSun" alt="자가진단 날씨 - 해">
+                    <img src="/images/03/temp_cloud.png" class="weatherCloud" alt="자가진단 날씨 - 구름">
+                    <img src="/images/03/temp_rain.png" class="weatherRain" alt="자가진단 날씨 - 비">
+                    <img src="/images/03/temp_thunder.png" class="weatherThunder" alt="자가진단 날씨 - 번개">
                 </div>
             </div>
         </div>
@@ -408,13 +416,101 @@
     });
 
     /* selfDiagnosis click event */
+    const weatherSun = document.querySelector('.weatherSun');
+    const weatherCloud = document.querySelector('.weatherCloud');
+    const weatherRain = document.querySelector('.weatherRain');
+    const weatherThunder = document.querySelector('.weatherThunder');
+
+    const weatherXVariable = 7;
+    const weatherYVariable = 6.2;
+    const weatherScaleVariable = 0.132;
+
+    const weatherSunStyle = {
+        0: { "id": 0, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
+        1: { "id": 1, "x": `${weatherXVariable * 2}%`, "y": `${weatherYVariable * 2}%`, "scale": `${1 - weatherScaleVariable * 1}`, opacity: 1 },
+        2: { "id": 2, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 2}`, opacity: 1 },
+        3: { "id": 3, "x": `${weatherXVariable * 4}%`, "y": `${weatherYVariable * 4}%`, "scale": `${1 - weatherScaleVariable * 3}`, opacity: 1 },
+        4: { "id": 4, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 4}`, opacity: 1 },
+        5: { "id": 5, "x": `${weatherXVariable}%`, "y": `${weatherYVariable * 2}%`, "scale": `${1 - weatherScaleVariable * 6}`, opacity: 1 },
+        6: { "id": 6, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 }, /* disappear */
+        7: { "id": 7, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        8: { "id": 8, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        9: { "id": 9, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+    }
+
+    const weatherCloudStyle = {
+        0: { "id": 0, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        1: { "id": 1, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        2: { "id": 2, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        3: { "id": 3, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* appear */
+        4: { "id": 4, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
+        5: { "id": 5, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* moveUp */
+        6: { "id": 6, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+        7: { "id": 7, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+        8: { "id": 8, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+        9: { "id": 9, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+    }
+
+    const weatherRainStyle = {
+        0: { "id": 0, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        1: { "id": 1, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        2: { "id": 2, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        3: { "id": 3, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        4: { "id": 4, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        5: { "id": 5, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        6: { "id": 6, "x": `0%`, "y": `${weatherYVariable * 5}%`, "scale": 1, opacity: 1 },
+        7: { "id": 7, "x": `0%`, "y": `-60%`, "scale": 1, opacity: 1 }, /* appear */
+        8: { "id": 8, "x": `0%`, "y": `-60%`, "scale": 1, opacity: 0 }, /* moveDown */
+        9: { "id": 9, "x": `0%`, "y": `-60%`, "scale": 0, opacity: 0 },
+    }
+
+    const weatherThunderStyle = {
+        0: { "id": 0, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        1: { "id": 1, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        2: { "id": 2, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        3: { "id": 3, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        4: { "id": 4, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        5: { "id": 5, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        6: { "id": 6, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        7: { "id": 7, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        8: { "id": 8, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 }, /* appear */
+        9: { "id": 9, "x": `0%`, "y": `-60%`, "scale": 1, opacity: 1 }, /* moveDown */
+    }
+
+
     const question = document.querySelectorAll('.selfDiagnosis button');
     question.forEach((ele) => {
         ele.addEventListener('click', (e) => {
             ele.classList.toggle('selfCheck');
 
-            const selfCheck = document.querySelectorAll('.selfCheck');
-            alert(`자가진단 ${selfCheck.length}개 선택 이벤트 발생.`);
+            const selfCheckLength = document.querySelectorAll('.selfCheck').length;
+            console.log(weatherSunStyle[selfCheckLength]);
+
+
+            if ( selfCheckLength === 7 ) {
+                weatherRain.classList.add('active');
+            } else if ( selfCheckLength === 9 ) {
+                weatherThunder.classList.add('active');
+            } else {
+                weatherRain.classList.remove('active');
+                weatherThunder.classList.remove('active');
+            }
+
+            /* sun */
+            weatherSun.style.transform = `translate(calc(-50% - ${weatherSunStyle[selfCheckLength].x}), calc(-50% - ${weatherSunStyle[selfCheckLength].y})) scale(${weatherSunStyle[selfCheckLength].scale})`;
+            weatherSun.style.opacity = `${weatherSunStyle[selfCheckLength].opacity}`;
+
+            /* cloud */
+            weatherCloud.style.transform = `translate(calc(-50% - ${weatherCloudStyle[selfCheckLength].x}), calc(-50% - ${weatherCloudStyle[selfCheckLength].y})) scale(${weatherCloudStyle[selfCheckLength].scale})`;
+            weatherCloud.style.opacity = `${weatherCloudStyle[selfCheckLength].opacity}`;
+
+            /* rain */
+            weatherRain.style.transform = `translate(calc(-50% - ${weatherRainStyle[selfCheckLength].x}), calc(-50% - ${weatherRainStyle[selfCheckLength].y})) scale(${weatherRainStyle[selfCheckLength].scale})`;
+            weatherRain.style.opacity = `${weatherRainStyle[selfCheckLength].opacity}`;
+
+            /* thunder */
+            weatherThunder.style.transform = `translate(calc(-50% - ${weatherThunderStyle[selfCheckLength].x}), calc(-50% - ${weatherThunderStyle[selfCheckLength].y})) scale(${weatherThunderStyle[selfCheckLength].scale})`;
+            weatherThunder.style.opacity = `${weatherThunderStyle[selfCheckLength].opacity}`;
         });
     });
 
