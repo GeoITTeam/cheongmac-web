@@ -3,7 +3,7 @@
  * File       : medical.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-10-07
+ * Update : 2022-10-19
  *
  * Dependency : 진료분야 스타일
  *
@@ -40,22 +40,21 @@
 .medicalField h1 { font-size: 24px; text-align: center; }
 .medicalField p { font-size: 24px; font-weight: 400; }
 .medicalField b { font-weight: 700; }
+.medicalField a { text-decoration: none; color: inherit; }
 .medicalField img { width: 100%; object-fit: cover; -webkit-user-drag: none; }
-.medicalField button { background: unset; outline: unset; }
+.medicalField button { background: unset; outline: unset; color: inherit; }
 .medicalField button:focus, .medicalField button:active { outline: none; -webkit-tap-highlight-color : transparent !important; }
 .medicalField p { white-space: pre-line; line-height: 120%; text-align: center; }
-.medicalField details { width: 100%; }
-.medicalField summary { outline: none; cursor: pointer; width: 100%; }
 
 
 /* **************************************** *
  * 03) global style
  * **************************************** */
 .mb-72 { margin-bottom: 72px !important; }
-.medicalField { padding: 140px 0; width: 100%; display: flex; flex-direction: column; gap: 220px; align-items: center; color: #333333; /* background-color: rgba(0, 0, 0, 0.1); */ }
+.medicalField { padding: 140px 0; width: 100%; display: flex; flex-direction: column; gap: 220px; align-items: center; color: #333333; }
 .medicalField .m_layout { display: none !important; width: 100%; }
 .medicalField section { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
-.medicalField .content { padding: 40px 0; max-width: 1320px; width: 100%; display: flex; flex-direction: column; align-items: center; /* background-color: rgba(0, 0, 0, 0.1); */ }
+.medicalField .content { padding: 40px 0; max-width: 1320px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 52px; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle h2 { font-size: 14px; }
 .medicalField .mainTitle h1 { margin-top: 16px; font-size: 48px; }
@@ -94,7 +93,6 @@
  * **************************************** */
 .mainCause .description { margin-top: 24px; display: flex; }
 .mainCause .description .item { position: relative; flex: 1; margin-bottom: 12px; padding: 0 1rem; display: flex; flex-direction: column; align-items: center; }
-.mainCause .description .item::after { content: ''; position: absolute; top: 50%; right: 0; transform: translateY(-50%); width: 4px; height: 32%; border-radius: 4px; background-color: #E2E2E2; }
 .mainCause .description .item:last-child::after { content: unset; }
 .mainCause .description .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
 .mainCause .description .item h1 { margin-top: 28px; }
@@ -178,19 +176,69 @@
 /* **************************************** *
  * 11) 진료분야-하지정맥류-자주하는 질문
  * **************************************** */
-.qNa .detail { margin-top: 48px; flex-direction: column; border-top: 4px solid #D9D9D9; }
-.qNa .detail details h3 { position: relative; padding: 16px 24px; border-bottom: 1px solid #BDBDBD; font-size: 20px; }
-.qNa .detail details h3::after { content: ''; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: 28px; aspect-ratio: 2 / 1; background: url("/images/03/icon_chevron.svg") no-repeat center center/cover; transition: all 0.1s; }
-.qNa .detail details[open] h3 { font-weight: 500; }
-.qNa .detail details[open] h3::after  { transform: translateY(-50%) scaleY(-1); }
-.qNa .detail details p { margin: 0; padding: 24px 24px 36px; background-color: #EFEFEF; line-height: 140%; font-size: 18px; }
+@keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+.qNa .description { position: relative; display: flex; justify-content: center; background-color: #F1F2F6; }
+.qNa .description::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
+.qNa .description::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
+.qNa .description .content { margin-bottom: 52px; flex-direction: row; gap: 4%; z-index: 1; }
+.qNa .description .column { flex: 1; display: flex; justify-content: center; align-items: center; }
+.qNa .description .column:first-child { position: relative; justify-content: center; }
+.qNa .description .column:last-child { justify-content: flex-start; }
+.qNa .description .mobileDevice { /* padding: 26px 20px; */ max-width: 375px; width: 100%; aspect-ratio: 1 / 2.1; display: flex; flex-direction: column; border: 15px solid #FFFFFF; background-color: #AFC0CF; filter: drop-shadow( 10px 10px 40px rgba(0, 0, 0, 0.15) ); border-radius: 20px; overflow-y: scroll; }
+.qNa .description .mobileDevice::-webkit-scrollbar { display: none; }
+.qNa .description .mobileDevice svg { cursor: not-allowed; }
+.qNa .description .mobileDevice rect { fill: #333333; }
+.qNa .description .statusBar { padding: 26px 20px 0; display: flex; justify-content: space-between; }
+.qNa .description .statusBar .time { font-size: 15px; font-weight: 500; }
+.qNa .description .statusBar .icons { display: flex; align-items: center; gap: 8px; }
+.qNa .description .menuBar { margin: 8px 0; padding: 0 20px; display: flex; align-items: center; }
+.qNa .description .menuBar .chevronLeft { flex: 1; }
+.qNa .description .menuBar .interlocutor { flex: 2; text-align: center; }
+.qNa .description .menuBar .interlocutor a { display: flex; flex-direction: column; gap: 4px; }
+.qNa .description .menuBar .interlocutor a h1, .qNa .description .menuBar .interlocutor a p { margin-top: 0; text-align: inherit; }
+.qNa .description .menuBar .interlocutor a h1 { font-size: 16px; }
+.qNa .description .menuBar .interlocutor a p { display: flex; justify-content: center; align-items: center; gap: 4px; font-size: 12px; color: #555B62; }
+.qNa .description .menuBar .menus { flex: 1; display: flex; justify-content: flex-end; gap: 20px; }
+.qNa .description .messageArea { padding: 24px 20px 0; flex: 1; overflow-y: scroll; }
+.qNa .description .messageArea::-webkit-scrollbar { display: none; }
+.qNa .description .messageArea .date { margin-bottom: 20px; padding-top: 8px; display: flex; justify-content: center; }
+.qNa .description .messageArea .date .info { padding: 5px 16px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; border-radius: 100px; background-color: rgba(0, 0, 0, .15); font-size: 13px; color: #FFFFFF; cursor: not-allowed; }
+.qNa .description .messageArea .message { margin-bottom: 20px; display: flex; gap: 6px; white-space: pre-line; }
+.qNa .description .messageArea .message .thumbnail { width: 34px; height: 34px; aspect-ratio: 1 / 1; background: url("../images/03/icon_aMessageThumbnail.png") no-repeat center center/cover; }
+.qNa .description .messageArea .message .spinner { display: flex; gap: 5px; }
+.qNa .description .messageArea .message .spinner span { width: 5px; height: 5px; border-radius: 5px; background-color: #555B62; animation: flash ease-in-out 1s infinite; }
+.qNa .description .messageArea .message .spinner span:nth-child(2) { animation-delay: .2s; }
+.qNa .description .messageArea .message .spinner span:nth-child(3) { animation-delay: .4s; }
+.qNa .description .messageArea .message .item { flex: unset; padding: 0 10% 0 0; display: flex; flex-direction: column; gap: 6px; }
+.qNa .description .messageArea .message .item .name { font-size: 11px; color: #555B62; }
+.qNa .description .messageArea .message .item .txt { position: relative; padding: 16px; display: flex; flex-direction: column; background-color: #FFFFFF; border-radius: 10px; }
+.qNa .description .messageArea .message .item .txt::before { content: ''; position: absolute; top: 4px; width: 16px; height: 13px; }
+.qNa .description .messageArea .message .item .txt img { margin-bottom: 8px; }
+.qNa .description .messageArea .message .item .txt p { margin: 0; font-size: 14px; }
+.qNa .description .messageArea .message .item .txt .answer { display: flex; }
+.qNa .description .messageArea .message.q { flex-direction: row-reverse; }
+.qNa .description .messageArea .message.q .item { padding: 0 4px 0 23%; align-items: flex-end; gap: 6px; }
+.qNa .description .messageArea .message.q .thumbnail, .qNa .description .messageArea .message.q .item .name { display: none; }
+.qNa .description .messageArea .message.q .item .txt { padding: 7px 16px; background-color: #FFE942; }
+.qNa .description .messageArea .message.q .item .txt::before { right: -4px; background: url("../images/03/icon_labelRight.svg") no-repeat center center/cover; }
+.qNa .description .messageArea .message.q .item .txt p { text-align: right; }
+.qNa .description .messageArea .message.a .item .txt::before { left: -4px; background: url("../images/03/icon_labelLeft.svg") no-repeat center center/cover; }
+.qNa .description .messageArea .initAnswer { display: none; }
+.qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
+.qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
+.qNa .description .qNaList.pc li { padding: 16px 32px; display: flex; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
+.qNa .description .qNaList.pc li span { width: 24px; height: 24px; background: url("../images/03/icon_checkBoxOff.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li:hover { background-color: #F7F7F7; }
+.qNa .description .qNaList.pc li:hover span { background: url("../images/03/icon_checkBoxOn.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li p { margin: 0; }
+.qNa .description .qNaList.m { display: none; }
 
 
 /* **************************************** *
  * 12) 진료분야-혈관질환-공통
  * **************************************** */
 .collapsedContentContainer { position: relative; display: flex; flex-wrap: nowrap; align-items: flex-start; }
-.collapsedContentContainer img { width: 55%; aspect-ratio: 1.45 / 1; object-fit: cover; }
+.collapsedContentContainer img { width: 55%; aspect-ratio: 1.45 / 1; }
 .collapsedContentContainer img:last-child { margin-top: 10%; position: relative; right: 10%; }
 
 
@@ -216,7 +264,7 @@
 /* **************************************** *
  * 14) 진료분야-동맥경화란
  * **************************************** */
-.atherosclerosis .causeImage { width: 426px; height: 260px; object-fit: cover; }
+.atherosclerosis .causeImage { width: 426px; height: 260px; }
 .atherosclerosis .causeTitle { padding-top: 12px; font-size: 18px; font-weight: 500; text-align: start; }
 .atherosclerosis .causeDesc { padding-top: 12px; font-size: 16px; text-align: start; }
 .atherosclerosis .processContainer { position: relative; display: flex; align-items: center; justify-content: center; }
@@ -258,7 +306,6 @@
     /* **************************************** *
      * 05) 진료분야-하지정맥류-하지정맥류의 원인
      * **************************************** */
-    .mainCause .description .item::after { width: 2px; }
     .mainCause .description .item img { max-width: 120px; }
     .mainCause .description .item h1 { margin-top: 16px; }
     .mainCause .description .item p { margin-top: 12px; font-size: 16px; }
@@ -282,18 +329,6 @@
      * **************************************** */
     .selfDiagnosis .detail .column:first-child button { font-size: 19px; }
 
-    /* **************************************** *
-     * 11) 진료분야-하지정맥류-자주하는 질문
-     * **************************************** */
-    .qNa .detail details h3 { font-size: 18px; }
-    .qNa .detail details h3::after { width: 20px; }
-    .qNa .detail details p { font-size: 16px; }
-}
-
-@media screen and (max-width: 1440px) {
-}
-
-@media screen and (max-width: 1280px) {
 }
 
 @media screen and (max-width: 1140px) {
@@ -344,7 +379,6 @@
      * **************************************** */
     .mainCause .description { padding: 0 5%; flex-wrap: wrap; justify-content: space-between; }
     .mainCause .description .item { margin-bottom: 46px; padding: 0; flex: unset; width: 42%; text-align: left; }
-    .mainCause .description .item::after { content: unset; }
     .mainCause .description .item:last-child { margin-bottom: 0; }
     .mainCause .description .item h1 { padding: 0 8px; width: 100%; font-size: 20px; text-align: left; }
     .mainCause .description .item p { padding: 0 8px; text-align: inherit; font-size: 14px; }
@@ -401,10 +435,16 @@
     /* **************************************** *
      * 11) 진료분야-하지정맥류-자주하는 질문
      * **************************************** */
-    .qNa .detail { margin-top: 0; }
-    .qNa .detail details h3 { padding: 16px 52px 16px 12px; line-height: 120%; font-size: 14px; }
-    .qNa .detail details h3::after { width: 14px; }
-    .qNa .detail details p { padding: 16px; font-size: 14px; }
+    .qNa .description::after { content: unset; }
+    .qNa .description .content { padding: 0 20px 28px; flex-direction: column; }
+    .qNa .description .column:first-child { flex-direction: column; width: 100%; }
+    .qNa .description .column:last-child { display: none; }
+    .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
+    .qNa .description .statusBar { padding: 16px 20px 0; }
+    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 20px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
+    .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
+    .qNa .description .qNaList.m li p { margin: 0; }
+    .qNa .description .qNaList.m li:active p { font-weight: 600; }
 }
 
 @media screen and (max-width: 768px) {
@@ -431,7 +471,7 @@
      * 14) 진료분야-동맥경화란
      * **************************************** */
     .atherosclerosis .atherosclerosis_slide { margin-bottom: 80px; }
-    .atherosclerosis .causeImage { width: 246px; height: 178px; object-fit: cover; }
+    .atherosclerosis .causeImage { width: 246px; height: 178px; }
     .atherosclerosis .causeTitle { font-weight: 400; text-align: center; margin-right: 12px; } /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
     .atherosclerosis .causeDesc { text-align: center; margin-right: 12px; }  /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
     .atherosclerosis .processContainer { position: relative; display: flex; align-items: center; justify-content: center; }
