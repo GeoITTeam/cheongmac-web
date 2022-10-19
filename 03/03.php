@@ -194,7 +194,7 @@ include_once('./modal_medical.php');
             <div class="mainTitle">
                 <h2>Q&A</h2>
                 <h1>자주하는 질문</h1>
-                <p>하지정맥류와 관련해 궁금하고 걱정되는 고민들</p>
+                <p>혈관질환과 관련해 궁금하고 걱정되는 고민들</p>
             </div>
         </div>
         <div class="detail">
