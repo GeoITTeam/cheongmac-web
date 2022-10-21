@@ -5,16 +5,17 @@
  * Update : 2022-10-21
  *
  * SUMMARY:
- * 00) init
- * 01) swiper slide
- * 02) varicoseVein type change
- * 03) varicoseVein selfDiagnosis
- * 04) common Q&A
+ * 01) init
+ * 02) swiper slide
+ * 03) varicoseVein type change
+ * 04) varicoseVein cause width (desktop only)
+ * 05) varicoseVein selfDiagnosis
+ * 06) common Q&A
  */
 
 
 /* **************************************** *
- * 00) init
+ * 01) init
  * **************************************** */
 /* path 체크 및 data set */
 let path = window.location.pathname;
@@ -92,7 +93,7 @@ setTimeout(() => {
 
 
 /* **************************************** *
- * 01) swiper slide
+ * 02) swiper slide
  * **************************************** */
 const nonSurgerySlide = document.querySelector('.nonSurgery');
 const equipmentSlide = document.querySelector('.equipment');
@@ -154,7 +155,7 @@ if ( atherosclerosisSlide ) {
 
 
 /* **************************************** *
- * 02) varicoseVein type change event
+ * 03) varicoseVein type change event
  * **************************************** */
 const typeSelectorObj = document.querySelectorAll('.varicoseVein button');
 if ( typeSelectorObj ) {
@@ -178,7 +179,22 @@ if ( typeSelectorObj ) {
 
 
 /* **************************************** *
- * 03) varicoseVein selfDiagnosis
+ * 04) varicoseVein cause width (desktop only)
+ * **************************************** */
+const cause = document.querySelectorAll('.mainCause .item');
+const deviceWidth = window.innerWidth;
+if ( cause && deviceWidth > 1140 ) {
+  let width_array = $(cause).map(function () {
+    return $(this).width();
+  }).get();
+
+  let max_width = Math.max.apply(Math, width_array);
+  $(cause).width(max_width);
+}
+
+
+/* **************************************** *
+ * 05) varicoseVein selfDiagnosis
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -276,7 +292,7 @@ if ( question ) {
 
 
 /* **************************************** *
- * 04) common Q&A
+ * 06) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');

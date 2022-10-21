@@ -3,7 +3,7 @@
  * File       : medical.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-10-19
+ * Update : 2022-10-21
  *
  * Dependency : 진료분야 스타일
  *
@@ -44,7 +44,7 @@
 .medicalField img { width: 100%; object-fit: cover; -webkit-user-drag: none; }
 .medicalField button { background: unset; outline: unset; color: inherit; }
 .medicalField button:focus, .medicalField button:active { outline: none; -webkit-tap-highlight-color : transparent !important; }
-.medicalField p { white-space: pre-line; line-height: 120%; text-align: center; }
+.medicalField p { white-space: pre-line; line-height: 130%; text-align: center; }
 
 
 /* **************************************** *
@@ -60,6 +60,7 @@
 .medicalField .mainTitle h1 { margin-top: 16px; font-size: 48px; }
 .medicalField .mainTitle p { margin-top: 24px; }
 .medicalField .description { width: 100%; }
+.medicalField .description .inner { padding: 0 110px; flex: 1; }
 .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .medicalField .subTitle h1 { font-size: 32px; }
 .medicalField .subTitle p { max-width: 60%; text-align: left; }
@@ -92,11 +93,14 @@
  * 05) 진료분야-하지정맥류-하지정맥류의 원인
  * **************************************** */
 .mainCause .description { margin-top: 24px; display: flex; }
-.mainCause .description .item { position: relative; flex: 1; margin-bottom: 12px; padding: 0 1rem; display: flex; flex-direction: column; align-items: center; }
-.mainCause .description .item:last-child::after { content: unset; }
-.mainCause .description .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
-.mainCause .description .item h1 { margin-top: 28px; }
-.mainCause .description .item p { margin-top: 12px; font-size: 16px; }
+.mainCause .description .inner { display: flex; flex-direction: column; align-items: center; gap: 48px; }
+.mainCause .description .inner .row { display: flex; justify-content: space-between; gap: 10rem; }
+.mainCause .description .inner .row .rowInnerLine { display: flex; justify-content: space-between; gap: 10rem; }
+.mainCause .description .inner .row .item { position: relative; display: flex; flex-direction: column; align-items: center; }
+.mainCause .description .inner .row .item:last-child::after { content: unset; }
+.mainCause .description .inner .row .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
+.mainCause .description .inner .row .item h1 { margin-top: 28px; }
+.mainCause .description .inner .row .item p { margin-top: 12px; font-size: 16px; }
 
 
 /* **************************************** *
@@ -306,9 +310,9 @@
     /* **************************************** *
      * 05) 진료분야-하지정맥류-하지정맥류의 원인
      * **************************************** */
-    .mainCause .description .item img { max-width: 120px; }
-    .mainCause .description .item h1 { margin-top: 16px; }
-    .mainCause .description .item p { margin-top: 12px; font-size: 16px; }
+    .mainCause .description .inner .row .item img { max-width: 120px; }
+    .mainCause .description .inner .row .item h1 { margin-top: 16px; }
+    .mainCause .description .inner .row .item p { margin-top: 12px; font-size: 16px; }
 
 
     /* **************************************** *
@@ -350,6 +354,7 @@
     .medicalField .mainTitle h2 { font-size: 12px; }
     .medicalField .mainTitle h1 { margin-top: 6px; font-size: 32px; }
     .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
+    .medicalField .description .inner { padding: 0; width: 100%; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
     .medicalField .subTitle p { margin-top: 16px; max-width: unset; }
@@ -377,11 +382,15 @@
     /* **************************************** *
      * 05) 진료분야-하지정맥류-하지정맥류의 원인
      * **************************************** */
-    .mainCause .description { padding: 0 5%; flex-wrap: wrap; justify-content: space-between; }
-    .mainCause .description .item { margin-bottom: 46px; padding: 0; flex: unset; width: 42%; text-align: left; }
-    .mainCause .description .item:last-child { margin-bottom: 0; }
-    .mainCause .description .item h1 { padding: 0 8px; width: 100%; font-size: 20px; text-align: left; }
-    .mainCause .description .item p { padding: 0 8px; text-align: inherit; font-size: 14px; }
+    .mainCause .description { flex-wrap: wrap; justify-content: space-between; }
+    .mainCause .description .inner .row { gap: 48px; flex-wrap: wrap; }
+    .mainCause .description .inner .row .rowInnerLine { gap: 1rem; justify-content: space-around; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize { flex: 1; justify-content: center; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item { flex: 1; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item img { max-width: 160px; }
+    .mainCause .description .inner .row .item { flex: 1; text-align: left; }
+    .mainCause .description .inner .row .item h1 { width: 100%; font-size: 20px; }
+    .mainCause .description .inner .row .item p { font-size: 14px; }
 
 
     /* **************************************** *
@@ -440,7 +449,7 @@
     .qNa .description .column:last-child { display: none; }
     .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
-    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 24px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
+    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
     .qNa .description .qNaList.m li p { margin: 0; }
     .qNa .description .qNaList.m li:active p { font-weight: 600; }
