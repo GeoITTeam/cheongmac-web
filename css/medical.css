@@ -435,13 +435,12 @@
     /* **************************************** *
      * 11) 진료분야-하지정맥류-자주하는 질문
      * **************************************** */
-    .qNa .description::after { content: unset; }
     .qNa .description .content { padding: 0 20px 28px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
     .qNa .description .column:last-child { display: none; }
     .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
-    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 20px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
+    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 24px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
     .qNa .description .qNaList.m li p { margin: 0; }
     .qNa .description .qNaList.m li:active p { font-weight: 600; }
