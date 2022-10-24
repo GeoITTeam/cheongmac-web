@@ -1,7 +1,6 @@
 <section class="bgGray">
     <div class="content">
         <div class="mainTitle">
-            <h2>Dialysis</h2>
             <h1>투석이란?</h1>
             <p>콩팥 기능이 저하되거나 없는 상태가 되어 발생한
                 체내 노폐물과 과잉수분을 제거해야 하는 질환입니다.</p>

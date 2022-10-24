@@ -1,7 +1,6 @@
 <section class="medicalTreatment">
     <div class="content">
         <div class="mainTitle">
-            <h2>Medical Treatment</h2>
             <h1>하지정맥류 치료법</h1>
             <p>하지정맥류 치료법은 크게 증상 완화를 위한 치료와 근본 문제 해결을 위한 수술로 나뉩니다.
                 청맥병원은 하지정맥류 진단의 기본이 되는 혈관 초음파 검사를 통해 '환자 맞춤형 치료'를 시행합니다.</p>
@@ -16,7 +15,7 @@
                 </div>
                 <!-- 보존적 치료 -->
                 <div class="row _0 active">
-                    <div class="subTitle">
+                    <div class="subTitle alignCenter">
                         <h1>보존적 치료</h1>
                         <p>수술 치료를 받기 어려운 상황(임신/기저질환)에 진행됩니다.</p>
                     </div>
@@ -42,7 +41,7 @@
                 </div>
                 <!-- 수술 치료 -->
                 <div class="row _1 active">
-                    <div class="subTitle">
+                    <div class="subTitle alignCenter">
                         <h1>수술 치료</h1>
                         <p>문제 혈관을 제거하는 가장 근본적인 치료법</p>
                     </div>
@@ -58,7 +57,7 @@
                 </div>
                 <!-- 열 치료 -->
                 <div class="row _2 active">
-                    <div class="subTitle">
+                    <div class="subTitle alignCenter">
                         <h1>열 치료</h1>
                         <p>혈관 직접 제거 대신 혈관 안에서 열에너지로 역류를 막는 방식</p>
                     </div>
@@ -79,7 +78,7 @@
                 </div>
                 <!-- 비열 치료 -->
                 <div class="row _3 active">
-                    <div class="subTitle">
+                    <div class="subTitle alignCenter">
                         <h1>비열 치료</h1>
                         <p>인체 사용 가능한 의료용 접착제로 문제 혈관을 폐쇄하는 방식</p>
                     </div>

@@ -1,11 +1,9 @@
 <section class="surgeryComparison">
     <div class="content">
         <div class="mainTitle">
-            <h2>Surgery Comparison</h2>
             <h1>수술적 방법 비교</h1>
             <p>하지정맥류의 수술적 방법에는 다양한 방식이 있습니다.
-                청맥병원은 각 방법에 따른 장,단점에 대해 상세히 안내드린 이후 환자와 의료진 모두 만족할 수 있는
-                방법을 권해드리고 있습니다.</p>
+                청맥병원은 각 방법에 따른 장,단점에 대해 상세히 안내드린 이후 환자와 의료진 모두 만족할 수 있는 방법을 권해드리고 있습니다.</p>
         </div>
         <div class="description">
             <div class="inner">
