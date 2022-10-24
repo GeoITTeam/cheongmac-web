@@ -1,7 +1,6 @@
 <section class="atherosclerosis">
     <div class="content">
         <div class="mainTitle">
-            <h2>Atherosclerosis</h2>
             <h1>동맥경화란?</h1>
             <p>혈관 내벽에 생성되어 점차 혈관을 좁아지게 하는 것으로 혈관이 있는
                 모든 곳에 발병 가능성이 있는 질환입니다.</p>

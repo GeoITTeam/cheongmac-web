@@ -1,10 +1,8 @@
 <section class="mainCause">
     <div class="content">
         <div class="mainTitle">
-            <h2>Main Cause</h2>
             <h1>하지정맥류의 원인</h1>
-            <p>하지정맥류는 선천적인 영향도 있지만 호르몬,생활습관 등 후천적으로도 나타날 수 있습니다.
-                하지정맥류의 주요 원인은 다음과 같습니다.</p>
+            <p>하지정맥류는 선천적인 영향도 있지만 호르몬, 생활습관 등 후천적으로도 나타날 수 있습니다.</p>
         </div>
         <div class="description">
             <div class="inner">
@@ -12,9 +10,11 @@
                     <div class="rowInnerLine mobileLgSize">
                         <div class="item">
                             <img src="https://source.unsplash.com/300x300/?family" alt="원인-가족력" />
-                            <h1>가족력</h1>
-                            <p>하지정맥류 환자의 70~80%에서
-                                유전적 요인이 발견됨</p>
+                            <div>
+                                <h1>가족력</h1>
+                                <p>하지정맥류 환자의 70~80%에서
+                                    유전적 요인이 발견됨</p>
+                            </div>
                         </div>
                     </div>
                     <div class="rowInnerLine">

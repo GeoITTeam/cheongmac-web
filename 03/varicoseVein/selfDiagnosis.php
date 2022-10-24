@@ -1,7 +1,6 @@
 <section class="selfDiagnosis">
     <div class="content">
         <div class="mainTitle">
-            <h2>Self-Diagnosis</h2>
             <h1>하지정맥류 자가 진단</h1>
         </div>
         <div class="detail">

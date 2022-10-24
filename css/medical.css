@@ -38,7 +38,7 @@
 .medicalField * { font-family: "Noto Sans KR", Sans-serif !important; }
 .medicalField h1, .medicalField h2, .medicalField h3, .medicalField h4, .medicalField p, .medicalField b { line-height: 1; }
 .medicalField h1, .medicalField h2 { font-weight: 500; }
-.medicalField h1 { font-size: 24px; text-align: center; }
+.medicalField h1 { font-size: 24px; }
 .medicalField p { font-size: 24px; font-weight: 400; }
 .medicalField b { font-weight: 700; }
 .medicalField a { text-decoration: none; color: inherit; }
@@ -55,16 +55,17 @@
 .medicalField { padding: 140px 0; width: 100%; display: flex; flex-direction: column; gap: 220px; align-items: center; color: #333333; }
 .medicalField .m_layout { display: none !important; width: 100%; }
 .medicalField section { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
-.medicalField .content { padding: 40px 0; max-width: 1320px; width: 100%; display: flex; flex-direction: column; align-items: center; }
-.medicalField .mainTitle { margin-bottom: 52px; display: flex; flex-direction: column; align-items: center; }
+.medicalField .content { padding: 40px 0; max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
+.medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; gap: 4%; }
 .medicalField .mainTitle h2 { font-size: 14px; }
-.medicalField .mainTitle h1 { margin-top: 16px; font-size: 48px; }
-.medicalField .mainTitle p { margin-top: 24px; }
+.medicalField .mainTitle h1 { font-size: 48px; }
+.medicalField .mainTitle p { flex: 1; text-align: left; word-break: break-word; }
 .medicalField .description { width: 100%; }
 .medicalField .description .inner { padding: 0 110px; width: 100%; }
 .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .medicalField .subTitle h1 { font-size: 32px; }
 .medicalField .subTitle p { max-width: 60%; text-align: left; }
+.medicalField .subTitle.alignCenter { margin: 100px 0 60px; flex-direction: column; text-align: center; gap: 12px; }
 .medicalField .detail { display: flex; width: 100%; }
 .medicalField .detail .item { flex: 1; }
 .medicalField .detail h1 { margin-top: 16px; font-size: 20px; text-align: left; }
@@ -97,6 +98,7 @@
 .mainCause .description .inner { display: flex; flex-direction: column; align-items: center; gap: 48px; }
 .mainCause .description .inner .row { display: flex; justify-content: space-between; gap: 10rem; }
 .mainCause .description .inner .row .rowInnerLine { display: flex; justify-content: space-between; gap: 10rem; }
+.mainCause .description .inner .row .rowInnerLine.mobileLgSize .item div { text-align: center; }
 .mainCause .description .inner .row .item { position: relative; display: flex; flex-direction: column; align-items: center; }
 .mainCause .description .inner .row .item:last-child::after { content: unset; }
 .mainCause .description .inner .row .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
@@ -131,7 +133,7 @@
  * 08) 진료분야-하지정맥류-병원슬로건
  * **************************************** */
 .slogan { width: 100%; overflow: hidden; background: url("/images/03/temp_11.png"); background-size: cover; background-repeat: no-repeat; background-attachment: fixed; background-position: 100% 100%; }
-.slogan .messageBox { position: relative; padding: 146px 0; color: #FFFFFF; z-index: 1; }
+.slogan .messageBox { position: relative; padding: 300px 0; color: #FFFFFF; z-index: 1; }
 .slogan .messageBox h1 { font-size: 48px; }
 .slogan .messageBox p { margin-top: 32px; font-size: 24px; }
 .slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); }
@@ -150,7 +152,7 @@
  * **************************************** */
 .differenceOfCheongmac { padding-bottom: 80px; background-color: #F5F5F5; }
 .differenceOfCheongmac::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 26%; background-color: #FFFFFF; }
-.differenceOfCheongmac .detail { margin-top: 120px; width: 100%; display: flex; gap: 5%; }
+.differenceOfCheongmac .detail { margin-top: 80px; width: 100%; display: flex; gap: 5%; }
 .differenceOfCheongmac .detail .column { flex: 1; display: flex; flex-direction: column; gap: 80px; }
 .differenceOfCheongmac .detail .column:nth-child(2) { margin-top: 120px; }
 .differenceOfCheongmac .detail .column:nth-child(3) { margin-top: 52px; }
@@ -280,6 +282,18 @@
 .atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #fff; }
 
 
+@media screen and (max-width: 1920px) {
+    /* **************************************** *
+     * 08) 진료분야-하지정맥류-병원슬로건
+     * **************************************** */
+    .slogan .messageBox { padding: 240px 0; }
+
+    /* **************************************** *
+     * 10) 진료분야-하지정맥류-청맥병원의 다른 점
+     * **************************************** */
+    .differenceOfCheongmac .detail { margin-top: 60px; }
+}
+
 @media screen and (max-width: 1600px) {
     /* **************************************** *
      * 02) reset
@@ -291,12 +305,14 @@
     /* **************************************** *
      * 03) global style
      * **************************************** */
-    .medicalField { padding: 100px 0; }
-    .medicalField .content { max-width: 1140px; padding: 28px 0; }
+    .medicalField { padding: 100px 0; gap: 180px; }
+    .medicalField .content { max-width: 1080px; padding: 28px 0; }
     .medicalField .mainTitle { margin-bottom: 32px; }
     .medicalField .mainTitle h1 { font-size: 41px; }
     .medicalField .subTitle { margin: 112px 0; }
     .medicalField .subTitle h1 { font-size: 27px; }
+    .medicalField .subTitle.alignCenter { margin: 80px 0 52px; }
+    .medicalField .subTitle.alignCenter p { max-width: unset; }
 
 
     /* **************************************** *
@@ -317,8 +333,15 @@
 
 
     /* **************************************** *
+     * 06) 진료분야-하지정맥류-하지정맥류 치료법
+     * **************************************** */
+    .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 20px; }
+
+
+    /* **************************************** *
      * 08) 진료분야-하지정맥류-병원슬로건
      * **************************************** */
+    .slogan .messageBox { padding: 192px 0; }
     .slogan .messageBox h1 { font-size: 42px; }
     .slogan .messageBox p { font-size: 22px; }
 
@@ -328,6 +351,14 @@
      * **************************************** */
     .selfDiagnosis .detail .column:first-child button { font-size: 19px; }
 
+}
+
+@media screen and (max-width: 1280px) {
+    /* **************************************** *
+     * 03) global style
+     * **************************************** */
+    .medicalField { gap: 80px; }
+    .medicalField .content { max-width: 920px; }
 }
 
 @media screen and (max-width: 1140px) {
@@ -341,14 +372,14 @@
     /* **************************************** *
      * 03) global style
      * **************************************** */
-    .medicalField { padding: 100px 0; gap: 100px; }
+    .medicalField { gap: 100px; }
     .medicalField .pc_layout { display: none !important; }
     .medicalField .m_layout { display: block !important; }
     .medicalField .content { max-width: 768px; padding: 24px 20px; }
-    .medicalField .mainTitle { margin-bottom: 24px; }
+    .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
     .medicalField .mainTitle h2 { font-size: 12px; }
-    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 32px; }
-    .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
+    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 32px; text-align: center; }
+    .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; text-align: center; }
     .medicalField .description .inner { padding: 0; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
@@ -380,12 +411,13 @@
     .mainCause .description { flex-wrap: wrap; justify-content: space-between; }
     .mainCause .description .inner .row { gap: 48px; flex-wrap: wrap; }
     .mainCause .description .inner .row .rowInnerLine { gap: 1rem; justify-content: space-around; }
-    .mainCause .description .inner .row .rowInnerLine.mobileLgSize { flex: 1; justify-content: center; }
-    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item { flex: 1; }
-    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item img { max-width: 160px; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize { flex: 1; padding: 0 5%; justify-content: center; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item { flex-direction: row; gap: 24px; }
+    .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item div h1, .mainCause .description .inner .row .rowInnerLine.mobileLgSize .item div p { text-align: left; }
     .mainCause .description .inner .row .item { flex: 1; text-align: left; }
-    .mainCause .description .inner .row .item h1 { width: 100%; font-size: 20px; }
+    .mainCause .description .inner .row .item h1 { width: 100%; text-align: center; font-size: 20px; }
     .mainCause .description .inner .row .item p { font-size: 14px; }
+
 
     /* **************************************** *
      * 06) 진료분야-하지정맥류-하지정맥류 치료법
@@ -406,7 +438,7 @@
      * 08) 진료분야-하지정맥류-병원슬로건
      * **************************************** */
     .slogan .messageBox { padding: 96px 0; }
-    .slogan .messageBox h1 { font-size: 20px; }
+    .slogan .messageBox h1 { text-align: center; font-size: 20px; }
     .slogan .messageBox p { margin-top: 28px; font-size: 16px; }
 
 

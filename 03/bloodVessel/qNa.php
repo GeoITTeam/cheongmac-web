@@ -1,8 +1,7 @@
 <section class="qNa">
     <div class="content">
         <div class="mainTitle">
-            <h2>Q&A</h2>
-            <h1>자주하는 질문</h1>
+            <h1>자주하는 질문 TOP5</h1>
             <p>혈관질환과 관련해 궁금하고 걱정되는 고민들</p>
         </div>
     </div>

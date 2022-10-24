@@ -1,11 +1,8 @@
 <section class="varicoseVein">
     <div class="content">
         <div class="mainTitle">
-            <h2>Varicose Vein</h2>
             <h1>하지정맥류란?</h1>
-            <p>하지정맥류는 판막 손상으로 인해 심장방향
-                으로 가야 할 혈액이 다리 쪽으로 역류해
-                발생하는 혈관질환 입니다.</p>
+            <p>하지정맥류는 판막 손상으로 인해 심장방향으로 가야 할 혈액이 다리 쪽으로 역류해 발생하는 혈관질환입니다.</p>
         </div>
     </div>
     <div class="m_layout">

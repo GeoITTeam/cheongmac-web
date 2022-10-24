@@ -6,18 +6,22 @@
  *
  * SUMMARY:
  * 01) init
- * 02) varicoseVein type change
- * 03) varicoseVein cause width (desktop only)
- * 04) varicoseVein treatment tab change
- * 05) varicoseVein selfDiagnosis
- * 06) common Q&A
- * 07) swiper slide
+ * 02) global main title width (desktop only)
+ * 03) varicoseVein type change
+ * 04) varicoseVein cause width (desktop only)
+ * 05) varicoseVein treatment tab change
+ * 06) varicoseVein selfDiagnosis
+ * 07) common Q&A
+ * 08) swiper slide
  */
 
 
 /* **************************************** *
  * 01) init
  * **************************************** */
+/* device width */
+const deviceWidth = window.innerWidth;
+
 /* path 체크 및 data set */
 let path = window.location.pathname;
 path = path.split('.')[0].slice(-2);
@@ -101,7 +105,21 @@ setTimeout(()=>{
 
 
 /* **************************************** *
- * 02) varicoseVein type change event
+ * 02) global main title width (desktop only)
+ * **************************************** */
+const mainTitle = document.querySelectorAll('.medicalField .mainTitle h1');
+if ( mainTitle && deviceWidth > 1140 ) {
+  let width_array = $(mainTitle).map(function () {
+    return $(this).width();
+  }).get();
+
+  let max_width = Math.max.apply(Math, width_array);
+  $(mainTitle).width(max_width);
+}
+
+
+/* **************************************** *
+ * 03) varicoseVein type change event
  * **************************************** */
 const typeSelectorObj = document.querySelectorAll('.varicoseVein button');
 if ( typeSelectorObj ) {
@@ -125,10 +143,9 @@ if ( typeSelectorObj ) {
 
 
 /* **************************************** *
- * 03) varicoseVein cause width (desktop only)
+ * 04) varicoseVein cause width (desktop only)
  * **************************************** */
 const cause = document.querySelectorAll('.mainCause .item');
-const deviceWidth = window.innerWidth;
 if ( cause && deviceWidth > 1140 ) {
   let width_array = $(cause).map(function () {
     return $(this).width();
@@ -140,7 +157,7 @@ if ( cause && deviceWidth > 1140 ) {
 
 
 /* **************************************** *
- * 04) varicoseVein treatment tab change
+ * 05) varicoseVein treatment tab change
  * **************************************** */
 const tabSelect = (selectedIndex) => {
   $('.medicalTreatment .slideTab button').removeClass('active');
@@ -150,7 +167,7 @@ const tabSelect = (selectedIndex) => {
 
 
 /* **************************************** *
- * 05) varicoseVein selfDiagnosis
+ * 06) varicoseVein selfDiagnosis
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -248,7 +265,7 @@ if ( question ) {
 
 
 /* **************************************** *
- * 06) common Q&A
+ * 07) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -406,7 +423,7 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 07) swiper slide
+ * 08) swiper slide
  * **************************************** */
 const equipmentSlide = document.querySelector('.equipment');
 const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
