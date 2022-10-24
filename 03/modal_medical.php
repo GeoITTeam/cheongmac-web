@@ -8,7 +8,7 @@
     .modalMedical .outer { position: relative; max-width: 966px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
     .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 72%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
     .modalMedical .content { position: relative; overflow-y: scroll; }
-    .modalMedical .modalClose { position: relative; padding-bottom: 32px; display: flex; justify-content: center; }
+    .modalMedical .modalClose { position: relative; padding-bottom: 36px; display: flex; justify-content: center; }
     .modalMedical .modalClose::before { content: ''; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); width: calc(100% - ( 48px * 2 )); height: 104px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 80%); }
     .modalMedical .modalCloseBtn { padding: 10px 72px; font-size: 22px; border-radius: 108px; background-color: #F8642A; color: #FFFFFF; }
     .modalMedical .item { display: none; padding: 40px 48px 92px; letter-spacing: -0.02em; gap: 40px; }
@@ -65,7 +65,173 @@
         <div class="inner">
             <div class="content">
                 <!-- S -- 하지정맥류 -->
+                <!-- 정맥순환 개선제 -->
+                <div class="item modalVenousCirculation">
+                    <div class="title">
+                        <h2>경미한 증상을 위한 보조수단</h2>
+                        <h1>정맥순환 개선제</h1>
+                    </div>
+                    <div class="detail">
+                        <p>다리 저림, 붓기 등 하지정맥류 증상은 있으나 초음파상 이상이 없는 경우
+                            <span class="orangeColor">* 증상이 경미할 때</span> 이를 완화시키고 <span class="orangeColor">진행 속도를 늦추기 위한 보조 수단</span>입니다.
+                            하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
+                    </div>
+                    <img src="/images/03/temp_20.png" alt="temp" />
+                </div>
+
+                <!-- 의료용 압박스타킹 -->
+                <div class="item modalCompression">
+                    <div class="title">
+                        <h2>경미한 증상을 위한 보조수단</h2>
+                        <h1>의료용 압박스타킹</h1>
+                    </div>
+                    <div class="detail">
+                        <p>하지정맥류 진단을 받고 당장 수술받기 어려운 경우(기저질환 / 임신중 / 임신계획)
+                            <span class="orangeColor">* 증상이 경미할 때</span> 이를 완화시키고 <span class="orangeColor">진행 속도를 늦추기 위한 보조 수단</span>입니다.
+                            하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
+                    </div>
+                    <img src="/images/03/temp_21.png" alt="temp" />
+                </div>
+
+                <!-- 생활습관 관리 -->
+                <div class="item modalLifeStyle">
+                    <div class="title">
+                        <h2>경미한 증상을 위한 개선</h2>
+                        <h1>생활습관 관리</h1>
+                    </div>
+                    <div class="detail">
+                        <p>스트레칭, 걷기, 수영 등 가벼운 운동과 체중 감량, 식습관 개선 등으로 증상 악화를 예방하고 진행 속도를 늦출 수 있습니다.</p>
+                    </div>
+                    <img src="/images/03/temp_22.png" alt="temp" />
+                </div>
+
+                <!-- 발거술 -->
+                <div class="item modalExtraction">
+                    <div class="title">
+                        <h2>가장 기본적인 근본 치료법</h2>
+                        <h1>발거술</h1>
+                    </div>
+                    <div class="detail">
+                        <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 <span class="orangeColor">가장 기본적인 근본 치료법입니다.</span>
+                            <span class="orangeColor">* 청맥병원은 기존보다 적은 0.5cm 절개 기술로 흉터를 최소화 합니다.</span></p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_23.png" alt="temp" />
+                    </div>
+                </div>
+
+                <!-- 발거술 -->
+                <div class="item modalExtraction">
+                    <div class="title">
+                        <h2>가장 기본적인 근본 치료법</h2>
+                        <h1>발거술</h1>
+                    </div>
+                    <div class="detail">
+                        <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 <span class="orangeColor">가장 기본적인 근본 치료법입니다.</span>
+                            <span class="orangeColor">* 청맥병원은 기존보다 적은 0.5cm 절개 기술로 흉터를 최소화 합니다.</span></p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_23.png" alt="temp" />
+                    </div>
+                </div>
+
+                <!-- 레이저 치료 -->
+                <div class="item modalLaserTreatment">
+                    <div class="title">
+                        <h2>레이저를 이용해 문제 혈관을 폐쇄</h2>
+                        <h1>레이저 치료</h1>
+                    </div>
+                    <div class="detail">
+                        <p>혈관 내벽에 <span class="orangeColor">물리적인 자극을 주면서</span> 소듐 테트라 데실 셀페이트 <span class="orangeColor">약물을 주입하는 방법</span>으로
+                            혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_24.png" alt="temp" />
+                    </div>
+                </div>
+
+                <!-- 고주파 치료 -->
+                <div class="item modalHighFrequency">
+                    <div class="title">
+                        <h2>열을 전달하여 역류가 생긴 문제 혈관 폐쇄</h2>
+                        <h1>고주파 치료</h1>
+                    </div>
+                    <div class="detail">
+                        <p>레이저와 유사한 원리로 <span class="orangeColor">고주파 카테터를 삽입해 혈관을 태워서 치료하는 방법</span>으로 90~100ºC 열을 이용해 혈관 내벽을 태워 문제 혈관을 폐쇄시켜서 역류를 차단하는 치료법 입니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_25.png" alt="temp" />
+                    </div>
+                </div>
+
+                <!-- 베나실 -->
+                <div class="item modalVenaSeal">
+                    <div class="title">
+                        <h2>의료용 생체접착제를 이용한 문제혈관 폐쇄</h2>
+                        <h1>베나실</h1>
+                    </div>
+                    <div class="detail">
+                        <p>시아노아크릴레이트(cyanoacrylate)라는 <span class="orangeColor">생체 접착제를 이용해 혈관을 접착하는 방법</span>으로 혈관에 도관을 삽입하여 접착 물질을 도포하여 늘어난 혈관을 접착하여 폐쇄하는 치료법 입니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_27.png" alt="temp" />
+                    </div>
+                </div>
+
+                <!-- 클라리베인 -->
+                <div class="item modalClarivine">
+                    <div class="title">
+                        <h2>STS용액을 문제 혈관내에 주입하여 혈관 폐쇄</h2>
+                        <h1>클라리베인</h1>
+                    </div>
+                    <div class="detail">
+                        <p>혈관 내벽에 <span class="orangeColor">물리적인 자극을 주면서</span> 소듐 테트라 데실 셀페이트 <span class="orangeColor">약물을 주입하는 방법</span>으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_26.png" alt="temp" />
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="item modalVenousCirculation">
+                    <div class="title">
+                        <h2>부제목</h2>
+                        <h1>제목</h1>
+                    </div>
+                    <div class="detail">
+                        <p class="additional">*이미 오래 진행되어 직경이 커진 정맥류엔 효과가 떨어질 수 있습니다.</p>
+                        <p>경동맥의 상태로 뇌혈관, 심장혈관 등의 혈관 상태를 유추하는 검사입니다.
+                            말초혈관질환, 뇌줄중, 심근경색 등 말초폐쇄성동맥질환, 혈관질환의 조기 진단 지표로 활용하여 뇌졸중 발병 위험을 80%까지 예측할 수 있습니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="/images/03/temp_20.png" alt="temp" />
+                    </div>
+                    <div class="description">
+                        <h1>장점</h1>
+                        <p>1. 컴퓨터 단층촬영(CT), 자기공명영상(MRI)보다 높은 해상도로혈관 내 미세한 경화 반도를 찾아내기 용이합니다.
+                            2. 비침습적인 방법인 고해상도 초음파를 이용해 동맥의 두께,침전도, 탄력성, 경직도 등을 진단할 수 있습니다.
+                            3. 금식할 필요가 없습니다.
+                            (단, 검사 전 과로, 음주 및 흡연은 자제해주세요.)</p>
+                    </div>
+                </div>
+
+
+
+
+
                 <!-- 혈관경화요법 -->
+                <!--
                 <div class="item modalVascularSclerosis">
                     <div class="title">
                         <h2>마취가 필요없어 일상으로의 회복이 빠른</h2>
@@ -85,7 +251,9 @@
                             2. 경화제 주사 후 혈관이 수축하고 쪼그라들면서 단단하게 굳어 혈류가 차단됩니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- 보존적 치료 -->
+                <!--
                 <div class="item modalConservative">
                     <div class="title">
                         <h2>경미한 증상을 위한 보조수단</h2>
@@ -105,7 +273,9 @@
                             개개인의 다리 상태에 맞춰 특수제작되므로 패션용품과 반드시 구분해서 착용해야 합니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- 도플러 초음파 검사 -->
+                <!--
                 <div class="item modalDopplerUltrasound">
                     <div class="title">
                         <h2>혈관의 병적인 협착, 폐색 등을 평가하는</h2>
@@ -125,7 +295,9 @@
                             이를 혈관 초음파에 적용하면 인체 내에 전달된 초음파가 혈관 속에 흐르는 적혈구에 부딪혀 돌아올 때 수신되는 초음파 주파수가 달라지는데 이 차이를 영상에 이용한 것입니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- 혈관조영검사 -->
+                <!--
                 <div class="item modalAngiographic">
                     <div class="title">
                         <h2>청맥의 차별화된 비수술 치료</h2>
@@ -143,7 +315,9 @@
                             혈관조영술을 통해 혈관의 전체적인 모양과 막힌 정도를 파악할 수 있습니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- 정맥 내 레이저 치료 (ELVA) -->
+                <!--
                 <div class="item modalELVA">
                     <div class="title">
                         <h2>재발률 및 합병증 빈도가 낮아 안심할 수 있는</h2>
@@ -163,7 +337,9 @@
                             3. 폐쇄된 혈관은 단단하게 섬유화 됩니다.혈액은 주변 혈관으로 고르게 분산돼 제 혈류를 찾습니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- 고주파 정맥류 열폐쇄술 (RFA) -->
+                <!--
                 <div class="item modalRFA">
                     <div class="title">
                         <h2>부작용이 적어 더욱 안전한 (RFA)</h2>
@@ -185,6 +361,7 @@
                             3. 병변 부위까지 혈관을 따라 들어간 후 고주파를 쏩니다. 고주파 열로 인해 혈관이 수축하고 단단히 굳으면서 문제부위의 혈류가 차단되고 증상이 개선됩니다.</p>
                     </div>
                 </div>
+                -->
                 <!-- E -- 하지정맥류 -->
 
                 <!-- S -- 혈관질환 -->
