@@ -15,14 +15,17 @@
     <!-- medicalTreatment: 하지정맥류 치료법 -->
     <?php include_once('./varicoseVein/medicalTreatment.php')?>
 
-    <!-- slogan: 슬로건 -->
-    <?php include_once('./varicoseVein/slogan.php')?>
+    <!-- medicalTreatment: 수술적 방법 비교 -->
+    <?php include_once('./varicoseVein/surgeryComparison.php')?>
 
     <!-- differentiatedTreatment: 청맥병원의 차별화된 치료법 -->
     <?php include_once('./varicoseVein/differentiatedTreatment.php')?>
 
     <!-- differenceOfCheongmac : 청맥병원의 다른 점 -->
     <?php include_once('./varicoseVein/differenceOfCheongmac.php')?>
+
+    <!-- slogan: 슬로건 -->
+    <?php include_once('./varicoseVein/slogan.php')?>
 
     <!-- selfDiagnosis : 하지정맥류 자가 진단 -->
     <?php include_once('./varicoseVein/selfDiagnosis.php')?>

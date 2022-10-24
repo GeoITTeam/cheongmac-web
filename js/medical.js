@@ -6,11 +6,12 @@
  *
  * SUMMARY:
  * 01) init
- * 02) swiper slide
- * 03) varicoseVein type change
- * 04) varicoseVein cause width (desktop only)
+ * 02) varicoseVein type change
+ * 03) varicoseVein cause width (desktop only)
+ * 04) varicoseVein treatment tab change
  * 05) varicoseVein selfDiagnosis
  * 06) common Q&A
+ * 07) swiper slide
  */
 
 
@@ -92,70 +93,15 @@ setTimeout(() => {
 }, INIT_LOADING_TIME);
 
 
-/* **************************************** *
- * 02) swiper slide
- * **************************************** */
-const nonSurgerySlide = document.querySelector('.nonSurgery');
-const equipmentSlide = document.querySelector('.equipment');
-const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
-
-/* 하지정맥류 - 비수술 치료 */
-if ( nonSurgerySlide ) {
-  const nonSurgery = new Swiper(".nonSurgery", {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    centeredSlides: true,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-        centeredSlides: false,
-      }
-    }
-  });
-}
-
-/* 하지정맥류 - 청맥병원의 다른 점 */
-if ( equipmentSlide ) {
-  const equipment = new Swiper(".equipment", {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    centeredSlides: true,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-        centeredSlides: false,
-      }
-    }
-  });
-}
-
-/* 혈관질환 - 동맥경화 원인 */
-if ( atherosclerosisSlide ) {
-  const atherosclerosis_slide = new Swiper(".atherosclerosis_slide", {
-    initialSlide: 0,
-    loop: false,
-    allowTouchMove: true,
-    grabCursor: true,
-    slidesPerView: 1.3,
-    spaceBetween: 12,
-    breakpoints: {
-      1141: {
-        slidesPerView: 2.5,
-      },
-      1441: {
-        slidesPerView: 3,
-      },
-    },
-  });
-}
+/* 하지정맥류 치료법에서 초기 이미지 로딩이 필요하여 모두 로딩 후 class를 제거하여 hide 시켜 탭 전환 시 버벅임 해소 */
+setTimeout(()=>{
+  $('.medicalTreatment .row').removeClass('active');
+  $('.medicalTreatment .row._0').addClass('active');
+},200)
 
 
 /* **************************************** *
- * 03) varicoseVein type change event
+ * 02) varicoseVein type change event
  * **************************************** */
 const typeSelectorObj = document.querySelectorAll('.varicoseVein button');
 if ( typeSelectorObj ) {
@@ -179,7 +125,7 @@ if ( typeSelectorObj ) {
 
 
 /* **************************************** *
- * 04) varicoseVein cause width (desktop only)
+ * 03) varicoseVein cause width (desktop only)
  * **************************************** */
 const cause = document.querySelectorAll('.mainCause .item');
 const deviceWidth = window.innerWidth;
@@ -190,6 +136,16 @@ if ( cause && deviceWidth > 1140 ) {
 
   let max_width = Math.max.apply(Math, width_array);
   $(cause).width(max_width);
+}
+
+
+/* **************************************** *
+ * 04) varicoseVein treatment tab change
+ * **************************************** */
+const tabSelect = (selectedIndex) => {
+  $('.medicalTreatment .slideTab button').removeClass('active');
+  $('.medicalTreatment .row').removeClass('active');
+  $(`.medicalTreatment ._${selectedIndex}`).addClass('active');
 }
 
 
@@ -445,5 +401,113 @@ if ( qNa ) {
         $('.spinner.init').remove();
       }, INIT_LOADING_TIME);
     }
+  });
+}
+
+
+/* **************************************** *
+ * 07) swiper slide
+ * **************************************** */
+const equipmentSlide = document.querySelector('.equipment');
+const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
+
+/* 하지정맥류 - 청맥병원의 다른 점 */
+if ( equipmentSlide ) {
+  const equipment = new Swiper(".equipment", {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    centeredSlides: true,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.5,
+        spaceBetween: 20,
+        centeredSlides: false,
+      }
+    }
+  });
+}
+
+/* 혈관질환 - 동맥경화 원인 */
+if ( atherosclerosisSlide ) {
+  const atherosclerosis_slide = new Swiper(".atherosclerosis_slide", {
+    initialSlide: 0,
+    loop: false,
+    allowTouchMove: true,
+    grabCursor: true,
+    slidesPerView: 1.3,
+    spaceBetween: 12,
+    breakpoints: {
+      1141: {
+        slidesPerView: 2.5,
+      },
+      1441: {
+        slidesPerView: 3,
+      },
+    },
+  });
+}
+
+/* 보존적 치료 slide */
+const conservativeCare = document.querySelector('.conservativeCare');
+if ( conservativeCare ) {
+  const conservativeCareSlide = new Swiper(conservativeCare, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.5,
+        spaceBetween: 20,
+      }
+    },
+  });
+}
+
+/* 수술 치료 slide */
+const operativeTreatment = document.querySelector('.operativeTreatment');
+if ( operativeTreatment ) {
+  const operativeTreatmentSlide = new Swiper(operativeTreatment, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.5,
+        spaceBetween: 20,
+      }
+    },
+  });
+}
+
+/* 열 치료 slide */
+const artificialFever = document.querySelector('.artificialFever');
+if ( artificialFever ) {
+  const artificialFeverSlide = new Swiper(artificialFever, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.5,
+        spaceBetween: 20,
+      }
+    },
+  });
+}
+
+/* 비열 치료 slide */
+const nonThermalTreatment = document.querySelector('.nonThermalTreatment');
+if ( nonThermalTreatment ) {
+  const nonThermalTreatmentSlide = new Swiper(nonThermalTreatment, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.5,
+        spaceBetween: 20,
+      }
+    },
   });
 }
