@@ -2,7 +2,7 @@
  * File       : medical.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-10-21
+ * Update : 2022-10-26
  *
  * SUMMARY:
  * 01) init
@@ -22,7 +22,7 @@
 /* device width */
 const deviceWidth = window.innerWidth;
 
-/* path 체크 및 data set */
+/* path 체크 및 Q&A data set */
 let path = window.location.pathname;
 path = path.split('.')[0].slice(-2);
 
@@ -81,6 +81,44 @@ if ( path === "03" ) {
     }
   ];
 }
+
+/* 하지정맥류 - 청맥병원의 다른 점 data setting */
+const DifferenceOfCheongmacData = [
+  {
+    "id": 0,
+    "title": "전문의 책임 진료",
+    "desc": "청맥은, 전문의가 상담에서 치료까지 직접 책임집니다."
+  },
+  {
+    "id": 1,
+    "title": "정확한 초음파 진단",
+    "desc": "혈관 초음파 검사 후 하지정맥류 진단을 내립니다."
+  },
+  {
+    "id": 2,
+    "title": "마취과 전문의 상주",
+    "desc": "모든 수술 과정에 마취과 전문의가 상주로 안전한 수술을 책임집니다."
+  },
+  {
+    "id": 3,
+    "title": "첨단 진단 장비",
+    "desc": "첨단 특수 장비의 검사결과로 정밀한 진단부터 안전한 치료까지 보장합니다."
+  },
+  {
+    "id": 4,
+    "title": "교육하는 병원",
+    "desc": "꾸준히 학회에 참여하고, 다양한 케이스를 공유하며 의사 양성을 위한 무료 연수를 진행하고 있습니다."
+  },
+]
+
+const DifferenceOfCheongmacItemLength = $('.differenceOfCheongmac .m_layout .item').length;
+if ( DifferenceOfCheongmacItemLength ) {
+  DifferenceOfCheongmacData.forEach((_, index) => {
+    $(`.differenceOfCheongmac .item._${index} h1`).text(DifferenceOfCheongmacData[index].title);
+    $(`.differenceOfCheongmac .item._${index} p`).text(DifferenceOfCheongmacData[index].desc);
+  })
+}
+
 
 /* date 계산 */
 const now = new Date();

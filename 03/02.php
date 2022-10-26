@@ -1,6 +1,8 @@
 <?php
     include_once('../head.php');
     include_once('./modal_medical.php');
+
+    $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
 ?>
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
