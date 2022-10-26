@@ -1,7 +1,10 @@
 <section class="qNa">
     <div class="content">
         <div class="mainTitle">
-            <h1>자주하는 질문 TOP5</h1>
+            <div class="titleBox">
+                <h2>Q&A</h2>
+                <h1>자주하는 질문 TOP5</h1>
+            </div>
             <p>하지정맥류와 관련해 궁금하고 걱정되는 고민들</p>
         </div>
     </div>
@@ -64,7 +67,7 @@
                                     <div class="txt">
                                         <div class="spinner init"><span></span><span></span><span></span></div>
                                         <div class="initAnswer">
-                                            <img src="../images/03/temp_qNa.png" alt="qNa" />
+                                            <img src="<?=$IMG_BASE_URL?>/02_qNaMessageCoverImage.png" alt="02_qNaMessageCoverImage" />
                                             <p>안녕하세요 청맥병원입니다.
                                                 그동안 하지정맥류에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
 
