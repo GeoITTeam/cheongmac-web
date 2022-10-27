@@ -136,10 +136,12 @@ setTimeout(() => {
 
 
 /* 하지정맥류 치료법에서 초기 이미지 로딩이 필요하여 모두 로딩 후 class를 제거하여 hide 시켜 탭 전환 시 버벅임 해소 */
+/*
 setTimeout(()=>{
   $('.medicalTreatment .row').removeClass('active');
   $('.medicalTreatment .row._0').addClass('active');
 },200)
+ */
 
 
 /* **************************************** *
@@ -198,9 +200,13 @@ if ( cause && deviceWidth > 1140 ) {
  * 05) varicoseVein treatment tab change
  * **************************************** */
 const tabSelect = (selectedIndex) => {
+  // tab change
   $('.medicalTreatment .slideTab button').removeClass('active');
-  $('.medicalTreatment .row').removeClass('active');
   $(`.medicalTreatment ._${selectedIndex}`).addClass('active');
+
+  // active slide change
+  const medicalTreatmentSwiper = document.querySelector('.medicalTreatmentSlide').swiper;
+  medicalTreatmentSwiper.slideTo(selectedIndex, 400);
 }
 
 
@@ -499,70 +505,6 @@ if ( atherosclerosisSlide ) {
       1441: {
         slidesPerView: 3,
       },
-    },
-  });
-}
-
-/* 보존적 치료 slide */
-const conservativeCare = document.querySelector('.conservativeCare');
-if ( conservativeCare ) {
-  const conservativeCareSlide = new Swiper(conservativeCare, {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-      }
-    },
-  });
-}
-
-/* 수술 치료 slide */
-const operativeTreatment = document.querySelector('.operativeTreatment');
-if ( operativeTreatment ) {
-  const operativeTreatmentSlide = new Swiper(operativeTreatment, {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-      }
-    },
-  });
-}
-
-/* 열 치료 slide */
-const artificialFever = document.querySelector('.artificialFever');
-if ( artificialFever ) {
-  const artificialFeverSlide = new Swiper(artificialFever, {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-      }
-    },
-  });
-}
-
-/* 비열 치료 slide */
-const nonThermalTreatment = document.querySelector('.nonThermalTreatment');
-if ( nonThermalTreatment ) {
-  const nonThermalTreatmentSlide = new Swiper(nonThermalTreatment, {
-    slidesPerView: 1.35,
-    spaceBetween: 22,
-    grabCursor: true,
-    breakpoints: {
-      1140: {
-        slidesPerView: 2.5,
-        spaceBetween: 20,
-      }
     },
   });
 }

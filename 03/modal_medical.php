@@ -9,7 +9,7 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     .modalMedical { position: fixed; z-index: -10; left: 0; top: 0; width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; opacity: 0; transition: background-color 1s; }
     .modalMedical * { font-family: "Noto Sans KR", Sans-serif !important; }
     .modalMedical h1, .modalMedical h2, .modalMedical h3, .modalMedical p, .modalMedical span { line-height: 130%; word-break: break-word; white-space: pre-line; }
-    .modalMedical .outer { position: relative; max-width: 966px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
+    .modalMedical .outer { position: relative; max-width: 600px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
     .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 72%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
     .modalMedical .content { position: relative; overflow-y: scroll; }
     .modalMedical .modalClose { position: relative; padding-bottom: 36px; display: flex; justify-content: center; }
@@ -69,44 +69,28 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
         <div class="inner">
             <div class="content">
                 <!-- S -- 하지정맥류 -->
-                <!-- 정맥순환 개선제 -->
+                <!-- 보존적치료 -->
                 <div class="item modalVenousCirculation">
                     <div class="title">
                         <h2>경미한 증상을 위한 보조수단</h2>
                         <h1>정맥순환 개선제</h1>
                     </div>
                     <div class="detail">
-                        <p>다리 저림, 붓기 등 하지정맥류 증상은 있으나 초음파상 이상이 없는 경우
-                            <span class="orangeColor">* 증상이 경미할 때</span> 이를 완화시키고 <span class="orangeColor">진행 속도를 늦추기 위한 보조 수단</span>입니다.
-                            하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
+                        <p>다리 저림, 붓기 등 하지정맥류 증상은 있으나 초음파상 이상이 없는 경우</p>
                     </div>
                     <img src="<?=$IMG_BASE_URL?>/modal_venousCirculation.png" alt="modal_venousCirculation" />
-                </div>
 
-                <!-- 의료용 압박스타킹 -->
-                <div class="item modalCompression">
                     <div class="title">
-                        <h2>경미한 증상을 위한 보조수단</h2>
                         <h1>의료용 압박스타킹</h1>
                     </div>
                     <div class="detail">
-                        <p>하지정맥류 진단을 받고 당장 수술받기 어려운 경우(기저질환 / 임신중 / 임신계획)
-                            <span class="orangeColor">* 증상이 경미할 때</span> 이를 완화시키고 <span class="orangeColor">진행 속도를 늦추기 위한 보조 수단</span>입니다.
-                            하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
+                        <p>하지정맥류 진단을 받고 당장 수술받기 어려운 경우(기저질환 / 임신중 / 임신계획)</p>
                     </div>
                     <img src="<?=$IMG_BASE_URL?>/modal_compression.png" alt="modal_compression" />
-                </div>
-
-                <!-- 생활습관 관리 -->
-                <div class="item modalLifeStyle">
-                    <div class="title">
-                        <h2>경미한 증상을 위한 개선</h2>
-                        <h1>생활습관 관리</h1>
-                    </div>
                     <div class="detail">
-                        <p>스트레칭, 걷기, 수영 등 가벼운 운동과 체중 감량, 식습관 개선 등으로 증상 악화를 예방하고 진행 속도를 늦출 수 있습니다.</p>
+                        <p><span class="orangeColor">* 증상이 경미할 때</span> 이를 완화시키고 <span class="orangeColor">진행 속도를 늦추기 위한 보조 수단</span>입니다.
+                            하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
                     </div>
-                    <img src="<?=$IMG_BASE_URL?>/modal_lifeStyle.png" alt="modal_lifeStyle" />
                 </div>
 
                 <!-- 발거술 -->
@@ -116,34 +100,32 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                         <h1>발거술</h1>
                     </div>
                     <div class="detail">
-                        <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 <span class="orangeColor">가장 기본적인 근본 치료법입니다.</span>
-                            <span class="orangeColor">* 청맥병원은 기존보다 적은 0.5cm 절개 기술로 흉터를 최소화 합니다.</span></p>
+                        <p>문제가 되는 뿌리 혈관을 수술적 방법으로 제거하는 <span class="orangeColor">가장 기본적인 근본 치료법</span>입니다.</p>
+                        <p class="additional"><span class="orangeColor">* 청맥병원은 기존보다 적은 0.5cm 절개 기술로 흉터를 최소화 합니다.</span></p>
                     </div>
                     <div class="image">
                         <img src="<?=$IMG_BASE_URL?>/modal_extraction.png" alt="modal_extraction" />
                     </div>
                 </div>
 
-                <!-- 레이저 치료 -->
+                <!-- 레이져 -->
                 <div class="item modalLaserTreatment">
                     <div class="title">
-                        <h2>레이저를 이용해 문제 혈관을 폐쇄</h2>
-                        <h1>레이저 치료</h1>
+                        <h2>레이져를 이용해 문제 혈관을 폐쇄</h2>
+                        <h1>레이져 치료</h1>
                     </div>
                     <div class="detail">
                         <p>혈관 내벽에 <span class="orangeColor">물리적인 자극을 주면서</span> 소듐 테트라 데실 셀페이트 <span class="orangeColor">약물을 주입하는 방법</span>으로
                             혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.</p>
                     </div>
-                    <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/modal_laserTreatment.png" alt="modal_laserTreatment" />
-                    </div>
+                    <img src="<?=$IMG_BASE_URL?>/modal_laserTreatment.png" alt="modal_laserTreatment" />
                 </div>
 
-                <!-- 고주파 치료 -->
+                <!-- 고주파 -->
                 <div class="item modalHighFrequency">
                     <div class="title">
                         <h2>열을 전달하여 역류가 생긴 문제 혈관 폐쇄</h2>
-                        <h1>고주파 치료</h1>
+                        <h1>고주파 제목</h1>
                     </div>
                     <div class="detail">
                         <p>레이저와 유사한 원리로 <span class="orangeColor">고주파 카테터를 삽입해 혈관을 태워서 치료하는 방법</span>으로 90~100ºC 열을 이용해 혈관 내벽을 태워 문제 혈관을 폐쇄시켜서 역류를 차단하는 치료법 입니다.</p>
@@ -151,6 +133,32 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                     <div class="image">
                         <img src="<?=$IMG_BASE_URL?>/modal_highFrequency.png" alt="modal_highFrequency" />
                     </div>
+                </div>
+
+                <!-- 복합치료 -->
+                <div class="item modalLifeStyle">
+                    <div class="title">
+                        <h2>복합치료부제목</h2>
+                        <h1>복합치료제목</h1>
+                    </div>
+                    <div class="detail">
+                        <p>복합치료설명</p>
+                    </div>
+                    <div class="image">
+                        <img src="<?=$IMG_BASE_URL?>/modal_clarivein5.png" alt="modal_clarivein5" />
+                    </div>
+                </div>
+
+                <!-- 클라리베인 -->
+                <div class="item modalClarivein">
+                    <div class="title">
+                        <h2>STS용액을 문제 혈관내에 주입하여 혈관 폐쇄</h2>
+                        <h1>클라리베인</h1>
+                    </div>
+                    <div class="detail">
+                        <p>혈관 내벽에 <span class="orangeColor">물리적인 자극을 주면서</span> 소듐 테트라 데실 셀페이트 <span class="orangeColor">약물을 주입하는 방법</span>으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.</p>
+                    </div>
+                    <img src="<?=$IMG_BASE_URL?>/modal_clarivein.png" alt="modal_clarivein" />
                 </div>
 
                 <!-- 베나실 -->
@@ -167,20 +175,21 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                     </div>
                 </div>
 
-                <!-- 클라리베인 -->
-                <div class="item modalClarivein">
+                <!-- 경화요법 -->
+                <div class="item modalTemp">
                     <div class="title">
-                        <h2>STS용액을 문제 혈관내에 주입하여 혈관 폐쇄</h2>
-                        <h1>클라리베인</h1>
+                        <h2>경화요법부제목</h2>
+                        <h1>경화요법제목</h1>
                     </div>
                     <div class="detail">
-                        <p>혈관 내벽에 <span class="orangeColor">물리적인 자극을 주면서</span> 소듐 테트라 데실 셀페이트 <span class="orangeColor">약물을 주입하는 방법</span>으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.</p>
+                        <p>경화요법설명</p>
                     </div>
                     <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/modal_clarivein.png" alt="modal_clarivein" />
+                        <img src="<?=$IMG_BASE_URL?>/modal_extraction2332.png" alt="modal_extraction232" />
                     </div>
                 </div>
                 <!-- E -- 하지정맥류 -->
+
 
                 <!-- S -- 혈관질환 -->
                 <!-- 경동맥 도플러 초음파 -->
@@ -328,13 +337,16 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     const modals = document.querySelectorAll('.modalMedical .item');
 
     const modalOpen = (target) => {
+        if ( !target ) {
+            return;
+        }
+
         const modalTarget = document.querySelector(`.${target}`);
         if ( modalTarget ) {
             modalTarget.classList.add('view');
             modalMedical.classList.add('open');
             body.classList.add('anti_scroll');
         }
-        return false;
     }
 
     const modalClose = () => {
