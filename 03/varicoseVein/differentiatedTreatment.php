@@ -18,6 +18,12 @@
                         <img src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenLeg.png" alt="02_differentiatedTreatmenLeg" />
                     </div>
                 </div>
+                <div class="column pc_layout">
+                    <img src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenCustom.png" alt="02_differentiatedTreatmenCustom" />
+                </div>
+                <div class="column m_layout">
+                    <img src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenCustom_m.png" alt="02_differentiatedTreatmenCustom_m" />
+                </div>
             </div>
         </div>
     </div>

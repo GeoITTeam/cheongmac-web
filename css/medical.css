@@ -110,13 +110,12 @@
  * 06) 진료분야-하지정맥류-하지정맥류 치료법
  * **************************************** */
 .medicalTreatment .description { position: relative; display: flex; flex-direction: column; align-items: center; gap: 160px; }
-.medicalTreatment .description .slideTab { margin-top: 40px; display: flex; justify-content: space-between; gap: 24px; }
-.medicalTreatment .description .slideTab button { flex: 1; padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #E5E8F1; font-size: 24px; color: #595959; }
+.medicalTreatment .description .slideTab { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.medicalTreatment .description .slideTab button { padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #E5E8F1; font-size: 24px; color: #595959; }
 .medicalTreatment .description .slideTab button.active { background-color: #EF6134; color: #FFFFFF; }
-.medicalTreatment .description .row { display: none; }
-.medicalTreatment .description .row.active { display: block; }
+.medicalTreatment .description .medicalTreatmentSlide { margin-top: 60px; }
 .medicalTreatment .description .item { cursor: pointer; }
-.medicalTreatment .description .item h1, .medicalTreatment .description .item p { text-align: left; }
+.medicalTreatment .description .item h1, .medicalTreatment .description .item p { padding: 0 10px; text-align: left; }
 .medicalTreatment .description .item h1 { margin-top: 16px; font-size: 20px; }
 .medicalTreatment .description .item p { margin-top: 8px; font-size: 18px; }
 
@@ -143,6 +142,7 @@
  * 09) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
  * **************************************** */
 .differentiatedTreatment .description { margin-top: 100px; display: flex; flex-direction: column; align-items: center; }
+.differentiatedTreatment .description .inner { display: flex; flex-direction: column; gap: 160px; }
 .differentiatedTreatment .description .imageBox { flex: 1; display: flex; justify-content: space-between; gap: 14%; }
 .differentiatedTreatment .description .imageBox .column:last-child { display: flex;  }
 
@@ -251,7 +251,7 @@
 /* **************************************** *
  * 14) 진료분야-혈관질환-투석이란?
  * **************************************** */
-.dialysis { padding-top: 60px; background-color: #F5F5F5; }
+.dialysis { padding-top: 80px; background-color: #F5F5F5; }
 .surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; gap: 120px; }
 .surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .surgeryMethodContainer:last-child { margin-bottom: 60px; }
@@ -404,7 +404,7 @@
     .medicalField .description .inner { padding: 0; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
-    .medicalField .subTitle p { margin-top: 16px; max-width: unset; }
+    .medicalField .subTitle p { margin-top: 16px; max-width: unset; text-align: center; }
     .medicalField .detail h1 { font-size: 16px; }
     .medicalField .detail p { font-size: 14px; }
 
@@ -443,9 +443,9 @@
     /* **************************************** *
      * 06) 진료분야-하지정맥류-하지정맥류 치료법
      * **************************************** */
-    .medicalTreatment .description .slideTab { flex-wrap: wrap; gap: 4px; }
-    .medicalTreatment .description .slideTab button { flex: unset; padding: 8px 0; width: calc(50% - 2px); font-size: 13px; }
-    .medicalTreatment .description .row { margin-top: 40px; }
+    .medicalTreatment .description .slideTab { margin-top: 32px; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 13px; }
+    .medicalTreatment .description .medicalTreatmentSlide { margin-top: 28px; }
     .medicalTreatment .description .item h1 { font-size: 16px; }
     .medicalTreatment .description .item p { font-size: 14px; }
 
@@ -458,6 +458,7 @@
     /* **************************************** *
      * 08) 진료분야-하지정맥류-병원슬로건
      * **************************************** */
+    .slogan { background-position: 84% 100%; }
     .slogan .messageBox { padding: 96px 0; }
     .slogan .messageBox h1 { text-align: center; font-size: 20px; }
     .slogan .messageBox p { margin-top: 28px; font-size: 16px; }
@@ -467,6 +468,7 @@
      * 09) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
      * **************************************** */
     .differentiatedTreatment .description { margin-top: 40px; }
+    .differentiatedTreatment .description .inner { gap: 20px; }
     .differentiatedTreatment .description .imageBox { padding: 0 20px; flex-direction: column; gap: 24px; }
     .differentiatedTreatment .description .imageBox .column:first-child { order: 1; }
     .differentiatedTreatment .description .imageBox .column:last-child { justify-content: center; }
