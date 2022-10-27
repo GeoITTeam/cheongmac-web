@@ -119,6 +119,101 @@ if ( DifferenceOfCheongmacItemLength ) {
   })
 }
 
+/* 하지정맥류 - 하지정맥류 치료법 data setting */
+const medicalTreatmentData = [
+  {
+    "id": 0,
+    "title": "보존적 치료",
+    "slideTitle": "보존적 치료",
+    "desc": "수술을 할 수 없거나, 수술을 원치 않는 경우 등 적극적 치료가 어려운 경우에 시행하거나 다른 치료법에 보조적으로 시행합니다.",
+    "imgName": "02_treatmentVenousCirculation",
+    "modalName": "modalVenousCirculation"
+  },
+  {
+    "id": 1,
+    "title": "발 거 술",
+    "slideTitle": "발거술(스트리핑)",
+    "desc": "가장 근본적인 치료법으로 병든 혈관을 수술적 방법을 통해 몸 밖으로 제거하는 방법으로 혈관이 심하게 울퉁불퉁하거나 혈전이 있어 혈관 레이저 및 수술이 부적합한 경우에 시행됩니다.",
+    "imgName": "02_treatmentExtraction",
+    "modalName": "modalExtraction"
+  },
+  {
+    "id": 2,
+    "title": "레 이 져",
+    "slideTitle": "레이져",
+    "desc": "혈관 전용 레이저를 이용하며 500~1000℃의 강한 열에너지로 문제 혈관을 폐쇄합니다. 발거술에 비해 통증과 흉터, 멍 등이 적지만 열을 이용하기에 화상, 신경 손상 등이 발생할 수 있습니다.",
+    "imgName": "02_treatmentLaserTreatment",
+    "modalName": "modalLaserTreatment"
+  },
+  {
+    "id": 3,
+    "title": "고 주 파",
+    "slideTitle": "고주파",
+    "desc": "고주파 카테터를 문제 혈관에 삽입한 후 120℃ 열에너지로 혈관 손상 및 섬유화 반응을 유도해 폐쇄하는 방식입니다. 레이저에 비해 낮은 온도로 통증과 회복 측면에서 좋으나 섬유화로 인한 밴드 형성 등의 단점이 있습니다.",
+    "imgName": "02_treatmentHighFrequency",
+    "modalName": "modalHighFrequency"
+  },
+  {
+    "id": 4,
+    "title": "복합치료",
+    "slideTitle": "복합치료",
+    "desc": "복합치료설명",
+    "imgName": "02_treatmentLifeStyle",
+    "modalName": "modalLifeStyle"
+  },
+  {
+    "id": 5,
+    "title": "클라리베인",
+    "slideTitle": "클라리베인",
+    "desc": "혈관 내벽에 물리적인 자극을 주면서 소듐 테트라 데실 셀페이트 약물을 주입하는 방법으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.",
+    "imgName": "02_treatmentClarivein",
+    "modalName": "modalClarivein"
+  },
+  {
+    "id": 6,
+    "title": "베 나 실",
+    "slideTitle": "베나실",
+    "desc": "혈관 내 생체접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법입니다. 열 손상과 물리적 손상이 없으며 기존 방법에 비해 통증이 적으나 생체접착제 성분에 대한 알레르기 반응이 있을 수 있습니다.",
+    "imgName": "02_treatmentVenaSeal",
+    "modalName": "modalVenaSeal"
+  },
+
+  {
+    "id": 7,
+    "title": "경화요법",
+    "slideTitle": "경화요법",
+    "desc": "경화요법설명",
+    "imgName": "02_treatmentVenousCirculation",
+    "modalName": "modalTemp"
+  },
+];
+
+// slide data append
+const medicalTreatmentSlideTab = document.querySelector('.medicalTreatment .slideTab');
+const medicalTreatmentSlideWrapper = document.querySelector('.medicalTreatmentSlide .swiper-wrapper');
+
+if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
+  medicalTreatmentData.forEach((data, index) => {
+    // slideTab
+    $(medicalTreatmentSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect(${index})">${data.title}</button>`);
+
+    // swiper slide
+    $(medicalTreatmentSlideWrapper).append(
+      `
+      <div class="swiper-slide item" onclick="modalOpen('${data.modalName}')">
+          <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
+          <h1>${data.slideTitle}</h1>
+          <p>${data.desc}</p>
+      </div>
+      `
+    );
+  });
+
+  // dummy
+  $(medicalTreatmentSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+  $(medicalTreatmentSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+}
+
 
 /* date 계산 */
 const now = new Date();
@@ -133,15 +228,6 @@ let isLoading = true;
 setTimeout(() => {
   isLoading = false;
 }, INIT_LOADING_TIME);
-
-
-/* 하지정맥류 치료법에서 초기 이미지 로딩이 필요하여 모두 로딩 후 class를 제거하여 hide 시켜 탭 전환 시 버벅임 해소 */
-/*
-setTimeout(()=>{
-  $('.medicalTreatment .row').removeClass('active');
-  $('.medicalTreatment .row._0').addClass('active');
-},200)
- */
 
 
 /* **************************************** *
@@ -471,6 +557,34 @@ if ( qNa ) {
  * **************************************** */
 const equipmentSlide = document.querySelector('.equipment');
 const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
+const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');
+
+/* 하지정맥류 - 하지정맥류 치료법 */
+if ( medicalTreatmentSlide ) {
+  const medicalTreatmentSwiper = new Swiper(medicalTreatmentSlide, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.8,
+        spaceBetween: 10,
+      }
+    },
+    on: {
+      activeIndexChange: function () {
+        const realIndex = this.realIndex;
+        if ( medicalTreatmentData.length < realIndex + 1 ) {
+          setTimeout(() => {
+            this.slideTo(0, 400);
+          }, 10)
+        }
+        tabSelect(realIndex);
+      },
+    }
+  });
+}
+
 
 /* 하지정맥류 - 청맥병원의 다른 점 */
 if ( equipmentSlide ) {
