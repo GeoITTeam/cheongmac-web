@@ -53,7 +53,7 @@ function initialization_pc() {
         sectionSelector: '.slide',
         licenseKey: '29D8D710-DCB54696-AA1C6577-8667FD6D',
         onLeave: function (origin, destination) {
-            if ( destination.index === 1 || destination.index === 4 ) { // theme change
+            if ( destination.index === 4 ) { // theme change
                 $("#fp-nav").addClass("bk");
                 $("#header").removeClass("transparent");
             } else {
