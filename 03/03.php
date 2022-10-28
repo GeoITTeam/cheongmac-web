@@ -9,6 +9,9 @@ include_once('./modal_medical.php');
     <!-- bloodVessel: 혈관질환이란? -->
     <?php include_once('./bloodVessel/bloodVessel.php')?>
 
+    <!-- vascularDisease: 정밀검사장비 -->
+    <?php include_once('./bloodVessel/vascularDisease.php')?>
+
     <!-- dialysis: 투석이란? -->
     <?php include_once('./bloodVessel/dialysis.php')?>
 

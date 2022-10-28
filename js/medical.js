@@ -11,8 +11,9 @@
  * 04) varicoseVein cause width (desktop only)
  * 05) varicoseVein treatment tab change
  * 06) varicoseVein selfDiagnosis
- * 07) common Q&A
- * 08) swiper slide
+ * 07) vascularDisease tab change
+ * 08) common Q&A
+ * 09) swiper slide
  */
 
 
@@ -119,7 +120,7 @@ if ( DifferenceOfCheongmacItemLength ) {
   })
 }
 
-/* 하지정맥류 - 하지정맥류 치료법 data setting */
+/* 혈관질환 - 정밀검사장비 data setting */
 const medicalTreatmentData = [
   {
     "id": 0,
@@ -212,6 +213,81 @@ if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
   // dummy
   $(medicalTreatmentSlideWrapper).append(`<div class="swiper-slide item"></div>`);
   $(medicalTreatmentSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+}
+
+
+const vascularDiseaseData = [
+  {
+    "id": 0,
+    "title": "혈관 3D CT",
+    "desc": "미세혈관 질환을 5분 내에 찾아내어 검진 시간과 부담을 줄이고, 정확도가 높아 신체활동이 힘든 질병을 지닌 환자분도 가능한 검사",
+    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseCT.png",
+    "modalName": "modalBlood3dCT"
+  },
+  {
+    "id": 1,
+    "title": "경동맥 초음파",
+    "desc": "- --",
+    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseUltrasound.png",
+    "modalName": "modalCarotidDoppler"
+  },
+  {
+    "id": 2,
+    "title": "안지오 시스템",
+    "desc": "-- -",
+    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseEquipment.png",
+    "modalName": "modalAngioplasty"
+  },
+];
+
+const vascularDisease = document.querySelector('.vascularDisease .vascularDiseaseDetail');
+const vascularDiseaseTab = document.querySelector('.vascularDisease .tab');
+const vascularDiseaseDetailPC = document.querySelector('.vascularDisease .pc_layout .vascularDiseaseDetail');
+const vascularDiseaseDetailMobileSlide = document.querySelector('.vascularDisease .m_layout .vascularDiseaseDetailMobile');
+if ( vascularDisease ) {
+  // tab append
+  if ( vascularDiseaseTab ) {
+    vascularDiseaseData.forEach((data, index) => {
+      $(vascularDiseaseTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="vascularDiseaseTabChange(${index})">${data.title}</button>`)
+    })
+  }
+  // desktop data append
+  if ( vascularDiseaseDetailPC ) {
+    vascularDiseaseData.forEach((data, index) => {
+      $(vascularDiseaseDetailPC).append(
+        `
+                    <div class="item _${index} ${index === 0 ? 'active' : ''}" onclick="modalOpen('${data.modalName}')">
+                        <img src="${data.imgName}" alt="${data.imgName}" />
+                        <div class="blend"></div>
+                        <button>
+                            자세히보기
+                            <span>
+                                <svg width="26" height="13" viewBox="0 0 26 13" fill="none">
+                                    <path d="M19.3525 0.853027L24.9996 6.50009L19.3525 12.1471" stroke="white" stroke-linecap="round"/>
+                                    <path d="M25 6.5H1" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
+                    `
+      )
+    })
+  }
+
+  // mobile slide data append
+  if ( vascularDiseaseDetailMobileSlide ) {
+    vascularDiseaseData.forEach((data) => {
+      $('.vascularDisease .m_layout .vascularDiseaseDetailMobile .swiper-wrapper').append(
+        `
+                    <div class="swiper-slide" onclick="modalOpen('${data.modalName}')">
+                        <img class="causeImage" src="${data.imgName}" alt="${data.imgName}">
+                        <div class="blend"></div>
+                        <button>자세히보기</button>
+                    </div>
+                    `
+      )
+    })
+  }
 }
 
 
@@ -395,7 +471,23 @@ if ( question ) {
 
 
 /* **************************************** *
- * 07) common Q&A
+ * 07) vascularDisease tab change
+ * **************************************** */
+const vascularDiseaseTabChange = (selectedIndex) => {
+  // tab change
+  $('.vascularDisease .active').removeClass('active');
+  $(`.vascularDisease ._${selectedIndex}`).addClass('active');
+  $('.vascularDiseaseTitle h1').text(vascularDiseaseData[selectedIndex].title);
+  $('.vascularDiseaseTitle p').text(vascularDiseaseData[selectedIndex].desc);
+
+  // active slide change
+  const vascularDiseaseDetailMobileSwiper = document.querySelector('.vascularDiseaseDetailMobile').swiper;
+  vascularDiseaseDetailMobileSwiper.slideTo(selectedIndex, 400);
+}
+
+
+/* **************************************** *
+ * 08) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -553,7 +645,7 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 08) swiper slide
+ * 09) swiper slide
  * **************************************** */
 const equipmentSlide = document.querySelector('.equipment');
 const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
@@ -599,6 +691,21 @@ if ( equipmentSlide ) {
         spaceBetween: 20,
         centeredSlides: false,
       }
+    }
+  });
+}
+
+/* 혈관질환 - 정밀검사장비 */
+if ( vascularDiseaseDetailMobileSlide ) {
+  const vascularDiseaseDetailMobile = new Swiper(".vascularDiseaseDetailMobile", {
+    slidesPerView: 1.1,
+    spaceBetween: 8,
+    grabCursor: true,
+    on: {
+      activeIndexChange: function () {
+        const realIndex = this.realIndex;
+        vascularDiseaseTabChange(realIndex);
+      },
     }
   });
 }

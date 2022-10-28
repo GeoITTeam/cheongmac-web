@@ -92,7 +92,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                             하지정맥류 치료 후 관리 차원에서 보존적 치료가 이어질 수 있습니다.</p>
                     </div>
                 </div>
-
                 <!-- 발거술 -->
                 <div class="item modalExtraction">
                     <div class="title">
@@ -107,7 +106,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                         <img src="<?=$IMG_BASE_URL?>/modal_extraction.png" alt="modal_extraction" />
                     </div>
                 </div>
-
                 <!-- 레이져 -->
                 <div class="item modalLaserTreatment">
                     <div class="title">
@@ -120,7 +118,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                     </div>
                     <img src="<?=$IMG_BASE_URL?>/modal_laserTreatment.png" alt="modal_laserTreatment" />
                 </div>
-
                 <!-- 고주파 -->
                 <div class="item modalHighFrequency">
                     <div class="title">
@@ -134,7 +131,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                         <img src="<?=$IMG_BASE_URL?>/modal_highFrequency.png" alt="modal_highFrequency" />
                     </div>
                 </div>
-
                 <!-- 복합치료 -->
                 <div class="item modalLifeStyle">
                     <div class="title">
@@ -148,7 +144,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                         <img src="<?=$IMG_BASE_URL?>/modal_clarivein5.png" alt="modal_clarivein5" />
                     </div>
                 </div>
-
                 <!-- 클라리베인 -->
                 <div class="item modalClarivein">
                     <div class="title">
@@ -160,7 +155,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                     </div>
                     <img src="<?=$IMG_BASE_URL?>/modal_clarivein.png" alt="modal_clarivein" />
                 </div>
-
                 <!-- 베나실 -->
                 <div class="item modalVenaSeal">
                     <div class="title">
@@ -174,7 +168,6 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
                         <img src="<?=$IMG_BASE_URL?>/modal_venaSeal.png" alt="modal_venaSeal" />
                     </div>
                 </div>
-
                 <!-- 경화요법 -->
                 <div class="item modalTemp">
                     <div class="title">
@@ -192,6 +185,45 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
 
 
                 <!-- S -- 혈관질환 -->
+                <!-- 혈관 3D CT -->
+                <div class="item modalBlood3dCT">
+                    <div class="title">
+                        <h2>빠른 검사속도를 갖춘 다중 채널 고속도 CT</h2>
+                        <h1>혈관 CT</h1>
+                    </div>
+                    <div class="detail">
+                        <p>혈관 도플러 초음파 검사, 상완동맥지수 검사(ABI) 실시 후 이상 소견이 관찰된 경우, 협착 및 폐쇄 정도를 정확하게 검진하기 위해 실시하는 검사입니다.</p>
+                    </div>
+                    <div class="image">
+                        <img src="<?=$IMG_BASE_URL?>/03_vascularDiseaseCT.png" alt="03_vascularDiseaseCT" />
+                    </div>
+                    <div class="description">
+                        <h1>검사방법</h1>
+                        <p>혈관 3DT CT 장비를 통해 신체활동이 힘든 질병을 지닌 환자분도 간단하고 더욱 정밀하게 검사가 가능합니다.
+                            미세혈관 질환을 5분 내에 찾아내어 검진 시간과 검사의 부담을 줄이고, 정확도는 높여줍니다.</p>
+                    </div>
+                    <div class="description">
+                        <h1>장점</h1>
+                        <p>혈관 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환 진단에 유용합니다.
+                            거동이 힘든 뇌졸중 환자분의 경우 기존 64채널보다 더 넓은 촬영범위 128채널을 이용해 보다 정밀한 진단이 가능합니다.
+                            최소한의 방사선량으로 안정성을 신뢰할 수 있습니다.
+                            검사 이후 바로 식사할 수 있으며, 빠른 시간 내에 검사 결과를 확인할 수 있습니다.</p>
+                    </div>
+                    <div class="description">
+                        <h1>유의사항</h1>
+                        <p>검사시간 6시간 전부터 금식합니다.
+                            촬영 전 금속 물질의 장신구는 제거합니다.
+                            진단에 따라 조영제가 사용될 수 있으며 이에 따른 동의서 서명이 필요합니다.
+                            알레르기, 천식, 약, 조영제 부작용 등이 있는 분들은 검사 전 담당의와 필수적으로 상의해야 합니다.
+                            신장질환 및 임신의 경우 검사 전 담당의에게 반드시 알려주셔야 합니다.
+                            검사 이후에는 잔여 조영제 배출을 위해 충분한 수분 섭취가 필요합니다.</p>
+                    </div>
+                    <div class="description">
+                        <h1>특징</h1>
+                        <p>1. 청맥의 128채널 3D 정밀 CT 장비로 보다 빠르고 높은 정확도를 보입니다.
+                            2. 혈관의 동맥류, 정맥류의 진단이 가능하며 혈관의 개통성 유무 및 협착 정도를 입체적으로 판단할 수 있습니다.</p>
+                    </div>
+                </div>
                 <!-- 경동맥 도플러 초음파 -->
                 <div class="item modalCarotidDoppler">
                     <div class="title">
