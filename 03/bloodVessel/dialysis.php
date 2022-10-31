@@ -19,7 +19,7 @@
                 </div>
                 <div class="surgeryMethodWrapper">
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer _1" onclick={modalOpen('modalPTA')}>
+                        <div class="imageContainer _1" onclick={medicalModalOpen('modalOpening')}>
                             <div class="viewDetail" >자세히 보기</div>
                         </div>
                         <div class="method">
@@ -34,12 +34,12 @@
                             <h1>투석혈관 조성술</h1>
                             <p>협착으로 투석혈관이 제대로 발달되지 않아 동맥만 보이고 정맥은 막혀있는 상태일 때 용이한 치료법</p>
                         </div>
-                        <div class="imageContainer _2" onclick={modalOpen('modalAngioplasty')}>
+                        <div class="imageContainer _2" onclick={medicalModalOpen('modalAngioplasty')}>
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                     </div>
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer _3" onclick={modalOpen('modalCorrectiveSurgery')}>
+                        <div class="imageContainer _3" onclick={medicalModalOpen('modalCorrective')}>
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
