@@ -6,14 +6,13 @@
  *
  * SUMMARY:
  * 01) init
- * 02) global main title width (desktop only)
- * 03) varicoseVein type change
- * 04) varicoseVein cause width (desktop only)
- * 05) varicoseVein treatment tab change
- * 06) varicoseVein selfDiagnosis
- * 07) vascularDisease tab change
- * 08) common Q&A
- * 09) swiper slide
+ * 02) varicoseVein type change
+ * 03) varicoseVein cause first-child left value (mobile only)
+ * 04) varicoseVein treatment tab change
+ * 05) varicoseVein selfDiagnosis
+ * 06) vascularDisease tab change
+ * 07) common Q&A
+ * 08) swiper slide
  */
 
 
@@ -156,14 +155,6 @@ const medicalTreatmentData = [
   },
   {
     "id": 4,
-    "title": "복합치료",
-    "slideTitle": "복합치료",
-    "desc": "복합치료설명",
-    "imgName": "02_treatmentLifeStyle",
-    "modalName": "modalCombinationTherapy"
-  },
-  {
-    "id": 5,
     "title": "클라리베인",
     "slideTitle": "클라리베인",
     "desc": "혈관 내벽에 물리적인 자극을 주면서 소듐 테트라 데실 셀페이트 약물을 주입하는 방법으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.",
@@ -171,21 +162,28 @@ const medicalTreatmentData = [
     "modalName": "modalClarivein"
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "베 나 실",
     "slideTitle": "베나실",
     "desc": "혈관 내 생체접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법입니다. 열 손상과 물리적 손상이 없으며 기존 방법에 비해 통증이 적으나 생체접착제 성분에 대한 알레르기 반응이 있을 수 있습니다.",
     "imgName": "02_treatmentVenaSeal",
     "modalName": "modalVenaSeal"
   },
-
   {
-    "id": 7,
+    "id": 6,
     "title": "경화요법",
     "slideTitle": "경화요법",
     "desc": "경화요법설명",
     "imgName": "02_treatmentVenousCirculation",
     "modalName": "modalSclerotherapy"
+  },
+  {
+    "id": 7,
+    "title": "복합치료",
+    "slideTitle": "복합치료",
+    "desc": "복합치료설명",
+    "imgName": "02_treatmentLifeStyle",
+    "modalName": "modalCombinationTherapy"
   },
 ];
 
@@ -307,21 +305,7 @@ setTimeout(() => {
 
 
 /* **************************************** *
- * 02) global main title width (desktop only)
- * **************************************** */
-const mainTitle = document.querySelectorAll('.medicalField .mainTitle h1');
-if ( mainTitle && deviceWidth > 1140 ) {
-  let width_array = $(mainTitle).map(function () {
-    return $(this).width();
-  }).get();
-
-  let max_width = Math.max.apply(Math, width_array);
-  $(mainTitle).width(max_width);
-}
-
-
-/* **************************************** *
- * 03) varicoseVein type change event
+ * 02) varicoseVein type change event
  * **************************************** */
 const typeSelectorObj = document.querySelectorAll('.varicoseVein button');
 if ( typeSelectorObj ) {
@@ -345,21 +329,17 @@ if ( typeSelectorObj ) {
 
 
 /* **************************************** *
- * 04) varicoseVein cause width (desktop only)
+ * 03) varicoseVein cause first-child left value (mobile only)
  * **************************************** */
-const cause = document.querySelectorAll('.mainCause .item');
-if ( cause && deviceWidth > 1140 ) {
-  let width_array = $(cause).map(function () {
-    return $(this).width();
-  }).get();
-
-  let max_width = Math.max.apply(Math, width_array);
-  $(cause).width(max_width);
+if ( deviceWidth < 1140 ) {
+  const mainCauseFirstChild = document.querySelector('.mainCause ._0');
+  const mainCauseImageXValue = document.querySelector('.mainCause ._1 img').getBoundingClientRect().left / 2;
+  $(mainCauseFirstChild).css('padding', `0px ${mainCauseImageXValue}px`)
 }
 
 
 /* **************************************** *
- * 05) varicoseVein treatment tab change
+ * 04) varicoseVein treatment tab change
  * **************************************** */
 const tabSelect = (selectedIndex) => {
   // tab change
@@ -373,7 +353,7 @@ const tabSelect = (selectedIndex) => {
 
 
 /* **************************************** *
- * 06) varicoseVein selfDiagnosis
+ * 05) varicoseVein selfDiagnosis
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -471,7 +451,7 @@ if ( question ) {
 
 
 /* **************************************** *
- * 07) vascularDisease tab change
+ * 06) vascularDisease tab change
  * **************************************** */
 const vascularDiseaseTabChange = (selectedIndex) => {
   // tab change
@@ -487,7 +467,7 @@ const vascularDiseaseTabChange = (selectedIndex) => {
 
 
 /* **************************************** *
- * 08) common Q&A
+ * 07) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -645,11 +625,28 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 09) swiper slide
+ * 08) swiper slide
  * **************************************** */
+const diagnosisSlide = document.querySelector('.diagnosis');
 const equipmentSlide = document.querySelector('.equipment');
-const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
 const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');
+const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
+
+/* 하지정맥류 - 하지정맥류 진단 */
+if ( diagnosisSlide ) {
+  console.log('a');
+  const diagnosisSlideSwiper = new Swiper(".diagnosisSwiperSlide", {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 3,
+        spaceBetween: 14,
+      }
+    },
+  });
+}
 
 /* 하지정맥류 - 하지정맥류 치료법 */
 if ( medicalTreatmentSlide ) {

@@ -2,11 +2,10 @@
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <h2>Differentiated Treatment</h2>
-                <h1>청맥병원의 차별화된 치료법</h1>
+                <h2>Diagnosis</h2>
+                <h1>복합 드림치료</h1>
             </div>
-            <p>환자마다 하지정맥류 원인과 증상, 진행 정도, 문제 혈관의 크기가 다르기 때문에 각자에게 맞는 맞춤형 치료를 진행합니다.
-                환자에게 필요한 두 가지 이상의 치료를 복합적으로 적용하면 치료 효과는 높이고 부작용은 낮출 수 있습니다.</p>
+            <p>치료방법을 복합적으로 적용하였을 때 만족도 높은 치료효과 및 재발률을 낮추는 치료법</p>
         </div>
         <div class="description">
             <div class="inner">
