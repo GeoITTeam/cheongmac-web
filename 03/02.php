@@ -14,6 +14,9 @@
     <!-- mainCause: 하지정맥류의 원인 -->
     <?php include_once('./varicoseVein/mainCause.php')?>
 
+    <!-- Diagnosis: 하지정맥류 진단 -->
+    <?php include_once('./varicoseVein/diagnosis.php')?>
+
     <!-- medicalTreatment: 하지정맥류 치료법 -->
     <?php include_once('./varicoseVein/medicalTreatment.php')?>
 
