@@ -64,7 +64,6 @@
 .medicalField .description .inner { padding: 0 120px; width: 100%; }
 .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .medicalField .subTitle h1 { font-size: 32px; }
-.medicalField .subTitle p { max-width: 60%; text-align: left; }
 .medicalField .subTitle.alignCenter { margin: 100px 0 60px; flex-direction: column; text-align: center; gap: 12px; }
 .medicalField .subTitle.alignCenter h1 { width: 100%; }
 .medicalField .detail { display: flex; width: 100%; }
@@ -474,7 +473,7 @@
     .medicalField .description .inner { padding: 0; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
-    .medicalField .subTitle p { margin-top: 16px; max-width: unset; text-align: center; }
+    .medicalField .subTitle p { margin-top: 16px; }
     .medicalField .detail h1 { font-size: 16px; }
     .medicalField .detail p { font-size: 14px; }
 
@@ -593,7 +592,7 @@
     * **************************************** */
     .vascularDisease .tab { gap: 2.5px; }
     .vascularDisease .tab button { padding: 8px 0; font-size: 14px; }
-    .vascularDisease .vascularDiseaseTitle { margin-top: 24px; }
+    .vascularDisease .vascularDiseaseTitle { margin-top: 24px; text-align: center; }
     .vascularDisease .vascularDiseaseTitle h1 { font-size: 16px; }
     .vascularDisease .vascularDiseaseTitle p { margin-top: 10px; font-size: 14px; }
 
