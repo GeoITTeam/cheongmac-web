@@ -331,8 +331,8 @@ if ( typeSelectorObj ) {
 /* **************************************** *
  * 03) varicoseVein cause first-child left value (mobile only)
  * **************************************** */
-if ( deviceWidth < 1140 ) {
-  const mainCauseFirstChild = document.querySelector('.mainCause ._0');
+const mainCauseFirstChild = document.querySelector('.mainCause ._0');
+if ( mainCauseFirstChild && deviceWidth < 1140 ) {
   const mainCauseImageXValue = document.querySelector('.mainCause ._1 img').getBoundingClientRect().left / 2;
   $(mainCauseFirstChild).css('padding', `0px ${mainCauseImageXValue}px`)
 }
@@ -634,7 +634,6 @@ const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
 
 /* 하지정맥류 - 하지정맥류 진단 */
 if ( diagnosisSlide ) {
-  console.log('a');
   const diagnosisSlideSwiper = new Swiper(".diagnosisSwiperSlide", {
     slidesPerView: 1.35,
     spaceBetween: 22,
