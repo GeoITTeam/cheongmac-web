@@ -333,8 +333,8 @@ if ( typeSelectorObj ) {
  * **************************************** */
 const mainCauseFirstChild = document.querySelector('.mainCause ._0');
 if ( mainCauseFirstChild && deviceWidth < 1140 ) {
-  const mainCauseImageXValue = document.querySelector('.mainCause ._1 img').getBoundingClientRect().left / 2;
-  $(mainCauseFirstChild).css('padding', `0px ${mainCauseImageXValue}px`)
+  const mainCauseImageXValue = $('.mainCause ._1 img').offset().left - 20;
+  $(mainCauseFirstChild).css('padding-left', `${mainCauseImageXValue}px`)
 }
 
 
