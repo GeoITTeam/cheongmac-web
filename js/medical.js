@@ -128,7 +128,7 @@ const medicalTreatmentData = [
     "slideTitle": "보존적 치료",
     "desc": "수술을 할 수 없거나, 수술을 원치 않는 경우 등 적극적 치료가 어려운 경우에 시행하거나 다른 치료법에 보조적으로 시행합니다.",
     "imgName": "02_treatmentVenousCirculation",
-    "modalName": "modalVenousCirculation"
+    "modalName": "modalConservativeCare"
   },
   {
     "id": 1,
@@ -144,7 +144,7 @@ const medicalTreatmentData = [
     "slideTitle": "레이져",
     "desc": "혈관 전용 레이저를 이용하며 500~1000℃의 강한 열에너지로 문제 혈관을 폐쇄합니다. 발거술에 비해 통증과 흉터, 멍 등이 적지만 열을 이용하기에 화상, 신경 손상 등이 발생할 수 있습니다.",
     "imgName": "02_treatmentLaserTreatment",
-    "modalName": "modalLaserTreatment"
+    "modalName": "modalEVLA"
   },
   {
     "id": 3,
@@ -160,7 +160,7 @@ const medicalTreatmentData = [
     "slideTitle": "복합치료",
     "desc": "복합치료설명",
     "imgName": "02_treatmentLifeStyle",
-    "modalName": "modalLifeStyle"
+    "modalName": "modalCombinationTherapy"
   },
   {
     "id": 5,
@@ -185,7 +185,7 @@ const medicalTreatmentData = [
     "slideTitle": "경화요법",
     "desc": "경화요법설명",
     "imgName": "02_treatmentVenousCirculation",
-    "modalName": "modalTemp"
+    "modalName": "modalSclerotherapy"
   },
 ];
 
@@ -201,7 +201,7 @@ if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
     // swiper slide
     $(medicalTreatmentSlideWrapper).append(
       `
-      <div class="swiper-slide item" onclick="modalOpen('${data.modalName}')">
+      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}')">
           <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
           <h1>${data.slideTitle}</h1>
           <p>${data.desc}</p>
@@ -222,21 +222,21 @@ const vascularDiseaseData = [
     "title": "혈관 3D CT",
     "desc": "미세혈관 질환을 5분 내에 찾아내어 검진 시간과 부담을 줄이고, 정확도가 높아 신체활동이 힘든 질병을 지닌 환자분도 가능한 검사",
     "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseCT.png",
-    "modalName": "modalBlood3dCT"
+    "modalName": "modalBloodVesselCT"
   },
   {
     "id": 1,
     "title": "경동맥 초음파",
     "desc": "- --",
     "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseUltrasound.png",
-    "modalName": "modalCarotidDoppler"
+    "modalName": "modalCarotidUltrasound"
   },
   {
     "id": 2,
     "title": "안지오 시스템",
     "desc": "-- -",
     "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseEquipment.png",
-    "modalName": "modalAngioplasty"
+    "modalName": "modalAngiolab"
   },
 ];
 
@@ -256,20 +256,20 @@ if ( vascularDisease ) {
     vascularDiseaseData.forEach((data, index) => {
       $(vascularDiseaseDetailPC).append(
         `
-                    <div class="item _${index} ${index === 0 ? 'active' : ''}" onclick="modalOpen('${data.modalName}')">
-                        <img src="${data.imgName}" alt="${data.imgName}" />
-                        <div class="blend"></div>
-                        <button>
-                            자세히보기
-                            <span>
-                                <svg width="26" height="13" viewBox="0 0 26 13" fill="none">
-                                    <path d="M19.3525 0.853027L24.9996 6.50009L19.3525 12.1471" stroke="white" stroke-linecap="round"/>
-                                    <path d="M25 6.5H1" stroke="white" stroke-linecap="round"/>
-                                </svg>
-                            </span>
-                        </button>
-                    </div>
-                    `
+        <div class="item _${index} ${index === 0 ? 'active' : ''}" onclick="medicalModalOpen('${data.modalName}')">
+            <img src="${data.imgName}" alt="${data.imgName}" />
+            <div class="blend"></div>
+            <button>
+                자세히보기
+                <span>
+                    <svg width="26" height="13" viewBox="0 0 26 13" fill="none">
+                        <path d="M19.3525 0.853027L24.9996 6.50009L19.3525 12.1471" stroke="white" stroke-linecap="round"/>
+                        <path d="M25 6.5H1" stroke="white" stroke-linecap="round"/>
+                    </svg>
+                </span>
+            </button>
+        </div>
+        `
       )
     })
   }
@@ -279,12 +279,12 @@ if ( vascularDisease ) {
     vascularDiseaseData.forEach((data) => {
       $('.vascularDisease .m_layout .vascularDiseaseDetailMobile .swiper-wrapper').append(
         `
-                    <div class="swiper-slide" onclick="modalOpen('${data.modalName}')">
-                        <img class="causeImage" src="${data.imgName}" alt="${data.imgName}">
-                        <div class="blend"></div>
-                        <button>자세히보기</button>
-                    </div>
-                    `
+        <div class="swiper-slide" onclick="medicalModalOpen('${data.modalName}')">
+            <img class="causeImage" src="${data.imgName}" alt="${data.imgName}">
+            <div class="blend"></div>
+            <button>자세히보기</button>
+        </div>
+        `
       )
     })
   }

@@ -80,7 +80,7 @@
                 </div>
                 <div class="surgeryMethodWrapper">
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer _4" onclick={modalOpen('modalCarotidDoppler')}>
+                        <div class="imageContainer _4" onclick={medicalModalOpen('modalCarotidUltrasound')}>
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
@@ -97,13 +97,13 @@
                             <p>다리관절, 발목 위 팔과 다리의 혈압비율로 하지동맥협착이나
                                 폐색을 나타내는 지표가 되는 검사</p>
                         </div>
-                        <div class="imageContainer _5" onclick={modalOpen('modalABI')}>
+                        <div class="imageContainer _5" onclick={medicalModalOpen('modalABI')}>
                             <div class="viewDetail">자세히 보기</div>
                         </div>
                     </div>
                     <div class="surgeryMethodContainer">
-                        <div class="imageContainer _6" onclick={modalOpen('modalBloodCT')}>
-                            <div class="viewDetail" onclick="modalOpen('.item._1')">자세히 보기</div>
+                        <div class="imageContainer _6" onclick={medicalModalOpen('modalBloodVesselCT')}>
+                            <div class="viewDetail">자세히 보기</div>
                         </div>
                         <div class="method">
                             <h2>Surgery Method</h2>
