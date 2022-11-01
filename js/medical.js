@@ -2,7 +2,7 @@
  * File       : medical.js
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-10-26
+ * Update : 2022-11-01
  *
  * SUMMARY:
  * 01) init
@@ -290,14 +290,16 @@ setTimeout(() => {
 /* **************************************** *
  * 02) varicoseVein content height unify
  * **************************************** */
-const bloodVessel = document.querySelector('.bloodVessel');
-if ( bloodVessel && deviceWidth > 1140 ) {
-  setTimeout(()=>{
-    const bloodVesselImageHeight = document.querySelector('.varicoseVein .bloodVessel.good img').height;
-    const introduce = document.querySelector('.varicoseVein .introduce');
-    introduce.style.height = bloodVesselImageHeight;
-  }, 50);
-}
+window.addEventListener('DOMContentLoaded', function(){
+  const bloodVessel = document.querySelector('.bloodVessel');
+  if ( bloodVessel && deviceWidth > 1140 ) {
+    setTimeout(()=>{
+      const bloodVesselImageHeight = document.querySelector('.varicoseVein .bloodVessel.good img').height;
+      const introduce = document.querySelector('.varicoseVein .introduce');
+      introduce.style.height = bloodVesselImageHeight;
+    }, 10);
+  }
+})
 
 
 /* **************************************** *
