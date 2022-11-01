@@ -11,7 +11,7 @@
                 <div class="bloodVessel good active" data-condition="good">
                     <img src="<?=$IMG_BASE_URL?>/02_bloodVesselGood.png" alt="02_bloodVesselGood" />
                 </div>
-                <div class="introduce">
+                <div class="introduce" style="height: 560px;">
                     <div class="summarize good active">
                         <div class="typeSelector">
                             <h1 onclick="varicoseVeinTypeChanger('good')">건강한 판막</h1>
