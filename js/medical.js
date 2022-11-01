@@ -303,13 +303,17 @@ if ( bloodVessel && deviceWidth > 1140 ) {
 /* **************************************** *
  * 03) varicoseVein type change event
  * **************************************** */
+const varicoseVeinTypeChanger = (selectedCondition) => {
+  $('.varicoseVein .active').removeClass('active');
+  $(`.varicoseVein .${selectedCondition}`).addClass('active');
+}
+
 const bloodVessels = document.querySelectorAll('.varicoseVein .bloodVessel');
 if ( bloodVessels ) {
   bloodVessels.forEach((bloodVessel) => {
     bloodVessel.addEventListener('mouseenter', () => {
-      const selectedCondition = bloodVessel.dataset.condition;
-      $('.varicoseVein .active').removeClass('active');
-      $(`.varicoseVein .${selectedCondition}`).addClass('active');
+      const currendCondition = bloodVessel.dataset.condition;
+      varicoseVeinTypeChanger(currendCondition);
     })
   })
 }
