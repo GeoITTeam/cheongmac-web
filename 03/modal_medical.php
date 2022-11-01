@@ -26,7 +26,7 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     @keyframes backInUp { 0% { transform: translateY(1200px) scale(.7); } 80% { transform: translateY(0) scale(.7); } to { transform: scale(1); } }
     .modalMedical ::-webkit-scrollbar { display: none !important; }
     .modalMedical { position: fixed; z-index: -10; left: 0; top: 0; width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; opacity: 0; transition: background-color 1s; }
-    .modalMedical .outer { position: relative; max-width: 520px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
+    .modalMedical .outer { position: relative; max-width: 600px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
     .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 72%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
     .modalMedical .content { padding-bottom: 68px; position: relative; overflow-y: scroll; }
     .modalMedical .modalClose { position: relative; padding-bottom: 36px; display: flex; justify-content: center; }
