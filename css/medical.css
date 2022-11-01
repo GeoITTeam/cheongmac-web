@@ -54,7 +54,7 @@
  * **************************************** */
 .medicalField { padding: 140px 0; width: 100%; display: flex; flex-direction: column; gap: 200px; align-items: center; color: #333333; }
 .medicalField .m_layout { display: none !important; width: 100%; }
-.medicalField section { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
+.medicalField section { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .content { padding: 40px 0; max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
 .medicalField .mainTitle h2 { font-size: 14px; }
@@ -76,18 +76,19 @@
 /* **************************************** *
  * 04) 진료분야-하지정맥류-하지정맥류란?
  * **************************************** */
-.varicoseVein .description { position: relative; display: flex; background-color: #F1F2F6; text-align: center; }
-.varicoseVein .description::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
-.varicoseVein .description::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 16%; background-color: #FFFFFF; }
-.varicoseVein .description button { flex: 1; display: flex; flex-direction: column; justify-content: center; color: #A9A9A9; }
-.varicoseVein .description button[data-type="good"] { align-items: flex-end; order: 1; }
-.varicoseVein .description button[data-type="damaged"] { align-items: flex-start; order: 3; }
-.varicoseVein .description button h1 { font-weight: 700; }
-.varicoseVein .description button p { margin-top: 16px; font-size: 16px; color: inherit; }
-.varicoseVein .description button.active[data-type="good"] h1 { color: #D02D2F; }
-.varicoseVein .description button.active[data-type="damaged"] h1 { color: #1857E0; }
-.varicoseVein .description button.active p { color: #333333; }
-.varicoseVein img { position: relative; max-width: 314px; width: 100%; z-index: 1; cursor: pointer;  order: 2; }
+.varicoseVein { background-color: #F1F2F6; overflow: visible; }
+.varicoseVein::before { content: ''; position: absolute; bottom: 100%; left: 0; width: 100%; height: 200px; z-index: 1; background-color: #F1F2F6; }
+.varicoseVein .inner { margin: 40px 0 60px; display: flex; justify-content: space-between; }
+.varicoseVein .inner .bloodVessel { cursor: pointer; }
+.varicoseVein .inner .bloodVessel img { max-width: 168px; mix-blend-mode: luminosity; }
+.varicoseVein .inner .bloodVessel.active img { mix-blend-mode: unset; }
+.varicoseVein .inner .introduce { flex: 1; display: flex; justify-content: center; }
+.varicoseVein .inner .introduce .summarize { padding: 12%; aspect-ratio: 1 / 1; flex-direction: column; justify-content: center; align-items: center; background-color: #FFFFFF; border-radius: 500px; display: none; }
+.varicoseVein .inner .introduce .summarize h1 { font-weight: 600; font-size: 24px; }
+.varicoseVein .inner .introduce .summarize ul { margin-top: 16px; display: flex; flex-direction: column; gap: 20px; font-size: 18px; }
+.varicoseVein .inner .introduce .summarize.good h1 { color: #D02D2F; }
+.varicoseVein .inner .introduce .summarize.damaged h1 { color: #1857E0; }
+.varicoseVein .inner .introduce .summarize.active { display: flex; }
 
 
 /* **************************************** *
@@ -177,7 +178,7 @@
  * **************************************** */
 @keyframes rainDrop { 0% { transform: translate(-50%, -81%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
 @keyframes thunderDrop { 0% { transform: translate(-50%, -74.8%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
-.selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; }
+.selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; overflow: hidden; }
 .selfDiagnosis .detail .column { position: relative; }
 .selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
 .selfDiagnosis .detail .column:first-child button { padding-left: 32px; position: relative; font-size: 20px; }
@@ -365,8 +366,9 @@
     /* **************************************** *
      * 04) 진료분야-하지정맥류-하지정맥류란?
      * **************************************** */
-    .varicoseVein .description button p { margin-top: 14px; font-size: 15px; }
-    .varicoseVein img { max-width: 220px; }
+    .varicoseVein .inner .bloodVessel img { max-width: 120px; }
+    .varicoseVein .inner .introduce .summarize h1 { font-size: 20px; }
+    .varicoseVein .inner .introduce .summarize ul { font-size: 15px; }
 
 
     /* **************************************** *
@@ -481,18 +483,7 @@
     /* **************************************** *
      * 04) 진료분야-하지정맥류-하지정맥류란?
      * **************************************** */
-    .varicoseVein .description { justify-content: center; }
-    .varicoseVein .description button:first-child {}
-    .varicoseVein .description button:last-child {}
-    .varicoseVein img { max-width: 156px; }
-    .varicoseVein .mobileTypeSelector { display: flex; gap: 16px; flex-direction: column; align-items: center; margin-bottom: 16px; }
-    .varicoseVein .mobileTypeSelector .type { display: flex; gap: 36px; color: #A9A9A9; }
-    .varicoseVein .mobileTypeSelector .type button { color: inherit; }
-    .varicoseVein .mobileTypeSelector .type button.active { font-weight: 700; }
-    .varicoseVein .mobileTypeSelector .type button.active[data-type="good"] { color: #D02D2F; }
-    .varicoseVein .mobileTypeSelector .type button.active[data-type="damaged"] { color: #1857E0; }
-    .varicoseVein .mobileTypeSelector .desc p { display: none; color: #333333; }
-    .varicoseVein .mobileTypeSelector .desc p.active { display: block; }
+    .varicoseVein .inner { display: none; }
 
 
     /* **************************************** *

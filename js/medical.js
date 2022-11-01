@@ -6,13 +6,14 @@
  *
  * SUMMARY:
  * 01) init
- * 02) varicoseVein type change
- * 03) varicoseVein cause first-child left value (mobile only)
- * 04) varicoseVein treatment tab change
- * 05) varicoseVein selfDiagnosis
- * 06) vascularDisease tab change
- * 07) common Q&A
- * 08) swiper slide
+ * 02) varicoseVein content height unify
+ * 03) varicoseVein type change
+ * 04) varicoseVein cause first-child left value (mobile only)
+ * 05) varicoseVein treatment tab change
+ * 06) varicoseVein selfDiagnosis
+ * 07) vascularDisease tab change
+ * 08) common Q&A
+ * 09) swiper slide
  */
 
 
@@ -31,27 +32,27 @@ if ( path === "02" ) {
   qNaData = [
     {
       "id": 0,
-      "q": "하지정맥류 수술을 꼭 해야 하나요?",
+      "q": "1. 하지정맥류 수술을 꼭 해야 하나요?",
       "a": "하지정맥류는 한 번 발생하면 자연적으로 낫지 않는 진행성 질환입니다.\n\n따라서 보존적 치료만으로도 충분한 초기 단계가 아니라면 증상을 조절하거나 질환의 진행을 늦추기 어렵습니다.\n\n정맥 내 혈액 역류가 0.5초 이상 지속되거나 합병증이 동반된 경우에는 적극적인 시술 및 수술을 통한 근본 치료가 필요합니다."
     },
     {
       "id": 1,
-      "q": "재발이 잘 되나요?",
+      "q": "2. 재발이 잘 되나요?",
       "a": "많은 분들이 ‘하지정맥류는 재발이 잘 되는 질병‘이라고 오해합니다.\n\n하지만 문제가 되는 근본 혈관을 충분히 치료했다면 하지정맥류는 거의 재발하지 않습니다.\n\n전 세계적으로 하지정맥류 수술 후 재발률은 약 5% 정도로 보고되기 때문에 대부분 재발되지 않는다고 생각하셔도 됩니다.\n\n그럼에도 ‘치료 후 하지정맥류가 재발했다’라고 말하는 것은 당시 치료 기관에서 정확한 진단이 이뤄지지 않아 문제 혈관이 아닌 육안으로 보이는 혈관만을 일부 치료하는 등 치료 과정에서의 문제가 있었기 때문이라 생각합니다.\n\n그래서 증상은 그대로 남아있고 시간이 지나면서 다시 재발한 것처럼 보이는 것입니다."
     },
     {
       "id": 2,
-      "q": "초기증상은 어떤 것이 있나요?",
+      "q": "3. 초기증상은 어떤 것이 있나요?",
       "a": "하지정맥류가 있는 경우 나타나는 증상은 매우 다양합니다.\n\n사람에 따라 느끼는 증상도 다르고 전형적인 증상부터 그렇지 않은 것까지 있기 때문입니다.\n\n많은 분들이 호소하는 대표적인 하지정맥류 초기 증상은 다리 부종/통증/무거움/저림/쥐(경련) 등이 있습니다.\n\n이런 증상이 반복적으로 나타난다면 혈관 초음파 검사를 통해 진단을 받아보고 적절한 치료를 하는 것이 좋습니다."
     },
     {
       "id": 3,
-      "q": "합병증에는 어떤 것이 있나요?",
+      "q": "4. 합병증에는 어떤 것이 있나요?",
       "a": "하지정맥류는 한 번 생기면 자연적으로 낫지 않는 진행성 질환이자 만성질환입니다.\n\n하지만 환자들이 느끼는 증상은 없거나 경미한 수준이어서 초기 신호를 놓치거나 하지정맥류가 아닌 다른 질환으로 착각해 치료 시기가 늦어지는 경우가 있습니다.\n\n이렇게 질환 발생 후 방치하게 되면 피부색 변화, 피부 궤양, 피부 괴사, 혈전증 등 다양한 합병증을 유발하게 됩니다."
     },
     {
       "id": 4,
-      "q": "수술 후 회복은 얼마나 걸리나요?",
+      "q": "5. 수술 후 회복은 얼마나 걸리나요?",
       "a": "수술 후 회복은 개인마다 차이가 있으며 치료 방법에 따라 퇴원 시기도 달라집니다.\n\n수술 후 바로 움직이는 것도 가능하며 당일 퇴원도 할 수 있습니다.\n\n가볍게 걷기는 물론 출근도 가능하며 무리하지 않는 선에서 일상생활을 하시면 됩니다.\n\n간단한 샤워는 수술 다음날부터 할 수 있고 목욕이나 반신욕 등은 멍이 사라진 후에 가능합니다.\n\n수술 당일에는 압박 스타킹을 신고 주무셔야 하고 다음날부터는 아침에 착용해 일상생활을 해주시면 됩니다."
     }
   ];
@@ -61,22 +62,22 @@ if ( path === "03" ) {
   qNaData = [
     {
       "id": 0,
-      "q": "증상이 가끔있는데 방문해서 검사해야할까요?",
+      "q": "1. 증상이 가끔있는데 방문해서 검사해야할까요?",
       "a": "하지정맥류 증상이 경미하고 초기단계때에는 증상을 완화하고 진행속도를 늦춰주는 보존적 치료만으로 충분할 수 있습니다.\n\n생활습관의 교정을 바탕으로 필요시 의료용 압박스타킹이나 비니페라 계통의 정맥작용 약물을 복용해주는게 도움이 됩니다.\n\n하지만 이런 치료 만으로 증상을 조절할 수 없거나 진행을 늦추지 못하는 경우,\n합병증이 동반된 경우에서는 반드시 적극적인 시술 및 수술을 통한 근본치료가 필요합니다."
     },
     {
       "id": 1,
-      "q": "투석받는 병원을 바꿔도 되나요?",
+      "q": "2. 투석받는 병원을 바꿔도 되나요?",
       "a": "하지정맥류는 질병 명 때문에 단순 다리에 국한된 질환이라 오인될 수 있지만,\n혈액의 흐름에 따라 몸 전체와 연결되어 있는 전신순환의 혈관 질환입니다.\n\n여러 원인에 의해 다리에서 혈액이 역류해 정체가 되면, 다리의 부종, 무거움, 피로감, 저림, 야간 경련, 통증, 가려움 등의 증상이 생깁니다.\n\n단순 눈에 보이는 미용상의 문제로 잘못 인식하여 방치를 하게 되면 정맥 순환시스템이 무너지면서,\n피부습진 등이 발생하고 나아가 만성 정맥부전증이 생기고 이로 인한 피부 괴사, 궤양, 혈전발생으로 인한 혈관염, 심부정맥 혈전증 등의 심각한 합병증을 유발 할 수 있습니다. \n\n의심이 되면 조기에 진단하고 적절한 치료를 통한 예방하는 것만이 다른 합병증을 막을 수 있는 유일한 방법입니다."
     },
     {
       "id": 2,
-      "q": "치료 후 재발할 수도 있나요?",
+      "q": "3. 치료 후 재발할 수도 있나요?",
       "a": "‘하지정맥류는 재발을 잘한다…’라고 환자 및 보호자들이 오해를 많이 하고 있는 부분이 있습니다.\n\n이러한 가장 큰 이유는 많은 클리닉 들에서 근본혈관을 치료하지 않고, 도드라지고, 육안적으로 보이는 혈관만을 일부 치료하거나 근본혈관의 치료가 충분하지 않았기 때문이라 생각됩니다.\n\n그렇기 때문에 증상은 그대로 남아있고, 시간이 지나면서 혈관이 다시 도드라져 재발한 것처럼 보이는 것입니다."
     },
     {
       "id": 3,
-      "q": "검사 비용은 어떻게 되나요?",
+      "q": "4. 검사 비용은 어떻게 되나요?",
       "a": "눈에 보이지 않더라도 초음파 검사 시 혈액 역류가 있는 경우, 잠복성 하지정맥류라고 명칭하기도 합니다.\n\n눈에 보이고 도드라져 있는 혈관(흔히 손등이나 발등에서 많이 관찰됩니다.)이라도 초음파 검사상 역류가 없는 경우가 있고, 눈에 보이지 않더라도 초음파 검사상 혈액의 역류가 관찰되는 경우가 있습니다.\n\n‘눈에 보이는 것이 다가 아닙니다.’ 이를 꼭 명심해야 합니다.\n\n하지정맥류 진단은 육안적으로, 증상만으로 진단을 받으면 안 되고, 반드시 전문가의 진료 와 정확한 초음파 검사를 통한 진단을 받아야 합니다."
     }
   ];
@@ -123,66 +124,50 @@ if ( DifferenceOfCheongmacItemLength ) {
 const medicalTreatmentData = [
   {
     "id": 0,
-    "title": "보존적 치료",
-    "slideTitle": "보존적 치료",
-    "desc": "수술을 할 수 없거나, 수술을 원치 않는 경우 등 적극적 치료가 어려운 경우에 시행하거나 다른 치료법에 보조적으로 시행합니다.",
-    "imgName": "02_treatmentVenousCirculation",
+    "tabName": "보존적 치료",
+    "imgName": "02_treatmentModalConservativeCare",
     "modalName": "modalConservativeCare"
   },
   {
     "id": 1,
-    "title": "발 거 술",
-    "slideTitle": "발거술(스트리핑)",
-    "desc": "가장 근본적인 치료법으로 병든 혈관을 수술적 방법을 통해 몸 밖으로 제거하는 방법으로 혈관이 심하게 울퉁불퉁하거나 혈전이 있어 혈관 레이저 및 수술이 부적합한 경우에 시행됩니다.",
-    "imgName": "02_treatmentExtraction",
+    "tabName": "발 거 술",
+    "imgName": "02_treatmentModalExtraction",
     "modalName": "modalExtraction"
   },
   {
     "id": 2,
-    "title": "레 이 져",
-    "slideTitle": "레이져",
-    "desc": "혈관 전용 레이저를 이용하며 500~1000℃의 강한 열에너지로 문제 혈관을 폐쇄합니다. 발거술에 비해 통증과 흉터, 멍 등이 적지만 열을 이용하기에 화상, 신경 손상 등이 발생할 수 있습니다.",
-    "imgName": "02_treatmentLaserTreatment",
+    "tabName": "레 이 저",
+    "imgName": "02_treatmentModalEVLA",
     "modalName": "modalEVLA"
   },
   {
     "id": 3,
-    "title": "고 주 파",
-    "slideTitle": "고주파",
-    "desc": "고주파 카테터를 문제 혈관에 삽입한 후 120℃ 열에너지로 혈관 손상 및 섬유화 반응을 유도해 폐쇄하는 방식입니다. 레이저에 비해 낮은 온도로 통증과 회복 측면에서 좋으나 섬유화로 인한 밴드 형성 등의 단점이 있습니다.",
-    "imgName": "02_treatmentHighFrequency",
+    "tabName": "고 주 파",
+    "imgName": "02_treatmentModalHighFrequency",
     "modalName": "modalHighFrequency"
   },
   {
     "id": 4,
-    "title": "클라리베인",
-    "slideTitle": "클라리베인",
-    "desc": "혈관 내벽에 물리적인 자극을 주면서 소듐 테트라 데실 셀페이트 약물을 주입하는 방법으로 혈관에 회전식 카테터를 삽입하여 자극을 주고, 경화제를 이용해 혈관을 폐쇄하는 치료법 입니다.",
-    "imgName": "02_treatmentClarivein",
+    "tabName": "클라리베인",
+    "imgName": "02_treatmentModalClarivein",
     "modalName": "modalClarivein"
   },
   {
     "id": 5,
-    "title": "베 나 실",
-    "slideTitle": "베나실",
-    "desc": "혈관 내 생체접착제(시아노아크릴레이트)를 도포한 후 늘어난 혈관을 접착해 폐쇄하는 치료법입니다. 열 손상과 물리적 손상이 없으며 기존 방법에 비해 통증이 적으나 생체접착제 성분에 대한 알레르기 반응이 있을 수 있습니다.",
-    "imgName": "02_treatmentVenaSeal",
+    "tabName": "베 나 실",
+    "imgName": "02_treatmentModalVenaSeal",
     "modalName": "modalVenaSeal"
   },
   {
     "id": 6,
-    "title": "경화요법",
-    "slideTitle": "경화요법",
-    "desc": "경화요법설명",
-    "imgName": "02_treatmentVenousCirculation",
+    "tabName": "경화요법",
+    "imgName": "02_treatmentModalSclerotherapy",
     "modalName": "modalSclerotherapy"
   },
   {
     "id": 7,
-    "title": "복합치료",
-    "slideTitle": "복합치료",
-    "desc": "복합치료설명",
-    "imgName": "02_treatmentLifeStyle",
+    "tabName": "복합치료",
+    "imgName": "02_treatmentModalCombinationTherapy",
     "modalName": "modalCombinationTherapy"
   },
 ];
@@ -194,15 +179,13 @@ const medicalTreatmentSlideWrapper = document.querySelector('.medicalTreatmentSl
 if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
   medicalTreatmentData.forEach((data, index) => {
     // slideTab
-    $(medicalTreatmentSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect(${index})">${data.title}</button>`);
+    $(medicalTreatmentSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect(${index})">${data.tabName}</button>`);
 
     // swiper slide
     $(medicalTreatmentSlideWrapper).append(
       `
       <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}')">
           <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
-          <h1>${data.slideTitle}</h1>
-          <p>${data.desc}</p>
       </div>
       `
     );
@@ -305,31 +288,35 @@ setTimeout(() => {
 
 
 /* **************************************** *
- * 02) varicoseVein type change event
+ * 02) varicoseVein content height unify
  * **************************************** */
-const typeSelectorObj = document.querySelectorAll('.varicoseVein button');
-if ( typeSelectorObj ) {
-  const typeSelectorObjAll = document.querySelectorAll('.typeSelector');
-  typeSelectorObj.forEach((buttonObj) => {
-    buttonObj.addEventListener('mouseenter', () => {
-      // 'active' class remove
-      typeSelectorObjAll.forEach((obj) => {
-        obj.classList.remove('active');
-      });
-
-      // active class add
-      const selectedType = buttonObj.dataset.type;
-      const selectedObj = document.querySelectorAll(`.${selectedType}`);
-      selectedObj.forEach((buttonObj) => {
-        buttonObj.classList.add('active');
-      });
-    });
-  });
+const bloodVessel = document.querySelector('.bloodVessel');
+if ( bloodVessel && deviceWidth > 1140 ) {
+  setTimeout(()=>{
+    const bloodVesselImageHeight = document.querySelector('.varicoseVein .bloodVessel.good img').height;
+    const introduce = document.querySelector('.varicoseVein .introduce');
+    introduce.style.height = bloodVesselImageHeight;
+  }, 50);
 }
 
 
 /* **************************************** *
- * 03) varicoseVein cause first-child left value (mobile only)
+ * 03) varicoseVein type change event
+ * **************************************** */
+const bloodVessels = document.querySelectorAll('.varicoseVein .bloodVessel');
+if ( bloodVessels ) {
+  bloodVessels.forEach((bloodVessel) => {
+    bloodVessel.addEventListener('mouseenter', () => {
+      const selectedCondition = bloodVessel.dataset.condition;
+      $('.varicoseVein .active').removeClass('active');
+      $(`.varicoseVein .${selectedCondition}`).addClass('active');
+    })
+  })
+}
+
+
+/* **************************************** *
+ * 04) varicoseVein cause first-child left value (mobile only)
  * **************************************** */
 const mainCauseFirstChild = document.querySelector('.mainCause ._0');
 if ( mainCauseFirstChild && deviceWidth < 1140 ) {
@@ -339,7 +326,7 @@ if ( mainCauseFirstChild && deviceWidth < 1140 ) {
 
 
 /* **************************************** *
- * 04) varicoseVein treatment tab change
+ * 05) varicoseVein treatment tab change
  * **************************************** */
 const tabSelect = (selectedIndex) => {
   // tab change
@@ -353,7 +340,7 @@ const tabSelect = (selectedIndex) => {
 
 
 /* **************************************** *
- * 05) varicoseVein selfDiagnosis
+ * 06) varicoseVein selfDiagnosis
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -451,7 +438,7 @@ if ( question ) {
 
 
 /* **************************************** *
- * 06) vascularDisease tab change
+ * 07) vascularDisease tab change
  * **************************************** */
 const vascularDiseaseTabChange = (selectedIndex) => {
   // tab change
@@ -467,7 +454,7 @@ const vascularDiseaseTabChange = (selectedIndex) => {
 
 
 /* **************************************** *
- * 07) common Q&A
+ * 08) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -625,7 +612,7 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 08) swiper slide
+ * 09) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
 const equipmentSlide = document.querySelector('.equipment');
