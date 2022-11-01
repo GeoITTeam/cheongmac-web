@@ -311,7 +311,7 @@
 .atherosclerosis .processWrapper { padding-bottom: 60px; display: flex; justify-content: center; }
 .atherosclerosis .processContainer { position: relative; display: flex; justify-content: space-between; gap: 100px; }
 .atherosclerosis .processContainer::after { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #E97633; z-index: -1; }
-.atherosclerosis .processCircle { display: flex; align-items: center; justify-content: center; border-radius: 100px; width: 160px; aspect-ratio: 1 / 1; }
+.atherosclerosis .processCircle { display: flex; align-items: center; justify-content: center; border-radius: 100px; width: 160px; aspect-ratio: 1 / 1; text-align: center; }
 .atherosclerosis .processCircle._1 { background-color: #ECAE5D; }
 .atherosclerosis .processCircle._2 { background-color: #E97633; }
 .atherosclerosis .processCircle._3 { background-color: #E75026; }
@@ -483,7 +483,15 @@
     /* **************************************** *
      * 04) 진료분야-하지정맥류-하지정맥류란?
      * **************************************** */
-    .varicoseVein .inner { display: none; }
+    .varicoseVein .inner { display: flex; flex-direction: column; align-items: center; }
+    .varicoseVein .inner .bloodVessel { margin-top: 32px; order: 2; display: none; }
+    .varicoseVein .inner .bloodVessel.active { display: block; }
+    .varicoseVein .inner .introduce { order: 1; }
+    .varicoseVein .inner .introduce .summarize { padding: 0; aspect-ratio: unset; display: none; background-color: unset; }
+    .varicoseVein .inner .introduce .summarize ul { margin-top: 36px; padding: 0 36px; }
+    .varicoseVein .inner .introduce .summarize h1.m_layout { font-weight: 400; color: #A9A9A9; }
+    .varicoseVein .inner .introduce .typeSelector { display: flex; gap: 52px; }
+    .varicoseVein .inner .introduce .typeSelector h1 { flex: 1; }
 
 
     /* **************************************** *
@@ -494,7 +502,7 @@
     .mainCause .description .inner ._0 { grid-row: 1; grid-column: 1 / 3; flex-direction: row; }
     .mainCause .description .inner ._1, .mainCause .description .inner ._2 { grid-row: 2; }
     .mainCause .description .inner ._3, .mainCause .description .inner ._4 { grid-row: 3; }
-    .mainCause .description .inner ._0 { margin-bottom: 10px; gap: 28px; text-align: left; }
+    .mainCause .description .inner ._0 { margin-bottom: 8px; gap: 28px; text-align: left; }
     .mainCause .description .inner ._0 h1 { margin-top: 0; }
 
 
