@@ -28,9 +28,9 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     .modalMedical { position: fixed; z-index: -10; left: 0; top: 0; width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; opacity: 0; transition: background-color 1s; }
     .modalMedical .outer { position: relative; max-width: 600px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: translateY(-100%); transition: all .3s; }
     .modalMedical .inner { position: relative; display: flex; flex-direction: column; width: 100%; max-height: 72%; background-color: #FEFEFE; border-radius: 20px; overflow: hidden; }
-    .modalMedical .content { padding-bottom: 68px; position: relative; overflow-y: scroll; }
+    .modalMedical .content { /* padding-bottom: 68px; */ position: relative; overflow-y: scroll; }
     .modalMedical .modalClose { position: relative; padding-bottom: 36px; display: flex; justify-content: center; }
-    .modalMedical .modalClose::before { content: ''; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); width: 100%; height: 104px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 80%); }
+    .modalMedical .modalClose::before { /* content: ''; */ position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); width: 100%; height: 104px; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 80%); }
     .modalMedical .modalCloseBtn { padding: 10px 72px; font-size: 22px; border-radius: 108px; background-color: #F8642A; color: #FFFFFF; }
     .modalMedical.open { z-index: 10000; opacity: 1; background-color: rgba(0, 0, 0, 0.35); }
     .modalMedical.open .outer { animation: backInUp .6s cubic-bezier(.52, .08, .18, 1) forwards; }
@@ -40,7 +40,7 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
         .modalMedical .inner { max-height: 76%; height: unset; box-shadow: 0 1px 4px rgba(0, 0, 0, .05); border-radius: unset; transform: unset; }
         .modalMedical .inner::after { content: unset; }
         .modalMedical .modalClose { padding-bottom: 22px; }
-        .modalMedical .modalClose::before { height: 52px; }
+        .modalMedical .modalClose::before { /* height: 52px; */ }
         .modalMedical .modalCloseBtn { padding: 8px 40px; font-size: 14px; }
     }
 </style>

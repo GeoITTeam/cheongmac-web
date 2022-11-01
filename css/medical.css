@@ -58,7 +58,7 @@
 .medicalField .content { padding: 40px 0; max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
 .medicalField .mainTitle h2 { font-size: 14px; }
-.medicalField .mainTitle h1 { margin-top: 8px; font-size: 48px; }
+.medicalField .mainTitle h1 { margin-top: 8px; font-size: 48px; font-weight: 600; }
 .medicalField .mainTitle p { margin-top: 24px; word-break: break-word; }
 .medicalField .description { width: 100%; }
 .medicalField .description .inner { padding: 0 120px; width: 100%; }
@@ -79,16 +79,6 @@
 .varicoseVein { background-color: #F1F2F6; overflow: visible; }
 .varicoseVein::before { content: ''; position: absolute; bottom: 100%; left: 0; width: 100%; height: 200px; z-index: 1; background-color: #F1F2F6; }
 .varicoseVein .inner { margin: 40px 0 60px; display: flex; justify-content: space-between; }
-.varicoseVein .inner .bloodVessel { cursor: pointer; }
-.varicoseVein .inner .bloodVessel img { max-width: 168px; mix-blend-mode: luminosity; }
-.varicoseVein .inner .bloodVessel.active img { mix-blend-mode: unset; }
-.varicoseVein .inner .introduce { flex: 1; display: flex; justify-content: center; }
-.varicoseVein .inner .introduce .summarize { padding: 12%; aspect-ratio: 1 / 1; flex-direction: column; justify-content: center; align-items: center; background-color: #FFFFFF; border-radius: 500px; display: none; }
-.varicoseVein .inner .introduce .summarize h1 { font-weight: 600; font-size: 24px; }
-.varicoseVein .inner .introduce .summarize ul { margin-top: 16px; display: flex; flex-direction: column; gap: 20px; font-size: 18px; }
-.varicoseVein .inner .introduce .summarize.good h1 { color: #D02D2F; }
-.varicoseVein .inner .introduce .summarize.damaged h1 { color: #1857E0; }
-.varicoseVein .inner .introduce .summarize.active { display: flex; }
 
 
 /* **************************************** *
@@ -110,13 +100,10 @@
 .diagnosis .description .inner h1 { font-size: 24px; color: #EF6134; }
 .diagnosis .description .inner p { font-size: 18px; }
 .diagnosis .description .inner .detail { margin-top: 80px; display: flex; }
-.diagnosis .description .inner .detail .item { flex: 1; display: flex; flex-direction: column; text-align: center; }
+.diagnosis .description .inner .detail .item { flex: 1; display: flex; flex-direction: column; }
 .diagnosis .description .inner .detail .item h2 { margin-top: 16px; font-size: 20px; }
 .diagnosis .description .inner .detail .item p { margin-top: 8px; }
-.diagnosis .description .inner .addition { margin-top: 120px; display: flex; flex-direction: column; gap: 120px; }
-.diagnosis .description .inner .addition .method { display: flex; flex-direction: column; gap: 32px; }
-.diagnosis .description .inner .addition .method h3 { font-size: 20px; color: #333333; }
-.diagnosis .description .inner .addition .method p { margin-top: 16px; }
+.diagnosis .description .inner .addition { margin-top: 120px; display: flex; flex-direction: column; gap: 120px; text-align: center; }
 
 
 /* **************************************** *
@@ -247,10 +234,10 @@
 .qNa .description .messageArea .initAnswer { display: none; }
 .qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
 .qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
-.qNa .description .qNaList.pc li { padding: 16px 44px 16px 32px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
-.qNa .description .qNaList.pc li span { width: 24px; height: 24px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_checkOff2.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li { position: relative; padding: 16px 60px 16px 40px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
 .qNa .description .qNaList.pc li:hover { background-color: #FF7549; color: #FFFFFF; }
-.qNa .description .qNaList.pc li:hover span { background: url("https://cheongmac.blob.core.windows.net/medical/icon_checkOn2.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li:active::after { content: ''; }
 .qNa .description .qNaList.pc li p { margin: 0; }
 .qNa .description .qNaList.m { display: none; }
 
@@ -364,14 +351,6 @@
 
 
     /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란?
-     * **************************************** */
-    .varicoseVein .inner .bloodVessel img { max-width: 120px; }
-    .varicoseVein .inner .introduce .summarize h1 { font-size: 20px; }
-    .varicoseVein .inner .introduce .summarize ul { font-size: 15px; }
-
-
-    /* **************************************** *
      * 05) 진료분야-하지정맥류-하지정맥류의 원인
      * **************************************** */
     .mainCause .description .inner .item img { max-width: 120px; }
@@ -388,7 +367,6 @@
     .diagnosis .description .inner .detail .item h2 { font-size: 18px; }
     .diagnosis .description .inner .detail .item p { font-size: 16px; }
     .diagnosis .description .inner .addition { margin-top: 72px; gap: 72px; }
-    .diagnosis .description .inner .addition .method h3 { font-size: 18px; }
 
 
     /* **************************************** *
@@ -484,14 +462,6 @@
      * 04) 진료분야-하지정맥류-하지정맥류란?
      * **************************************** */
     .varicoseVein .inner { display: flex; flex-direction: column; align-items: center; }
-    .varicoseVein .inner .bloodVessel { margin-top: 32px; order: 2; display: none; }
-    .varicoseVein .inner .bloodVessel.active { display: block; }
-    .varicoseVein .inner .introduce { order: 1; }
-    .varicoseVein .inner .introduce .summarize { padding: 0; aspect-ratio: unset; display: none; background-color: unset; }
-    .varicoseVein .inner .introduce .summarize ul { margin-top: 36px; padding: 0 36px; }
-    .varicoseVein .inner .introduce .summarize h1.m_layout { font-weight: 400; color: #A9A9A9; }
-    .varicoseVein .inner .introduce .typeSelector { display: flex; gap: 52px; }
-    .varicoseVein .inner .introduce .typeSelector h1 { flex: 1; }
 
 
     /* **************************************** *

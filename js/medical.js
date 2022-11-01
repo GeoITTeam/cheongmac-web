@@ -6,14 +6,12 @@
  *
  * SUMMARY:
  * 01) init
- * 02) varicoseVein content height unify
- * 03) varicoseVein type change
- * 04) varicoseVein cause first-child left value (mobile only)
- * 05) varicoseVein treatment tab change
- * 06) varicoseVein selfDiagnosis
- * 07) vascularDisease tab change
- * 08) common Q&A
- * 09) swiper slide
+ * 02) varicoseVein cause first-child left value (mobile only)
+ * 03) varicoseVein treatment tab change
+ * 04) varicoseVein selfDiagnosis
+ * 05) vascularDisease tab change
+ * 06) common Q&A
+ * 07) swiper slide
  */
 
 
@@ -287,42 +285,9 @@ setTimeout(() => {
 }, INIT_LOADING_TIME);
 
 
-/* **************************************** *
- * 02) varicoseVein content height unify
- * **************************************** */
-window.addEventListener('DOMContentLoaded', function(){
-  const bloodVessel = document.querySelector('.bloodVessel');
-  if ( bloodVessel && deviceWidth > 1140 ) {
-    setTimeout(()=>{
-      const bloodVesselImageHeight = document.querySelector('.varicoseVein .bloodVessel.good img').height;
-      const introduce = document.querySelector('.varicoseVein .introduce');
-      introduce.style.height = bloodVesselImageHeight;
-    }, 10);
-  }
-})
-
 
 /* **************************************** *
- * 03) varicoseVein type change event
- * **************************************** */
-const varicoseVeinTypeChanger = (selectedCondition) => {
-  $('.varicoseVein .active').removeClass('active');
-  $(`.varicoseVein .${selectedCondition}`).addClass('active');
-}
-
-const bloodVessels = document.querySelectorAll('.varicoseVein .bloodVessel');
-if ( bloodVessels ) {
-  bloodVessels.forEach((bloodVessel) => {
-    bloodVessel.addEventListener('mouseenter', () => {
-      const currendCondition = bloodVessel.dataset.condition;
-      varicoseVeinTypeChanger(currendCondition);
-    })
-  })
-}
-
-
-/* **************************************** *
- * 04) varicoseVein cause first-child left value (mobile only)
+ * 02) varicoseVein cause first-child left value (mobile only)
  * **************************************** */
 const mainCauseFirstChild = document.querySelector('.mainCause ._0');
 if ( mainCauseFirstChild && deviceWidth < 1140 ) {
@@ -332,7 +297,7 @@ if ( mainCauseFirstChild && deviceWidth < 1140 ) {
 
 
 /* **************************************** *
- * 05) varicoseVein treatment tab change
+ * 03) varicoseVein treatment tab change
  * **************************************** */
 const tabSelect = (selectedIndex) => {
   // tab change
@@ -346,7 +311,7 @@ const tabSelect = (selectedIndex) => {
 
 
 /* **************************************** *
- * 06) varicoseVein selfDiagnosis
+ * 04) varicoseVein selfDiagnosis
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -444,7 +409,7 @@ if ( question ) {
 
 
 /* **************************************** *
- * 07) vascularDisease tab change
+ * 05) vascularDisease tab change
  * **************************************** */
 const vascularDiseaseTabChange = (selectedIndex) => {
   // tab change
@@ -460,7 +425,7 @@ const vascularDiseaseTabChange = (selectedIndex) => {
 
 
 /* **************************************** *
- * 08) common Q&A
+ * 06) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -488,11 +453,9 @@ if ( qNaLists && qNaData ) {
   qNaLists.forEach((qNaList) => {
     qNaData.forEach((e) => {
       const newLi = document.createElement('li');
-      const newLiSpan = document.createElement('span');
       const newLip = document.createElement('p');
       newLi.setAttribute("onclick", `qMessageAdd(${e.id})`);
       newLip.innerText =  e.q;
-      newLi.appendChild(newLiSpan);
       newLi.appendChild(newLip);
       qNaList.appendChild(newLi);
     });
@@ -618,7 +581,7 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 09) swiper slide
+ * 07) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
 const equipmentSlide = document.querySelector('.equipment');
