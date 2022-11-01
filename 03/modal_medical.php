@@ -62,13 +62,13 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     const body = document.querySelector('body');
     const modalMedical = document.querySelector('.modalMedical');
     const modalOuter = document.querySelector('.modalMedical .outer');
+    const modalContent = document.querySelector('.modalMedical .content');
     const modalImage = document.querySelector('.modalImage');
 
     const medicalModalOpen = (target) => {
         if ( !target ) {
             return;
         }
-
         const selectedModalImageUrl = '<?=$IMG_BASE_URL?>' + "/" + target + ".png";
         modalImage.src = selectedModalImageUrl;
         modalMedical.classList.add('open');
@@ -78,6 +78,7 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
     const medicalModalClose = () => {
         body.classList.remove('anti_scroll');
         modalMedical.classList.remove('open');
+        $(modalContent).scrollTop(0);
     }
 
     window.onclick = ( { target } ) => {
