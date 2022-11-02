@@ -285,7 +285,6 @@ setTimeout(() => {
 }, INIT_LOADING_TIME);
 
 
-
 /* **************************************** *
  * 02) varicoseVein cause first-child left value (mobile only)
  * **************************************** */
@@ -432,7 +431,6 @@ const messageArea = document.querySelector('.messageArea');
 
 let isFirstAddition = true;
 
-
 /* mobileDevice timer */
 if ( timeObj ) {
   const getClock = () => {
@@ -445,7 +443,6 @@ if ( timeObj ) {
   getClock();
   setInterval(getClock, 1000);
 }
-
 
 /* Q&A data setting */
 const qNaLists = document.querySelectorAll('.qNaList');
@@ -462,7 +459,6 @@ if ( qNaLists && qNaData ) {
   });
 }
 
-
 /* Q&A scrollDown event */
 const messageBoxScrollDown = () => {
   if ( messageArea ) {
@@ -472,10 +468,8 @@ const messageBoxScrollDown = () => {
   }
 }
 
-
 /* Q&A message add event */
 const qMessageAdd = (index) => {
-
   if ( messageArea ) {
 
     // prevent duplicate mouse clicks
@@ -553,15 +547,17 @@ const qMessageAdd = (index) => {
 
         isFirstAddition = false;
         isLoading = false;
-      }, 2010)
+      }, 2010);
+
+      // question disabled
+      const selectedButtonRealIndex = index + 1;
+      $(`.qNa .qNaList li:nth-child(${selectedButtonRealIndex})`).attr('onclick', '').attr("disabled", true);
     } catch (e) {
       console.error(e);
     }
-
   }
 
 }
-
 
 /* Q&A scroll event */
 const qNa = document.querySelector('.qNa');
@@ -628,7 +624,6 @@ if ( medicalTreatmentSlide ) {
     }
   });
 }
-
 
 /* 하지정맥류 - 청맥병원의 다른 점 */
 if ( equipmentSlide ) {

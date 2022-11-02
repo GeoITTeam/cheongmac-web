@@ -235,9 +235,10 @@
 .qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
 .qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
 .qNa .description .qNaList.pc li { position: relative; padding: 16px 60px 16px 40px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
-.qNa .description .qNaList.pc li:hover { background-color: #FF7549; color: #FFFFFF; }
-.qNa .description .qNaList.pc li::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
-.qNa .description .qNaList.pc li:active::after { content: ''; }
+.qNa .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF; }
+.qNa .description .qNaList.pc li:not([disabled])::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li:not([disabled]):hover::after { content: ''; }
+.qNa .description .qNaList.pc li[disabled] { background-color: red; }
 .qNa .description .qNaList.pc li p { margin: 0; }
 .qNa .description .qNaList.m { display: none; }
 
@@ -454,8 +455,8 @@
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
     .medicalField .subTitle p { margin-top: 16px; }
-    .medicalField .detail h1 { font-size: 16px; }
-    .medicalField .detail p { font-size: 14px; }
+    .medicalField .detail h1 { font-size: 18px; }
+    .medicalField .detail p { font-size: 16px; }
 
 
     /* **************************************** *
@@ -549,6 +550,8 @@
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
     .qNa .description .qNaList.m li p { margin: 0; }
     .qNa .description .qNaList.m li:active p { font-weight: 600; }
+    .qNa .description .qNaList.m li[disabled] { display: none; }
+
 
     /* **************************************** *
      * 14) 진료분야-혈관질환-공통

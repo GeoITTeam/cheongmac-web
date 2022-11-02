@@ -37,11 +37,11 @@ $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
 
     @media screen and (max-width: 1140px) {
         .modalMedical .outer { padding: 0 36px; }
-        .modalMedical .inner { max-height: 76%; height: unset; box-shadow: 0 1px 4px rgba(0, 0, 0, .05); border-radius: unset; transform: unset; }
+        .modalMedical .inner { max-height: 80%; height: unset; box-shadow: 0 1px 4px rgba(0, 0, 0, .05); border-radius: unset; transform: unset; }
         .modalMedical .inner::after { content: unset; }
-        .modalMedical .modalClose { padding-bottom: 22px; }
+        .modalMedical .modalClose { padding-bottom: 16px; padding-top: 12px; }
         .modalMedical .modalClose::before { /* height: 52px; */ }
-        .modalMedical .modalCloseBtn { padding: 8px 40px; font-size: 14px; }
+        .modalMedical .modalCloseBtn { padding: 6px 24px; font-size: 12px; }
     }
 </style>
 
