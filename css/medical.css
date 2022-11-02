@@ -58,9 +58,9 @@
 .medicalField section:nth-child(odd) { background-color: #F1F2F6; }
 .medicalField .content { max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
-.medicalField .mainTitle h2 { font-size: 14px; }
-.medicalField .mainTitle h1 { margin-top: 8px; font-size: 48px; font-weight: 600; }
-.medicalField .mainTitle p { margin-top: 24px; word-break: break-word; }
+.medicalField .mainTitle h2 { font-size: 16px; }
+.medicalField .mainTitle h1 { margin-top: 8px; font-size: 40px; font-weight: 600; }
+.medicalField .mainTitle p { margin-top: 24px; word-break: break-word; font-size: 24px; }
 .medicalField .description { width: 100%; }
 .medicalField .description .inner { padding: 0 120px; width: 100%; }
 .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
@@ -99,18 +99,19 @@
 .diagnosis .description .inner { display: flex; flex-direction: column; align-items: center; }
 .diagnosis .description .inner h1 { font-size: 24px; color: #EF6134; }
 .diagnosis .description .inner p { font-size: 18px; }
-.diagnosis .description .inner .detail { margin-top: 80px; display: flex; }
+.diagnosis .description .inner .detail { display: flex; }
 .diagnosis .description .inner .detail .item { flex: 1; display: flex; flex-direction: column; }
 .diagnosis .description .inner .detail .item h2 { margin-top: 16px; font-size: 20px; }
 .diagnosis .description .inner .detail .item p { margin-top: 8px; }
-.diagnosis .description .inner .addition { margin-top: 120px; display: flex; flex-direction: column; gap: 120px; text-align: center; }
+.diagnosis .description .inner .addition { display: flex; flex-direction: column; text-align: center; }
+.diagnosis .description .inner .addition h1 { margin: 80px 0; }
 
 
 /* **************************************** *
  * 07) 진료분야-하지정맥류-하지정맥류 치료법
  * **************************************** */
 .medicalTreatment .description { position: relative; display: flex; flex-direction: column; align-items: center; gap: 160px; }
-.medicalTreatment .description .slideTab { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.medicalTreatment .description .slideTab { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .medicalTreatment .description .slideTab button { padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #E5E8F1; font-size: 24px; color: #595959; font-weight: 500; }
 .medicalTreatment .description .slideTab button.active { background-color: #EF6134; color: #FFFFFF; }
 .medicalTreatment .description .medicalTreatmentSlide { margin-top: 60px; }
@@ -141,7 +142,7 @@
 /* **************************************** *
  * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
  * **************************************** */
-.differentiatedTreatment .description { margin-top: 100px; display: flex; flex-direction: column; align-items: center; }
+.differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
 .differentiatedTreatment .description .inner { display: flex; flex-direction: column; gap: 160px; }
 .differentiatedTreatment .description .imageBox { flex: 1; display: flex; justify-content: space-between; gap: 14%; }
 .differentiatedTreatment .description .imageBox .column:last-child { display: flex;  }
@@ -151,7 +152,7 @@
  * 11) 진료분야-하지정맥류-청맥병원의 다른 점
  * **************************************** */
 .differenceOfCheongmac { padding-bottom: 80px; background-color: #F5F5F5; }
-.differenceOfCheongmac .detail { margin-top: 80px; width: 100%; display: flex; gap: 5%; }
+.differenceOfCheongmac .detail { width: 100%; display: flex; gap: 5%; }
 .differenceOfCheongmac .detail .column { flex: 1; display: flex; flex-direction: column; gap: 80px; }
 .differenceOfCheongmac .detail .column:nth-child(2) { margin-top: 120px; }
 .differenceOfCheongmac .detail .column:nth-child(3) { margin-top: 52px; }
@@ -185,7 +186,7 @@
  * **************************************** */
 @keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
 .qNa .description { position: relative; display: flex; justify-content: center; }
-.qNa .description .content { margin-bottom: 52px; flex-direction: row; gap: 4%; z-index: 1; }
+.qNa .description .content { flex-direction: row; gap: 4%; z-index: 1; }
 .qNa .description .column { flex: 1; display: flex; justify-content: center; align-items: center; }
 .qNa .description .column:first-child { position: relative; justify-content: center; }
 .qNa .description .column:last-child { justify-content: flex-start; }
@@ -317,12 +318,6 @@
 
 
     /* **************************************** *
-     * 11) 진료분야-하지정맥류-청맥병원의 다른 점
-     * **************************************** */
-    .differenceOfCheongmac .detail { margin-top: 60px; }
-
-
-    /* **************************************** *
      * 14) 진료분야-혈관질환-공통
      * **************************************** */
     .collapsedContentContainer { margin: 28px 0 0 0; }
@@ -339,9 +334,8 @@
     /* **************************************** *
      * 03) global style
      * **************************************** */
+    .medicalField section { padding: 140px 0; }
     .medicalField .content { max-width: 1200px; }
-    .medicalField .mainTitle { margin-bottom: 48px; }
-    .medicalField .mainTitle h1 { font-size: 39px; }
     .medicalField .subTitle h1 { font-size: 27px; }
     .medicalField .subTitle.alignCenter { margin: 80px 0 52px; }
     .medicalField .subTitle.alignCenter p { max-width: unset; }
@@ -360,16 +354,13 @@
      * **************************************** */
     .diagnosis .description .inner h1 { font-size: 20px; }
     .diagnosis .description .inner p { font-size: 16px; }
-    .diagnosis .description .inner .detail { margin-top: 40px; }
     .diagnosis .description .inner .detail .item h2 { font-size: 18px; }
     .diagnosis .description .inner .detail .item p { font-size: 16px; }
-    .diagnosis .description .inner .addition { margin-top: 72px; gap: 72px; }
 
 
     /* **************************************** *
      * 07) 진료분야-하지정맥류-하지정맥류 치료법
      * **************************************** */
-    .medicalTreatment .description .slideTab { margin-top: 28px; }
     .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 20px; }
     .medicalTreatment .description .medicalTreatmentSlide { margin-top: 40px; }
     .medicalTreatment .description .item h1 { font-size: 18px; }
@@ -379,14 +370,13 @@
     /* **************************************** *
      * 09) 진료분야-하지정맥류-병원슬로건
      * **************************************** */
-    .slogan .messageBox h1 { font-size: 42px; }
+    .slogan .messageBox h1 { font-size: 40px; }
     .slogan .messageBox p { font-size: 22px; }
 
 
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
      * **************************************** */
-    .differentiatedTreatment .description { margin-top: 60px; }
     .differentiatedTreatment .description .inner { gap: 100px; }
 
 
@@ -414,7 +404,9 @@
      * 03) global style
      * **************************************** */
     .medicalField .content { max-width: 1080px; }
-    .medicalField .mainTitle { margin-bottom: 32px; }
+    .medicalField .mainTitle h2 { font-size: 14px; }
+    .medicalField .mainTitle h1 { font-size: 36px; }
+    .medicalField .mainTitle p { font-size: 20px; }
     .medicalField .description .inner { padding: 0 80px; }
 }
 
@@ -442,8 +434,8 @@
     .medicalField section { padding: 88px 20px; }
     .medicalField .content { max-width: 768px; }
     .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
-    .medicalField .mainTitle h2 { font-size: 12px; }
-    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 32px; }
+    .medicalField .mainTitle h2 { font-size: 14px; }
+    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 28px; }
     .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
     .medicalField .description .inner { padding: 0; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
@@ -475,7 +467,7 @@
      * 06) 진료분야-하지정맥류-하지정맥류 진단
      * **************************************** */
     .diagnosis .description .inner h1 { text-align: center; font-size: 16px; }
-    .diagnosis .description .inner .addition { margin-top: 60px; gap: 60px; }
+    .diagnosis .description .inner .addition h1 { margin: 80px 0 40px; font-size: 18px; }
 
 
     /* **************************************** *
@@ -505,7 +497,6 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
      * **************************************** */
-    .differentiatedTreatment .description { margin-top: 0; }
     .differentiatedTreatment .description .inner { gap: 20px; }
     .differentiatedTreatment .description .imageBox { flex-direction: column; gap: 24px; }
     .differentiatedTreatment .description .imageBox .column:first-child { order: 1; }
@@ -516,7 +507,6 @@
      * 11) 진료분야-하지정맥류-청맥병원의 다른 점
      * **************************************** */
     .differenceOfCheongmac { padding-bottom: 0; background-color: unset; }
-    .differenceOfCheongmac .detail { margin-top: 36px; }
     .differenceOfCheongmac .equipment { width: 100%; }
     .differenceOfCheongmac .equipment img { aspect-ratio: 1 / 1.06; }
 
