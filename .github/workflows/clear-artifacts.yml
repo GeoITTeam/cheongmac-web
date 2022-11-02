@@ -1,0 +1,13 @@
+name: 'nightly artifacts cleanup'
+on:
+  schedule:
+    - cron: '0 1 * * *' # every night at 1 am UTC
+
+jobs:
+  delete-artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: kolpav/purge-artifacts-action@v1
+        with:
+          token: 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
+          expire-in: 1days
