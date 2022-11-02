@@ -7,3 +7,6 @@
     </div>
     <div class="blend"></div>
 </section>
+
+<!-- 홀수 섹션만 배경이 적용되기에 슬로건에는 적용시키지 않도록 더미 섹션 추가 -->
+<section style="display: none;"></section>
