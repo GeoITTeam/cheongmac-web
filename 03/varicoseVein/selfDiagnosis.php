@@ -5,6 +5,7 @@
                 <h2>Self-Diagnosis</h2>
                 <h1>하지정맥류 자가 진단</h1>
             </div>
+            <p>하지정맥류 의심 증상을 체크해 자가 진단 해보세요.</p>
         </div>
         <div class="description">
             <div class="inner">

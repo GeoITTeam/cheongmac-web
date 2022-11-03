@@ -1,9 +1,9 @@
 <section class="mainCause">
     <div class="content">
         <div class="mainTitle">
-            <h2>varicose veins Cause</h2>
+            <h2>Varicose Veins Cause</h2>
             <h1>하지정맥류의 원인</h1>
-            <p>선천적인 부분도 있지만 호르몬, 생활습관 등 후천적인 요인으로 나타날 수도 있습니다.</p>
+            <p>선천적인 부분도 있지만 호르몬 변화 및 생활습관 등 후천적인 요인으로 나타날 수도 있습니다.</p>
         </div>
         <div class="description">
             <div class="inner">
@@ -11,7 +11,7 @@
                     <img src="https://source.unsplash.com/320x320/?family" alt="원인-가족력" />
                     <div class="titleBox">
                         <h1>가족력</h1>
-                        <p>환자의 70~80%
+                        <p>하지정맥류 환자의 70~80%에서
                             유전적 요인이 발견됨</p>
                     </div>
                 </div>
