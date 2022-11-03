@@ -95,13 +95,13 @@ const DifferenceOfCheongmacData = [
   },
   {
     "id": 2,
-    "title": "마취과 전문의 상주",
-    "desc": "수술 시작부터 끝까지 마취과 전문의가 환자곁에서 함께 함으로 안전을 책임집니다."
+    "title": "첨단 진단 장비",
+    "desc": "대학병원급 첨단 특수 진단 장비를 통해 정밀한 진단과 분석, 환자 맞춤 치료 계획 수립이 가능합니다."
   },
   {
     "id": 3,
-    "title": "첨단 진단 장비",
-    "desc": "대학병원급 첨단 특수 진단 장비를 통해 정밀한 진단과 분석, 환자 맞춤 치료 계획 수립이 가능합니다."
+    "title": "마취과 전문의 상주",
+    "desc": "수술 시작부터 끝까지 마취과 전문의가 환자곁에서 함께 함으로 안전을 책임집니다."
   },
   {
     "id": 4,
@@ -182,7 +182,7 @@ if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
     // swiper slide
     $(medicalTreatmentSlideWrapper).append(
       `
-      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}')">
+      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}', ${index})">
           <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
       </div>
       `
@@ -588,7 +588,7 @@ const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
 if ( diagnosisSlide ) {
   const diagnosisSlideSwiper = new Swiper(".diagnosisSwiperSlide", {
     slidesPerView: 1.35,
-    spaceBetween: 22,
+    spaceBetween: 10,
     grabCursor: true,
     breakpoints: {
       1140: {
@@ -630,13 +630,11 @@ if ( equipmentSlide ) {
   const equipment = new Swiper(".equipment", {
     slidesPerView: 1.35,
     spaceBetween: 22,
-    centeredSlides: true,
     grabCursor: true,
     breakpoints: {
       1140: {
         slidesPerView: 2.5,
         spaceBetween: 20,
-        centeredSlides: false,
       }
     }
   });

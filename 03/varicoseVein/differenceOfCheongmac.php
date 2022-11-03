@@ -5,7 +5,7 @@
                 <h2>Difference Of Cheongmac</h2>
                 <h1>청맥병원의 다른 점</h1>
             </div>
-            <p>청맥병원만의 체계적이고 첨단 의료서비스에 대해 안내 드립니다.</p>
+            <p>청맥은 체계적이고 첨단 의료서비스를 제공해 드립니다.</p>
         </div>
         <div class="pc_layout">
             <div class="description">
@@ -25,14 +25,14 @@
                             </div>
                             <div class="column">
                                 <div class="item _2">
-                                    <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacAnesthesia.png" alt="02_differenceOfCheongmacAnesthesia">
+                                    <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacEquipment.png" alt="02_differenceOfCheongmacEquipment">
                                     <h1></h1>
                                     <p></p>
                                 </div>
                             </div>
                             <div class="column">
                                 <div class="item _3">
-                                    <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacEquipment.png" alt="02_differenceOfCheongmacEquipment">
+                                    <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacAnesthesia.png" alt="02_differenceOfCheongmacAnesthesia">
                                     <h1></h1>
                                     <p></p>
                                 </div>
@@ -65,14 +65,14 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="item _2">
-                            <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacAnesthesia.png" alt="02_differenceOfCheongmacAnesthesia">
+                            <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacEquipment.png" alt="02_differenceOfCheongmacEquipment">
                             <h1></h1>
                             <p></p>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="item _3">
-                            <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacEquipment.png" alt="02_differenceOfCheongmacEquipment">
+                            <img src="<?=$IMG_BASE_URL?>/02_differenceOfCheongmacAnesthesia.png" alt="02_differenceOfCheongmacAnesthesia">
                             <h1></h1>
                             <p></p>
                         </div>
