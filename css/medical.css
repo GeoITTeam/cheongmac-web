@@ -103,8 +103,9 @@
 .diagnosis .description .inner .detail .item { flex: 1; display: flex; flex-direction: column; }
 .diagnosis .description .inner .detail .item h2 { margin-top: 16px; font-size: 20px; }
 .diagnosis .description .inner .detail .item p { margin-top: 8px; }
-.diagnosis .description .inner .addition { display: flex; flex-direction: column; text-align: center; }
-.diagnosis .description .inner .addition h1 { margin: 80px 0; }
+.diagnosis .description .inner .addition { margin-top: 80px; padding: 24px 0 40px; display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.diagnosis .description .inner .addition img { width: 60px; aspect-ratio: 1 / 1; }
+.diagnosis .description .inner .addition h1 {  }
 
 
 /* **************************************** *
@@ -143,7 +144,10 @@
  * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
  * **************************************** */
 .differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
-.differentiatedTreatment .description .inner { display: flex; flex-direction: column; gap: 160px; }
+.differentiatedTreatment .description .inner { display: flex; flex-direction: column; }
+.differentiatedTreatment .description .article { margin: 120px 0; text-align: center; }
+.differentiatedTreatment .description .article h1 { font-size: 32px; }
+.differentiatedTreatment .description .article p { margin-top: 12px; font-size: 24px; }
 .differentiatedTreatment .description .imageBox { flex: 1; display: flex; justify-content: space-between; gap: 14%; }
 .differentiatedTreatment .description .imageBox .column:last-child { display: flex;  }
 
@@ -165,6 +169,7 @@
  * **************************************** */
 @keyframes rainDrop { 0% { transform: translate(-50%, -81%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
 @keyframes thunderDrop { 0% { transform: translate(-50%, -74.8%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
+.selfDiagnosis .mainTitle { text-align: center; }
 .selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; overflow: hidden; }
 .selfDiagnosis .detail .column { position: relative; }
 .selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
@@ -185,6 +190,7 @@
  * 13) 진료분야-하지정맥류-자주하는 질문
  * **************************************** */
 @keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+.qNa .mainTitle { text-align: center; }
 .qNa .description { position: relative; display: flex; justify-content: center; }
 .qNa .description .content { flex-direction: row; gap: 4%; z-index: 1; }
 .qNa .description .column { flex: 1; display: flex; justify-content: center; align-items: center; }
@@ -318,6 +324,13 @@
 
 
     /* **************************************** *
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+     * **************************************** */
+    .differentiatedTreatment .description .article h1 { font-size: 28px; }
+    .differentiatedTreatment .description .article p { font-size: 22px; }
+
+
+    /* **************************************** *
      * 14) 진료분야-혈관질환-공통
      * **************************************** */
     .collapsedContentContainer { margin: 28px 0 0 0; }
@@ -377,7 +390,9 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
      * **************************************** */
-    .differentiatedTreatment .description .inner { gap: 100px; }
+    .differentiatedTreatment .description .article { margin: 80px 0; }
+    .differentiatedTreatment .description .article h1 { font-size: 25px; }
+    .differentiatedTreatment .description .article p { font-size: 20px; }
 
 
     /* **************************************** *
@@ -467,7 +482,8 @@
      * 06) 진료분야-하지정맥류-하지정맥류 진단
      * **************************************** */
     .diagnosis .description .inner h1 { text-align: center; font-size: 16px; }
-    .diagnosis .description .inner .addition h1 { margin: 80px 0 40px; font-size: 18px; }
+    .diagnosis .description .inner .addition { padding: 24px; }
+    .diagnosis .description .inner .addition h1 { font-size: 18px; }
 
 
     /* **************************************** *
@@ -497,10 +513,14 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
      * **************************************** */
-    .differentiatedTreatment .description .inner { gap: 20px; }
+    .differentiatedTreatment .description .article { margin: 56px 0;}
+    .differentiatedTreatment .description .article h1 { font-size: 20px; }
+    .differentiatedTreatment .description .article p { font-size: 15px; }
+
     .differentiatedTreatment .description .imageBox { flex-direction: column; gap: 24px; }
     .differentiatedTreatment .description .imageBox .column:first-child { order: 1; }
     .differentiatedTreatment .description .imageBox .column:last-child { justify-content: center; }
+
 
 
     /* **************************************** *

@@ -23,7 +23,7 @@
     <!-- medicalTreatment: 수술적 방법 비교 -->
     <?php include_once('./varicoseVein/surgeryComparison.php')?>
 
-    <!-- differentiatedTreatment: 청맥병원의 차별화된 치료법 -->
+    <!-- differentiatedTreatment: 청맥병원의 차별화된 치료법 (복합 드림 치료) -->
     <?php include_once('./varicoseVein/differentiatedTreatment.php')?>
 
     <!-- differenceOfCheongmac : 청맥병원의 다른 점 -->
