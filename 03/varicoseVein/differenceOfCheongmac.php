@@ -2,7 +2,7 @@
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <h2>Difference Of Cheongmac </h2>
+                <h2>Difference Of Cheongmac</h2>
                 <h1>청맥병원의 다른 점</h1>
             </div>
             <p>청맥병원만의 체계적이고 첨단 의료서비스에 대해 안내 드립니다.</p>

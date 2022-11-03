@@ -19,7 +19,7 @@
                 </div>
                 <div class="article">
                     <h1>청맥의 환자 맞춤형 드림치료</h1>
-                    <p>각  치료법의 효과는 높이고 부작용과 재발을 줄여 안전하고 올바른 치료로 건강함을 드립니다.</p>
+                    <p>각 치료법의 효과는 높이고 부작용과 재발을 줄여 안전하고 올바른 치료로 건강함을 드립니다.</p>
                 </div>
                 <div class="column pc_layout">
                     <img src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenCustom.png" alt="02_differentiatedTreatmenCustom" />

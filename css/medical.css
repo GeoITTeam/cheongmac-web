@@ -100,12 +100,9 @@
 .diagnosis .description .inner h1 { font-size: 24px; color: #EF6134; }
 .diagnosis .description .inner p { font-size: 18px; }
 .diagnosis .description .inner .detail { display: flex; }
-.diagnosis .description .inner .detail .item { flex: 1; display: flex; flex-direction: column; }
-.diagnosis .description .inner .detail .item h2 { margin-top: 16px; font-size: 20px; }
-.diagnosis .description .inner .detail .item p { margin-top: 8px; }
+.diagnosis .description .inner .detail .item { flex: 1; }
 .diagnosis .description .inner .addition { margin-top: 80px; padding: 24px 0 40px; display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
 .diagnosis .description .inner .addition img { width: 60px; aspect-ratio: 1 / 1; }
-.diagnosis .description .inner .addition h1 {  }
 
 
 /* **************************************** *
@@ -113,7 +110,7 @@
  * **************************************** */
 .medicalTreatment .description { position: relative; display: flex; flex-direction: column; align-items: center; gap: 160px; }
 .medicalTreatment .description .slideTab { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.medicalTreatment .description .slideTab button { padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #E5E8F1; font-size: 24px; color: #595959; font-weight: 500; }
+.medicalTreatment .description .slideTab button { padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #F4F6FB; font-size: 24px; color: #595959; font-weight: 500; }
 .medicalTreatment .description .slideTab button.active { background-color: #EF6134; color: #FFFFFF; }
 .medicalTreatment .description .medicalTreatmentSlide { margin-top: 60px; }
 .medicalTreatment .description .item { cursor: pointer; }
@@ -484,7 +481,8 @@
     .diagnosis .description .inner h1 { text-align: center; font-size: 16px; }
     .diagnosis .description .inner .addition { padding: 24px; }
     .diagnosis .description .inner .addition h1 { font-size: 18px; }
-
+    .diagnosis .description .inner .addition p { line-height: 140%; }
+    .diagnosis .description .inner .addition img { width: 36px; }
 
     /* **************************************** *
      * 07) 진료분야-하지정맥류-하지정맥류 치료법
@@ -516,8 +514,7 @@
     .differentiatedTreatment .description .article { margin: 56px 0;}
     .differentiatedTreatment .description .article h1 { font-size: 20px; }
     .differentiatedTreatment .description .article p { font-size: 15px; }
-
-    .differentiatedTreatment .description .imageBox { flex-direction: column; gap: 24px; }
+    .differentiatedTreatment .description .imageBox { flex-direction: column; }
     .differentiatedTreatment .description .imageBox .column:first-child { order: 1; }
     .differentiatedTreatment .description .imageBox .column:last-child { justify-content: center; }
 
@@ -544,7 +541,7 @@
     /* **************************************** *
      * 13) 진료분야-하지정맥류-자주하는 질문
      * **************************************** */
-    .qNa .description .content { padding: 0 20px 28px; flex-direction: column; }
+    .qNa .description .content { padding: 0 8px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
     .qNa .description .column:last-child { display: none; }
     .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
