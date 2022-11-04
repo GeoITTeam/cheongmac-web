@@ -7,8 +7,50 @@
         </div>
         <div class="description">
             <div class="inner">
-                <img class="pc_layout" src="https://cheongmac.blob.core.windows.net/medical/02_bloodVesselPC.png" alt="02_bloodVesselPC" />
-                <img class="m_layout" src="https://cheongmac.blob.core.windows.net/medical/02_bloodVesselM.png" alt="02_bloodVesselM" />
+                <div class="bloodVessel">
+                    <div class="motion">
+                        <div class="bloodVessel Good">
+<!--                            <h1>건강한 판막</h1>-->
+<!--                            --><?php //include_once('bloodVesselGood.php')?>
+                        </div>
+                        <div class="legImage">
+                            <p style="padding: 52px; font-size: 25px; color: rebeccapurple">들어갈 컨텐츠가 정해진 후 레이아웃 구성 예정.</p>
+<!--                            <img src="https://cheongmac.blob.core.windows.net/medical/02_bloodVessel.png" alt="02_bloodVessel" />-->
+<!--                            <div class="legPoint good"><span></span></div>-->
+<!--                            <div class="legPoint damaged"><span></span></div>-->
+                        </div>
+                        <div class="bloodVessel Damaged">
+<!--                            <h1>손상된 판막</h1>-->
+<!--                            --><?php //include_once('bloodVesselDamaged.php')?>
+                        </div>
+                    </div>
+                    <div class="damagedStep">
+                        <h1>손상된 판막의 특징</h1>
+                        <div class="step">
+                            <div class="item">
+                                <span>01</span>
+                                <div class="introduce">
+                                    <h2>혈액의 역류</h2>
+                                    <p>혈액이 역류하면서 생기는 혈액순환 기능 장애로 역류를 막아 주는 정맥 내 판막(valve)의 손상으로 혈액이 아래로 쏠리게 됩니다.</p>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <span>02</span>
+                                <div class="introduce">
+                                    <h2>피로한 다리</h2>
+                                    <p>혈액이 역류하면 다리에 무거움, 피로감, 부종, 저림, 경련 등 다양한 불편한 증상을 야기합니다.</p>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <span>03</span>
+                                <div class="introduce">
+                                    <h2>합병증 유발</h2>
+                                    <p>진행성 질환으로, 치료하지 않고 두면 합병증을 유발합니다.피부궤양,피부괴사, 심부정맥혈전증, 폐색전증이 생깁니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

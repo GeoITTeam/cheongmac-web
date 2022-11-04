@@ -5,6 +5,7 @@
     $IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
 ?>
 
+<link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/bloodVesselMotion.css"/>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
