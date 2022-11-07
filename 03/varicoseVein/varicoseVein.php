@@ -7,21 +7,22 @@
         </div>
         <div class="description">
             <div class="inner">
-                <div class="bloodVessel">
+                <div class="bloodVesselWrapper">
                     <div class="motion">
                         <div class="bloodVessel Good">
-<!--                            <h1>건강한 판막</h1>-->
-<!--                            --><?php //include_once('bloodVesselGood.php')?>
+                            <?php include_once('bloodVesselGood.php')?>
                         </div>
-                        <div class="legImage">
-                            <p style="padding: 52px; font-size: 25px; color: rebeccapurple">들어갈 컨텐츠가 정해진 후 레이아웃 구성 예정.</p>
-<!--                            <img src="https://cheongmac.blob.core.windows.net/medical/02_bloodVessel.png" alt="02_bloodVessel" />-->
-<!--                            <div class="legPoint good"><span></span></div>-->
-<!--                            <div class="legPoint damaged"><span></span></div>-->
+                        <div class="m_layout">
+                            <img src="https://cheongmac.blob.core.windows.net/medical/02_bloodVesselMGood.png" alt="02_bloodVesselMGood" />
+                        </div>
+                        <div class="pc_layout legImage">
+                            <img src="https://cheongmac.blob.core.windows.net/medical/02_bloodVessel.png" alt="02_bloodVessel" />
+                        </div>
+                        <div class="m_layout">
+                            <img src="https://cheongmac.blob.core.windows.net/medical/02_bloodVesselMDamaged.png" alt="02_bloodVesselMDamaged" />
                         </div>
                         <div class="bloodVessel Damaged">
-<!--                            <h1>손상된 판막</h1>-->
-<!--                            --><?php //include_once('bloodVesselDamaged.php')?>
+                            <?php include_once('bloodVesselDamaged.php')?>
                         </div>
                     </div>
                     <div class="damagedStep">

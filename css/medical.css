@@ -79,31 +79,21 @@
  * **************************************** */
 .varicoseVein { overflow: visible; }
 .varicoseVein .inner { display: flex; justify-content: space-between; }
-.varicoseVein .inner .bloodVessel { flex: 1; display: flex; flex-direction: column; }
-.varicoseVein .inner .bloodVessel .motion { display: flex; align-items: stretch; justify-content: space-between; }
-.varicoseVein .inner .bloodVessel .motion .legImage { position: relative; display: flex; justify-content: center; align-items: center; height: 100%; overflow: hidden; }
-.varicoseVein .inner .bloodVessel .motion .legImage img { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 62%; }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint { flex: unset; position: relative; width: 25px; aspect-ratio: 1 / 2.5; border: 4px solid; background-color: rgba(255, 255, 255, .4); }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good { top: -34%; left: -10%; border-color: #D02D2F; }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged { bottom: 4%; right: -3%; border-color: #064ADE; }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { position: absolute; display: inline-block; width: 100px; aspect-ratio: 1 / 1; }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { top: 60px; left: -119px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_arrowLeft.svg") no-repeat center center/cover; }
-.varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { top: 0; right: -128px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_arrowRight.svg") no-repeat center center/cover; }
-.varicoseVein .inner .bloodVessel .motion .bloodVessel { display: flex; flex-direction: column; gap: 16px; max-width: 200px; }
-.varicoseVein .inner .bloodVessel .motion .bloodVessel h1 { position: relative; left: -4px; text-align: center; }
-.varicoseVein .inner .bloodVessel .motion .bloodVessel.good h1 { color: #D02D2F; }
-.varicoseVein .inner .bloodVessel .motion .bloodVessel.damaged h1 { color: #064ADE; }
-.varicoseVein .inner .bloodVessel .damagedStep { margin-top: 60px; display: flex; flex-direction: column; justify-content: center; }
-.varicoseVein .inner .bloodVessel .damagedStep h1 { font-size: 28px; }
-.varicoseVein .inner .bloodVessel .damagedStep .step { margin-top: 24px; display: flex; gap: 24px; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item { flex: 1; padding: 16px; display: flex; justify-content: center; align-items: center; gap: 16px; border-radius: 16px; background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item span { display: flex; justify-content: center; align-items: center; width: 46px; aspect-ratio: 1 / 1; font-size: 18px; color: #FFFFFF; border-radius: 5px; box-shadow: 4px 4px 10px rgba(239, 122, 80, .5); }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item:nth-child(1) span { background-color: #FF9F7D; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item:nth-child(2) span { background-color: #FF8153; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item:nth-child(3) span { background-color: #F76A37; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce { flex: 1; display: flex; flex-direction: column; gap: 6px; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce h2 { font-size: 18px; }
-.varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce p { font-size: 16px; }
+.varicoseVein .inner .bloodVesselWrapper { width: 100%; }
+.varicoseVein .inner .bloodVesselWrapper .motion { display: flex; gap: 6%; }
+.varicoseVein .inner .bloodVesselWrapper .motion .bloodVessel { width: 14%; display: flex; align-items: center; }
+.varicoseVein .inner .bloodVesselWrapper .motion .legImage { flex: 1; display: flex; justify-content: center; align-items: center; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep { margin-top: 60px; display: flex; flex-direction: column; justify-content: center; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep h1 { font-size: 28px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step { margin-top: 24px; display: flex; gap: 24px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item { flex: 1; padding: 16px; display: flex; justify-content: center; align-items: center; gap: 16px; border-radius: 16px; background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item span { display: flex; justify-content: center; align-items: center; width: 46px; aspect-ratio: 1 / 1; font-size: 18px; color: #FFFFFF; border-radius: 5px; box-shadow: 4px 4px 10px rgba(239, 122, 80, .5); }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(1) span { background-color: #FF9F7D; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(2) span { background-color: #FF8153; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(3) span { background-color: #F76A37; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 18px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 16px; }
 
 
 /* **************************************** *
@@ -155,11 +145,12 @@
 /* **************************************** *
  * 09) 진료분야-하지정맥류-병원슬로건
  * **************************************** */
-.slogan { width: 100%; overflow: hidden; background: url("https://cheongmac.blob.core.windows.net/medical/02_sloganBg.png"); background-size: cover; background-repeat: no-repeat; background-attachment: fixed; background-position: 100% 100%; }
-.slogan .messageBox { position: relative; padding: 60px 0; color: #FFFFFF; text-align: center; z-index: 1; }
+.slogan { width: 100%; overflow: hidden; }
+.slogan .messageBox { position: relative; padding: 60px 0; color: #FFFFFF; text-align: center; z-index: 2; }
 .slogan .messageBox h1 { font-size: 48px; white-space: pre-line; }
 .slogan .messageBox p { margin-top: 48px; font-size: 24px; }
-.slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); }
+.slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); z-index: 1; }
+.slogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/02_sloganBg.png") no-repeat 83% 100%/cover fixed; position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
 
 
 /* **************************************** *
@@ -335,40 +326,40 @@
 
 @media screen and (max-width: 1920px) {
     /* **************************************** *
-     * 03) global style
+     * 03) global style *1920
      * **************************************** */
     .medicalField .subTitle { margin: 100px 0 80px; }
 
 
     /* **************************************** *
-     * 09) 진료분야-하지정맥류-병원슬로건
+     * 09) 진료분야-하지정맥류-병원슬로건 *1920
      * **************************************** */
     .slogan .messageBox { padding: 40px 0; }
 
 
     /* **************************************** *
-     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1920
      * **************************************** */
     .differentiatedTreatment .description .article h1 { font-size: 28px; }
     .differentiatedTreatment .description .article p { font-size: 22px; }
 
 
     /* **************************************** *
-     * 14) 진료분야-혈관질환-공통
+     * 14) 진료분야-혈관질환-공통 *1920
      * **************************************** */
     .collapsedContentContainer { margin: 28px 0 0 0; }
 }
 
 @media screen and (max-width: 1600px) {
     /* **************************************** *
-     * 02) reset
+     * 02) reset *1600
      * **************************************** */
     .medicalField h1 { font-size: 21px; }
     .medicalField p { font-size: 20px; }
 
 
     /* **************************************** *
-     * 03) global style
+     * 03) global style *1600
      * **************************************** */
     .medicalField section { padding: 140px 0; }
     .medicalField .content { max-width: 1200px; }
@@ -378,7 +369,7 @@
 
 
     /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란?
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1600
      * **************************************** */
     /*
     .varicoseVein .inner .bloodVessel { gap: 8%; }
@@ -399,7 +390,7 @@
 
 
     /* **************************************** *
-     * 05) 진료분야-하지정맥류-하지정맥류의 원인
+     * 05) 진료분야-하지정맥류-하지정맥류의 원인 *1600
      * **************************************** */
     .mainCause .description .inner .item img { max-width: 120px; }
     .mainCause .description .inner .item h1 { margin-top: 16px; }
@@ -407,7 +398,7 @@
 
 
     /* **************************************** *
-     * 06) 진료분야-하지정맥류-하지정맥류 진단
+     * 06) 진료분야-하지정맥류-하지정맥류 진단 *1600
      * **************************************** */
     .diagnosis .description .inner h1 { font-size: 20px; }
     .diagnosis .description .inner p { font-size: 16px; }
@@ -416,7 +407,7 @@
 
 
     /* **************************************** *
-     * 07) 진료분야-하지정맥류-하지정맥류 치료법
+     * 07) 진료분야-하지정맥류-하지정맥류 치료법 *1600
      * **************************************** */
     .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 20px; }
     .medicalTreatment .description .medicalTreatmentSlide { margin-top: 40px; }
@@ -425,14 +416,14 @@
 
 
     /* **************************************** *
-     * 09) 진료분야-하지정맥류-병원슬로건
+     * 09) 진료분야-하지정맥류-병원슬로건 *1600
      * **************************************** */
     .slogan .messageBox h1 { font-size: 40px; }
     .slogan .messageBox p { font-size: 22px; }
 
 
     /* **************************************** *
-     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1600
      * **************************************** */
     .differentiatedTreatment .description .article { margin: 80px 0; }
     .differentiatedTreatment .description .article h1 { font-size: 25px; }
@@ -440,69 +431,62 @@
 
 
     /* **************************************** *
-    * 11) 진료분야-하지정맥류-청맥병원의 다른 점
+    * 11) 진료분야-하지정맥류-청맥병원의 다른 점 *1600
     * **************************************** */
     .differenceOfCheongmac .detail .item h1 { margin-top: 16px; font-size: 18px; }
     .differenceOfCheongmac .detail .item p { margin-top: 8px; font-size: 16px; }
 
 
     /* **************************************** *
-     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
+     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단 *1600
      * **************************************** */
     .selfDiagnosis .detail .column:first-child button { font-size: 19px; }
 
 
     /* **************************************** *
-     * 17) 진료분야-동맥경화란
+     * 17) 진료분야-동맥경화란 *1600
      * **************************************** */
     .atherosclerosis .processCircle { width: 124px; }
 }
 
 @media screen and (max-width: 1440px) {
     /* **************************************** *
-     * 03) global style
+     * 03) global style *1440
      * **************************************** */
     .medicalField .content { max-width: 1080px; }
     .medicalField .mainTitle h2 { font-size: 14px; }
     .medicalField .mainTitle h1 { font-size: 36px; }
     .medicalField .mainTitle p { font-size: 20px; }
     .medicalField .description .inner { padding: 0 80px; }
+
+
+    /* **************************************** *
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1440
+     * **************************************** */
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep h1 { font-size: 20px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item span { width: 40px; font-size: 16px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 16px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 14px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { flex-direction: column; }
 }
 
 @media screen and (max-width: 1280px) {
     /* **************************************** *
-     * 03) global style
+     * 03) global style *1280
      * **************************************** */
     .medicalField .content { max-width: 920px; }
-
-
-    /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란?
-     * **************************************** */
-    .varicoseVein .inner .bloodVessel .motion .bloodVessel { gap: 12px; }
-    .varicoseVein .inner .bloodVessel .motion .bloodVessel h1 { font-size: 16px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good { left: -7%; top: -31%; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged { right: 0; bottom: 4%; }
-    .varicoseVein .inner .bloodVessel .damagedStep h1 { font-size: 16px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item { padding: 8px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item span { width: 24px; font-size: 12px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce h2 { font-size: 14px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce p { font-size: 12px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { width: 52px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { left: -62px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { top: 12px; right: -72px; }
 }
 
 @media screen and (max-width: 1140px) {
     /* **************************************** *
-     * 02) reset
+     * 02) reset *1140
      * **************************************** */
     .medicalField h1 { font-size: 18px; }
     .medicalField p { white-space: unset; font-size: 14px; }
 
 
     /* **************************************** *
-     * 03) global style
+     * 03) global style *1140
      * **************************************** */
     .medicalField .pc_layout { display: none !important; }
     .medicalField .m_layout { display: block !important; }
@@ -522,28 +506,17 @@
 
 
     /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란?
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1140
      * **************************************** */
-    .varicoseVein .inner { margin-top: 24px; padding: 0 12px; }
-    .varicoseVein .inner .bloodVessel { flex-direction: column; gap: unset; }
-    .varicoseVein .inner .bloodVessel .motion, .varicoseVein .inner .bloodVessel .damagedStep { width: unset; }
-    .varicoseVein .inner .bloodVessel .motion { gap: 4%; }
-    .varicoseVein .inner .bloodVessel .damagedStep { margin-top: 32px; }
-    .varicoseVein .inner .bloodVessel .damagedStep h1 { font-size: 20px; text-align: center; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step { margin-top: 16px; flex-direction: column; gap: 16px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item { padding: 16px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item span { width: 44px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce h2 { font-size: 16px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce p { font-size: 14px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint { border-width: 3px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { width: 44px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good { left: -6%; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { top: 52px; left: -42px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { top: 20px; right: -52px; }
+    .varicoseVein .inner .bloodVesselWrapper .motion { padding: 0 12px; flex-wrap: wrap; gap: 6%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion .bloodVessel { width: 32%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion .m_layout { display: flex !important; justify-content: center; align-items: center; width: 62%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(4), .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(5) { margin-top: 48px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { margin-top: 16px; gap: 16px; }
 
 
     /* **************************************** *
-     * 05) 진료분야-하지정맥류-하지정맥류의 원인
+     * 05) 진료분야-하지정맥류-하지정맥류의 원인 *1140
      * **************************************** */
     .mainCause .description { flex-wrap: wrap; justify-content: space-between; }
     .mainCause .description .inner { grid-template-columns: repeat(2, 1fr); gap: 52px 16px; }
@@ -555,7 +528,7 @@
 
 
     /* **************************************** *
-     * 06) 진료분야-하지정맥류-하지정맥류 진단
+     * 06) 진료분야-하지정맥류-하지정맥류 진단 *1140
      * **************************************** */
     .diagnosis .description .inner h1 { text-align: center; font-size: 16px; }
     .diagnosis .description .inner .addition { padding: 24px; }
@@ -565,7 +538,7 @@
 
 
     /* **************************************** *
-     * 07) 진료분야-하지정맥류-하지정맥류 치료법
+     * 07) 진료분야-하지정맥류-하지정맥류 치료법 *1140
      * **************************************** */
     .medicalTreatment .description .slideTab { margin-top: 32px; grid-template-columns: repeat(2, 1fr); gap: 6px; }
     .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 15px; }
@@ -575,14 +548,14 @@
 
 
     /* **************************************** *
-     * 08) 진료분야-하지정맥류-수술적 방법 비교
+     * 08) 진료분야-하지정맥류-수술적 방법 비교 *1140
      * **************************************** */
     .surgeryComparison .description .inner { flex-wrap: wrap; }
     .surgeryComparison .description .inner .group { flex: unset; width: 100%; }
 
 
     /* **************************************** *
-     * 09) 진료분야-하지정맥류-병원슬로건
+     * 09) 진료분야-하지정맥류-병원슬로건 *1140
      * **************************************** */
     .slogan { background-position: 84% 100%; }
     .slogan .messageBox { padding: 0; }
@@ -591,7 +564,7 @@
 
 
     /* **************************************** *
-     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1140
      * **************************************** */
     .differentiatedTreatment .description .article { margin: 56px 0;}
     .differentiatedTreatment .description .article h1 { font-size: 20px; }
@@ -601,9 +574,8 @@
     .differentiatedTreatment .description .imageBox .column:last-child { justify-content: center; }
 
 
-
     /* **************************************** *
-     * 11) 진료분야-하지정맥류-청맥병원의 다른 점
+     * 11) 진료분야-하지정맥류-청맥병원의 다른 점 *1140
      * **************************************** */
     .differenceOfCheongmac { padding-bottom: 0; background-color: unset; }
     .differenceOfCheongmac .equipment { width: 100%; }
@@ -611,7 +583,7 @@
 
 
     /* **************************************** *
-     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
+     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단 *1140
      * **************************************** */
     .selfDiagnosis .detail { margin-top: 0; flex-direction: column-reverse; align-items: center; }
     .selfDiagnosis .detail .column:first-child { margin-top: 32px; padding: 0 12px; width: 100%; gap: 16px; }
@@ -621,7 +593,7 @@
 
 
     /* **************************************** *
-     * 13) 진료분야-하지정맥류-자주하는 질문
+     * 13) 진료분야-하지정맥류-자주하는 질문 *1140
      * **************************************** */
     .qNa .description .content { padding: 0 8px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
@@ -636,14 +608,14 @@
 
 
     /* **************************************** *
-     * 14) 진료분야-혈관질환-공통
+     * 14) 진료분야-혈관질환-공통 *1140
      * **************************************** */
     .collapsedContentContainer { margin: 0 0 28px; }
 
 
     /* **************************************** *
-    * 15) 진료분야-혈관질환-정밀질환장비
-    * **************************************** */
+     * 15) 진료분야-혈관질환-정밀질환장비 *1140
+     * **************************************** */
     .vascularDisease .tab { margin-top: 20px; gap: 2.5px; }
     .vascularDisease .tab button { padding: 8px 0; font-size: 14px; }
     .vascularDisease .vascularDiseaseTitle { margin-top: 24px; text-align: center; }
@@ -652,7 +624,7 @@
 
 
     /* **************************************** *
-     * 16) 진료분야-혈관질환-투석이란?
+     * 16) 진료분야-혈관질환-투석이란? *1140
      * **************************************** */
     .dialysis { padding-top: 20px; }
     .surgeryMethodWrapper { gap: 20px; }
@@ -668,7 +640,7 @@
 
 
     /* **************************************** *
-     * 17) 진료분야-동맥경화란
+     * 17) 진료분야-동맥경화란 *1140
      * **************************************** */
     .atherosclerosis .atherosclerosis_slide { margin-bottom: 80px; }
     .atherosclerosis .causeImage { width: 246px; height: 178px; }
@@ -682,18 +654,7 @@
 
 @media screen and (max-width: 768px) {
     /* **************************************** *
-     * 03) global style
+     * 03) global style *768
      * **************************************** */
     .medicalField .content { max-width: unset; }
-}
-
-@media screen and (max-width: 360px) {
-    /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란?
-     * **************************************** */
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint { width: 16px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { width: 32px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { left: -32px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged { right: 1%; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { right: -40px; }
 }
