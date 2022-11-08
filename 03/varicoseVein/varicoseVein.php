@@ -26,7 +26,7 @@
                         </div>
                     </div>
                     <div class="damagedStep">
-                        <h1>손상된 판막의 특징</h1>
+                        <h1>하지정맥류의 진행</h1>
                         <div class="step">
                             <div class="item">
                                 <span>01</span>
