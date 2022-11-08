@@ -1,3767 +1,660 @@
 @charset "utf-8";
-
 /*
  * File       : medical.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2021-10-14
+ * Update : 2022-11-01
  *
  * Dependency : 진료분야 스타일
  *
  * SUMMARY:
- * 01) 전역 스타일 및 애니메이션
- * 02) 진료분야모달창 스타일
- * 03) 하지정맥류 스타일
- * 04) 동맥질환 스타일
- * 05) 투석질환 스타일
- * 06) 혈관질환 스타일
- * 07) 자궁근종색전술 스타일
+ * 01) asset import
+ * 02) reset / 기존 CSS의 결합도가 높아 진료분야에서도 reset이 필요함.
+ * 03) global style / 진료분야 공통 style
+ * 04) 진료분야-하지정맥류-하지정맥류란?
+ * 05) 진료분야-하지정맥류-하지정맥류의 원인
+ * 06) 진료분야-하지정맥류-하지정맥류 진단
+ * 07) 진료분야-하지정맥류-하지정맥류 치료법
+ * 08) 진료분야-하지정맥류-수술적 방법 비교
+ * 09) 진료분야-하지정맥류-병원슬로건
+ * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+ * 11) 진료분야-하지정맥류-청맥병원의 다른 점
+ * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
+ * 13) 진료분야-하지정맥류-자주하는 질문
+ * 14) 진료분야-혈관질환-공통
+ * 15) 진료분야-혈관질환-정밀질환장비
+ * 16) 진료분야-혈관질환-투석이란?
+ * 17) 진료분야-동맥경화란
  */
 
-/* **************************************** *
- * 01) 전역 스타일 및 애니메이션
- * **************************************** */
-@keyframes pulseSlow {
-    0% {
-        transform: scaleX(1);
-    }
-    50% {
-        transform: scale3d(1.05,1.05,1.05);
-    }
-    100% {
-        transform: scaleX(1);
-    }
-}
-@keyframes flip-in-hor-top {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-1 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    10% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-2 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    20% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-4 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    40% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-3 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    30% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    50% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-6 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    60% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-0-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    5% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-1-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    15% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-2-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    25% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-3-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    35% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-4-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    45% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-@keyframes flip-in-hor-top-5-5 {
-    0% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    55% {
-        -webkit-transform: rotateX(-80deg);
-        transform: rotateX(-80deg);
-        opacity: 0;
-    }
-    100% {
-        -webkit-transform: rotateX(0);
-        transform: rotateX(0);
-        opacity: 1;
-    }
-}
-
-b{
-    font-weight: bold!important;
-}
-.w50{
-    width: 50%!important;
-}
-.fw600{
-    font-weight: 600!important;
-}
-.h25{
-    height: 25%!important;
-}
-.outer_tab {
-    z-index: 20;
-    background-color: #fff;
-    transition: top .3s;
-    width: 100%;
-    margin: 0 auto;
-    padding: 0;
-    font-weight: 300;
-    font-family: 'Roboto', 'Noto Sans KR', sans-serif;
-    color: #000;
-    letter-spacing: -0.025em;
-    line-height: normal;
-    word-wrap: break-word;
-    -webkit-text-size-adjust: none;
-    text-size-adjust: none;
-    -webkit-box-sizing: border-box;
-    box-sizing: border-box;
-    height: 54px;
-    max-width: 1320px;
-}
-.outer_tab > div[class^="tab"]{
-    margin: 0 auto;
-    padding: 0;
-    transition: top .1s;
-}
-.outer_tab.sticky > div[class^="tab"]{
-    position: fixed;
-    top: 75px;
-    width: 100%;
-    z-index: 20;
-    margin: 0 auto;
-    max-width: 1320px;
-    background: white;
-}
-.outer_tab.sticky > div[class^="tab"] > ul {
-    background: #fff;
-}
-.tab02{
-    width: 100%;
-    max-width: 1320px;
-    margin: 0 auto;
-    background-color: #fff;
-}
-.tab02 ul {
-    display: flex;
-}
-.tab02 li{
-    flex: 1;
-    background-color: #F9FAFC;
-}
-.tab02 button{
-    position: relative;
-    width: 100%;
-    height: 54px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 500;
-    font-size: 24px;
-    line-height: 33px;
-    text-align: center;
-    color: #999999;
-    overflow: visible;
-    margin: 0;
-    padding: 0;
-    vertical-align: middle;
-    border: none;
-    cursor: pointer;
-    -webkit-box-sizing: border-box;
-    box-sizing: border-box;
-    background: transparent;
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_center.png') center bottom/contain no-repeat;
-}
-.tab02 button.split3{
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_split3_center.png') center bottom/contain no-repeat;
-    background-size: 100%;
-}
-.tab02 button.current{
-    position: relative;
-    width: 100%;
-    height: 54px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 24px;
-    line-height: 33px;
-    text-align: center;
-    color: #333333;
-    overflow: visible;
-    margin: 0;
-    padding: 0;
-    vertical-align: middle;
-    border: none;
-    cursor: pointer;
-    -webkit-box-sizing: border-box;
-    box-sizing: border-box;
-    background-color: transparent;
-    border-bottom: none;
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew.png') center bottom/contain no-repeat;
-    background-size: 100%;
-}
-.tab02 button.current.split3{
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_split3.png') center bottom/contain no-repeat;
-    background-size: 100%;
-}
-.inner_contents{
-    max-width: 1320px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-}
-.tab_content{
-    display: flex;
-    width: 100%;
-    height: 1140px;
-    flex-direction: row;
-    flex-wrap: wrap;
-    border-bottom: 1px solid #C4C4C4;
-    opacity: 0;
-    justify-content: flex-start;
-    margin: 0;
-    padding: 80px 0;
-    transition: opacity 2s linear 300ms;
-}
-.tab_content.on{
-    opacity: 1;
-}
-.tab_content.column{
-    flex-direction: column;
-}
-.tab_title{
-    width: 38%;
-    height: 225px;
-    padding: 0;
-}
-.tit_eng{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 20px;
-    line-height: 27px;
-    color: #000000;
-}
-.tit_kor{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 38px;
-    line-height: 52px;
-    color: #000000;
-}
-.tab_cont{
-    width: 60%;
-    height: calc(100% - 225px);
-}
-.cont_img {
-    width: 100%;
-    height: 512px;
-}
-.tab_asta{
-    display: none;
-}
-.tab_bg{
-    width: 40%;
-    height: 100%;
-    position: relative;
-}
-.bg_img{
-    position: absolute;
-    top: 54%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    cursor: pointer;
-}
-.tab_ment{
-    width: 62%;
-    height: 225px;
-    position: relative;
-}
-.ment_box{
-    padding: 40px 0;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 26px;
-    line-height: 35px;
-    color: #232120;
-}
-.tab_picture{
-    width: 100%;
-    height: calc(100% - 225px);
-    position: relative;
-}
-.pic_img{
-    position: absolute;
-    opacity: 0;
-}
-.on .pic_img:nth-child(1){
-    z-index: 1;
-    bottom: 0;
-    left: 0;
-    opacity: 0;
-    transition: opacity 1s linear 1s, bottom 0s ease-in-out;
-    animation-name: fadeInUp;
-    animation-duration: 1s;
-    animation-delay: 0.3s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-.on .pic_img:nth-child(2){
-    z-index: 2;
-    bottom: 30%;
-    left: 38%;
-    opacity: 0;
-    transition: opacity 1s linear 1.5s, bottom 0s ease-in-out;
-    animation-name: fadeInUp;
-    animation-duration: 1s;
-    animation-delay: 0.3s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-.on .pic_img:nth-child(3){
-    z-index: 3;
-    bottom: 15%;
-    left: unset;
-    right: 0;
-    opacity: 0;
-    transition: opacity 1s linear 2s, bottom 0s ease-in-out;
-    animation-name: fadeInUp;
-    animation-duration: 1s;
-    animation-delay: 0.3s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-.on .tab_picture .pic_img{
-    opacity: 1;
-}
-.tab_img{
-    width: 100%;
-    height: calc(100% - 225px);
-    position: relative;
-}
-.on .tab_img .img_left,
-.on .tab_img .img_right{
-    opacity: 1;
-}
-.on .img_left{
-    position: absolute;
-    z-index: 1;
-    bottom: 0;
-    left: 0;
-    opacity: 0;
-    transition: opacity 1s linear 2s;
-    animation-name: fadeInLeft;
-    animation-duration: 1s;
-    animation-delay: 0.3s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-.on .img_right{
-    position: absolute;
-    z-index: 2;
-    bottom: 30%;
-    left: unset;
-    right: 0;
-    opacity: 0;
-    transition: opacity 1s linear 2s;
-    animation-name: fadeInRight;
-    animation-duration: 1s;
-    animation-delay: 0.3s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-.tab_box{
-    width: 100%;
-    height: calc(100% - 225px);
-    position: relative;
-    display: flex;
-    align-items: flex-start;
-}
-.box_magnifier{
-    display: flex;
-    top: 25%;
-    left: 50%;
-    position: absolute;
-    transform: translate(-50%,-50%);
-    width: 65%;
-    height: 25%;
-    flex-wrap: wrap;
-    cursor:  url('https://cheongmac.blob.core.windows.net/common/ic_root03_magnifer.png') 4 12, auto;
-}
-.box_ment{
-    top: 60%;
-    left: 50%;
-    position: absolute;
-    transform: translate(-50%,-50%);
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    text-align: center;
-    color: #595959;
-}
-.mag_word{
-    width: 25%;
-    height: 50%;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 38px;
-    color: #000000;
-    text-align: center;
-    padding: 26px;
-}
-.mag_word:before{
-    display: none;
-}
-.active.mag_word:before{
-    content:'';
-    display: inline-block;
-    position: absolute;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 27px;
-    color: #F8642A;
-    background: #FFFFFF;
-    border: 2px solid #F8642A;
-    box-sizing: border-box;
-    border-radius: 135px;
-    padding: 5px 20px;
-}
-.mag_word:after{
-    display: none;
-}
-.active.mag_word:after{
-    content: "";
-    position: relative;
-    display: block;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_magnifer_tail1.svg') center center/cover no-repeat;
-    width: 36px;
-    height: 36px;
-    left: 50%;
-}
-.box_img{
-    top:50%;
-    left: 50%;
-    position: absolute;
-    transform: translate(-50%,-50%);
-}
-.box_card{
-    width: calc(100% / 3);
-    height: 100%;
-    padding: 20px;
-    position: relative;
-}
-.card_title{
-    font-family: 'Noto Sans Kr';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-    width: 100%;
-    height: 10%;
-}
-.card_img{
-    width: 100%;
-    height: 40%;
-}
-.card_list{
-    padding: 55px 0 0 55px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 300;
-    font-size: 20px;
-    line-height: 27px;
-    color: #000000;
-}
-.card_list:before{
-    content:'증상';
-    font-family: 'Noto Sans';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 27px;
-    color: #000000;
-    position: absolute;
-    left: 25px;
-}
-.card_more_list{
-    padding: 0 0 55px 55px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 300;
-    font-size: 20px;
-    line-height: 27px;
-    color: #000000;
-    display: none;
-}
-.card_more_button{
-    padding-left: 70px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20.0523px;
-    line-height: 27px;
-    color: #F8642A;
-    position: relative;
-    cursor: pointer;
-}
-.card_more_button:before{
-    content:'';
-    width: 7px;
-    height: 7px;
-    position: absolute;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_card_button.png') center center/cover no-repeat;
-    top: 10px;
-    left: 55px;
-}
-.open.card_more_button:before{
-    transform: rotate(180deg);
-}
-.detail_mag{
-    margin: 0;
-    cursor:  url('https://cheongmac.blob.core.windows.net/common/ic_root03_magnifer_lans.png') 24 24, auto;
-    z-index:1;
-    position: relative;
-}
-.detail_mag:before{
-    display: none;
-}
-.detail_mag:hover:before{
-    content:'';
-    display: inline-block;
-    position: absolute;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #646464;
-    background: #FFFFFF;
-    border: 1px solid #C4C4C4;
-    box-sizing: border-box;
-    border-radius: 22px;
-    padding: 5px 20px;
-    z-index:2;
-}
-.detail_mag:after{
-    display: none;
-}
-.detail_mag:hover:after{
-    content: "";
-    position: absolute;
-    display: block;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_detail_tail1.svg') center center/cover no-repeat;
-    width: 20px;
-    height: 20px;
-    z-index:3;
-}
-.detail_dot{
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-}
-.box_modal{
-    width: 50%;
-    height: 100%;
-    position: relative;
-}
-.box_modal:hover{
-    cursor: pointer;
-}
-.box_modal:before{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 10;
-    text-align: center;
-    color: #FFFFFF;
-    background-color:rgba(65, 65, 68, 0.7);
-    position: absolute;
-    width: 100%;
-    height: 100%;
-}
-.box_modal:hover:before{
-    background-color:rgba(248, 100, 42, 0.9);
-}
-.box_modal:after{
-    content:'자세히 보기';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 48px;
-    text-align: center;
-    color: #FFFFFF;
-    position: absolute;
-    left: 50%;
-    top: calc(60% + 9px);
-    transform: translate(-50%,-50%);
-    width:150px;
-    height:48px;
-    background: transparent;
-    border: 1px solid white;
-}
-.box_modal:hover:after{
-    color: #F8642A;
-    background: white;
-}
-.box_title{
-    width: 40%;
-    height: 33%;
-    padding: 20px;
-    text-align: right;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 30px;
-    line-height: 41px;
-    color: #000000;
-}
-.box_contant{
-    width: 59%;
-    height: calc(100% / 3);
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 24px;
-    line-height: 33px;
-    color: #000000;
-    padding: 20px;
-}
-.box_faqs{
-    border-top: 2px solid #F8642A;
-    width: 100%;
-}
-.faqs_list{
-    width: 100%;
-}
-.list_head{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 25px;
-    color: #000000;
-    position: relative;
-    padding: 30px 20px;
-    border-bottom: 1px solid #A8A8A8;
-    cursor: pointer;
-}
-
-.list_head:before{
-    content:'';
-    background:url('https://cheongmac.blob.core.windows.net/common/ic_root03_listcheck.png') center center/cover no-repeat;
-    width: 25px;
-    height: 15px;
-    position: absolute;
-    top: 40px;
-    right: 20px;
-}
-.active.list_head:before{
-    transform: rotate(180deg);
-}
-.list_body{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 300;
-    font-size: 20px;
-    line-height: 26px;
-    color: #000000;
-    position: relative;
-    padding: 40px;
-    border-bottom: 1px solid #A8A8A8;
-    background-color: #f6f8f6;
-    display: none;
-}
-.box_process{
-    top:70%;
-    left: 0;
-    position: absolute;
-    display: flex;
-    width: 100%;
-    justify-content: center;
-    align-content: center;
-    align-items: center;
-}
-.pro_type{
-    display: inline-flex;
-    text-align: center;
-    flex-direction: column;
-    justify-content: center;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 24px;
-    line-height: 33px;
-    text-align: center;
-    align-items: center;
-    color: #FFFFFF;
-    width: 133px;
-    height: 128px;
-}
-.pro_type.one{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_1.svg')center center/cover no-repeat;
-}
-.on .pro_type.one{
-    animation: flip-in-hor-top 3.0s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.two{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_2.svg')center center/cover no-repeat;
-}
-.on .pro_type.two{
-    animation: flip-in-hor-top-1 3.3s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.three{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_3.svg')center center/cover no-repeat;
-}
-.on .pro_type.three{
-    animation: flip-in-hor-top-2 3.6s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.four{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_4.svg')center center/cover no-repeat;
-}
-.on .pro_type.four{
-    animation: flip-in-hor-top-3 3.9s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.five{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_5.svg')center center/cover no-repeat;
-}
-.on .pro_type.five{
-    animation: flip-in-hor-top-4 4.2s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.six{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_6.svg')center center/cover no-repeat;
-}
-.on .pro_type.six{
-    animation: flip-in-hor-top-5 4.5s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_type.seven{
-    background:url('https://cheongmac.blob.core.windows.net/common/bg_root03_box_process_7.svg')center center/cover no-repeat;
-}
-.on .pro_type.seven{
-    animation: flip-in-hor-top-6 4.8s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line{
-    content:'';
-    width: 5%;
-    height: 2px;
-    position: relative;
-    top: calc(50% - 1px);
-}
-.pro_line.one{
-    background: #F8B545;
-}
-.on .pro_line.one{
-    animation: flip-in-hor-top-0-5 3.15s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line.two{
-    background: #F18639;
-}
-.on .pro_line.two{
-    animation: flip-in-hor-top-1-5 3.45s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line.three{
-    background: #DB7018;
-}
-.on .pro_line.three{
-    animation: flip-in-hor-top-2-5 3.75s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line.four{
-    background: #DB5615;
-}
-.on .pro_line.four{
-    animation: flip-in-hor-top-3-5 4.05s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line.five{
-    background: #D03C0F;
-}
-.on .pro_line.five{
-    animation: flip-in-hor-top-4-5 4.35s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.pro_line.six{
-    background: #B82E41;
-}
-.on .pro_line.six{
-    animation: flip-in-hor-top-5-5 4.65s cubic-bezier(0.250, 0.460, 0.450, 0.940);
-}
-.bg_mobile{
-    width: 20%;
-    height: 70%;
-    position: relative;
-}
-.mob_img{
-    width: 100%;
-    height: 100%;
-    cursor: pointer;
-}
-.bg_cont{
-    width: 50%;
-    height: 70%;
-    position: relative;
-}
-.cont_txt{
-    font-family: 'Noto Sans KR';
-    font-weight: 500;
-    font-size: 18px;
-    margin-bottom: 10px;
-}
-.cont_img{
-    width: 100%;
-    height: 100%;
-}
-
-@media screen and (max-width:1360px){
-    .box_process{
-        width: 626px;
-        flex-wrap: wrap;
-        left: 50%;
-        transform: translateX(-50%);
-    }
-}
-@media screen and (max-width: 1140px){
-    .tab_bg{
-        width: 100%;
-        order: 2;
-        height: unset;
-    }
-    .outer_tab{
-        max-width: 400px;
-        height: 24px;
-        margin: 0 auto;
-        padding: 0;
-    }
-    .outer_tab > div[class^="tab"]{
-        width: calc(100% - 40px);
-        padding: 0;
-        margin: 0 20px;
-    }
-    .outer_tab.sticky > div[class^="tab"]{
-        top: 70px;
-        width: calc(100% - 40px);
-        padding: 0;
-        margin: 0 20px;
-        max-width: 360px;
-    }
-    .tab02 button{
-        width: 100%;
-        height: 22px;
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 10px;
-        line-height: 16px;
-        text-align: center;
-        background: url("https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_center_m.png") center bottom/contain no-repeat;
-        background-size: 102%;
-    }
-    .tab02 button.split3{
-        background: url("https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_split3_center_m.png") center bottom/contain no-repeat;
-        background-size: 102%;
-    }
-    .tab02 button.current{
-        width: 100%;
-        height: 22px;
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 10px;
-        line-height: 16px;
-        text-align: center;
-        background: url("https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_m.png") center bottom/contain no-repeat;
-        background-size: 102%;
-    }
-    .tab02 button.current.split3{
-        background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_checkPanel_renew_split3_m.png') center bottom/contain no-repeat;
-        background-size: 102%;
-    }
-    .inner_contents{
-        max-width: 400px;
-        width: 100%;
-        justify-content: flex-start;
-    }
-    .tab_content{
-        max-width: 400px;
-        height: unset;
-    }
-    .tab_title{
-        width: 100%;
-        height: unset;
-        padding: 0;
-        order: 1;
-    }
-    .tit_eng{
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: normal;
-        font-size: 12px;
-        line-height: 16px;
-        color: #000000;
-    }
-    .tit_kor{
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 600;
-        font-size: 28px;
-        line-height: 38px;
-        color: #000000;
-    }
-    .tab_img{
-        width: 100%;
-        height: unset;
-        order: 2;
-        margin-top: 30px;
-    }
-    .img_bg{
-        position: relative;
-        top: 0;
-        left: 50%;
-        transform: translateX(-50%);
-        cursor: pointer;
-    }
-    .tab_asta{
-        width: 100%;
-        height: unset;
-        margin: 20px 0;
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: normal;
-        font-size: 12px;
-        line-height: 16px;
-        text-align: center;
-        color: #595959;
-        order: 3;
-        display: block;
-    }
-    .tab_cont {
-        width: 100%;
-        height: unset;
-        order: 4;
-    }
-    .cont_img{
-        height: 277px;
-    }
-    .tab_ment {
-        width: 100%;
-        height: unset;
-        order: 2;
-    }
-    .tab_ment:before, .tab_ment:after{
-        display: none;
-    }
-    .ment_box{
-        padding: 30px 0;
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 14px;
-        line-height: 20px;
-        color: #232120;
-    }
-    .tab_picture{
-        width: 100%;
-        height: 425px;
-        order: 3;
-    }
-    .on .pic_img:nth-child(1){
-        left: 0;
-        bottom: unset;
-        top: 0;
-    }
-    .on .pic_img:nth-child(2){
-        left: calc(21%);
-        bottom: unset;
-        top: 40%;
-    }
-    .on .pic_img:nth-child(3){
-        left: unset;
-        right: 0;
-        bottom: unset;
-        top: 15%;
-    }
-    .tab_img{
-        width: 100%;
-        height: calc(100% - 225px);
-        position: relative;
-    }
-    .on .tab_img .img_left{
-        opacity: 1;
-    }
-    .on .img_left{
-        left: 0;
-        bottom: unset;
-        top: 0;
-    }
-    .on .img_right{
-        left: unset;
-        right: 0;
-        bottom: unset;
-        top: 15%;
-    }
-    .tab_box{
-        height: 500px;
-        order: 3;
-    }
-    .box_magnifier{
-        top: 50px;
-        width: 100%;
-        height: 200px;
-        cursor: pointer;
-        transform: translateX(-50%);
-    }
-    .mag_word{
-        width: 50%;
-        height: calc(100% / 3);
-        font-style: normal;
-        font-weight: 600;
-        font-size: 16px;
-        line-height: 25px;
-        padding: 13px;
-    }
-    .active.mag_word:before{
-        font-style: normal;
-        font-weight: 600;
-        font-size: 12px;
-        line-height: 18px;
-        text-align: center;
-        padding: 2px 5px;
-        left: 0;
-    }
-    .active.mag_word:before{
-        border: 1px solid #F8642A;
-        letter-spacing: -1.1px;
-    }
-    .active.mag_word:after{
-        width: 18px;
-        height: 18px;
-    }
-    .box_ment{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 12px;
-        line-height: 16px;
-        text-align: center;
-        width: 100%;
-        transform: translateX(-50%);
-    }
-    .box_card{
-        display: flex;
-        width: 100%;
-        height: calc(100% / 3);
-        padding: 0;
-        flex-direction: column;
-        align-content: flex-start;
-        justify-content: flex-start;
-        align-items: center;
-        margin-bottom: 30px;
-    }
-    .card_img{
-        height: 130px;
-        order: 1;
-    }
-    .card_title{
-        font-style: normal;
-        font-weight: 600;
-        font-size: 16px;
-        line-height: 22px;
-        order: 2;
-        margin: 10px 0;
-    }
-    .card_list{
-        font-style: normal;
-        font-weight: 300;
-        font-size: 13px;
-        line-height: 18px;
-        padding: 0 0 0 45px;
-        order: 3;
-    }
-    .card_list:before{
-        content: '증상 : ';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 13px;
-        line-height: 18px;
-        left: 0;
-    }
-    .card_more_list{
-        font-style: normal;
-        font-weight: 300;
-        font-size: 13px;
-        line-height: 18px;
-        padding: 0 0 0 45px;
-        order: 4;
-        width: 100%;
-        display: block;
-    }
-    .card_more_button{
-        order: 5;
-        font-size: 16px;
-        line-height: 18px;
-        width: 100%;
-        padding-left: 55px;
-        display: none;
-    }
-    .card_more_button:before{
-        top: 6px;
-        left: 45px;
-    }
-    .detail_mag:hover:before, .detail_mag:hover:after, .detail_dot{
-        display: none;
-    }
-    .box_modal:before{
-        font-style: normal;
-        font-weight: 600;
-        font-size: 16px;
-        line-height: 220px;
-    }
-    .box_modal:after, .box_modal:hover:after{
-        width: 90px;
-        height: 26px;
-        font-style: normal;
-        font-weight: 600;
-        font-size: 12px;
-        line-height: 22px;
-        top:calc(50% + 13px);
-    }
-    .box_contant{
-        width: 100%;
-        padding: 0;
-        font-style: normal;
-        font-weight: normal;
-        font-size: 13px;
-        line-height: 18px;
-        counter-reset : numbering;
-    }
-    .cont_num{
-        text-indent: -11px;
-        padding-left: 20px;
-    }
-    .cont_num:before{
-        counter-increment : numbering;
-        content: counter(numbering) ".";
-        left: -5px;
-        position: relative;
-    }
-    .cont_hyphen{
-        text-indent: -8px;
-        padding-left: 17px;
-    }
-    .cont_hyphen:before{
-        content: "- ";
-        left: -5px;
-        position: relative;
-    }
-    .list_head{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 14px;
-        line-height: 19px;
-        padding: 20px;
-    }
-    .list_head:before{
-        width: 12px;
-        height: 8px;
-        top: 25px;
-        right: 10px;
-    }
-    .list_body{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 14px;
-        line-height: 19px;
-        padding: 20px;
-    }
-    .box_process{
-        transform: scale(0.5)translateX(-50%);
-        transform-origin: 0 0;
-    }
-    .bg_mobile{
-        width: 100%;
-        height: auto;
-    }
-    .bg_cont{
-        width: 100%;
-        height: auto;
-    }
-}
 
 /* **************************************** *
- * 02) 진료분야모달창 스타일
+ * 01) asset import
  * **************************************** */
-#medical_modal_wrap {
-    display: none;
-    position: fixed;
-    z-index: 50001;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    overflow: auto;
-    font-family: 'NanumSquare', 'Noto Sans KR', sans-serif;
-    color: #414144;
-    background: rgba(0, 0, 0, 0.5);
-}
-#medical_modal_wrap .medical_modal_inner {
-    position: absolute;
-    background-color: transparent;
-    border: none;
-    width: 80%;
-    height: 90%;
-    max-width: 1200px;
-    max-height: 1080px;
-    top: 50%;
-    left: 50%;
-    border-radius: 40px;
-    filter: drop-shadow(2px 2px 5px rgba(209, 209, 209, 0.35));
-    overflow: visible;
-    transform: translate(-1320px, -50%);
-    transition: transform 0.3s ease-out;
-}
-#medical_modal_wrap.on .medical_modal_inner {
-    transform: translate(-50%, -50%);
-}
-#medical_modal_wrap .medical_close {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 24px;
-    font-weight: bold;
-    z-index: 100;
-    color: #333333;
-    cursor: pointer;
-    width: 48px;
-    height: 48px;
-    opacity: 0;
-    transition: opacity 0.3s;
-}
-#medical_modal_wrap.on .medical_close {
-    opacity: 1;
-    animation: opacity_rotale1 1.4s;
-}
-#medical_modal_wrap .medical_close:before {
-    content: '';
-    width: 36px;
-    height: 4px;
-    background: #333333;
-    transform: rotate(
-            225deg );
-    position: absolute;
-    top: 18px;
-    right: 6px;
-    transition: transform 2s;
-}
-#medical_modal_wrap .medical_close:hover:before{
-    transform: rotate(
-            540deg
-    );
-    transition: transform 2s;
-}
-#medical_modal_wrap .medical_close:after {
-    content: '';
-    width: 36px;
-    height: 4px;
-    background: #333333;
-    transform: rotate(
-            -225deg );
-    position: absolute;
-    top: 18px;
-    right: 6px;
-    transition: transform 2s;
-}
-#medical_modal_wrap .medical_close:hover:after{
-    transform: rotate(
-            90deg
-    );
-    transition: transform 2s;
+@import url('http://fonts.googleapis.com/earlyaccess/notosanskr.css');
+
+
+/* **************************************** *
+ * 02) reset
+ * **************************************** */
+.medicalField * { font-family: "Noto Sans KR", Sans-serif, serif !important; }
+.medicalField h1, .medicalField h2, .medicalField h3, .medicalField h4, .medicalField p, .medicalField b { line-height: 1; }
+.medicalField h1, .medicalField h2, .medicalField h3 { font-weight: 500; }
+.medicalField h1 { font-size: 24px; }
+.medicalField p { font-size: 24px; font-weight: 400; line-height: 130%; white-space: pre-line; }
+.medicalField b { font-weight: 700; }
+.medicalField a { text-decoration: none; color: inherit; }
+.medicalField img { width: 100%; object-fit: cover; -webkit-user-drag: none; }
+.medicalField button { background: unset; outline: unset; color: inherit; }
+.medicalField button:focus, .medicalField button:active { outline: none; -webkit-tap-highlight-color : transparent !important; }
+
+
+/* **************************************** *
+ * 03) global style
+ * **************************************** */
+.medicalField { width: 100%; display: flex; flex-direction: column; align-items: center; color: #333333; }
+.medicalField .m_layout { display: none !important; width: 100%; }
+.medicalField section { padding: 180px 0; position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
+.medicalField section:nth-child(odd) { background-color: #F1F2F6; }
+.medicalField .content { max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
+.medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
+.medicalField .mainTitle h2 { font-size: 16px; }
+.medicalField .mainTitle h1 { margin-top: 8px; font-size: 40px; font-weight: 600; }
+.medicalField .mainTitle p { margin-top: 24px; word-break: break-word; font-size: 24px; }
+.medicalField .description { width: 100%; }
+.medicalField .description .inner { padding: 0 120px; width: 100%; }
+.medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.medicalField .subTitle h1 { font-size: 32px; }
+.medicalField .subTitle.alignCenter { margin: 100px 0 60px; flex-direction: column; text-align: center; gap: 12px; }
+.medicalField .subTitle.alignCenter h1 { width: 100%; }
+.medicalField .detail { display: flex; width: 100%; }
+.medicalField .detail .item { flex: 1; }
+.medicalField .detail h1 { margin-top: 16px; font-size: 20px; }
+.medicalField .detail p { margin-top: 24px; font-size: 20px; }
+.medicalField .swiper { width: 100%; }
+
+
+/* **************************************** *
+ * 04) 진료분야-하지정맥류-하지정맥류란?
+ * **************************************** */
+.varicoseVein { overflow: visible; }
+.varicoseVein .inner { display: flex; justify-content: space-between; }
+.varicoseVein .inner .bloodVesselWrapper { width: 100%; }
+.varicoseVein .inner .bloodVesselWrapper .motion { display: flex; gap: 6%; }
+.varicoseVein .inner .bloodVesselWrapper .motion .bloodVessel { width: 14%; display: flex; align-items: center; }
+.varicoseVein .inner .bloodVesselWrapper .motion .legImage { flex: 1; display: flex; justify-content: center; align-items: center; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep { margin-top: 60px; display: flex; flex-direction: column; justify-content: center; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep h1 { font-size: 28px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step { margin-top: 24px; display: flex; gap: 24px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item { flex: 1; padding: 16px; display: flex; justify-content: center; align-items: center; gap: 16px; border-radius: 16px; background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item span { display: flex; justify-content: center; align-items: center; width: 46px; aspect-ratio: 1 / 1; font-size: 18px; color: #FFFFFF; border-radius: 5px; box-shadow: 4px 4px 10px rgba(239, 122, 80, .5); }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(1) span { background-color: #FF9F7D; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(2) span { background-color: #FF8153; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item:nth-child(3) span { background-color: #F76A37; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 18px; }
+.varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 16px; }
+
+
+/* **************************************** *
+ * 05) 진료분야-하지정맥류-하지정맥류의 원인
+ * **************************************** */
+.mainCause .description { margin-top: 24px; display: flex; }
+.mainCause .description .inner { display: grid; grid-template-columns: repeat(5, 1fr); }
+.mainCause .description .inner .item { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.mainCause .description .inner .item:last-child::after { content: unset; }
+.mainCause .description .inner .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
+.mainCause .description .inner .item h1 { margin-top: 28px; }
+.mainCause .description .inner .item p { margin-top: 12px; font-size: 16px; }
+
+
+/* **************************************** *
+ * 06) 진료분야-하지정맥류-하지정맥류 진단
+ * **************************************** */
+.diagnosis .description .inner { display: flex; flex-direction: column; align-items: center; }
+.diagnosis .description .inner h1 { font-size: 24px; color: #EF6134; }
+.diagnosis .description .inner p { font-size: 18px; }
+.diagnosis .description .inner .detail { display: flex; }
+.diagnosis .description .inner .detail .item { flex: 1; }
+.diagnosis .description .inner .addition { margin-top: 80px; padding: 24px 0 40px; display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.diagnosis .description .inner .addition img { width: 60px; aspect-ratio: 1 / 1; }
+
+
+/* **************************************** *
+ * 07) 진료분야-하지정맥류-하지정맥류 치료법
+ * **************************************** */
+.medicalTreatment .description { position: relative; display: flex; flex-direction: column; align-items: center; gap: 160px; }
+.medicalTreatment .description .slideTab { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.medicalTreatment .description .slideTab button { padding: 16px 0; display: flex; justify-content: center; align-items: center; background-color: #F4F6FB; font-size: 24px; color: #595959; font-weight: 500; }
+.medicalTreatment .description .slideTab button.active { background-color: #EF6134; color: #FFFFFF; }
+.medicalTreatment .description .medicalTreatmentSlide { margin-top: 60px; }
+.medicalTreatment .description .item { cursor: pointer; }
+.medicalTreatment .description .item h1, .medicalTreatment .description .item p { padding: 0 10px; text-align: left; }
+.medicalTreatment .description .item h1 { margin-top: 16px; font-size: 20px; }
+.medicalTreatment .description .item p { margin-top: 8px; font-size: 18px; }
+
+
+/* **************************************** *
+ * 08) 진료분야-하지정맥류-수술적 방법 비교
+ * **************************************** */
+.surgeryComparison .description .inner { display: flex; }
+.surgeryComparison .description .inner .group { flex: 1; display: flex; }
+.surgeryComparison .description .inner .group .item { display: flex; justify-content: space-between; }
+
+
+/* **************************************** *
+ * 09) 진료분야-하지정맥류-병원슬로건
+ * **************************************** */
+.slogan { width: 100%; overflow: hidden; }
+.slogan .messageBox { position: relative; padding: 60px 0; color: #FFFFFF; text-align: center; z-index: 2; }
+.slogan .messageBox h1 { font-size: 48px; white-space: pre-line; }
+.slogan .messageBox p { margin-top: 48px; font-size: 24px; }
+.slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); z-index: 1; }
+.slogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/02_sloganBg.png") no-repeat 83% 100%/cover fixed; position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+
+
+/* **************************************** *
+ * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
+ * **************************************** */
+.differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
+.differentiatedTreatment .description .inner { display: flex; flex-direction: column; }
+.differentiatedTreatment .description .article { margin: 120px 0; text-align: center; }
+.differentiatedTreatment .description .article h1 { font-size: 32px; }
+.differentiatedTreatment .description .article p { margin-top: 12px; font-size: 24px; }
+.differentiatedTreatment .description .imageBox { flex: 1; display: flex; justify-content: space-between; gap: 14%; }
+.differentiatedTreatment .description .imageBox .column:last-child { display: flex;  }
+
+
+/* **************************************** *
+ * 11) 진료분야-하지정맥류-청맥병원의 다른 점
+ * **************************************** */
+.differenceOfCheongmac { padding-bottom: 80px; background-color: #F5F5F5; }
+.differenceOfCheongmac .detail { width: 100%; display: flex; gap: 5%; }
+.differenceOfCheongmac .detail .column { flex: 1; display: flex; flex-direction: column; gap: 80px; }
+.differenceOfCheongmac .detail .column:nth-child(2) { margin-top: 172px; }
+.differenceOfCheongmac .detail .column:nth-child(3) { margin-top: 52px; }
+.differenceOfCheongmac .detail .item { flex: unset; }
+.differenceOfCheongmac .detail .item h1 { margin-top: 16px; font-size: 20px; }
+.differenceOfCheongmac .detail .item p { margin-top: 8px; font-size: 18px; }
+
+
+/* **************************************** *
+ * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
+ * **************************************** */
+@keyframes rainDrop { 0% { transform: translate(-50%, -81%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
+@keyframes thunderDrop { 0% { transform: translate(-50%, -74.8%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
+.selfDiagnosis .mainTitle { text-align: center; }
+.selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; overflow: hidden; }
+.selfDiagnosis .detail .column { position: relative; }
+.selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
+.selfDiagnosis .detail .column:first-child button { padding-left: 32px; position: relative; font-size: 20px; }
+.selfDiagnosis .detail .column:first-child button::before { content: ''; position: absolute; left: 0; top: 54%; transform: translateY(-50%); width: 28px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/icon_checkOff.svg") no-repeat center center/cover; }
+.selfDiagnosis .detail .column:first-child button.selfCheck { color: #FF7549; }
+.selfDiagnosis .detail .column:first-child button.selfCheck::before { background: url("https://cheongmac.blob.core.windows.net/medical/icon_checkOn.svg") no-repeat center center/cover; }
+.selfDiagnosis .detail .column:last-child { max-width: 46%; width: 100%; }
+.selfDiagnosis .detail img { position: absolute; max-width: 66%; top: 50%; left: 50%; transform: translate(-50%, -50%); transition: all .6s; }
+.selfDiagnosis .detail img:nth-child(1), .selfDiagnosis .detail img:nth-child(3), .selfDiagnosis .detail img:nth-child(4) { z-index: 1; }
+.selfDiagnosis .detail img:nth-child(2), .selfDiagnosis .detail img:nth-child(3), .selfDiagnosis .detail img:nth-child(4) { opacity: 0; }
+.selfDiagnosis .detail img:nth-child(2) { z-index: 2; }
+.selfDiagnosis .detail .weatherRain.active { animation: rainDrop ease 1.6s infinite; }
+.selfDiagnosis .detail .weatherThunder.active { animation: thunderDrop ease 1.6s infinite; }
+
+
+/* **************************************** *
+ * 13) 진료분야-하지정맥류-자주하는 질문
+ * **************************************** */
+@keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+.qNa .mainTitle { text-align: center; }
+.qNa .description { position: relative; display: flex; justify-content: center; }
+.qNa .description .content { flex-direction: row; gap: 4%; z-index: 1; }
+.qNa .description .column { flex: 1; display: flex; justify-content: center; align-items: center; }
+.qNa .description .column:first-child { position: relative; justify-content: center; }
+.qNa .description .column:last-child { justify-content: flex-start; }
+.qNa .description .mobileDevice { /* padding: 26px 20px; */ max-width: 375px; width: 100%; aspect-ratio: 1 / 2.1; display: flex; flex-direction: column; border: 15px solid #FFFFFF; background-color: #AFC0CF; filter: drop-shadow( 10px 10px 40px rgba(0, 0, 0, 0.15) ); border-radius: 20px; overflow-y: scroll; }
+.qNa .description .mobileDevice::-webkit-scrollbar { display: none; }
+.qNa .description .mobileDevice svg { cursor: not-allowed; }
+.qNa .description .mobileDevice rect { fill: #333333; }
+.qNa .description .statusBar { padding: 26px 20px 0; display: flex; justify-content: space-between; }
+.qNa .description .statusBar .time { font-size: 15px; font-weight: 500; }
+.qNa .description .statusBar .icons { display: flex; align-items: center; gap: 8px; }
+.qNa .description .menuBar { margin: 8px 0; padding: 0 20px; display: flex; align-items: center; }
+.qNa .description .menuBar .chevronLeft { flex: 1; }
+.qNa .description .menuBar .interlocutor { flex: 2; text-align: center; }
+.qNa .description .menuBar .interlocutor a { display: flex; flex-direction: column; gap: 4px; }
+.qNa .description .menuBar .interlocutor a h1, .qNa .description .menuBar .interlocutor a p { margin-top: 0; text-align: inherit; }
+.qNa .description .menuBar .interlocutor a h1 { font-size: 16px; }
+.qNa .description .menuBar .interlocutor a p { display: flex; justify-content: center; align-items: center; gap: 4px; font-size: 12px; color: #555B62; }
+.qNa .description .menuBar .menus { flex: 1; display: flex; justify-content: flex-end; gap: 20px; }
+.qNa .description .messageArea { padding: 24px 20px 0; flex: 1; overflow-y: scroll; }
+.qNa .description .messageArea::-webkit-scrollbar { display: none; }
+.qNa .description .messageArea .date { margin-bottom: 20px; padding-top: 8px; display: flex; justify-content: center; }
+.qNa .description .messageArea .date .info { padding: 5px 16px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; border-radius: 100px; background-color: rgba(0, 0, 0, .15); font-size: 13px; color: #FFFFFF; cursor: not-allowed; }
+.qNa .description .messageArea .message { margin-bottom: 20px; display: flex; gap: 6px; white-space: pre-line; }
+.qNa .description .messageArea .message .thumbnail { width: 34px; height: 34px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaMessageThumbnail.png") no-repeat center center/cover; }
+.qNa .description .messageArea .message .spinner { display: flex; gap: 5px; }
+.qNa .description .messageArea .message .spinner span { width: 5px; height: 5px; border-radius: 5px; background-color: #555B62; animation: flash ease-in-out 1s infinite; }
+.qNa .description .messageArea .message .spinner span:nth-child(2) { animation-delay: .2s; }
+.qNa .description .messageArea .message .spinner span:nth-child(3) { animation-delay: .4s; }
+.qNa .description .messageArea .message .item { flex: unset; padding: 0 10% 0 0; display: flex; flex-direction: column; gap: 6px; }
+.qNa .description .messageArea .message .item .name { font-size: 11px; color: #555B62; }
+.qNa .description .messageArea .message .item .txt { position: relative; padding: 16px; display: flex; flex-direction: column; background-color: #FFFFFF; border-radius: 10px; }
+.qNa .description .messageArea .message .item .txt::before { content: ''; position: absolute; top: 4px; width: 16px; height: 13px; }
+.qNa .description .messageArea .message .item .txt img { margin-bottom: 8px; }
+.qNa .description .messageArea .message .item .txt p { margin: 0; font-size: 14px; }
+.qNa .description .messageArea .message .item .txt .answer { display: flex; }
+.qNa .description .messageArea .message.q { flex-direction: row-reverse; }
+.qNa .description .messageArea .message.q .item { padding: 0 4px 0 23%; align-items: flex-end; gap: 6px; }
+.qNa .description .messageArea .message.q .thumbnail, .qNa .description .messageArea .message.q .item .name { display: none; }
+.qNa .description .messageArea .message.q .item .txt { padding: 7px 16px; background-color: #FFE942; }
+.qNa .description .messageArea .message.q .item .txt::before { right: -4px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_messageLabelRight.svg") no-repeat center center/cover; }
+.qNa .description .messageArea .message.q .item .txt p { text-align: right; }
+.qNa .description .messageArea .message.a .item .txt::before { left: -4px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_messageLabelLeft.svg") no-repeat center center/cover; }
+.qNa .description .messageArea .initAnswer { display: none; }
+.qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
+.qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
+.qNa .description .qNaList.pc li { position: relative; padding: 16px 60px 16px 40px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
+.qNa .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF; }
+.qNa .description .qNaList.pc li:not([disabled])::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
+.qNa .description .qNaList.pc li:not([disabled]):hover::after { content: ''; }
+.qNa .description .qNaList.pc li[disabled] { background-color: #CDCED4; color: #818181; }
+.qNa .description .qNaList.pc li p { margin: 0; }
+.qNa .description .qNaList.m { display: none; }
+
+
+/* **************************************** *
+ * 14) 진료분야-혈관질환-공통
+ * **************************************** */
+.collapsedContentContainer { margin: 60px 0 0 0; position: relative; display: flex; flex-wrap: nowrap; align-items: flex-start; }
+.collapsedContentContainer img { width: 55%; aspect-ratio: 1.45 / 1; }
+.collapsedContentContainer img:last-child { margin-top: 10%; position: relative; right: 10%; }
+
+
+/* **************************************** *
+* 15) 진료분야-혈관질환-정밀질환장비
+* **************************************** */
+.vascularDisease .tab { margin-top: 60px; display: flex; justify-content: space-between; gap: 20px; }
+.vascularDisease .tab button { flex: 1; padding: 16px 0; background-color: #E5E8F1; color: #595959; font-size: 24px; }
+.vascularDisease .tab button.active { background-color: #EF6134; color: #FFFFFF; }
+.vascularDisease .vascularDiseaseTitle { margin-top: 42px; display: flex; flex-direction: column; align-items: center; }
+.vascularDisease .vascularDiseaseTitle h1 { font-size: 30px; }
+.vascularDisease .vascularDiseaseTitle p { margin-top: 24px; font-size: 24px; }
+.vascularDisease .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .6); }
+.vascularDisease .vascularDiseaseDetail { margin-top: 42px; flex: 1; }
+.vascularDisease .vascularDiseaseDetail button { padding: 10px 16px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; gap: 10px; align-items: center; border: 1px solid #FFFFFF; color: #FFFFFF; font-size: 24px; }
+.vascularDisease .vascularDiseaseDetail .item { position: relative; display: none; cursor: pointer; }
+.vascularDisease .vascularDiseaseDetail .item.active { display: block; }
+.vascularDisease .vascularDiseaseDetailMobile { margin-top: 32px; }
+.vascularDisease .vascularDiseaseDetailMobile button { padding: 10px 16px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; gap: 10px; align-items: center; border: 1px solid #FFFFFF; color: #FFFFFF; font-size: 14px; }
+
+
+/* **************************************** *
+ * 16) 진료분야-혈관질환-투석이란?
+ * **************************************** */
+.dialysis { padding-top: 80px; background-color: #F5F5F5; }
+.surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; gap: 120px; }
+.surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.surgeryMethodContainer:last-child { margin-bottom: 60px; }
+.surgeryMethodContainer .imageContainer { display: flex; justify-content: center; align-items: center; width: 60%; aspect-ratio: 1.7 / 1; background-size: cover; cursor: pointer; }
+.surgeryMethodContainer .imageContainer._1 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodOpening.png"); }
+.surgeryMethodContainer .imageContainer._2 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodAngioplasty.png"); }
+.surgeryMethodContainer .imageContainer._3 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodSurgery.png"); }
+.surgeryMethodContainer .imageContainer._4 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisDoppler.png"); }
+.surgeryMethodContainer .imageContainer._5 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisABI.png"); }
+.surgeryMethodContainer .imageContainer._6 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisCT.png"); }
+.surgeryMethodContainer .imageContainer .viewDetail { border: 1px solid #fff; color: #fff; padding: 12px 16px; font-size: 22px; font-weight: 500; }
+.surgeryMethodContainer .method { width: 30%; }
+.surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
+.surgeryMethodContainer .method h1 { margin-top: 8px; font-weight: 500; font-size: 32px; text-align: left; }
+.surgeryMethodContainer .method p { margin-top: 24px; font-size: 16px; text-align: unset; }
+
+
+/* **************************************** *
+ * 17) 진료분야-동맥경화란
+ * **************************************** */
+.atherosclerosis .causeImage { width: 426px; height: 260px; }
+.atherosclerosis .causeTitle { padding-top: 12px; font-size: 18px; font-weight: 500; text-align: start; }
+.atherosclerosis .causeDesc { padding-top: 12px; font-size: 16px; text-align: start; }
+.atherosclerosis .processWrapper { padding-bottom: 60px; display: flex; justify-content: center; }
+.atherosclerosis .processContainer { position: relative; display: flex; justify-content: space-between; gap: 100px; }
+.atherosclerosis .processContainer::after { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #E97633; z-index: -1; }
+.atherosclerosis .processCircle { display: flex; align-items: center; justify-content: center; border-radius: 100px; width: 160px; aspect-ratio: 1 / 1; text-align: center; }
+.atherosclerosis .processCircle._1 { background-color: #ECAE5D; }
+.atherosclerosis .processCircle._2 { background-color: #E97633; }
+.atherosclerosis .processCircle._3 { background-color: #E75026; }
+.atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #fff; }
+
+
+@media screen and (max-width: 1920px) {
+    /* **************************************** *
+     * 03) global style *1920
+     * **************************************** */
+    .medicalField .subTitle { margin: 100px 0 80px; }
+
+
+    /* **************************************** *
+     * 09) 진료분야-하지정맥류-병원슬로건 *1920
+     * **************************************** */
+    .slogan .messageBox { padding: 40px 0; }
+
+
+    /* **************************************** *
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1920
+     * **************************************** */
+    .differentiatedTreatment .description .article h1 { font-size: 28px; }
+    .differentiatedTreatment .description .article p { font-size: 22px; }
+
+
+    /* **************************************** *
+     * 14) 진료분야-혈관질환-공통 *1920
+     * **************************************** */
+    .collapsedContentContainer { margin: 28px 0 0 0; }
 }
 
-#medical_modal_wrap #medical_view{
-    position: relative;
-    overflow: hidden;
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_modal_panel.png') center bottom/cover no-repeat;
-    width: 100%;
-    height: 100%;
-}
-#medical_modal_wrap .div_wrap{
-    display: flex;
-    flex-direction: column;
-    padding: 80px;
-    position: relative;
-    width: 100%;
-    height: 100%;
-}
-#medical_modal_wrap .wrap_pretitle{
-    width: 100%;
-    height: 5%;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-    padding-left: 50px;
-}
-#medical_modal_wrap .wrap_title{
-    width: 100%;
-    height: 10%;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 40px;
-    line-height: 54px;
-    color: #000000;
-    padding-left: 50px;
-}
-#medical_modal_wrap .wrap_contant{
-    width: 100%;
-    height: 85%;
-    display: inline-block;
-    flex-direction: column;
-    padding-left: 10%;
-    overflow-y: scroll;
-}
-#medical_modal_wrap .wrap_contant::-webkit-scrollbar { display: none;}
-#medical_modal_wrap .wrap_contant::-webkit-scrollbar-track { display: none; }
-#medical_modal_wrap .wrap_contant::-webkit-scrollbar-thumb {
-    display: none;
-}
-#medical_modal_wrap .wrap_contant::-webkit-scrollbar-button { display: none; }
+@media screen and (max-width: 1600px) {
+    /* **************************************** *
+     * 02) reset *1600
+     * **************************************** */
+    .medicalField h1 { font-size: 21px; }
+    .medicalField p { font-size: 20px; }
 
-#medical_modal_wrap .bt-330{
-    bottom: 330px;
-}
-#medical_modal_wrap .posr{
-    position: relative;
-}
-#medical_modal_wrap .bold{
-    font-weight: bold!important;
-}
-#medical_modal_wrap .p_color{
-    color: #F8642A!important;
-}
-#medical_modal_wrap .cont_text{
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-    counter-reset : numbering;
-    padding: 20px 0 30px;
-}
-#medical_modal_wrap .text_title{
-    font-size: 24px;
-    line-height: 33px;
-    padding: 30px 0 20px;
-}
-#medical_modal_wrap .cont_popupImg{
-    width: 100%;
-    height: 100%;
-}
-#medical_modal_wrap .text_num{
-    text-indent: -25px;
-    padding: 0 0 0 25px;
-}
-#medical_modal_wrap .text_num:before{
-    counter-increment : numbering;
-    content: counter(numbering) ". ";
-    left: 0;
-    position: relative;
-}
-#medical_modal_wrap .text_num.type2:before{
-    content: counter(numbering) ") ";
-}
-#medical_modal_wrap .text_num.type0:before{
-    content: "- ";
-}
-#medical_modal_wrap .cont_popupImg.sub{
-    position: relative;
-    right: -480px;
-    bottom: 195px;
-}
-#medical_modal_wrap .cont_card{
-    border: 1px solid #c4c4c4;
-    display: flex;
-    flex-wrap: wrap;
-    align-content: flex-start;
-    justify-content: space-evenly;
-    align-items: flex-start;
-    flex-direction: column;
-    margin: 10px;
-    height: 300px;
-}
-#medical_modal_wrap .card_popupImg{
-    width: 50%;
-    height: 100%;
-}
-#medical_modal_wrap .card_popuptitle{
-    width: 50%;
-    padding-left: 20px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 28px;
-    line-height: 38px;
-    color: #000000;
-}
-#medical_modal_wrap .card_element{
-    width: 50%;
-    display: flex;
-    padding-left: 20px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-}
-#medical_modal_wrap .ele_title{
-    padding-left: 20px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 24px;
-    line-height: 33px;
-    color: #000000;
-}
-#medical_modal_wrap .ele_detail{
-    padding-left: 20px;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-}
-#medical_modal_wrap .text_line{
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #000000;
-    display: flex;
-    flex-wrap: wrap;
-}
-#medical_modal_wrap .line_spot{
-    width: 25%;
-}
-#medical_modal_wrap .line_spot:before{
-    content:'\2022 ';
-    margin: 0 10px 0 0;
-}
-#medical_modal_wrap .text_check{
-    display:flex;
-    flex-wrap: wrap;
-}
-#medical_modal_wrap .chk_title{
-    width: 10%;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: bold;
-    font-size: 24px;
-    line-height: 33px;
-    text-align: center;
-}
-#medical_modal_wrap .chk_detail{
-    width: 90%;
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 22px;
-    line-height: 30px;
-    color: #232120;
-}
-#medical_modal_wrap #popup_03_02_1 .cont_popupImg {
-    max-width: 915px;
-    max-height: 464px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_1_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_2 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_2_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_2 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_2_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_3 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_3_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_3 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_3_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_4 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_4_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_4 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_4_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_5 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_5_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_02_5 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_5_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap  #popup_03_02_6 .cont_popupImg {
-    max-width: 925px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_6_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_04_1 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_1_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_04_1 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_1_img2.png') center center/cover no-repeat;
+
+    /* **************************************** *
+     * 03) global style *1600
+     * **************************************** */
+    .medicalField section { padding: 140px 0; }
+    .medicalField .content { max-width: 1200px; }
+    .medicalField .subTitle h1 { font-size: 27px; }
+    .medicalField .subTitle.alignCenter { margin: 80px 0 52px; }
+    .medicalField .subTitle.alignCenter p { max-width: unset; }
+
+
+    /* **************************************** *
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1600
+     * **************************************** */
+    /*
+    .varicoseVein .inner .bloodVessel { gap: 8%; }
+    .varicoseVein .inner .bloodVessel .damagedStep { width: 35%; }
+    .varicoseVein .inner .bloodVessel .damagedStep h1 { font-size: 21px; }
+    .varicoseVein .inner .bloodVessel .damagedStep .step { margin-top: 18px; gap: 18px; }
+    .varicoseVein .inner .bloodVessel .damagedStep .step .item { padding: 12px; }
+    .varicoseVein .inner .bloodVessel .damagedStep .step .item span { width: 32px; font-size: 14px; }
+    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce h2 { font-size: 16px; }
+    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce p { font-size: 14px; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint { width: 20px; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good { left: -9%; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged { right: -2%; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { width: 68px; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { left: -82px; }
+    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { right: -92px; }
+     */
+
+
+    /* **************************************** *
+     * 05) 진료분야-하지정맥류-하지정맥류의 원인 *1600
+     * **************************************** */
+    .mainCause .description .inner .item img { max-width: 120px; }
+    .mainCause .description .inner .item h1 { margin-top: 16px; }
+    .mainCause .description .inner .item p { margin-top: 12px; font-size: 16px; }
+
+
+    /* **************************************** *
+     * 06) 진료분야-하지정맥류-하지정맥류 진단 *1600
+     * **************************************** */
+    .diagnosis .description .inner h1 { font-size: 20px; }
+    .diagnosis .description .inner p { font-size: 16px; }
+    .diagnosis .description .inner .detail .item h2 { font-size: 18px; }
+    .diagnosis .description .inner .detail .item p { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 07) 진료분야-하지정맥류-하지정맥류 치료법 *1600
+     * **************************************** */
+    .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 20px; }
+    .medicalTreatment .description .medicalTreatmentSlide { margin-top: 40px; }
+    .medicalTreatment .description .item h1 { font-size: 18px; }
+    .medicalTreatment .description .item p { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 09) 진료분야-하지정맥류-병원슬로건 *1600
+     * **************************************** */
+    .slogan .messageBox h1 { font-size: 40px; }
+    .slogan .messageBox p { font-size: 22px; }
+
+
+    /* **************************************** *
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1600
+     * **************************************** */
+    .differentiatedTreatment .description .article { margin: 80px 0; }
+    .differentiatedTreatment .description .article h1 { font-size: 25px; }
+    .differentiatedTreatment .description .article p { font-size: 20px; }
+
+
+    /* **************************************** *
+    * 11) 진료분야-하지정맥류-청맥병원의 다른 점 *1600
+    * **************************************** */
+    .differenceOfCheongmac .detail .item h1 { margin-top: 16px; font-size: 18px; }
+    .differenceOfCheongmac .detail .item p { margin-top: 8px; font-size: 16px; }
+
+
+    /* **************************************** *
+     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단 *1600
+     * **************************************** */
+    .selfDiagnosis .detail .column:first-child button { font-size: 19px; }
+
+
+    /* **************************************** *
+     * 17) 진료분야-동맥경화란 *1600
+     * **************************************** */
+    .atherosclerosis .processCircle { width: 124px; }
 }
 
-#medical_modal_wrap #popup_03_04_2 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_2_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_04_2 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_2_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_04_3 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_3_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_04_3 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_3_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_05_1 .cont_popupImg {
-    max-width: 925px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_1_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_05_2 .cont_card .card_popupImg {
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_2_card_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_05_2 .cont_card.sub .card_popupImg {
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_2_card_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_05_3 .cont_card .card_popupImg {
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_3_card_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_05_3 .cont_card.sub .card_popupImg {
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_3_card_img2.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_07_1 .cont_popupImg {
-    max-width: 747px;
-    max-height: 356px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_07_modal_1_img1.png') center center/cover no-repeat;
-}
-#medical_modal_wrap #popup_03_07_1 .cont_popupImg.sub {
-    max-width: 450px;
-    max-height: 422px;
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_07_modal_1_img2.png') center center/cover no-repeat;
+@media screen and (max-width: 1440px) {
+    /* **************************************** *
+     * 03) global style *1440
+     * **************************************** */
+    .medicalField .content { max-width: 1080px; }
+    .medicalField .mainTitle h2 { font-size: 14px; }
+    .medicalField .mainTitle h1 { font-size: 36px; }
+    .medicalField .mainTitle p { font-size: 20px; }
+    .medicalField .description .inner { padding: 0 80px; }
+
+
+    /* **************************************** *
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1440
+     * **************************************** */
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep h1 { font-size: 20px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item span { width: 40px; font-size: 16px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 16px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 14px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { flex-direction: column; }
 }
 
-@media screen and (max-width: 1400px) {
-    #medical_modal_wrap .div_wrap{
-        padding: 50px;
-    }
+@media screen and (max-width: 1280px) {
+    /* **************************************** *
+     * 03) global style *1280
+     * **************************************** */
+    .medicalField .content { max-width: 920px; }
 }
 
 @media screen and (max-width: 1140px) {
-    #medical_modal_wrap .medical_modal_inner {
-        width: 0;
-        height: 100%;
-        max-width: none;
-        max-height: none;
-        transform: none;
-        top: 0;
-        left: 0;
-        border-radius: 0;
-        overflow: hidden;
-        transition: width 0.3s ease-out;
-    }
-    #medical_modal_wrap.on .medical_modal_inner {
-        width: 100%;
-        height: 100%;
-        transform: none;
-    }
-    #medical_modal_wrap .medical_close:before {
-        content: '';
-        width: 24px;
-        height: 2px;
-        background: black;
-        top: 12px;
-        right: 6px;
-    }
-    #medical_modal_wrap .medical_close:after {
-        content: '';
-        width: 24px;
-        height: 2px;
-        background: black;
-        top: 12px;
-        right: 6px;
-    }
-    #medical_modal_wrap .medical_close {
-        top: 20px;
-        right: 20px;
-        width: 24px;
-        height: 24px;
-    }
-    #medical_modal_wrap .medical_close:before,
-    #medical_modal_wrap .medical_close:after{
-        width: 20px;
-    }
-    #medical_modal_wrap .div_wrap{
-        padding: 20px;
-    }
-    #medical_modal_wrap .wrap_pretitle{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 12px;
-        line-height: 16px;
-        padding:0;
-    }
-    #medical_modal_wrap .wrap_title{
-        font-style: normal;
-        font-weight: 600;
-        font-size: 24px;
-        line-height: 38px;
-        padding:0;
-        height: auto;
-    }
-    #medical_modal_wrap .wrap_contant{
-        padding-left: 0;
-    }
-    #medical_modal_wrap .bt-330{
-        bottom: unset;
-    }
-    #medical_modal_wrap br{
-        display: none;
-    }
-    #medical_modal_wrap .cont_text {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 17px;
-        color: #232120;
-    }
-    #medical_modal_wrap .text_title {
-        font-size: 14px;
-        line-height: 20px;
-        padding: 30px 0 20px;
-    }
-    #medical_modal_wrap .text_num{
-        text-indent: -13px;
-        padding: 0 0 0 13px;
-    }
-    #medical_modal_wrap .text_num.type0{
-        text-indent: -8px;
-        padding: 0 0 0 8px;
-    }
-    #medical_modal_wrap .cont_card{
-        height: 175px;
-    }
-    #medical_modal_wrap .card_popupImg{
-        width: 40%;
-    }
-    #medical_modal_wrap .card_popuptitle{
-        width: 60%;
-        font-style: normal;
-        font-weight: bold;
-        font-size: 14px;
-        line-height: 19px;
-        padding: 0 10px;
-    }
-    #medical_modal_wrap .card_element{
-        flex-direction: column;
-        width: 60%;
-        font-style: normal;
-        font-weight: normal;
-        font-size: 11px;
-        line-height: 14px;
-        padding: 0 10px;
-    }
-    #medical_modal_wrap .ele_title{
-        font-style: normal;
-        font-weight: bold;
-        font-size: 13px;
-        line-height: 18px;
-        padding: 0;
-    }
-    #medical_modal_wrap .ele_detail{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 11px;
-        line-height: 17px;
-        padding: 0;
-    }
-    #medical_modal_wrap .text_line{
-        font-style: normal;
-        font-weight: normal;
-        font-size: 12px;
-        line-height: 17px;
-    }
-    #medical_modal_wrap .text_line{
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 17px;
-        color: #232120;
-    }
-    #medical_modal_wrap .line_spot {
-        width: 50%;
-    }
-    #medical_modal_wrap .chk_title{
-        font-style: normal;
-        font-weight: bold;
-        font-size: 12px;
-        line-height: 17px;
-    }
-    #medical_modal_wrap .chk_detail{
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 17px;
-    }
-    #medical_modal_wrap #popup_03_02_1 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_1_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_02_2 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_2_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_02_2 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_02_3 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_3_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_02_3 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_02_4 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_4_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_02_4 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_02_5 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_5_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_02_5 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap  #popup_03_02_6 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_modal_6_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_04_1 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_1_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_04_1 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_04_2 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_2_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_04_2 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_04_3 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_modal_3_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_04_3 .cont_popupImg.sub {
-        display: none;
-    }
-    #medical_modal_wrap #popup_03_05_1 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_1_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_05_2 .cont_card .card_popupImg {
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_2_card_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_05_2 .cont_card.sub .card_popupImg {
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_2_card_img2_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_05_3 .cont_card .card_popupImg {
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_3_card_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_05_3 .cont_card.sub .card_popupImg {
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_05_modal_3_card_img2_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_07_1 .cont_popupImg {
-        max-width: 320px;
-        max-height: 123px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_07_modal_1_img1_m.png') center center/cover no-repeat;
-    }
-    #medical_modal_wrap #popup_03_07_1 .cont_popupImg.sub {
-        display: none;
-    }
-}
-
-@media screen and (max-width: 360px){
-    #medical_modal_wrap .wrap_title{
-        font-size: 16px;
-    }
-}
-
-/* **************************************** *
- * 03) 하지정맥류 스타일
- * **************************************** */
-#root_03_02 #tab_cont01{
-    height: calc(734px + 600px + 2px);
-    padding: 200px 0;
-}
-#root_03_02 #tab_cont01 .tab_bg{
-    width:100%;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_hazicare.png') no-repeat;
-    position: relative;
-    height: calc(100% - 225px);
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-content: center;
-    justify-content: space-around;
-    align-items: center;
-}
-#root_03_02 #tab_cont01 .mob_img{
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_hazicare_type2.png') center center/contain no-repeat;
-    position: relative;
-    animation: pulseSlow 2s infinite;
-    margin-top: 30px;
-}
-#root_03_02 #tab_cont01 .cont_txt{
-    color: #FFFFFF;
-}
-#root_03_02 #tab_cont01 .cont_img{
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_cont_img1.svg') left top/contain no-repeat;
-}
-#root_03_02 #tab_cont01 .blob {
-    display: none;
-    background: transparent;
-    border-radius: 50%;
-    margin: 0 auto;
-    height: 40px;
-    width: 40px;
-    position: relative;
-    box-shadow: 0 0 0 0 rgb(255 255 255);
-    transform: scale(1);
-    animation: pulse 2s infinite;
-    bottom: 66px;
-    cursor: pointer;
-}
-@keyframes pulse {
-    0% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
-    }
-
-    70% {
-        transform: scale(1);
-        box-shadow: 0 0 0 50px rgba(0, 0, 0, 0);
-    }
-
-    100% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
-    }
-}
-#root_03_02 #tab_cont01 .tab_ment{
-    text-align: center;
-}
-#root_03_02 #tab_cont02{
-    height: calc(1235px + 400px);
-    padding: 200px 0;
-    margin: 0;
-    border-bottom: unset;
-}
-#root_03_02 #tab_cont02 .pic_img:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_02_1.png') center center/cover no-repeat;
-    width: 926.72px;
-    height: 801px;
-}
-#root_03_02 #tab_cont02 .pic_img:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_02_2.png') center center/cover no-repeat;
-    width: 660.1px;
-    height: 702.91px;
-}
-#root_03_02 #tab_cont02 .pic_img:nth-child(3){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_02_3.png') center center/cover no-repeat;
-    width: 594px;
-    height: 736px;
-}
-#root_03_02 #tab_cont03{
-    border-bottom: unset;
-}
-#root_03_02 #tab_cont03 .box_img{
-    top: unset;
-    bottom: calc(-15%);
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_box_1.png') center center/contain no-repeat;
-    width: 100%;
-    height: 30%;
-}
-#root_03_02 #tab_cont03 .mag_word:before{
-    width: fit-content;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(1):before{
-    content: '혈액이 아래로 쏠려 혈류의 원활한 흐름 방해';
-    top: -39px;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(2):before{
-    content: '다리꼬기, 하이힐 등 외부압박으로 인한 혈액정체';
-    top: -39px;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(3):before{
-    content: '부모 유전확률 35%내외, 어머니 유전확률 80%';
-    top: -39px;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(4):before{
-    content: '복압 증가 및 내분비 기능 이상으로 혈액순환 이상';
-    top: -39px;
-    right: 0;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(5):before{
-    content: '외부 압박으로 인한 혈액정체';
-    top: 178px;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(6):before{
-    content: '근육 탄력의 저하로 약해지는 혈관';
-    top: 178px;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(7):before{
-    content: '임신, 월경, 폐경 등의 호르몬 변화로 인한 정맥 확장';
-    top: 178px;
-    right: 0;
-}
-#root_03_02 #tab_cont03 .mag_word:nth-child(7){
-    width: 50%;
-    right: 0;
-}
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(1):after{
-    top: -75px;
-}
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(2):after,
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(3):after,
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(4):after{
-    top: -75px;
-}
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(5):after,
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(6):after,
-#root_03_02 #tab_cont03 .active.mag_word:nth-child(7):after{
-    top: -3px;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_02 #tab_cont04{
-    height: 1065px;
-    border-bottom: unset;
-}
-#root_03_02 #tab_cont04 .box_card:nth-child(1) .card_img{
-    background:url("https://cheongmac.blob.core.windows.net/common/img_root03_02_card_01.png") center center/cover no-repeat;
-}
-#root_03_02 #tab_cont04 .box_card:nth-child(2) .card_img{
-    background:url("https://cheongmac.blob.core.windows.net/common/img_root03_02_card_02.png") center center/cover no-repeat;
-}
-#root_03_02 #tab_cont04 .box_card:nth-child(3) .card_img{
-    background:url("https://cheongmac.blob.core.windows.net/common/img_root03_02_card_03.png") center center/cover no-repeat;
-}
-#root_03_02 #tab_cont04 .detail_mag:before{
-    content: '압통 : 압박하면 그 부위에 통증을 느끼는 것';
-    top: 34px;
-    left: -53px;
-    width: 364px;
-}
-#root_03_02 #tab_cont04 .detail_mag:after{
-    top: 21px;
-    left: 0;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_02 #tab_cont04 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_02 #tab_cont04 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_02 #tab_cont05{
-    height: 1065px;
-}
-#root_03_02 #tab_cont05 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_02 #tab_cont05 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_02 #tab_cont05 .box_img{
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_box_2.png') center center/contain no-repeat;
-    width: 100%;
-    height: 60%;
-}
-#root_03_02 #tab_cont05 .detail_mag:before{
-    content: '판막 : 혈액의 역류를 막기 위해 존재하는 막';
-    top: -52px;
-    left: -23px;
-    width: 364px;
-}
-#root_03_02 #tab_cont05 .detail_mag:after{
-    top: -22px;
-    left: 0;
-}
-#root_03_02 #tab_cont06{
-    height: 1065px;
-    border: unset;
-}
-#root_03_02 #tab_cont07{
-    height: 705px;
-}
-#root_03_02 #tab_cont07 .tab_box{
-    align-items: center;
-}
-#root_03_02 #tab_cont07 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_1.png') center center/cover;
-}
-#root_03_02 #tab_cont07 .box_modal:nth-child(2){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_2.png') center center/cover;
-}
-#root_03_02 #tab_cont07 .box_modal:nth-child(1):before{
-    content:'혈관경화요법';
-}
-#root_03_02 #tab_cont07 .box_modal:nth-child(2):before{
-    content:'보존적 치료';
-}
-#root_03_02 #tab_cont08{
-    height: 705px;
-    border-bottom: unset;
-}
-#root_03_02 #tab_cont08 .tab_box{
-    align-items: center;
-}
-#root_03_02 #tab_cont08 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_3.png') center center/cover;
-}
-#root_03_02 #tab_cont08 .box_modal:nth-child(2){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_4.png') center center/cover;
-}
-#root_03_02 #tab_cont08 .box_modal:nth-child(1):before{
-    content:'도플러 초음파 검사';
-}
-#root_03_02 #tab_cont08 .box_modal:nth-child(2):before{
-    content:'혈관조영검사';
-}
-#root_03_02 #tab_cont09{
-    height: 705px;
-}
-#root_03_02 #tab_cont09 .tab_box{
-    align-items: center;
-}
-#root_03_02 #tab_cont09 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_02 #tab_cont09 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_02 #tab_cont09 .detail_mag:before{
-    content: '대복재정맥 : 하지 피정맥의 주된 뿌리';
-    top: -52px;
-    left: -23px;
-    width: 322px;
-}
-#root_03_02 #tab_cont09 .detail_mag:after{
-    top: -22px;
-    left: 55px;
-}
-#root_03_02 #tab_cont09 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_5.png') center center/cover;
-}
-#root_03_02 #tab_cont09 .box_modal:nth-child(2){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_02_modal_6.png') center center/cover;
-}
-#root_03_02 #tab_cont09 .box_modal:nth-child(1):before{
-    content:'정맥 내 레이저 치료(EVLA)';
-}
-#root_03_02 #tab_cont09 .box_modal:nth-child(2):before{
-    content:'고주파 정맥류 열폐쇄술(RFA)';
-}
-#root_03_02 #tab_cont10{
-    height: auto;
-    align-content: flex-start;
-    border-bottom: unset;
-}
-
-@media screen and (max-width: 1140px){
-    #root_03_02 #tab_cont01{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont01 .tab_bg{
-        width:100%;
-        height: unset;
-        background: unset;
-        display: flex;
-        flex-direction: column;
-        flex-wrap: nowrap;
-        align-content: center;
-        justify-content: space-around;
-        align-items: center;
-    }
-    #root_03_02 #tab_cont01 .mob_img{
-        background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_hazicare_type2_m.png') center center/contain no-repeat;
-        height: 290px;
-        animation: none;
-    }
-    #root_03_02 #tab_cont01 .mob_img:before{
-        content: '* 하지정맥류 테스트를 눌러주세요';
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 16px;
-        text-align: center;
-        color: #FFFFFF;
-        position: relative;
-        top: 30px;
-        display: flex;
-        justify-content: center;
-    }
-    #root_03_02 #tab_cont01 .blob {
-        display: block;
-        bottom: 120px;
-    }
-    #root_03_02 #tab_cont01 .cont_txt{
-        display: none;
-    }
-    #root_03_02 #tab_cont01 .cont_img{
-        height: 290px;
-    }
-    #root_03_02 #tab_cont01 .tab_title{
-        text-align: center;
-    }
-    #root_03_02 #tab_cont02{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont02 .pic_img:nth-child(1){
-        max-width: 306.55px;
-        width: 100%;
-        max-height: 264.96px;
-        height: 100%;
-    }
-    #root_03_02 #tab_cont02 .pic_img:nth-child(2){
-        max-width: 218.35px;
-        width: 100%;
-        max-height: 232.51px;
-        height: 100%;
-    }
-    #root_03_02 #tab_cont02 .pic_img:nth-child(3){
-        max-width: 196.49px;
-        width: 100%;
-        max-height: 243.46px;
-        height: 100%;
-    }
-    #root_03_02 #tab_cont03{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont03 .tab_box{
-        height: 445px;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(3),
-    #root_03_02 #tab_cont03 .mag_word:nth-child(4),
-    #root_03_02 #tab_cont03 .mag_word:nth-child(5){
-        width: calc(100% / 3);
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(1):before{
-        width: 220px;
-        top: -21px;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(2):before{
-        width: 240px;
-        top: -21px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(3):before{
-        width: 240px;
-        top: 46px;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(4):before{
-        width: 250px;
-        top: 46px;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(5):before{
-        width: 150px;
-        top: 46px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(6):before{
-        width: 170px;
-        top: 113px;
-    }
-    #root_03_02 #tab_cont03 .mag_word:nth-child(7):before{
-        width: 240px;
-        top: 113px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(1):after{
-        top: -41px;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(2):after{
-        top: -41px;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(3):after{
-        top: -41px;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(4):after{
-        top: -41px;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(5):after{
-        top: -41px;
-        transform: unset;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(6):after{
-        top: -41px;
-        transform: unset;
-    }
-    #root_03_02 #tab_cont03 .active.mag_word:nth-child(7):after{
-        top: -41px;
-        transform: unset;
-    }
-    #root_03_02 #tab_cont03 .box_img{
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_box_1_m.png') center center/contain no-repeat;
-    }
-    #root_03_02 #tab_cont04 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont04 .tab_box{
-        height: 920px;
-        flex-wrap: wrap;
-        align-content: flex-start;
-        justify-content: flex-start;
-        align-items: flex-start;
-    }
-    #root_03_02 #tab_cont04 .box_card:nth-child(1){
-        height:210px;
-    }
-    #root_03_02 #tab_cont04 .box_card:nth-child(2){
-        height:270px;
-    }
-    #root_03_02 #tab_cont04 .box_card:nth-child(3){
-        height:350px;
-    }
-    #root_03_02  #tab_cont05 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont05 br{
-        display: none;
-    }
-    #root_03_02 #tab_cont05 .tab_ment:before,
-    #root_03_02 #tab_cont05 .tab_ment:after{
-        display: none;
-    }
-    #root_03_02 #tab_cont05 .tab_box{
-        height: 260px;
-    }
-    #root_03_02 #tab_cont05 .box_img{
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_02_box_2_m.png') center center/contain no-repeat;
-        width: 100%;
-        height: 100%;
-    }
-    #root_03_02 #tab_cont06{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont07 {
-        height: unset;
-        padding: 60px 20px 30px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont07 .tab_box{
-        height: 250px;
-    }
-    #root_03_02 #tab_cont08 {
-        height: unset;
-        padding: 30px 20px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont08 .tab_box{
-        height: 250px;
-    }
-    #root_03_02 #tab_cont08 br{ display: none;}
-    #root_03_02 #tab_cont09 {
-        height: unset;
-        padding: 30px 20px 60px;
-        margin: 0;
-    }
-    #root_03_02 #tab_cont09 .tab_box{
-        height: 250px;
-    }
-    #root_03_02 #tab_cont09 .box_modal:nth-child(1):before,
-    #root_03_02 #tab_cont09 .box_modal:nth-child(2):before{
-        padding: 70px 15px 0;
-        font-style: normal;
-        font-weight: 600;
-        font-size: 16px;
-        line-height: 22px;
-        text-align: center;
-    }
-    #root_03_02 #tab_cont10 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        min-height: unset;
-    }
-    #root_03_02 #tab_cont10 .tab_box{
-        height: unset;
-    }
-
-    @media screen and (max-width: 350px){
-        #root_03_02 .mag_word{
-            font-size: 12px;
-        }
-    }
-}
-
-/* **************************************** *
- * 04) 동맥질환 스타일
- * **************************************** */
-#root_03_04 #tab_cont01{
-    height: calc(1234px + 400px + 2px);
-    padding: 200px 0;
-}
-#root_03_04 #tab_cont01 .pic_img:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_04_1.png') center center/cover no-repeat;
-    width: 926.72px;
-    height: 801px;
-}
-#root_03_04 #tab_cont01 .pic_img:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_04_2.png') center center/cover no-repeat;
-    width: 660.1px;
-    height: 702.91px;
-}
-#root_03_04 #tab_cont01 .pic_img:nth-child(3){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_04_3.png') center center/cover no-repeat;
-    width: 594px;
-    height: 736px;
-}
-#root_03_04 #tab_cont02 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-
-}
-#root_03_04 #tab_cont02 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_04  #tab_cont02 .mag_word{
-    width: calc(100% / 3);
-    height: 50%;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(1):before{
-    content: '혈액 속에 지방량이 많아져 혈관벽에 쌓이는 상태';
-    top: -39px;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(2):before{
-    content: '심혈관 발생위험 평균 2배 이상';
-    top: -39px;
-    width: 300px;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(3):before{
-    content: '가족성이 강해 가족 중 해당 질환이 있다면 주의가 필요';
-    top: -66px;
-    width: 340px;
-    right: 0;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(4):before{
-    content: '고중성지방혈증, 저-고밀도지단백혈증, 비만, 인슐린저항 등이 있어 유병률이 높음';
-    top: 178px;
-    width: 460px;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(5):before{
-    content: '혈압 상승 및 혈관을 좁아지게 만듦';
-    top: 178px;
-}
-#root_03_04 #tab_cont02 .mag_word:nth-child(6):before{
-    content: '초과한 체중만큼 심장의 업무 부담이 커짐';
-    top: 178px;
-    width: 386px;
-    right: 0;
-}
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(1):after{
-    top: -75px;
-}
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(2):after,
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(3):after
-{
-    top: -75px;
-}
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(4):after,
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(5):after,
-#root_03_04 #tab_cont02 .active.mag_word:nth-child(6):after
-{
-    top: -3px;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_04 #tab_cont02 .box_img{
-    top: unset;
-    bottom: calc(-15%);
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_box_1.png') center center/contain no-repeat;
-    width: 80%;
-    height: 30%;
-}
-#root_03_04 #tab_cont02 .detail_mag:before{
-    content: '대동맥박리 : 대동맥 혈관 내부 파열로 인해 혈관벽이 찢어져 발생하는 질환';
-    top: -51px;
-    left: -26px;
-    width: 597px;
-}
-#root_03_04 #tab_cont02 .detail_mag:after{
-    top: -21px;
-    left: 52px;
-}
-#root_03_04 #tab_cont03{
-    border-bottom: unset;
-    height: 705px;
-}
-#root_03_04 #tab_cont03 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_04 #tab_cont03 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_04 #tab_cont03 .box_modal:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont03 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont03 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_04_modal_1.png') center center/cover;
-}
-#root_03_04 #tab_cont04{
-    border-bottom: unset;
-    height: 705px;
-}
-#root_03_04 #tab_cont04 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_04 #tab_cont04 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_04 #tab_cont04 .box_modal:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont04 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont04 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_04 #tab_cont04 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_04 #tab_cont04 .detail_mag:before{
-    content: '폐색 : 닫혀서 막힌 상태';
-    top: 52px;
-    left: -26px;
-    width: 210px;
-}
-#root_03_04 #tab_cont04 .detail_mag:after{
-    top: 38px;
-    left: 14px;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_04 #tab_cont04 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_04_modal_2.png') center center/cover;
-}
-#root_03_04 #tab_cont05{
-    height: 705px;
-}
-#root_03_04 #tab_cont05 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_04 #tab_cont05 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_04 #tab_cont05 .box_modal:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont05 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_04 #tab_cont05 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_04 #tab_cont05 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_04 #tab_cont05 .detail_mag:before{
-    content: '협착 : 교차결합, 경화, 막 수축의 증가';
-    top: 52px;
-    left: -26px;
-    width: 310px;
-}
-#root_03_04 #tab_cont05 .detail_mag:after{
-    top: 39px;
-    left: 7px;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_04 #tab_cont05 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_04_modal_3.png') center center/cover;
-}
-#root_03_04 #tab_cont06{
-    height: auto;
-    align-content: flex-start;
-}
-
-@media screen and (max-width: 1140px){
-    #root_03_04 #tab_cont01{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_04 #tab_cont01 .pic_img:nth-child(1){
-        max-width: 306.55px;
-        width: 100%;
-        max-height: 264.96px;
-        height: 100%;
-    }
-    #root_03_04 #tab_cont01 .pic_img:nth-child(2){
-        max-width: 218.35px;
-        width: 100%;
-        max-height: 232.51px;
-        height: 100%;
-    }
-    #root_03_04 #tab_cont01 .pic_img:nth-child(3){
-        max-width: 196.49px;
-        width: 100%;
-        max-height: 243.46px;
-        height: 100%;
-    }
-    #root_03_04 #tab_cont02{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_04 #tab_cont02 .tab_box{
-        height: 400px;
-        order: 3;
-    }
-    #root_03_04 #tab_cont02 .box_magnifier{
-        top: 50px;
-        width: 100%;
-        height: calc(160px);
-        cursor: pointer;
-        transform: translateX(-50%);
-    }
-    #root_03_04 #tab_cont02 .mag_word{
-        width: calc(100% / 3);
-        height: calc(100% / 3);
-        font-style: normal;
-        font-weight: 600;
-        font-size: 18px;
-        line-height: 25px;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(1):before{
-        width: 240px;
-        top: -21px;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(2):before{
-        width: 160px;
-        top: -21px;
-        left: 25%;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(3):before{
-        width: 260px;
-        top: -21px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(4):before{
-        width: 240px;
-        top: 46px;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(5):before{
-        width: 170px;
-        top: 46px;
-        left: 25%;
-    }
-    #root_03_04 #tab_cont02 .mag_word:nth-child(6):before{
-        width: 200px;
-        top: 46px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(1):after{
-        top: -41px;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(2):after{
-        top: -41px;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(3):after{
-        top: -41px;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(4):after{
-        top: -36px;
-        transform: unset;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(5):after{
-        top: -54px;
-        transform: unset;
-    }
-    #root_03_04 #tab_cont02 .active.mag_word:nth-child(6):after{
-        top: -54px;
-        transform: unset;
-    }
-    #root_03_04 #tab_cont02 .box_img{
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_04_box_1_m.png') center center/contain no-repeat;
-    }
-    #root_03_04 #tab_cont03 {
-        height: unset;
-        padding: 60px 20px 30px;
-        margin: 0;
-    }
-    #root_03_04 #tab_cont03 .tab_box{
-        height: 125px;
-    }
-    #root_03_04 #tab_cont03 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_04 #tab_cont03 .box_modal:after, #tab_cont03 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_04 #tab_cont04 {
-        height: unset;
-        padding: 30px 20px;
-        margin: 0;
-    }
-    #root_03_04 #tab_cont04 .tab_box{
-        height: 125px;
-    }
-    #root_03_04 #tab_cont04 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_04 #tab_cont04 .box_modal:after, #tab_cont04 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_04 #tab_cont05 {
-        height: unset;
-        padding: 30px 20px 60px;
-        margin: 0;
-    }
-    #root_03_04 #tab_cont05 .tab_box{
-        height: 125px;
-    }
-    #root_03_04 #tab_cont05 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_04 #tab_cont05 .box_modal:after,
-    #root_03_04 #tab_cont05 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_04 #tab_cont05 br{
-        display: none;
-    }
-    #root_03_04 #tab_cont06 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        min-height: unset;
-    }
-    #root_03_04 #tab_cont06 .tab_box{
-        height: unset;
-    }
-
-    @media screen and (max-width: 350px){
-        #root_03_04 #tab_cont02 .mag_word{
-            font-size: 12px;
-        }
-    }
-}
-
-/* **************************************** *
- * 05) 투석질환 스타일
- * **************************************** */
-#root_03_05 #tab_cont01{
-    height: calc(1350px + 400px + 2px);
-    padding: 200px 0;
-}
-#root_03_05 #tab_cont01 .ment_box{
-    letter-spacing: -1px;
-}
-
-#root_03_05 #tab_cont01 .pic_img:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_05_1.png') center center/cover no-repeat;
-    width: 926.72px;
-    height: 801px;
-}
-#root_03_05 #tab_cont01 .pic_img:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_05_2.png') center center/cover no-repeat;
-    width: 660.1px;
-    height: 702.91px;
-}
-#root_03_05 #tab_cont01 .pic_img:nth-child(3){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_05_3.png') center center/cover no-repeat;
-    width: 594px;
-    height: 736px;
-}
-#root_03_05 #tab_cont02{
-    border-bottom: unset;
-    height: 705px;
-}
-#root_03_05 #tab_cont02 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_05 #tab_cont02 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_05 #tab_cont02 .detail_mag:before{
-    content: '협착 : 교차결합, 경화, 막 수축의 증가';
-    top: 47px;
-    left: 0;
-    width: 320px;
-}
-#root_03_05 #tab_cont02 .detail_mag:after{
-    top: 34px;
-    left: 22px;
-    transform: rotate(
-            180deg
-    );
-}
-#root_03_05 #tab_cont02 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_05 #tab_cont02 .box_modal:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont02 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont02 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_05_modal_1.png') center center/cover;
-}
-#root_03_05 #tab_cont02 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_05 #tab_cont03{
-    border-bottom: unset;
-    height: 705px;
-}
-#root_03_05 #tab_cont03 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_05 #tab_cont03 .box_modal:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont03 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont03 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_05_modal_2.png') center center/cover;
-}
-#root_03_05 #tab_cont03 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_05 #tab_cont04{
-    height: 705px;
-}
-#root_03_05 #tab_cont04 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_05 #tab_cont04 .box_modal:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont04 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_05 #tab_cont04 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_05_modal_3.png') center center/cover;
-}
-#root_03_05 #tab_cont04 .box_modal:nth-child(1):before{
-    content:'';
-}
-#root_03_05 #tab_cont05{
-    height: auto;
-    align-content: flex-start;
-}
-
-@media screen and (max-width: 1140px){
-    #root_03_05 #tab_cont01{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_05 #tab_cont01 .ment_box {
-        letter-spacing: 0;
-    }
-    #root_03_05 #tab_cont01 .pic_img:nth-child(1){
-        max-width: 306.55px;
-        width: 100%;
-        max-height: 264.96px;
-        height: 100%;
-    }
-    #root_03_05 #tab_cont01 .pic_img:nth-child(2){
-        max-width: 218.35px;
-        width: 100%;
-        max-height: 232.51px;
-        height: 100%;
-    }
-    #root_03_05 #tab_cont01 .pic_img:nth-child(3){
-        max-width: 196.49px;
-        width: 100%;
-        max-height: 243.46px;
-        height: 100%;
-    }
-    #root_03_05 #tab_cont02{
-        height: unset;
-        padding: 60px 20px 30px;
-        margin: 0;
-    }
-    #root_03_05 #tab_cont02 .tab_box{
-        height: 125px;
-    }
-    #root_03_05 #tab_cont02 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_05 #tab_cont02 .box_modal:after, #root_03_05 #tab_cont02 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_05 #tab_cont03 {
-        height: unset;
-        padding: 30px 20px;
-        margin: 0;
-    }
-    #root_03_05 #tab_cont03 .tab_box{
-        height: 125px;
-    }
-    #root_03_05 #tab_cont03 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_05 #tab_cont03 .box_modal:after, #root_03_05 #tab_cont03 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_05 #tab_cont04 {
-        height: unset;
-        padding: 30px 20px 60px;
-        margin: 0;
-    }
-    #root_03_05 #tab_cont04 .tab_box{
-        height: 125px;
-    }
-    #root_03_05 #tab_cont04 .box_modal:nth-child(1):before{
-        content:'';
-    }
-    #root_03_05 #tab_cont04 .box_modal:after, #root_03_05 #tab_cont04 .box_modal:hover:after{
-        top:calc(50%);
-    }
-    #root_03_05 #tab_cont05 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        min-height: unset;
-    }
-    #root_03_05 #tab_cont05 .tab_box{
-        height: unset;
-    }
-}
-
-/* **************************************** *
- * 06) 혈관질환 스타일
- * **************************************** */
-
-#root_03_06 #tab_cont01{
-    height: calc(1350px + 400px + 2px);
-    padding: 200px 0;
-}
-#root_03_06 #tab_cont01 .pic_img:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_06_1.png') center center/cover no-repeat;
-    width: 926px;
-    height: 800px;
-}
-#root_03_06 #tab_cont01 .pic_img:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_06_2.png') center center/cover no-repeat;
-    width: 660px;
-    height: 702px;
-}
-#root_03_06 #tab_cont01 .pic_img:nth-child(3){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_06_3.png') center center/cover no-repeat;
-    width: 594px;
-    height: 736px;
-}
-#root_03_06 #tab_cont02{
-    height: 2500px;
-}
-#root_03_06 #tab_cont02 .tab_box{
-    height: calc(50% - 255px);
-    flex-wrap: wrap;
-    align-items: center;
-}
-#root_03_06 #tab_cont02 .tab_img{
-    height: 30%;
-}
-#root_03_06 #tab_cont02 .img_left{
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_06_4.png') center center/cover no-repeat;
-    width: 660px;
-    height: 640px;
-}
-#root_03_06 #tab_cont02 .img_right{
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_06_5.png') center center/cover no-repeat;
-    width: 855px;
-    height: 640px;
-}
-#root_03_06 #tab_cont02 .img_right:hover{
-    cursor: pointer;
-}
-#root_03_06 #tab_cont02 .img_right:before{
-    content:'';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 1;
-    text-align: center;
-    color: #FFFFFF;
-    background-color:rgba(65, 65, 68, 0.7);
-    position: absolute;
-    width: 100%;
-    height: 100%;
-}
-#root_03_06 #tab_cont02 .img_right:hover:before{
-    background-color:rgba(248, 100, 42, 0.9);
-}
-#root_03_06 #tab_cont02 .img_right:after{
-    content:'특수장비 보러가기';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 1;
-    text-align: center;
-    color: #FFFFFF;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%,-50%);
-    width:200px;
-    height:48px;
-    background: transparent;
-    border: 1px solid white;
-    display: flex;
-    justify-content: center;
-    align-content: center;
-    align-items: center;
-}
-#root_03_06 #tab_cont02 .img_right:hover:after{
-    color: #F8642A;
-    background: white;
-}
-#root_03_06 #tab_cont03{
-    height: auto;
-    align-content: flex-start;
-}
-
-@media screen and (max-width: 1140px){
-    #root_03_06 #tab_cont01{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_06 #tab_cont01 .tab_picture{
-        height: 500px;
-    }
-    #root_03_06 #tab_cont01 .pic_img:nth-child(1){
-        max-width: 306.55px;
-        width: 100%;
-        max-height: 264.96px;
-        height: 100%;
-    }
-    #root_03_06 #tab_cont01 .pic_img:nth-child(2){
-        max-width: 218.35px;
-        width: 100%;
-        max-height: 232.51px;
-        height: 100%;
-    }
-    #root_03_06 #tab_cont01 .pic_img:nth-child(3){
-        max-width: 196.49px;
-        width: 100%;
-        max-height: 243.46px;
-        height: 100%;
-    }
-    #root_03_06 #tab_cont02{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        flex-direction: column;
-        flex-wrap: nowrap;
-        align-content: flex-start;
-        align-items: flex-start;
-    }
-    #root_03_06 #tab_cont02 .tab_img {
-        height: 369px;
-    }
-    #root_03_06 #tab_cont02 .img_left{
-        width: 225px;
-        height: 256px;
-        bottom: unset;
-        top: 0;
-    }
-    #root_03_06 #tab_cont02 .img_right{
-        width: 280px;
-        height: 221px;
-        bottom: 0;
-        top: unset;
-    }
-    #root_03_06 #tab_cont02 .img_right:before{
-        font-weight: 600;
-        font-size: 16px;
-    }
-    #root_03_06 #tab_cont02 .img_right:after,
-    #root_03_06 #tab_cont02 .img_right:hover:after{
-        width: 130px;
-        height: 26px;
-        font-weight: 600;
-        font-size: 12px;
-    }
-    #root_03_06 #tab_cont02 .tab_box{
-        flex-wrap: wrap;
-        align-items: flex-start;
-        flex-direction: column;
-        align-content: flex-start;
-        justify-content: flex-start;
-    }
-    #root_03_06 #tab_cont02 .box_title{
-        width: 100%;
-        padding: 20px 0 0;
-        font-style: normal;
-        font-weight: 600;
-        font-size: 16px;
-        line-height: 22px;
-        text-align: left;
-    }
-    #root_03_06 #tab_cont03 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        min-height: unset;
-    }
-    #root_03_06 #tab_cont03 .tab_box{
-        height: unset;
-    }
-}
+    /* **************************************** *
+     * 02) reset *1140
+     * **************************************** */
+    .medicalField h1 { font-size: 18px; }
+    .medicalField p { white-space: unset; font-size: 14px; }
 
 
-/* **************************************** *
- * 07) 자궁근종색전술 스타일 및 애니메이션
- * **************************************** */
-@keyframes pulse-b {
-    0% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
-    }
+    /* **************************************** *
+     * 03) global style *1140
+     * **************************************** */
+    .medicalField .pc_layout { display: none !important; }
+    .medicalField .m_layout { display: block !important; }
+    .medicalField { padding-top: 40px; }
+    .medicalField section { padding: 88px 20px; }
+    .medicalField .content { max-width: 768px; }
+    .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
+    .medicalField .mainTitle h2 { font-size: 14px; }
+    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 28px; }
+    .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
+    .medicalField .description .inner { padding: 0; }
+    .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
+    .medicalField .subTitle h1 { font-size: 18px; }
+    .medicalField .subTitle p { margin-top: 16px; }
+    .medicalField .detail h1 { font-size: 18px; }
+    .medicalField .detail p { font-size: 16px; }
 
-    70% {
-        transform: scale(1);
-        box-shadow: 0 0 0 50px rgba(255, 255, 255, 0);
-    }
 
-    100% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
-    }
-}
-#root_03_07 #tab_cont01{
-    height: calc(734px + 600px + 2px);
-    padding: 200px 0;
-}
-#root_03_07 #tab_cont01 .tab_bg{
-    width:100%;
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_uterus.png') no-repeat;
-    position: relative;
-    height: calc(100% - 225px);
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-content: center;
-    justify-content: space-around;
-    align-items: center;
-}
-#root_03_07 #tab_cont01 .mob_img{
-    background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_uterus_type2.png') center center/contain no-repeat;
-    position: relative;
-    animation: pulseSlow 2s infinite;
-    margin-top:30px;
-}
-#root_03_07 #tab_cont01 .cont_txt{
-    color: black;
-}
-#root_03_07 #tab_cont01 .cont_img{
-    background: url('https://cheongmac.blob.core.windows.net/common/img_root03_07_cont_img1.svg') left top/contain no-repeat;
-}
-#root_03_07 #tab_cont01 .blob {
-    display: none;
-    background: transparent;
-    border-radius: 50%;
-    margin: 0 auto;
-    height: 40px;
-    width: 40px;
-    position: relative;
-    box-shadow: 0 0 0 0 rgb(0 0 0);
-    transform: scale(1);
-    animation: pulse-b 2s infinite;
-    bottom: 66px;
-    cursor: pointer;
-}
-#root_03_07 #tab_cont02{
-    height: calc(1350px + 400px);
-    padding: 200px 0;
-    margin: 0;
-    border-bottom: unset;
-}
-#root_03_07 #tab_cont02 .tab_ment:before{
-    content: '';
-    width: 6px;
-    height: 6px;
-    position: absolute;
-    background: #F8642A;
-    border-radius: 50%;
-    right: 426px;
-    top: 11px;
-}
-#root_03_07 #tab_cont02 .tab_ment:after{
-    content: '표시에 마우스를 대면 자세한 설명을 보실 수 있습니다.';
-    font-family: 'Noto Sans KR';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-    color: #868686;
-    position: absolute;
-    width: 420px;
-    right: 0;
-    top: 0;
-}
-#root_03_07 #tab_cont02 .pic_img:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_1.png') center center/cover no-repeat;
-    width: 926.72px;
-    height: 801px;
-}
-#root_03_07 #tab_cont02 .pic_img:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_2.png') center center/cover no-repeat;
-    width: 660.1px;
-    height: 702.91px;
-}
-#root_03_07 #tab_cont02 .pic_img:nth-child(3){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_3.png') center center/cover no-repeat;
-    width: 512px;
-    height: 555px;
-}
-#root_03_07 #tab_cont02 .detail_mag:before{
-    content: '평활근 : 관을 이루는 내부기관을 둘러싼 근육, 근수축을 통해 관 안의 물질을 이동하는 힘을 제공';
-    top: -79px;
-    left: -26px;
-    width: 410px;
-}
-#root_03_07 #tab_cont02 .detail_mag:after{
-    top: -24px;
-    left: 4px;
-}
-#root_03_07 #tab_cont03{
-    height: 720px;
-}
-#root_03_07 #tab_cont03 .mag_word:nth-child(1):before{
-    content: '40대 중후반 정도에 가장 커지는 근중';
-    top: -39px;
-}
-#root_03_07 #tab_cont03 .mag_word:nth-child(2):before{
-    content: '가족 구성원 중 질환이 있다면 발병될 확률 증가';
-    top: -39px;
-    width: 434px;
-}
-#root_03_07 #tab_cont03 .mag_word:nth-child(3):before{
-    content: '난임으로 진단 시 5배 정도 높은 발병률';
-    top: -39px;
-    width: 366px;
-}
-#root_03_07 #tab_cont03 .mag_word:nth-child(4):before{
-    content: '채식위주의 식습관, 꾸준한 운동은 자궁근종 발생률 감소';
-    top: -39px;
-    width: 508px;
-    right: 0;
-}
-#root_03_07 #tab_cont03 .active.mag_word:nth-child(1):after,
-#root_03_07 #tab_cont03 .active.mag_word:nth-child(2):after,
-#root_03_07 #tab_cont03 .active.mag_word:nth-child(3):after,
-#root_03_07 #tab_cont03 .active.mag_word:nth-child(4):after{
-    top: -75px;
-}
-#root_03_07 #tab_cont04{
-    border-bottom: unset;
-    height: 720px;
-}
-#root_03_07 #tab_cont04 .tab_box{
-    height: 37.5%;
-}
-#root_03_07 #tab_cont04 .tab_card{
-    width: 100%;
-    height: 37.5%;
-    display: flex;
-}
-#root_03_07 #tab_cont04 .card.w50:nth-child(1){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_card_1.png') center center/cover no-repeat;
-}
-#root_03_07 #tab_cont04 .card.w50:nth-child(2){
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_card_2.png') center center/cover no-repeat;
-}
-#root_03_07 #tab_cont04 .detail_mag:after {
-    left: 50px;
-}
-#root_03_07 #tab_cont04 .box_modal{
-    width: 100%;
-    height: 100%;
-}
-#root_03_07 #tab_cont04 .box_modal:after{
-    top: 50%;
-}
-#root_03_07 #tab_cont04 .box_modal:hover:after{
-    top: 50%;
-}
-#root_03_07 #tab_cont04 .box_modal:nth-child(1){
-    background: url('https://cheongmac.blob.core.windows.net/common/bg_root03_07_modal_1.png') center center/cover;
-}
-#root_03_07 #tab_cont04 .box_modal:nth-child(1):before{
-    content: '';
-    line-height: 6;
-}
-#root_03_07 #tab_cont05{
-    height: 1400px;
-}
-#root_03_07 #tab_cont05 .pic_bg{
-    background:url('https://cheongmac.blob.core.windows.net/common/img_root03_07_picture_bg_1.png') center center/cover no-repeat;
-    width: 100%;
-    height: 100%;
-    max-width: 1320px;
-    max-height: 1130px;
-}
-#root_03_07 #tab_cont06{
-    height: auto;
-    align-content: flex-start;
+    /* **************************************** *
+     * 04) 진료분야-하지정맥류-하지정맥류란? *1140
+     * **************************************** */
+    .varicoseVein .inner .bloodVesselWrapper .motion { padding: 0 12px; flex-wrap: wrap; gap: 6%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion .bloodVessel { width: 32%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion .m_layout { display: flex !important; justify-content: center; align-items: center; width: 62%; }
+    .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(4), .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(5) { margin-top: 48px; }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { margin-top: 16px; gap: 16px; }
+
+
+    /* **************************************** *
+     * 05) 진료분야-하지정맥류-하지정맥류의 원인 *1140
+     * **************************************** */
+    .mainCause .description { flex-wrap: wrap; justify-content: space-between; }
+    .mainCause .description .inner { grid-template-columns: repeat(2, 1fr); gap: 52px 16px; }
+    .mainCause .description .inner ._0 { grid-row: 1; grid-column: 1 / 3; flex-direction: row; }
+    .mainCause .description .inner ._1, .mainCause .description .inner ._2 { grid-row: 2; }
+    .mainCause .description .inner ._3, .mainCause .description .inner ._4 { grid-row: 3; }
+    .mainCause .description .inner ._0 { margin-bottom: 8px; gap: 28px; text-align: left; }
+    .mainCause .description .inner ._0 h1 { margin-top: 0; }
+
+
+    /* **************************************** *
+     * 06) 진료분야-하지정맥류-하지정맥류 진단 *1140
+     * **************************************** */
+    .diagnosis .description .inner h1 { text-align: center; font-size: 16px; }
+    .diagnosis .description .inner .addition { padding: 24px; }
+    .diagnosis .description .inner .addition h1 { font-size: 18px; }
+    .diagnosis .description .inner .addition p { line-height: 140%; }
+    .diagnosis .description .inner .addition img { width: 36px; }
+
+
+    /* **************************************** *
+     * 07) 진료분야-하지정맥류-하지정맥류 치료법 *1140
+     * **************************************** */
+    .medicalTreatment .description .slideTab { margin-top: 32px; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    .medicalTreatment .description .slideTab button { padding: 8px 0; font-size: 15px; }
+    .medicalTreatment .description .medicalTreatmentSlide { margin-top: 28px; }
+    .medicalTreatment .description .item h1 { font-size: 16px; }
+    .medicalTreatment .description .item p { font-size: 14px; }
+
+
+    /* **************************************** *
+     * 08) 진료분야-하지정맥류-수술적 방법 비교 *1140
+     * **************************************** */
+    .surgeryComparison .description .inner { flex-wrap: wrap; }
+    .surgeryComparison .description .inner .group { flex: unset; width: 100%; }
+
+
+    /* **************************************** *
+     * 09) 진료분야-하지정맥류-병원슬로건 *1140
+     * **************************************** */
+    .slogan { background-position: 84% 100%; }
+    .slogan .messageBox { padding: 0; }
+    .slogan .messageBox h1 { text-align: center; font-size: 20px; }
+    .slogan .messageBox p { margin-top: 28px; font-size: 16px; }
+
+
+    /* **************************************** *
+     * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1140
+     * **************************************** */
+    .differentiatedTreatment .description .article { margin: 56px 0;}
+    .differentiatedTreatment .description .article h1 { font-size: 20px; }
+    .differentiatedTreatment .description .article p { font-size: 15px; }
+    .differentiatedTreatment .description .imageBox { flex-direction: column; }
+    .differentiatedTreatment .description .imageBox .column:first-child { order: 1; padding: 0 12px; }
+    .differentiatedTreatment .description .imageBox .column:last-child { justify-content: center; }
+
+
+    /* **************************************** *
+     * 11) 진료분야-하지정맥류-청맥병원의 다른 점 *1140
+     * **************************************** */
+    .differenceOfCheongmac { padding-bottom: 0; background-color: unset; }
+    .differenceOfCheongmac .equipment { width: 100%; }
+    .differenceOfCheongmac .equipment img { aspect-ratio: 1 / 1; box-shadow: 5px 5px 5px rgba(11, 6, 74, .1); }
+
+
+    /* **************************************** *
+     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단 *1140
+     * **************************************** */
+    .selfDiagnosis .detail { margin-top: 0; flex-direction: column-reverse; align-items: center; }
+    .selfDiagnosis .detail .column:first-child { margin-top: 32px; padding: 0 12px; width: 100%; gap: 16px; }
+    .selfDiagnosis .detail .column:first-child button { padding-left: 30px; font-size: 16px; text-align: left; }
+    .selfDiagnosis .detail .column:first-child button::before { top: 56%; width: 20px; }
+    .selfDiagnosis .detail .column:last-child { margin-top: 8px; max-width: unset; aspect-ratio: 1 / 0.76; overflow: hidden; }
+
+
+    /* **************************************** *
+     * 13) 진료분야-하지정맥류-자주하는 질문 *1140
+     * **************************************** */
+    .qNa .description .content { padding: 0 8px; flex-direction: column; }
+    .qNa .description .column:first-child { flex-direction: column; width: 100%; }
+    .qNa .description .column:last-child { display: none; }
+    .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
+    .qNa .description .statusBar { padding: 16px 20px 0; }
+    .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
+    .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
+    .qNa .description .qNaList.m li p { margin: 0; }
+    .qNa .description .qNaList.m li:active p { font-weight: 600; }
+    .qNa .description .qNaList.m li[disabled] { display: none; }
+
+
+    /* **************************************** *
+     * 14) 진료분야-혈관질환-공통 *1140
+     * **************************************** */
+    .collapsedContentContainer { margin: 0 0 28px; }
+
+
+    /* **************************************** *
+     * 15) 진료분야-혈관질환-정밀질환장비 *1140
+     * **************************************** */
+    .vascularDisease .tab { margin-top: 20px; gap: 2.5px; }
+    .vascularDisease .tab button { padding: 8px 0; font-size: 14px; }
+    .vascularDisease .vascularDiseaseTitle { margin-top: 24px; text-align: center; }
+    .vascularDisease .vascularDiseaseTitle h1 { font-size: 16px; }
+    .vascularDisease .vascularDiseaseTitle p { margin-top: 10px; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 16) 진료분야-혈관질환-투석이란? *1140
+     * **************************************** */
+    .dialysis { padding-top: 20px; }
+    .surgeryMethodWrapper { gap: 20px; }
+    .surgeryMethodContainer { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; width: 100%; padding: 0 0 40px 0 }
+    .surgeryMethodContainer:last-child { margin-bottom: 0; }
+    .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
+    .surgeryMethodContainer .imageContainer { width: 100%; aspect-ratio: 1.7 / 1;  }
+    .surgeryMethodContainer .imageContainer .viewDetail { padding: 8px 12px; font-size: 16px; }
+    .surgeryMethodContainer .method { width: 100%; }
+    .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
+    .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
+    .surgeryMethodContainer .method p { margin-top: 12px; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 17) 진료분야-동맥경화란 *1140
+     * **************************************** */
+    .atherosclerosis .atherosclerosis_slide { margin-bottom: 80px; }
+    .atherosclerosis .causeImage { width: 246px; height: 178px; }
+    .atherosclerosis .causeTitle { font-weight: 400; text-align: center; margin-right: 12px; } /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
+    .atherosclerosis .causeDesc { text-align: center; margin-right: 12px; }  /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
+    .atherosclerosis .processContainer { gap: 6%; width: 100%; }
+    .atherosclerosis .processContainer::after { height: 1px; }
+    .atherosclerosis .processCircle { flex: 1; padding: 8px; width: unset; height: unset; }
+    .atherosclerosis .processCircle p { font-size: 14px; }
 }
 
-@media screen and (max-width: 1140px){
-    #root_03_07 #tab_cont01{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_07 #tab_cont01 .tab_bg{
-        width:100%;
-        height: unset;
-        background: unset;
-        display: flex;
-        flex-direction: column;
-        flex-wrap: nowrap;
-        align-content: center;
-        justify-content: space-around;
-        align-items: center;
-    }
-    #root_03_07 #tab_cont01 .mob_img{
-        background: url('https://cheongmac.blob.core.windows.net/common/ic_root03_uterus_type2_m.png') center center/contain no-repeat;
-        height: 290px;
-        animation: none;
-    }
-    #root_03_07 #tab_cont01 .mob_img:before{
-        content: '* 자궁진단 테스트를 눌러주세요';
-        font-family: 'Noto Sans KR';
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 16px;
-        text-align: center;
-        color: #000000;
-        position: relative;
-        top: 30px;
-        display: flex;
-        justify-content: center;
-    }
-    #root_03_07 #tab_cont01 .blob {
-        display: block;
-        bottom: 120px;
-    }
-    #root_03_07 #tab_cont01 .cont_txt{
-        display: none;
-    }
-    #root_03_07 #tab_cont01 .cont_img{
-        height: 290px;
-    }
-    #root_03_07 #tab_cont01 .tab_title{
-        text-align: center;
-    }
-    #root_03_07 #tab_cont02{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_07 #tab_cont02 .tab_picture {
-        width: 100%;
-        height: 425px;
-        order: 3;
-    }
-    #root_03_07 #tab_cont02 .pic_img:nth-child(1){
-        max-width: 306.55px;
-        width: 100%;
-        max-height: 264.96px;
-        height: 100%;
-    }
-    #root_03_07 #tab_cont02 .pic_img:nth-child(2){
-        max-width: 218.35px;
-        width: 100%;
-        max-height: 232.51px;
-        height: 100%;
-    }
-    #root_03_07 #tab_cont02 .pic_img:nth-child(3){
-        max-width: 196.49px;
-        width: 100%;
-        max-height: 243.46px;
-        height: 100%;
-    }
-    #root_03_07 #tab_cont03{
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_07 #tab_cont03 .tab_box{
-        height: 300px;
-        order: 3;
-    }
-    #root_03_07 #tab_cont03 .box_magnifier{
-        top: 50px;
-        width: 100%;
-        height: 120px;
-        cursor: pointer;
-        transform: translateX(-50%);
-    }
-    #root_03_07 #tab_cont03 .mag_word{
-        width: 50%;
-        height: calc(100% / 2);
-        font-style: normal;
-        font-weight: 600;
-        font-size: 18px;
-        line-height: 25px;
-    }
-    #root_03_07 #tab_cont03 .mag_word:nth-child(1):before{
-        width: 190px;
-        top: -21px;
-    }
-    #root_03_07 #tab_cont03 .mag_word:nth-child(2):before{
-        width: 240px;
-        top: -21px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_07 #tab_cont03 .mag_word:nth-child(3):before{
-        width: 190px;
-        top: 46px;
-    }
-    #root_03_07 #tab_cont03 .mag_word:nth-child(4):before{
-        width: 280px;
-        top: 46px;
-        left: unset;
-        right: 0;
-    }
-    #root_03_07 #tab_cont03 .active.mag_word:nth-child(1):after{
-        top: -41px;
-    }
-    #root_03_07 #tab_cont03 .active.mag_word:nth-child(2):after{
-        top: -41px;
-    }
-    #root_03_07 #tab_cont03 .active.mag_word:nth-child(3):after{
-        top: -34px;
-    }
-    #root_03_07 #tab_cont03 .active.mag_word:nth-child(4):after{
-        top: -34px;
-    }
-    #root_03_07 #tab_cont04 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_07 #tab_cont04 .tab_box{
-        height: 125px;
-    }
-    #root_03_07 #tab_cont04 .tab_card{
-        height: 125px;
-        order: 4;
-    }
-    #root_03_07 #tab_cont05 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-    }
-    #root_03_07 #tab_cont05 .tab_box{
-        height: 800px;
-    }
-    #root_03_07 #tab_cont05 .tab_picture{
-        height: 400px;
-    }
-    #root_03_07 #tab_cont05 .pic_bg{
-        max-width: 594px;
-        max-height: 736px;
-        background: url('https://cheongmac.blob.core.windows.net/common/img_root03_07_picture_bg_1_m.png') center center/cover no-repeat;
-    }
-    #root_03_07 #tab_cont06 {
-        height: unset;
-        padding: 60px 20px;
-        margin: 0;
-        min-height: unset;
-    }
-    #root_03_07 #tab_cont06 .tab_box{
-        height: unset;
-    }
+@media screen and (max-width: 768px) {
+    /* **************************************** *
+     * 03) global style *768
+     * **************************************** */
+    .medicalField .content { max-width: unset; }
 }

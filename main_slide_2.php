@@ -1,79 +1,69 @@
 <div class="slide sct2" data-anchor="무엇을">
-    <div class="video_slide">
-        <video data-autoplay data-keepplaying muted loop playsinline>
-            <source src="<?=ST_VIDEO_URL?>/main_slide_2_bg_video.mp4" type="video/mp4"/>
-        </video>
-        <div class="outer">
-            <div class="subject bk">
-                <div class="title">
-                    <strong>무엇을</strong>
-                    <br>
-                    치료하나요?
-                </div>
-                <ul class="hashtag">
-                    <div class="view_pc">
+    <div class="outer">
+        <div class="subject wh">
+            <div class="title">
+                <strong>무엇을</strong>
+                <br>
+                치료하나요?
+            </div>
+            <ul class="hashtag">
+                <div class="view_pc">
+                    <div class="row">
                         <li class="point">#하지정맥류</li>
-                        <br>
+                    </div>
+                    <div class="row">
                         <li>#동맥질환</li>
                         <li>#투석질환</li>
-                        <br>
-                        <li class="mb_0">#혈관질환</li>
-                        <li class="mb_0">#자궁근종색전술</li>
                     </div>
-                    <div class="view_m">
-                        <li class="point">#하지정맥류</li>
+                    <div class="row">
+                        <li>#혈관질환</li>
                         <li>#자궁근종색전술</li>
-                        <br>
-                        <li class="mb_0">#동맥질환</li>
-                        <li class="mb_0">#투석질환</li>
-                        <li class="mb_0">#혈관질환</li>
                     </div>
-                </ul>
-            </div>
-            <div class="inner">
-                <div class="content">
-                    <a href="<?=URL_MENU_03?>/02.php" class="item varicose_vein">
-                        <div class="menu_thumbnail">
-                            <img class="view_pc" src="<?=ST_MAIN_URL?>/img_main_slide2_pc_varicose_vein.png">
-                            <img class="view_m" src="<?=ST_MAIN_URL?>/img_main_slide2_m_varicose_vein.png">
-                        </div>
-                        <h1>하지정맥류</h1>
-                        <p>자세히보기<i class="xi-angle-right-min"></i></p>
-                    </a>
-                    <a href="<?=URL_MENU_03?>/04.php" class="item atherosclerosis">
-                        <div class="menu_thumbnail">
-                            <img class="view_pc" src="<?=ST_MAIN_URL?>/img_main_slide2_pc_atherosclerosis.png">
-                            <img class="view_m" src="<?=ST_MAIN_URL?>/img_main_slide2_m_atherosclerosis.png">
-                        </div>
-                        <h1>동맥질환</h1>
-                        <p>자세히보기<i class="xi-angle-right-min"></i></p>
-                    </a>
-                    <a href="<?=URL_MENU_03?>/05.php" class="item dialysis">
-                        <div class="menu_thumbnail">
-                            <img class="view_pc" src="<?=ST_MAIN_URL?>/img_main_slide2_pc_dialysis.png">
-                            <img class="view_m" src="<?=ST_MAIN_URL?>/img_main_slide2_m_dialysis.png">
-                        </div>
-                        <h1>투석질환</h1>
-                        <p>자세히보기<i class="xi-angle-right-min"></i></p>
-                    </a>
-                    <a href="<?=URL_MENU_03?>/06.php" class="item blood_vessel">
-                        <div class="menu_thumbnail">
-                            <img class="view_pc" src="<?=ST_MAIN_URL?>/img_main_slide2_pc_blood_vessel.png">
-                            <img class="view_m" src="<?=ST_MAIN_URL?>/img_main_slide2_m_blood_vessel.png">
-                        </div>
-                        <h1>혈관질환</h1>
-                        <p>자세히보기<i class="xi-angle-right-min"></i></p>
-                    </a>
-                    <a href="<?=URL_MENU_03?>/07.php" class="item myoma_uteri">
-                        <div class="menu_thumbnail">
-                            <img class="view_pc" src="<?=ST_MAIN_URL?>/img_main_slide2_pc_myoma_uteri.png">
-                            <img class="view_m" src="<?=ST_MAIN_URL?>/img_main_slide2_m_myoma_uteri.png">
-                        </div>
-                        <h1>자궁근종색전술</h1>
-                        <p>자세히보기<i class="xi-angle-right-min"></i></p>
-                    </a>
-                    <div class="item null"></div>
                 </div>
+                <div class="view_m">
+                    <li class="point">#하지정맥류</li>
+                    <li>#자궁근종색전술</li>
+                    <br>
+                    <li class="mb_0">#동맥질환</li>
+                    <li class="mb_0">#투석질환</li>
+                    <li class="mb_0">#혈관질환</li>
+                </div>
+            </ul>
+        </div>
+        <div class="inner">
+            <div class="content">
+                <!-- <a href="<?=URL_MENU_03?>/02.php" class="item"> -->
+                <a class="item">
+                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_varicoseVein.png" alt="bg_sct2_varicoseVein"/>
+                    <div class="shadow"></div>
+                    <div class="contentContainer">
+                        <div>
+                            <div class="badgeTitle _1">Varicose vein</div>
+                            <p class="title">하지정맥류</p>
+                            <p class="desc">건강 자산인 다리혈관을 정확한 진단으로
+                                치료하고 환자의 삶까지 생각합니다.</p>
+                            </div>
+                        <!--
+                        <p class="showMore">자세히 보기</p>
+                        -->
+                    </div>
+                </a>
+                <!-- <a href="<?=URL_MENU_03?>/03.php" class="item"> -->
+                <a class="item">
+                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_vascularDisease.png" alt="bg_sct2_vascularDisease"/>
+                    <div class="shadow"></div>
+                    <div class="contentContainer">
+                        <div>
+                            <div class="badgeTitle _2">Varicose vein</div>
+                            <p class="title">혈관질환</p>
+                            <p class="desc">건강 자산인 다리혈관을 정확한 진단으로
+                                치료하고 환자의 삶까지 생각합니다.</p>
+                        </div>
+                        <!--
+                        <p class="showMore">자세히 보기</p>
+                        -->
+                    </div>
+                </a>
             </div>
         </div>
     </div>

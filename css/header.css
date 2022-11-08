@@ -61,9 +61,6 @@
 #header #menu > li > a:hover { color: #F26F3D; }
 #header #menu-item-1:hover > ul, #header #menu-item-2:hover > ul, #header #menu-item-3:hover > ul, #header #menu-item-4:hover > ul, #header #menu-item-5:hover > ul, #header #menu-item-6:hover > ul { background-color: #ffffff }
 #header #menu > li > a > span { position: relative; }
-#header #menu #menu-item-3 span.exception { position: relative; }
-#header #menu #menu-item-3 span.exception::after { content: '색전술'; position: absolute; right: -54px; top: -1px; display: none; }
-#header #menu #menu-item-3 span.exception:hover::after { display: block; }
 #header #menu > li:hover > a > span::before { width: 100%; transition: all .3s; }
 #header #menu > li:hover > a, #menu > li.current-page-ancestor > a { color: #F26F3D; font-weight: bold; }
 /* 2depth */
@@ -144,7 +141,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header #menu > li > ul > li > a { padding: 6.5px 12px; font-size: 13px; }
     #header #menu > li > ul > li:first-child > a { padding-top: 19.5px; }
     #header #menu > li > ul > li:last-child > a { padding-bottom: 26.5px; }
-    #header #menu #menu-item-3 span.exception::after { top: -1px; right: -30px; }
     #header .menu_container_bg { top: 80px; background-size: 290px auto; }
 }
 
@@ -197,8 +193,6 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header #small_depth_menu .sub-menu > li { display: inline-block; width: 100%; padding: 5px 25px; text-align: left; }
     #header #small_depth_menu .sub-menu > li > a { display: block; padding: 16px 0; line-height: 1.38; border-bottom: 1px solid transparent; font-size: 15px; font-weight: 600; color: #000000; }
     #header #small_depth_menu .sub-menu > li > a:hover, #header #small_depth_menu .sub-menu > li > a:focus { color: #E57C3F; font-weight: bold; }
-    #header #small_depth_menu .parent-menu-item-3 .sub-menu span.exception { position: relative; }
-    #header #small_depth_menu .parent-menu-item-3 .sub-menu span.exception::after { content: '색전술'; position: absolute; right: -47px; top: 0; }
     #header #small_depth_menu .sub-menu > li.current-menu-item > a, #small_depth_menu .sub-menu > li.current-page-ancestor > a { color: #1c9ad6; }
     #header .single-notice #small_depth_menu .sub-menu > li.menu-item-news > a, .single-career #small_depth_menu .sub-menu > li.menu-item-employment > a, #header .single-inquiry #small_depth_menu .sub-menu > li.menu-item-career-inquiry > a { color: #1c9ad6; }
     #header #small_menu_overlay { display: none; position: fixed; top: 0; left: 0; bottom: 0; right: 0; background: #000000; background: rgba(0, 0, 0, .8); z-index: 600; }
@@ -225,22 +219,14 @@ body.search_open #header, body.open_menu #header {-webkit-transform: none !impor
     #header #small_menu > li > a { font-size: 12px; }
     #header #small_depth_menu .sub-menu > li > a { font-size: 12px; }
     #header .small_depth_menu_nav { width: 50%; right: -50%; }
-    #header #small_depth_menu .parent-menu-item-3 .sub-menu span.exception::after { right: -40px; top: -1px; }
 }
 
 /* **************************************** *
  * 03) 햄버거 등 기타 스타일
  * **************************************** */
-#header #menu #menu-item-3 .sub-menu li:nth-last-child(1):hover > a > span.exception { left:-25px; }
-#header #menu #menu-item-3 .sub-menu li:nth-last-child(1):hover > a > span.exception::after { display: block; }
-#header #menu #menu-item-3 span.exception:hover { left:-25px; }
 #header .xi-bars:before { content: ""; position: absolute; width: 25px; height: 25px; background: url('https://cheongmac.blob.core.windows.net/btn/btn_header_hambuger.svg') center center/cover no-repeat; }
 #header.transparent .xi-bars:before { content: ""; position: absolute; width: 25px; height: 25px; background: url('https://cheongmac.blob.core.windows.net/btn/btn_header_hambuger_w.svg') center center/cover no-repeat; }
 #header .xi-close:before { content: ''; position: absolute; width: 10px; height: 10px; top: -12px; left: -10px; background: url('https://cheongmac.blob.core.windows.net/btn/btn_header_close.svg') center center/cover no-repeat; }
-
-@media screen and (max-width: 1280px) {
-    #header #menu #menu-item-3 span.exception:hover{ left:-15px; }
-}
 
 @media (max-width: 1140px){
     #header .small_menu_container { background: #f9f9f9; padding: 30px 0 0 0; }
