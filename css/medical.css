@@ -369,27 +369,6 @@
 
 
     /* **************************************** *
-     * 04) 진료분야-하지정맥류-하지정맥류란? *1600
-     * **************************************** */
-    /*
-    .varicoseVein .inner .bloodVessel { gap: 8%; }
-    .varicoseVein .inner .bloodVessel .damagedStep { width: 35%; }
-    .varicoseVein .inner .bloodVessel .damagedStep h1 { font-size: 21px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step { margin-top: 18px; gap: 18px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item { padding: 12px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item span { width: 32px; font-size: 14px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce h2 { font-size: 16px; }
-    .varicoseVein .inner .bloodVessel .damagedStep .step .item .introduce p { font-size: 14px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint { width: 20px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good { left: -9%; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged { right: -2%; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint span { width: 68px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.good span { left: -82px; }
-    .varicoseVein .inner .bloodVessel .motion .legImage .legPoint.damaged span { right: -92px; }
-     */
-
-
-    /* **************************************** *
      * 05) 진료분야-하지정맥류-하지정맥류의 원인 *1600
      * **************************************** */
     .mainCause .description .inner .item img { max-width: 120px; }
