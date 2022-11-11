@@ -3,7 +3,7 @@
         <div class="mainTitle">
             <div class="titleBox">
                 <h2>Q&A</h2>
-                <h1>자주하는 질문</h1>
+                <h1>자주하는 질문 TOP5</h1>
             </div>
             <p>하지정맥류와 관련해 궁금하고 걱정되는 고민들</p>
         </div>
