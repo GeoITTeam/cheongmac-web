@@ -1,5 +1,5 @@
 <?php
-$IMG_BASE_URL = 'https://cheongmac.blob.core.windows.net/medical';
+$IMG_BASE_URL = 'https://cheongmaccdn.azureedge.net/medical';
 
 /* 2022.10.31 기준 모달
 - 보존적치료: modalConservativeCare
