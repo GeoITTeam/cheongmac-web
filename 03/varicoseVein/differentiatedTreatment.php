@@ -22,14 +22,20 @@
                     <p>각 치료법의 효과는 높이고 부작용과 재발을 줄여 안전하고 올바른 치료로 건강함을 드립니다.</p>
                 </div>
                 <div class="column pc_layout">
+                    <img style="margin-top: 80px;" src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenCustom.png" alt="02_differentiatedTreatmenCustom" />
+                    <!--
                     <video autoplay loop muted playsinline>
                         <source src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmentCustom.mp4" type="video/mp4">
                     </video>
+                    -->
                 </div>
                 <div class="column m_layout">
+                    <img style="margin-top: 12px;" src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmenCustom_m.png" alt="02_differentiatedTreatmenCustom_m" />
+                    <!--
                     <video autoplay loop muted playsinline>
                         <source src="<?=$IMG_BASE_URL?>/02_differentiatedTreatmentCustom_m.mp4" type="video/mp4">
                     </video>
+                    -->
                 </div>
             </div>
         </div>
