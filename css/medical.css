@@ -44,7 +44,7 @@
 .medicalField p { font-size: 24px; font-weight: 400; line-height: 130%; white-space: pre-line; }
 .medicalField b { font-weight: 700; }
 .medicalField a { text-decoration: none; color: inherit; }
-.medicalField img { width: 100%; object-fit: cover; -webkit-user-drag: none; }
+.medicalField img, .medicalField video { width: 100%; object-fit: cover; -webkit-user-drag: none; outline: none; }
 .medicalField button { background: unset; outline: unset; color: inherit; }
 .medicalField button:focus, .medicalField button:active { outline: none; -webkit-tap-highlight-color : transparent !important; }
 
@@ -159,7 +159,7 @@
  * **************************************** */
 .differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
 .differentiatedTreatment .description .inner { display: flex; flex-direction: column; }
-.differentiatedTreatment .description .article { margin: 120px 0; text-align: center; }
+.differentiatedTreatment .description .article { margin-top: 120px; text-align: center; }
 .differentiatedTreatment .description .article h1 { font-size: 32px; }
 .differentiatedTreatment .description .article p { margin-top: 12px; font-size: 24px; }
 .differentiatedTreatment .description .imageBox { flex: 1; display: flex; justify-content: space-between; gap: 14%; }
@@ -405,7 +405,7 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1600
      * **************************************** */
-    .differentiatedTreatment .description .article { margin: 80px 0; }
+    .differentiatedTreatment .description .article { margin-top: 80px; }
     .differentiatedTreatment .description .article h1 { font-size: 25px; }
     .differentiatedTreatment .description .article p { font-size: 20px; }
 
@@ -548,7 +548,7 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1140
      * **************************************** */
-    .differentiatedTreatment .description .article { margin: 56px 0;}
+    .differentiatedTreatment .description .article { margin-top: 56px; margin-bottom: 24px; }
     .differentiatedTreatment .description .article h1 { font-size: 20px; }
     .differentiatedTreatment .description .article p { font-size: 15px; }
     .differentiatedTreatment .description .imageBox { flex-direction: column; }
