@@ -32,9 +32,9 @@
         </div>
         <div class="inner">
             <div class="content">
-                <!-- <a href="<?=URL_MENU_03?>/02.php" class="item"> -->
-                <a class="item">
-                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_varicoseVein.png" alt="bg_sct2_varicoseVein"/>
+                <a href="<?= URL_MENU_03 ?>/02.php" class="item">
+                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_varicoseVein.png"
+                         alt="bg_sct2_varicoseVein"/>
                     <div class="shadow"></div>
                     <div class="contentContainer">
                         <div>
@@ -42,15 +42,13 @@
                             <p class="title">하지정맥류</p>
                             <p class="desc">건강 자산인 다리혈관을 정확한 진단으로
                                 치료하고 환자의 삶까지 생각합니다.</p>
-                            </div>
-                        <!--
+                        </div>
                         <p class="showMore">자세히 보기</p>
-                        -->
                     </div>
                 </a>
-                <!-- <a href="<?=URL_MENU_03?>/03.php" class="item"> -->
-                <a class="item">
-                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_vascularDisease.png" alt="bg_sct2_vascularDisease"/>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="item">
+                    <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_vascularDisease.png"
+                         alt="bg_sct2_vascularDisease"/>
                     <div class="shadow"></div>
                     <div class="contentContainer">
                         <div>
@@ -59,9 +57,7 @@
                             <p class="desc">건강 자산인 다리혈관을 정확한 진단으로
                                 치료하고 환자의 삶까지 생각합니다.</p>
                         </div>
-                        <!--
                         <p class="showMore">자세히 보기</p>
-                        -->
                     </div>
                 </a>
             </div>
