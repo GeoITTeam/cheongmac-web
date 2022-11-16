@@ -27,16 +27,16 @@
     <!-- differentiatedTreatment: 청맥병원의 차별화된 치료법 (복합 드림 치료) -->
     <?php include_once('./varicoseVein/differentiatedTreatment.php')?>
 
-    <!-- differenceOfCheongmac : 청맥병원의 다른 점 -->
+    <!-- differenceOfCheongmac: 청맥병원의 다른 점 -->
     <?php include_once('./varicoseVein/differenceOfCheongmac.php')?>
 
     <!-- slogan: 슬로건 -->
     <?php include_once('./varicoseVein/slogan.php')?>
 
-    <!-- selfDiagnosis : 하지정맥류 자가 진단 -->
+    <!-- selfDiagnosis: 하지정맥류 자가 진단 -->
     <?php include_once('./varicoseVein/selfDiagnosis.php')?>
 
-    <!-- qNa : 자주하는 질문 -->
+    <!-- qNa: 자주하는 질문 -->
     <?php include_once('./varicoseVein/qNa.php')?>
 </div>
 

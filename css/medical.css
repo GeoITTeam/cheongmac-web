@@ -22,9 +22,10 @@
  * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
  * 13) 진료분야-하지정맥류-자주하는 질문
  * 14) 진료분야-혈관질환-공통
- * 15) 진료분야-혈관질환-정밀질환장비
- * 16) 진료분야-혈관질환-투석이란?
- * 17) 진료분야-동맥경화란
+ * 15) 진료분야-혈관질환-청맥의 원탑 검사
+ * 16) 진료분야-혈관질환-정밀질환장비
+ * 17) 진료분야-혈관질환-투석이란?
+ * 18) 진료분야-혈관질환-검진 프로세스
  */
 
 
@@ -265,13 +266,20 @@
 /* **************************************** *
  * 14) 진료분야-혈관질환-공통
  * **************************************** */
-.collapsedContentContainer { margin: 60px 0 0 0; position: relative; display: flex; flex-wrap: nowrap; align-items: flex-start; }
-.collapsedContentContainer img { width: 55%; aspect-ratio: 1.45 / 1; }
+.collapsedContentContainer { margin: 32px 0 0 0; position: relative; display: flex; flex-wrap: nowrap; align-items: flex-start; }
+.collapsedContentContainer img { position: relative; width: 55%; }
+.collapsedContentContainer img:first-child { z-index: 1; }
 .collapsedContentContainer img:last-child { margin-top: 10%; position: relative; right: 10%; }
 
 
 /* **************************************** *
-* 15) 진료분야-혈관질환-정밀질환장비
+ * 15) 진료분야-혈관질환-청맥의 원탑 검사
+ * **************************************** */
+.vascularOneTopExamination .description .vascularOneTopExaminationSlide { margin-top: 60px; }
+
+
+/* **************************************** *
+* 16) 진료분야-혈관질환-정밀질환장비
 * **************************************** */
 .vascularDisease .tab { margin-top: 60px; display: flex; justify-content: space-between; gap: 20px; }
 .vascularDisease .tab button { flex: 1; padding: 16px 0; background-color: #E5E8F1; color: #595959; font-size: 24px; }
@@ -289,20 +297,14 @@
 
 
 /* **************************************** *
- * 16) 진료분야-혈관질환-투석이란?
+ * 17) 진료분야-혈관질환-투석이란?
  * **************************************** */
 .dialysis { padding-top: 80px; background-color: #F5F5F5; }
 .surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; gap: 120px; }
 .surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .surgeryMethodContainer:last-child { margin-bottom: 60px; }
-.surgeryMethodContainer .imageContainer { display: flex; justify-content: center; align-items: center; width: 60%; aspect-ratio: 1.7 / 1; background-size: cover; cursor: pointer; }
-.surgeryMethodContainer .imageContainer._1 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodOpening.png"); }
-.surgeryMethodContainer .imageContainer._2 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodAngioplasty.png"); }
-.surgeryMethodContainer .imageContainer._3 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_surgeryMethodSurgery.png"); }
-.surgeryMethodContainer .imageContainer._4 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisDoppler.png"); }
-.surgeryMethodContainer .imageContainer._5 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisABI.png"); }
-.surgeryMethodContainer .imageContainer._6 { background-image: url("https://cheongmac.blob.core.windows.net/medical/03_atherosclerosisCT.png"); }
-.surgeryMethodContainer .imageContainer .viewDetail { border: 1px solid #fff; color: #fff; padding: 12px 16px; font-size: 22px; font-weight: 500; }
+.surgeryMethodContainer .imageContainer { position: relative; display: flex; justify-content: center; align-items: center; width: 60%; background-size: cover; cursor: pointer; }
+.surgeryMethodContainer .imageContainer .viewDetail { position: absolute; bottom: 24px; right: 24px; border: 1px solid #fff; color: #fff; padding: 12px 16px; font-size: 22px; font-weight: 500; }
 .surgeryMethodContainer .method { width: 30%; }
 .surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
 .surgeryMethodContainer .method h1 { margin-top: 8px; font-weight: 500; font-size: 32px; text-align: left; }
@@ -310,19 +312,9 @@
 
 
 /* **************************************** *
- * 17) 진료분야-동맥경화란
+ * 18) 진료분야-혈관질환-검진 프로세스
  * **************************************** */
-.atherosclerosis .causeImage { width: 426px; height: 260px; }
-.atherosclerosis .causeTitle { padding-top: 12px; font-size: 18px; font-weight: 500; text-align: start; }
-.atherosclerosis .causeDesc { padding-top: 12px; font-size: 16px; text-align: start; }
-.atherosclerosis .processWrapper { padding-bottom: 60px; display: flex; justify-content: center; }
-.atherosclerosis .processContainer { position: relative; display: flex; justify-content: space-between; gap: 100px; }
-.atherosclerosis .processContainer::after { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background-color: #E97633; z-index: -1; }
-.atherosclerosis .processCircle { display: flex; align-items: center; justify-content: center; border-radius: 100px; width: 160px; aspect-ratio: 1 / 1; text-align: center; }
-.atherosclerosis .processCircle._1 { background-color: #ECAE5D; }
-.atherosclerosis .processCircle._2 { background-color: #E97633; }
-.atherosclerosis .processCircle._3 { background-color: #E75026; }
-.atherosclerosis .processCircle p { font-size: 20px; font-weight: 500; color: #fff; }
+.atherosclerosis { margin-top: -180px; }
 
 
 @media screen and (max-width: 1920px) {
@@ -424,9 +416,15 @@
 
 
     /* **************************************** *
-     * 17) 진료분야-동맥경화란 *1600
+     * 15) 진료분야-혈관질환-청맥의 원탑 검사 *1600
      * **************************************** */
-    .atherosclerosis .processCircle { width: 124px; }
+    .vascularOneTopExamination .description .vascularOneTopExaminationSlide { margin-top: 40px; }
+
+
+    /* **************************************** *
+     * 18) 진료분야-혈관질환-검진 프로세스
+     * **************************************** */
+    .atherosclerosis { margin-top: -140px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -596,7 +594,13 @@
 
 
     /* **************************************** *
-     * 15) 진료분야-혈관질환-정밀질환장비 *1140
+     * 15) 진료분야-혈관질환-청맥의 원탑 검사 *1140
+     * **************************************** */
+    .vascularOneTopExamination .description .vascularOneTopExaminationSlide { margin-top: 28px; }
+
+
+    /* **************************************** *
+     * 16) 진료분야-혈관질환-정밀질환장비 *1140
      * **************************************** */
     .vascularDisease .tab { margin-top: 20px; gap: 2.5px; }
     .vascularDisease .tab button { padding: 8px 0; font-size: 14px; }
@@ -606,15 +610,15 @@
 
 
     /* **************************************** *
-     * 16) 진료분야-혈관질환-투석이란? *1140
+     * 17) 진료분야-혈관질환-투석이란? *1140
      * **************************************** */
     .dialysis { padding-top: 20px; }
     .surgeryMethodWrapper { gap: 20px; }
     .surgeryMethodContainer { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; width: 100%; padding: 0 0 40px 0 }
     .surgeryMethodContainer:last-child { margin-bottom: 0; }
     .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
-    .surgeryMethodContainer .imageContainer { width: 100%; aspect-ratio: 1.7 / 1;  }
-    .surgeryMethodContainer .imageContainer .viewDetail { padding: 8px 12px; font-size: 16px; }
+    .surgeryMethodContainer .imageContainer { width: 100%; }
+    .surgeryMethodContainer .imageContainer .viewDetail { bottom: 12px; right: 12px; padding: 8px 12px; font-size: 16px; }
     .surgeryMethodContainer .method { width: 100%; }
     .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
     .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
@@ -622,16 +626,9 @@
 
 
     /* **************************************** *
-     * 17) 진료분야-동맥경화란 *1140
+     * 18) 진료분야-혈관질환-검진 프로세스
      * **************************************** */
-    .atherosclerosis .atherosclerosis_slide { margin-bottom: 80px; }
-    .atherosclerosis .causeImage { width: 246px; height: 178px; }
-    .atherosclerosis .causeTitle { font-weight: 400; text-align: center; margin-right: 12px; } /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
-    .atherosclerosis .causeDesc { text-align: center; margin-right: 12px; }  /* swiper-between 값을 무시하면서 center 을 유지하기 위해 margin-right 적용 */
-    .atherosclerosis .processContainer { gap: 6%; width: 100%; }
-    .atherosclerosis .processContainer::after { height: 1px; }
-    .atherosclerosis .processCircle { flex: 1; padding: 8px; width: unset; height: unset; }
-    .atherosclerosis .processCircle p { font-size: 14px; }
+    .atherosclerosis { margin-top: -88px; }
 }
 
 @media screen and (max-width: 768px) {

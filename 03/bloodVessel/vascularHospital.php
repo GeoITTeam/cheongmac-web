@@ -1,11 +1,11 @@
-<section class="bloodVessel">
+<section class="vascularHospital">
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <h2>Blood Vessel</h2>
-                <h1>혈관질환이란?</h1>
+                <h2>Vascular Hospital</h2>
+                <h1>혈관 병원</h1>
             </div>
-            <p>혈관의 협착, 기형, 이상 확장증, 혈관 절단증, 폐혈관색전증 등 모든 혈관질환을 진단합니다.</p>
+            <p>청맥은 동맥과 정맥 말초혈관, 혈관 기형 등 다양한 혈관 질환에 차별화된 시스템으로 효과적이고 안전한 치료를 제공합니다.</p>
         </div>
         <div class="description">
             <div class="inner">
