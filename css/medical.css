@@ -53,9 +53,9 @@
 /* **************************************** *
  * 03) global style
  * **************************************** */
-.medicalField { width: 100%; display: flex; flex-direction: column; align-items: center; color: #333333; }
+.medicalField { padding-top: 75px; width: 100%; display: flex; flex-direction: column; align-items: center; color: #333333; }
 .medicalField .m_layout { display: none !important; width: 100%; }
-.medicalField section { padding: 180px 0; position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
+.medicalField section { padding: 100px 0; position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField section:nth-child(odd) { background-color: #F1F2F6; }
 .medicalField .content { max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
@@ -101,6 +101,7 @@
 /* **************************************** *
  * 05) 진료분야-하지정맥류-하지정맥류의 원인
  * **************************************** */
+section.mainCause { padding: 150px 0; }
 .mainCause .description { margin-top: 24px; display: flex; }
 .mainCause .description .inner { display: grid; grid-template-columns: repeat(5, 1fr); }
 .mainCause .description .inner .item { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
@@ -158,6 +159,7 @@
 /* **************************************** *
  * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
  * **************************************** */
+.differentiatedTreatment { margin-bottom: -50px; }
 .differentiatedTreatment .description { display: flex; flex-direction: column; align-items: center; }
 .differentiatedTreatment .description .inner { display: flex; flex-direction: column; }
 .differentiatedTreatment .description .article { margin-top: 120px; text-align: center; }
@@ -354,7 +356,6 @@
     /* **************************************** *
      * 03) global style *1600
      * **************************************** */
-    .medicalField section { padding: 140px 0; }
     .medicalField .content { max-width: 1200px; }
     .medicalField .subTitle h1 { font-size: 27px; }
     .medicalField .subTitle.alignCenter { margin: 80px 0 52px; }
@@ -484,8 +485,8 @@
      * **************************************** */
     .medicalField .pc_layout { display: none !important; }
     .medicalField .m_layout { display: block !important; }
-    .medicalField { padding-top: 40px; }
-    .medicalField section { padding: 88px 20px; }
+    .medicalField { padding-top: 60px; }
+    .medicalField section { padding: 50px 20px; }
     .medicalField .content { max-width: 768px; }
     .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
     .medicalField .mainTitle h2, .medicalField .mainTitle p { padding-left: 0; }
@@ -506,8 +507,9 @@
     .varicoseVein .inner .bloodVesselWrapper .motion { padding: 0 12px; flex-wrap: wrap; gap: 6%; }
     .varicoseVein .inner .bloodVesselWrapper .motion .bloodVessel { width: 32%; }
     .varicoseVein .inner .bloodVesselWrapper .motion .m_layout { display: flex !important; justify-content: center; align-items: center; width: 62%; }
-    .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(4), .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(5) { margin-top: 48px; }
-    .varicoseVein .inner .bloodVesselWrapper .motion .divisionLine { margin: 28px 0; width: 100%; height: 1.5px; border-radius: 2px; background-color: rgba(11, 6, 74, .15); }
+    /*.varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(4), .varicoseVein .inner .bloodVesselWrapper .motion div:nth-child(5) { margin-top: 48px; }*/
+    .varicoseVein .inner .bloodVesselWrapper .motion .divisionLine { margin: 22px 0; width: 100%; height: 1.5px; border-radius: 2px; background-color: rgba(11, 6, 74, .15); }
+    .varicoseVein .inner .bloodVesselWrapper .damagedStep { margin-top: 50px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { margin-top: 16px; gap: 16px; }
 
 
@@ -562,7 +564,8 @@
     /* **************************************** *
      * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법 *1140
      * **************************************** */
-    .differentiatedTreatment .description .article { margin-top: 56px; margin-bottom: 24px; }
+    .differentiatedTreatment { margin-bottom: -50px; }
+    .differentiatedTreatment .description .article { margin-top: 0; margin-bottom: 24px; }
     .differentiatedTreatment .description .article h1 { font-size: 20px; }
     .differentiatedTreatment .description .article p { font-size: 15px; }
     .differentiatedTreatment .description .imageBox { flex-direction: column; }
@@ -594,7 +597,7 @@
     .qNa .description .content { padding: 0 8px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
     .qNa .description .column:last-child { display: none; }
-    .qNa .description .mobileDevice { aspect-ratio: 1 / 2.1; }
+    .qNa .description .mobileDevice { aspect-ratio: 1 / 2; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
     .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
@@ -606,7 +609,7 @@
     /* **************************************** *
      * 14) 진료분야-혈관질환-공통 *1140
      * **************************************** */
-    .collapsedContentContainer { margin: 0 0 28px; }
+    .collapsedContentContainer { margin: 0; }
 
 
     /* **************************************** *
@@ -635,16 +638,16 @@
     .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
     .surgeryMethodContainer .imageContainer { width: 100%; }
     .surgeryMethodContainer .imageContainer .viewDetail { padding: 4px 8px; font-size: 12px; bottom: 14px; right: 14px; }
-    .surgeryMethodContainer .method { width: 100%; }
+    .surgeryMethodContainer .method { padding: 0 8px; width: 100%; }
     .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
     .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
     .surgeryMethodContainer .method p { margin-top: 12px; font-size: 14px; }
 
 
     /* **************************************** *
-     * 18) 진료분야-혈관질환-검진 프로세스
+     * 18) 진료분야-혈관질환-검진 프로세스 *1140
      * **************************************** */
-    .atherosclerosis { margin-top: -88px; }
+    .atherosclerosis { margin-top: 0; }
 }
 
 @media screen and (max-width: 768px) {
