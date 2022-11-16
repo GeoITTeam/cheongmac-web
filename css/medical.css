@@ -308,7 +308,7 @@
 .surgeryMethodContainer .method { width: 30%; }
 .surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
 .surgeryMethodContainer .method h1 { margin-top: 8px; font-weight: 500; font-size: 32px; text-align: left; }
-.surgeryMethodContainer .method p { margin-top: 24px; font-size: 16px; text-align: unset; }
+.surgeryMethodContainer .method p { margin-top: 24px; font-size: 20px; text-align: unset; }
 
 
 /* **************************************** *
@@ -422,7 +422,15 @@
 
 
     /* **************************************** *
-     * 18) 진료분야-혈관질환-검진 프로세스
+     * 17) 진료분야-혈관질환-투석이란? *1600
+     * **************************************** */
+    .surgeryMethodContainer .imageContainer .viewDetail { padding: 8px 12px; font-size: 16px; }
+    .surgeryMethodContainer .method h1 { font-size: 28px; }
+    .surgeryMethodContainer .method p { font-size: 18px; }
+
+
+    /* **************************************** *
+     * 18) 진료분야-혈관질환-검진 프로세스 *1600
      * **************************************** */
     .atherosclerosis { margin-top: -140px; }
 }
@@ -446,6 +454,14 @@
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 16px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 14px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { flex-direction: column; }
+
+
+    /* **************************************** *
+     * 17) 진료분야-혈관질환-투석이란? *1440
+     * **************************************** */
+    .surgeryMethodContainer .imageContainer .viewDetail { font-size: 14px; }
+    .surgeryMethodContainer .method h1 { font-size: 24px; }
+    .surgeryMethodContainer .method p { font-size: 16px; }
 }
 
 @media screen and (max-width: 1280px) {
@@ -578,7 +594,7 @@
     .qNa .description .content { padding: 0 8px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
     .qNa .description .column:last-child { display: none; }
-    .qNa .description .mobileDevice { aspect-ratio: 1 / 1.9; }
+    .qNa .description .mobileDevice { aspect-ratio: 1 / 2.1; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
     .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
@@ -618,7 +634,7 @@
     .surgeryMethodContainer:last-child { margin-bottom: 0; }
     .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
     .surgeryMethodContainer .imageContainer { width: 100%; }
-    .surgeryMethodContainer .imageContainer .viewDetail { bottom: 12px; right: 12px; padding: 8px 12px; font-size: 16px; }
+    .surgeryMethodContainer .imageContainer .viewDetail { padding: 4px 8px; font-size: 12px; bottom: 14px; right: 14px; }
     .surgeryMethodContainer .method { width: 100%; }
     .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
     .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
