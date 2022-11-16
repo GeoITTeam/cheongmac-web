@@ -9,9 +9,8 @@
  * 02) varicoseVein cause first-child left value (mobile only)
  * 03) varicoseVein treatment tab change
  * 04) varicoseVein selfDiagnosis
- * 05) vascularDisease tab change
- * 06) common Q&A
- * 07) swiper slide
+ * 05) common Q&A
+ * 06) swiper slide
  */
 
 
@@ -118,7 +117,7 @@ if ( DifferenceOfCheongmacItemLength ) {
   })
 }
 
-/* 혈관질환 - 정밀검사장비 data setting */
+/* 하지정맥류 - 하지정맥류 치료법 data setting */
 const medicalTreatmentData = [
   {
     "id": 0,
@@ -177,12 +176,12 @@ const medicalTreatmentSlideWrapper = document.querySelector('.medicalTreatmentSl
 if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
   medicalTreatmentData.forEach((data, index) => {
     // slideTab
-    $(medicalTreatmentSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect(${index})">${data.tabName}</button>`);
+    $(medicalTreatmentSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect('medicalTreatmentSlide', ${index})">${data.tabName}</button>`);
 
     // swiper slide
     $(medicalTreatmentSlideWrapper).append(
       `
-      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}', ${index})">
+      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}', 'medicalTreatmentSlide', ${index})">
           <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
       </div>
       `
@@ -195,78 +194,94 @@ if ( medicalTreatmentSlideTab && medicalTreatmentSlideWrapper ) {
 }
 
 
-const vascularDiseaseData = [
+/* 혈관질환 - 청맥의 원탑 검사 data setting */
+const vascularOneTopExaminationData = [
   {
     "id": 0,
-    "title": "혈관 3D CT",
-    "desc": "미세혈관 질환을 5분 내에 찾아내어 검진 시간과 부담을 줄이고, 정확도가 높아 신체활동이 힘든 질병을 지닌 환자분도 가능한 검사",
-    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseCT.png",
-    "modalName": "modalBloodVesselCT"
+    "tabName": "전신 혈관 CT",
+    "imgName": "03_vascularOneTopExaminationCT",
+    "modalName": "modalCT"
   },
   {
     "id": 1,
-    "title": "경동맥 초음파",
-    "desc": "- --",
-    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseUltrasound.png",
-    "modalName": "modalCarotidUltrasound"
+    "tabName": "혈관 조영술",
+    "imgName": "03_vascularOneTopExaminationAngiogram",
+    "modalName": "modalAngiogram"
   },
   {
     "id": 2,
-    "title": "안지오 시스템",
-    "desc": "-- -",
-    "imgName": "https://cheongmac.blob.core.windows.net/medical/03_vascularDiseaseEquipment.png",
-    "modalName": "modalAngiolab"
+    "tabName": "경동맥 초음파",
+    "imgName": "03_vascularOneTopExaminationDopplerUltrasound",
+    "modalName": "modalDopplerUltrasound"
+  },
+  {
+    "id": 3,
+    "tabName": "상완동맥지수(ABI)",
+    "imgName": "03_vascularOneTopExaminationABI",
+    "modalName": "modalABI"
   },
 ];
 
-const vascularDisease = document.querySelector('.vascularDisease .vascularDiseaseDetail');
-const vascularDiseaseTab = document.querySelector('.vascularDisease .tab');
-const vascularDiseaseDetailPC = document.querySelector('.vascularDisease .pc_layout .vascularDiseaseDetail');
-const vascularDiseaseDetailMobileSlide = document.querySelector('.vascularDisease .m_layout .vascularDiseaseDetailMobile');
-if ( vascularDisease ) {
-  // tab append
-  if ( vascularDiseaseTab ) {
-    vascularDiseaseData.forEach((data, index) => {
-      $(vascularDiseaseTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="vascularDiseaseTabChange(${index})">${data.title}</button>`)
-    })
-  }
-  // desktop data append
-  if ( vascularDiseaseDetailPC ) {
-    vascularDiseaseData.forEach((data, index) => {
-      $(vascularDiseaseDetailPC).append(
-        `
-        <div class="item _${index} ${index === 0 ? 'active' : ''}" onclick="medicalModalOpen('${data.modalName}')">
-            <img src="${data.imgName}" alt="${data.imgName}" />
-            <div class="blend"></div>
-            <button>
-                자세히보기
-                <span>
-                    <svg width="26" height="13" viewBox="0 0 26 13" fill="none">
-                        <path d="M19.3525 0.853027L24.9996 6.50009L19.3525 12.1471" stroke="white" stroke-linecap="round"/>
-                        <path d="M25 6.5H1" stroke="white" stroke-linecap="round"/>
-                    </svg>
-                </span>
-            </button>
-        </div>
-        `
-      )
-    })
-  }
+// slide data append
+const vascularOneTopExaminationSlideTab = document.querySelector('.vascularOneTopExamination .slideTab');
+const vascularOneTopExaminationSlideWrapper = document.querySelector('.vascularOneTopExamination .swiper-wrapper');
 
-  // mobile slide data append
-  if ( vascularDiseaseDetailMobileSlide ) {
-    vascularDiseaseData.forEach((data) => {
-      $('.vascularDisease .m_layout .vascularDiseaseDetailMobile .swiper-wrapper').append(
-        `
-        <div class="swiper-slide" onclick="medicalModalOpen('${data.modalName}')">
-            <img class="causeImage" src="${data.imgName}" alt="${data.imgName}">
-            <div class="blend"></div>
-            <button>자세히보기</button>
-        </div>
-        `
-      )
-    })
-  }
+if ( vascularOneTopExaminationSlideTab && vascularOneTopExaminationSlideWrapper ) {
+  vascularOneTopExaminationData.forEach((data, index) => {
+    // slideTab
+    $(vascularOneTopExaminationSlideTab).append(`<button class="_${index} ${index === 0 ? 'active' : ''}" onclick="tabSelect('vascularOneTopExaminationSlide', ${index})">${data.tabName}</button>`);
+
+    // swiper slide
+    $(vascularOneTopExaminationSlideWrapper).append(
+      `
+      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}', 'vascularOneTopExaminationSlide', ${index})">
+          <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
+      </div>
+      `
+    );
+  });
+
+  // dummy
+  $(vascularOneTopExaminationSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+  $(vascularOneTopExaminationSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+}
+
+
+/* 혈관질환 - 검진 프로세스 data setting */
+const atherosclerosisData = [
+  {
+    "id": 0,
+    "imgName": "03_AtherosclerosisStep0",
+  },
+  {
+    "id": 1,
+    "imgName": "03_AtherosclerosisStep1",
+  },
+  {
+    "id": 2,
+    "imgName": "03_AtherosclerosisStep2",
+  },
+  {
+    "id": 3,
+    "imgName": "03_AtherosclerosisStep3",
+  },
+];
+
+// slide data append
+const atherosclerosisSlideWrapper = document.querySelector('.atherosclerosis .swiper-wrapper');
+
+if ( atherosclerosisSlideWrapper ) {
+  atherosclerosisData.forEach((data, index) => {
+
+    // swiper slide
+    $(atherosclerosisSlideWrapper).append(
+      `
+      <div class="swiper-slide item">
+          <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
+      </div>
+      `
+    );
+  });
 }
 
 
@@ -298,14 +313,13 @@ if ( mainCauseFirstChild && deviceWidth < 1140 ) {
 /* **************************************** *
  * 03) varicoseVein treatment tab change
  * **************************************** */
-const tabSelect = (selectedIndex) => {
+const tabSelect = (selectedSlide, selectedIndex) => {
   // tab change
   $('.medicalTreatment .slideTab button').removeClass('active');
   $(`.medicalTreatment ._${selectedIndex}`).addClass('active');
 
-  // active slide change
-  const medicalTreatmentSwiper = document.querySelector('.medicalTreatmentSlide').swiper;
-  medicalTreatmentSwiper.slideTo(selectedIndex, 400);
+  const selectedSwiper = document.querySelector(`.${selectedSlide}`).swiper;
+  selectedSwiper.slideTo(selectedIndex, 400);
 }
 
 
@@ -406,25 +420,8 @@ if ( question ) {
   });
 }
 
-
 /* **************************************** *
- * 05) vascularDisease tab change
- * **************************************** */
-const vascularDiseaseTabChange = (selectedIndex) => {
-  // tab change
-  $('.vascularDisease .active').removeClass('active');
-  $(`.vascularDisease ._${selectedIndex}`).addClass('active');
-  $('.vascularDiseaseTitle h1').text(vascularDiseaseData[selectedIndex].title);
-  $('.vascularDiseaseTitle p').text(vascularDiseaseData[selectedIndex].desc);
-
-  // active slide change
-  const vascularDiseaseDetailMobileSwiper = document.querySelector('.vascularDiseaseDetailMobile').swiper;
-  vascularDiseaseDetailMobileSwiper.slideTo(selectedIndex, 400);
-}
-
-
-/* **************************************** *
- * 06) common Q&A
+ * 05) common Q&A
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -577,12 +574,14 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 07) swiper slide
+ * 06) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
-const equipmentSlide = document.querySelector('.equipment');
 const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');
-const atherosclerosisSlide = document.querySelector('.atherosclerosis_slide');
+const equipmentSlide = document.querySelector('.equipment');
+const vascularOneTopExaminationSlide = document.querySelector('.vascularOneTopExaminationSlide');
+const atherosclerosisSlide = document.querySelector('.atherosclerosisSlide');
+
 
 /* 하지정맥류 - 하지정맥류 진단 */
 if ( diagnosisSlide ) {
@@ -619,7 +618,7 @@ if ( medicalTreatmentSlide ) {
             this.slideTo(0, 400);
           }, 10)
         }
-        tabSelect(realIndex);
+        tabSelect('medicalTreatmentSlide', realIndex);
       },
     }
   });
@@ -640,37 +639,54 @@ if ( equipmentSlide ) {
   });
 }
 
-/* 혈관질환 - 정밀검사장비 */
-if ( vascularDiseaseDetailMobileSlide ) {
-  const vascularDiseaseDetailMobile = new Swiper(".vascularDiseaseDetailMobile", {
-    slidesPerView: 1.1,
-    spaceBetween: 8,
+/* 혈관질환 - 청맥의 원탑 검사 */
+if ( vascularOneTopExaminationSlide ) {
+  const medicalTreatmentSwiper = new Swiper(vascularOneTopExaminationSlide, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
     grabCursor: true,
+    breakpoints: {
+      1140: {
+        slidesPerView: 2.8,
+        spaceBetween: 10,
+      }
+    },
     on: {
       activeIndexChange: function () {
         const realIndex = this.realIndex;
-        vascularDiseaseTabChange(realIndex);
+        if ( vascularOneTopExaminationData.length < realIndex + 1 ) {
+          setTimeout(() => {
+            this.slideTo(0, 400);
+          }, 10)
+        }
+        tabSelect('vascularOneTopExaminationSlide', realIndex);
       },
     }
   });
 }
 
-/* 혈관질환 - 동맥경화 원인 */
+/* 혈관질환 - 검진 프로세스 */
 if ( atherosclerosisSlide ) {
-  const atherosclerosis_slide = new Swiper(".atherosclerosis_slide", {
-    initialSlide: 0,
-    loop: false,
-    allowTouchMove: true,
+  const atherosclerosisSwiper = new Swiper(atherosclerosisSlide, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
     grabCursor: true,
-    slidesPerView: 1.3,
-    spaceBetween: 12,
     breakpoints: {
-      1141: {
-        slidesPerView: 2.5,
-      },
-      1441: {
-        slidesPerView: 3,
-      },
+      1140: {
+        slidesPerView: 2.8,
+        spaceBetween: 10,
+      }
     },
+    on: {
+      activeIndexChange: function () {
+        const realIndex = this.realIndex;
+        if ( vascularOneTopExaminationData.length < realIndex + 1 ) {
+          setTimeout(() => {
+            this.slideTo(0, 400);
+          }, 10)
+        }
+        tabSelect('vascularOneTopExaminationSlide', realIndex);
+      },
+    }
   });
 }

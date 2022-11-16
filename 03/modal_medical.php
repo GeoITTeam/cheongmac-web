@@ -65,7 +65,7 @@ $IMG_BASE_URL = 'https://cheongmaccdn.azureedge.net/medical';
     const modalContent = document.querySelector('.modalMedical .content');
     const modalImage = document.querySelector('.modalImage');
 
-    const medicalModalOpen = (target, selectedIndex) => {
+    const medicalModalOpen = (target, selectedSlide, selectedIndex) => {
         if ( !target ) {
             return;
         }
@@ -75,8 +75,8 @@ $IMG_BASE_URL = 'https://cheongmaccdn.azureedge.net/medical';
         body.classList.add('anti_scroll');
 
         if ( selectedIndex ) {
-            const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide').swiper;
-            medicalTreatmentSlide.slideTo(selectedIndex);
+            const selectedSwiper = document.querySelector(`.${selectedSlide}`).swiper;
+            selectedSwiper.slideTo(selectedIndex);
         }
 
     }
