@@ -11,7 +11,7 @@
             <div class="inner">
                 <div class="detail">
                     <div class="column">
-                        <button>가족 중에 하지정맥류 치료 경험자가 있다.</button>
+                        <button>가족중에 하지정맥류 치료 경험자가 있다.</button>
                         <button>다리에 구불구불한 혈관이 도드라져 보인다.</button>
                         <button>다리에 푸르거나 붉은 핏줄이 보인다.</button>
                         <button>다리에 피부병이 생기고 잘 낫지 않는다.</button>
