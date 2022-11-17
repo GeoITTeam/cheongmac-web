@@ -17,6 +17,10 @@
 /* **************************************** *
  * 01) init
  * **************************************** */
+
+/* body background change */
+document.body.style.backgroundColor = "#F1F2F6";
+
 /* device width */
 const deviceWidth = window.innerWidth;
 
@@ -245,6 +249,10 @@ if ( vascularOneTopExaminationSlideTab && vascularOneTopExaminationSlideWrapper 
       `
     );
   });
+
+  // dummy
+  $(vascularOneTopExaminationSlideWrapper).append(`<div class="swiper-slide item"></div>`);
+  $(vascularOneTopExaminationSlideWrapper).append(`<div class="swiper-slide item"></div>`);
 }
 
 
@@ -321,6 +329,9 @@ const tabSelect = (selectedSlide, selectedIndex) => {
 
   const selectedSwiper = document.querySelector(`.${selectedSlide}`).swiper;
   selectedSwiper.slideTo(selectedIndex, 400);
+
+  // selected modal open
+  // $('.swiper-slide-active').click();
 }
 
 
@@ -339,28 +350,26 @@ const weatherScaleVariable = 0.132;
 
 const weatherSunStyle = [
   { "id": 0, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
-  { "id": 1, "x": `${weatherXVariable * 2}%`, "y": `${weatherYVariable * 2}%`, "scale": `${1 - weatherScaleVariable}`, opacity: 1 },
-  { "id": 2, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 2}`, opacity: 1 },
-  { "id": 3, "x": `${weatherXVariable * 4}%`, "y": `${weatherYVariable * 4}%`, "scale": `${1 - weatherScaleVariable * 3}`, opacity: 1 },
-  { "id": 4, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 4}`, opacity: 1 },
-  { "id": 5, "x": `${weatherXVariable}%`, "y": `${weatherYVariable * 2}%`, "scale": `${1 - weatherScaleVariable * 6}`, opacity: 1 },
-  { "id": 6, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 }, /* disappear */
+  { "id": 1, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 2}`, opacity: 1 },
+  { "id": 2, "x": `${weatherXVariable * 4}%`, "y": `${weatherYVariable * 4}%`, "scale": `${1 - weatherScaleVariable * 3}`, opacity: 1 },
+  { "id": 3, "x": `${weatherXVariable * 3}%`, "y": `${weatherYVariable * 3}%`, "scale": `${1 - weatherScaleVariable * 4}`, opacity: 1 },
+  { "id": 4, "x": `${weatherXVariable}%`, "y": `${weatherYVariable * 2}%`, "scale": `${1 - weatherScaleVariable * 6}`, opacity: 1 },
+  { "id": 5, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 }, /* disappear */
+  { "id": 6, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
   { "id": 7, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
   { "id": 8, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
-  { "id": 9, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
 ]
 
 const weatherCloudStyle = [
   { "id": 0, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
   { "id": 1, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
-  { "id": 2, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
-  { "id": 3, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* appear */
-  { "id": 4, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
-  { "id": 5, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* moveUp */
+  { "id": 2, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* appear */
+  { "id": 3, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
+  { "id": 4, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* moveUp */
+  { "id": 5, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
   { "id": 6, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
   { "id": 7, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
   { "id": 8, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
-  { "id": 9, "x": `0%`, "y": `${weatherYVariable * 4}%`, "scale": 1, opacity: 1 },
 ]
 
 const weatherRainStyle = [
@@ -369,11 +378,10 @@ const weatherRainStyle = [
   { "id": 2, "x": `0%`, "y": `31%`, opacity: 0 },
   { "id": 3, "x": `0%`, "y": `31%`, opacity: 0 },
   { "id": 4, "x": `0%`, "y": `31%`, opacity: 0 },
-  { "id": 5, "x": `0%`, "y": `31%`, opacity: 0 },
-  { "id": 6, "x": `0%`, "y": `${weatherYVariable * 5}%`, opacity: 1 },
-  { "id": 7, "x": `0%`, "y": `-60%`, opacity: 1 }, /* appear */
-  { "id": 8, "x": `0%`, "y": `-60%`, opacity: 0 }, /* moveDown */
-  { "id": 9, "x": `0%`, "y": `-60%`, opacity: 0 },
+  { "id": 5, "x": `0%`, "y": `${weatherYVariable * 5}%`, opacity: 1 },
+  { "id": 6, "x": `0%`, "y": `-60%`, opacity: 1 }, /* appear */
+  { "id": 7, "x": `0%`, "y": `-60%`, opacity: 0 }, /* moveDown */
+  { "id": 8, "x": `0%`, "y": `-60%`, opacity: 0 },
 ]
 
 const weatherThunderStyle = [
@@ -384,9 +392,8 @@ const weatherThunderStyle = [
   { "id": 4, "x": `0%`, "y": `24.8%`, opacity: 0 },
   { "id": 5, "x": `0%`, "y": `24.8%`, opacity: 0 },
   { "id": 6, "x": `0%`, "y": `24.8%`, opacity: 0 },
-  { "id": 7, "x": `0%`, "y": `24.8%`, opacity: 0 },
-  { "id": 8, "x": `0%`, "y": `${weatherYVariable * 4}%`, opacity: 1 }, /* appear */
-  { "id": 9, "x": `0%`, "y": `-60%`, opacity: 1 }, /* moveDown */
+  { "id": 7, "x": `0%`, "y": `${weatherYVariable * 4}%`, opacity: 1 }, /* appear */
+  { "id": 8, "x": `0%`, "y": `-60%`, opacity: 1 }, /* moveDown */
 ]
 
 if ( question ) {
@@ -396,9 +403,9 @@ if ( question ) {
 
       const selfCheckLength = document.querySelectorAll('.selfCheck').length;
 
-      if ( selfCheckLength === 7 ) {
+      if ( selfCheckLength === 6 ) {
         weatherRain.classList.add('active');
-      } else if ( selfCheckLength === 9 ) {
+      } else if ( selfCheckLength === 8 ) {
         weatherThunder.classList.add('active');
       } else {
         weatherRain.classList.remove('active');

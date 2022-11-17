@@ -24,7 +24,7 @@
  * 14) 진료분야-혈관질환-공통
  * 15) 진료분야-혈관질환-청맥의 원탑 검사
  * 16) 진료분야-혈관질환-정밀질환장비
- * 17) 진료분야-혈관질환-투석이란?
+ * 17) 진료분야-혈관질환-외과 전문의 치료 경험
  * 18) 진료분야-혈관질환-검진 프로세스
  */
 
@@ -57,6 +57,7 @@
 .medicalField .m_layout { display: none !important; width: 100%; }
 .medicalField section { padding: 100px 0; position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField section:nth-child(odd) { background-color: #F1F2F6; }
+.medicalField section:nth-child(even) { background-color: #FFFFFF; }
 .medicalField .content { max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
 .medicalField .mainTitle h2, .medicalField .mainTitle p { padding-left: 4px; }
@@ -281,8 +282,8 @@ section.mainCause { padding: 150px 0; }
 
 
 /* **************************************** *
-* 16) 진료분야-혈관질환-정밀질환장비
-* **************************************** */
+ * 16) 진료분야-혈관질환-정밀질환장비
+ * **************************************** */
 .vascularDisease .tab { margin-top: 60px; display: flex; justify-content: space-between; gap: 20px; }
 .vascularDisease .tab button { flex: 1; padding: 16px 0; background-color: #E5E8F1; color: #595959; font-size: 24px; }
 .vascularDisease .tab button.active { background-color: #EF6134; color: #FFFFFF; }
@@ -299,18 +300,10 @@ section.mainCause { padding: 150px 0; }
 
 
 /* **************************************** *
- * 17) 진료분야-혈관질환-투석이란?
+ * 17) 진료분야-혈관질환-외과 전문의 치료 경험
  * **************************************** */
-.dialysis { padding-top: 80px; background-color: #F5F5F5; }
-.surgeryMethodWrapper { display: flex; flex-direction: column; width: 100%; gap: 120px; }
-.surgeryMethodContainer { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-.surgeryMethodContainer:last-child { margin-bottom: 60px; }
-.surgeryMethodContainer .imageContainer { position: relative; display: flex; justify-content: center; align-items: center; width: 60%; background-size: cover; cursor: pointer; }
-.surgeryMethodContainer .imageContainer .viewDetail { position: absolute; bottom: 24px; right: 24px; border: 1px solid #fff; color: #fff; padding: 12px 16px; font-size: 22px; font-weight: 500; }
-.surgeryMethodContainer .method { width: 30%; }
-.surgeryMethodContainer .method h2 { font-size: 14px; font-weight: 500; color: #000000; }
-.surgeryMethodContainer .method h1 { margin-top: 8px; font-weight: 500; font-size: 32px; text-align: left; }
-.surgeryMethodContainer .method p { margin-top: 24px; font-size: 20px; text-align: unset; }
+.surgicalClinicalExperience .imgContents { display: flex; flex-direction: column; gap: 52px; }
+.surgicalClinicalExperience .imgContents img { cursor: pointer; }
 
 
 /* **************************************** *
@@ -423,14 +416,6 @@ section.mainCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 17) 진료분야-혈관질환-투석이란? *1600
-     * **************************************** */
-    .surgeryMethodContainer .imageContainer .viewDetail { padding: 8px 12px; font-size: 16px; }
-    .surgeryMethodContainer .method h1 { font-size: 28px; }
-    .surgeryMethodContainer .method p { font-size: 18px; }
-
-
-    /* **************************************** *
      * 18) 진료분야-혈관질환-검진 프로세스 *1600
      * **************************************** */
     .atherosclerosis { margin-top: -140px; }
@@ -455,14 +440,6 @@ section.mainCause { padding: 150px 0; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 16px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 14px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { flex-direction: column; }
-
-
-    /* **************************************** *
-     * 17) 진료분야-혈관질환-투석이란? *1440
-     * **************************************** */
-    .surgeryMethodContainer .imageContainer .viewDetail { font-size: 14px; }
-    .surgeryMethodContainer .method h1 { font-size: 24px; }
-    .surgeryMethodContainer .method p { font-size: 16px; }
 }
 
 @media screen and (max-width: 1280px) {
@@ -626,22 +603,6 @@ section.mainCause { padding: 150px 0; }
     .vascularDisease .vascularDiseaseTitle { margin-top: 24px; text-align: center; }
     .vascularDisease .vascularDiseaseTitle h1 { font-size: 16px; }
     .vascularDisease .vascularDiseaseTitle p { margin-top: 10px; font-size: 14px; }
-
-
-    /* **************************************** *
-     * 17) 진료분야-혈관질환-투석이란? *1140
-     * **************************************** */
-    .dialysis { padding-top: 20px; }
-    .surgeryMethodWrapper { gap: 20px; }
-    .surgeryMethodContainer { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; width: 100%; padding: 0 0 40px 0 }
-    .surgeryMethodContainer:last-child { margin-bottom: 0; }
-    .surgeryMethodWrapper .surgeryMethodContainer:nth-child(2) { flex-direction: column-reverse; }
-    .surgeryMethodContainer .imageContainer { width: 100%; }
-    .surgeryMethodContainer .imageContainer .viewDetail { padding: 4px 8px; font-size: 12px; bottom: 14px; right: 14px; }
-    .surgeryMethodContainer .method { padding: 0 8px; width: 100%; }
-    .surgeryMethodContainer .method h2 { margin-top: 12px; font-size: 12px; }
-    .surgeryMethodContainer .method h1 { margin-top: 8px; font-size: 22px; }
-    .surgeryMethodContainer .method p { margin-top: 12px; font-size: 14px; }
 
 
     /* **************************************** *
