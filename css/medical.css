@@ -25,7 +25,8 @@
  * 15) 진료분야-혈관질환-청맥의 원탑 검사
  * 16) 진료분야-혈관질환-정밀질환장비
  * 17) 진료분야-혈관질환-외과 전문의 치료 경험
- * 18) 진료분야-혈관질환-검진 프로세스
+ * 18) 진료분야-혈관질환-청맥의 원데이 치료
+ * 19) 진료분야-혈관질환-검진 프로세스
  */
 
 
@@ -204,6 +205,10 @@ section.slogan { padding: 200px 0; }
 .selfDiagnosis .detail img:nth-child(2) { z-index: 2; }
 .selfDiagnosis .detail .weatherRain.active { animation: rainDrop ease 1.6s infinite; }
 .selfDiagnosis .detail .weatherThunder.active { animation: thunderDrop ease 1.6s infinite; }
+.selfDiagnosis .addition { margin: -12px 0 28px; padding: 24px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; width: 72%; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.selfDiagnosis .addition img { width: 28px; aspect-ratio: 1 / 1; }
+.selfDiagnosis .addition h1 { font-size: 22px; color: #EF6134; }
+
 
 
 /* **************************************** *
@@ -308,9 +313,45 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 18) 진료분야-혈관질환-검진 프로세스
+ * 18) 진료분야-혈관질환-청맥의 원데이 치료
  * **************************************** */
-.atherosclerosis { margin-top: -180px; }
+.vascularOneDayTreatment .description .inner h1 { font-size: 32px; text-align: center; }
+.vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item { filter: brightness(0.4); cursor: pointer; }
+.vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item.active { filter: unset; }
+.vascularOneDayTreatment .description .inner .method { margin-top: 24px; }
+.vascularOneDayTreatment .description .inner .method .item { position: relative; padding: 28px 52px; width: 100%; font-size: 20px; background-color: #F1F2F6; border-radius: 10px; display: none; }
+.vascularOneDayTreatment .description .inner .method .item::before { content: ''; position: absolute; top: -20px; width: 40px; height: 40px; background: url("https://cheongmac.blob.core.windows.net/medical/03_vascularOneDayTreatmentTriangle.svg") no-repeat center center/cover; transform: rotate(180deg); }
+.vascularOneDayTreatment .description .inner .method .item._1::before { left: 10%; }
+.vascularOneDayTreatment .description .inner .method .item._2::before { left: 35.5%; }
+.vascularOneDayTreatment .description .inner .method .item._3::before { right: 35.5%; }
+.vascularOneDayTreatment .description .inner .method .item._4::before { right: 10%; }
+.vascularOneDayTreatment .description .inner .method .item .title { font-weight: 600; }
+.vascularOneDayTreatment .description .inner .method .item .line { position: relative; }
+.vascularOneDayTreatment .description .inner .method .item .line::before { content: ''; position: absolute; top: 0; left: 0; width: 1px; height: 100%; background-color: #555B62; }
+.vascularOneDayTreatment .description .inner .method .item.active { display: flex; gap: 24px; }
+.vascularOneDayTreatment .description .inner .innerContents { margin-top: 72px; padding: 0 60px 12px; }
+.vascularOneDayTreatment .description .inner .innerContents .steps { margin: 54px 0; position: relative; display: flex; justify-content: space-between; }
+.vascularOneDayTreatment .description .inner .innerContents .steps::before, .vascularOneDayTreatment .description .inner .steps::after { content: ''; position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 100%; height: 2px;  }
+.vascularOneDayTreatment .description .inner .innerContents .steps::before { background-color: #FF8153; z-index: 0; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; max-width: 180px; width: 100%; aspect-ratio: 1 / 1; border-radius: 180px; border: .1px solid rgba(0, 0, 0, .1); background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, 0.1); z-index: 2; filter: grayscale(100%); cursor: pointer; transition: all .3s; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item .icon { margin-top: -5px; width: 42%; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item h2 { margin-top: 8px; font-size: 20px; color: #9D9D9D; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item span { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); max-width: 100px; width: 24%; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/03_vascularOneDayTreatmentStepCheck.svg") no-repeat center center/cover; opacity: 0; transition: all .3s; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item.active { border-color: #FF8153; border-width: 2px; filter: unset; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item.active h2 { color: #333333; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item.active span { opacity: 1; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item::after { content: ''; position: absolute; left: 50%; bottom: -80px; transform: translateX(-50%); width: 100%; height: 52px; text-align: center; font-size: 18px; color: #9D9D9D; transition: all .3s; line-height: 1.1; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item.active::after { color: #333333; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item._1::after { content: '전문의 1:1 상담' }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item._2::after { content: '기초검사 및 혈액검사' }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item._3::after { content: '정밀검사와 동시에 진단과 시술' }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item._4::after { content: '지속적인 추적 관리 시스템' }
+
+
+/* **************************************** *
+ * 19) 진료분야-혈관질환-검진 프로세스
+ * **************************************** */
+.atherosclerosis { margin-top: -100px; }
 
 
 @media screen and (max-width: 1920px) {
@@ -417,7 +458,20 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 18) 진료분야-혈관질환-검진 프로세스 *1600
+     * 18) 진료분야-혈관질환-청맥의 원데이 치료 *1600
+     * **************************************** */
+    .vascularOneDayTreatment .description .inner h1 { font-size: 24px; }
+    .vascularOneDayTreatment .description .inner .method .item { padding: 16px 28px; font-size: 16px; }
+    .vascularOneDayTreatment .description .inner .method .item::before { width: 24px; height: 24px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps { margin: 40px 0 48px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item { max-width: 140px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item .icon { width: 36%; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item h2 { font-size: 18px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item::after { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 19) 진료분야-혈관질환-검진 프로세스 *1600
      * **************************************** */
     .atherosclerosis { margin-top: -140px; }
 }
@@ -441,6 +495,13 @@ section.slogan { padding: 200px 0; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce h2 { font-size: 16px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step .item .introduce p { font-size: 14px; }
     .varicoseVein .inner .bloodVesselWrapper .damagedStep .step { flex-direction: column; }
+
+
+    /* **************************************** *
+     * 12) 진료분야-하지정맥류-하지정맥류 자가 진단 *1440
+     * **************************************** */
+    .selfDiagnosis .addition img { width: 24px; }
+    .selfDiagnosis .addition h1 { font-size: 18px; }
 }
 
 @media screen and (max-width: 1280px) {
@@ -568,6 +629,9 @@ section.slogan { padding: 200px 0; }
     .selfDiagnosis .detail .column:first-child button { padding-left: 30px; font-size: 16px; text-align: left; }
     .selfDiagnosis .detail .column:first-child button::before { top: 56%; width: 20px; }
     .selfDiagnosis .detail .column:last-child { margin-top: 8px; max-width: unset; aspect-ratio: 1 / 0.76; overflow: hidden; }
+    .selfDiagnosis .addition { margin: 4px 0 16px 0; padding: 16px; width: 100%; }
+    .selfDiagnosis .addition img { width: 24px; }
+    .selfDiagnosis .addition h1 { font-size: 18px; }
 
 
     /* **************************************** *
@@ -608,7 +672,28 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 18) 진료분야-혈관질환-검진 프로세스 *1140
+     * 18) 진료분야-혈관질환-청맥의 원데이 치료 *1140
+     * **************************************** */
+    .vascularOneDayTreatment .description .inner .method .item { flex-direction: column; }
+    .vascularOneDayTreatment .description .inner .method .item .line { display: none; }
+    .vascularOneDayTreatment .description .inner .method .item._1::before, .vascularOneDayTreatment .description .inner .method .item._2::before, .vascularOneDayTreatment .description .inner .method .item._3::before { right: unset; left:  31%; }
+    .vascularOneDayTreatment .description .inner .method .item._4::before{ left: unset; right:  31%; }
+    .vascularOneDayTreatment .description .inner .method .item.active { gap: 8px; }
+    .vascularOneDayTreatment .description .inner .innerContents { margin-top: 52px; padding: 0; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps { margin: 24px 0 80px; gap: 20px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item { }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item::after { bottom: -64px; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item .icon { margin-top: 0; width: 44%; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item h2 { display: none; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item._1::after { content: '상담'; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item._2::after { content: '검사'; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item._3::after { content: '시술'; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item._4::after { content: '관리'; }
+    .vascularOneDayTreatment .description .inner .innerContents .steps .item span { width: 30%; }
+
+
+    /* **************************************** *
+     * 19) 진료분야-혈관질환-검진 프로세스 *1140
      * **************************************** */
     .atherosclerosis { margin-top: 0; }
 }

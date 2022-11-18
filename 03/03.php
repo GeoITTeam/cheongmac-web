@@ -18,9 +18,6 @@ include_once('./modal_medical.php');
     <!-- vascularOneDayTreatment: 청맥의 원데이 치료? -->
     <?php include_once('./bloodVessel/vascularOneDayTreatment.php')?>
 
-    <!-- atherosclerosis: 검진 프로세스 -->
-    <?php include_once('./bloodVessel/atherosclerosis.php')?>
-
     <!-- qNa : 자주하는 질문 -->
     <?php include_once('./bloodVessel/qNa.php')?>
 </div>

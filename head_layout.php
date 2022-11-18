@@ -27,7 +27,7 @@
                         </ul>
                     </li>
                     <li id="menu-item-3">
-                        <a href="<?=URL_MENU_03?>/02.php"><span><?=$MENU_NAME_3_1?></span></a>
+                        <a href="<?=URL_MENU_03?>/01.php"><span><?=$MENU_NAME_3_1?></span></a>
 
                         <ul class="sub-menu">
                             <li><a href="<?=URL_MENU_03?>/02.php"><span><?=$MENU_NAME_3_2?></span></a></li>
