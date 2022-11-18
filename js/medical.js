@@ -6,10 +6,11 @@
  *
  * SUMMARY:
  * 01) init
- * 02) varicoseVein cause first-child left value (mobile only)
- * 03) varicoseVein treatment tab change
- * 04) varicoseVein selfDiagnosis
- * 05) common Q&A
+ * 02) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
+ * 03) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
+ * 04) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
+ * 05) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
+ * 06) "공통" Q&A 체크 이벤트
  * 06) swiper slide
  */
 
@@ -256,44 +257,6 @@ if ( vascularOneTopExaminationSlideTab && vascularOneTopExaminationSlideWrapper 
 }
 
 
-/* 혈관질환 - 검진 프로세스 data setting */
-const atherosclerosisData = [
-  {
-    "id": 0,
-    "imgName": "03_AtherosclerosisStep0",
-  },
-  {
-    "id": 1,
-    "imgName": "03_AtherosclerosisStep1",
-  },
-  {
-    "id": 2,
-    "imgName": "03_AtherosclerosisStep2",
-  },
-  {
-    "id": 3,
-    "imgName": "03_AtherosclerosisStep3",
-  },
-];
-
-// slide data append
-const atherosclerosisSlideWrapper = document.querySelector('.atherosclerosis .swiper-wrapper');
-
-if ( atherosclerosisSlideWrapper ) {
-  atherosclerosisData.forEach((data, index) => {
-
-    // swiper slide
-    $(atherosclerosisSlideWrapper).append(
-      `
-      <div class="swiper-slide item">
-          <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
-      </div>
-      `
-    );
-  });
-}
-
-
 /* date 계산 */
 const now = new Date();
 const nowYear = now.getFullYear();
@@ -310,7 +273,7 @@ setTimeout(() => {
 
 
 /* **************************************** *
- * 02) varicoseVein cause first-child left value (mobile only)
+ * 02) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
  * **************************************** */
 const mainCauseFirstChild = document.querySelector('.mainCause ._0');
 if ( mainCauseFirstChild && deviceWidth < 1140 ) {
@@ -320,7 +283,7 @@ if ( mainCauseFirstChild && deviceWidth < 1140 ) {
 
 
 /* **************************************** *
- * 03) varicoseVein treatment tab change
+ * 03) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
  * **************************************** */
 const tabSelect = (selectedSlide, selectedIndex) => {
   // tab change
@@ -336,7 +299,7 @@ const tabSelect = (selectedSlide, selectedIndex) => {
 
 
 /* **************************************** *
- * 04) varicoseVein selfDiagnosis
+ * 04) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -429,7 +392,7 @@ if ( question ) {
 }
 
 /* **************************************** *
- * 05) common Q&A
+ * 06) "공통" Q&A 체크 이벤트
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -582,13 +545,79 @@ if ( qNa ) {
 
 
 /* **************************************** *
+ * 05) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
+ * **************************************** */
+const CYCLE_TIME = 4000;
+const isStop = false;
+const vascularOneDayTreatmentItemLength = document.querySelectorAll('.vascularOneDayTreatment .method .item').length;
+let currentIndex = 1;
+let vascularOneDayTreatmentInterval = '';
+
+function vascularOneDayTreatmentIntervalStart (status, currentSlideIndex) {
+  if ( status === 'restart' ) {
+    currentIndex = 1;
+  }
+  if ( status === 'mobile') {
+    currentIndex = currentSlideIndex;
+  }
+  vascularOneDayTreatmentInterval = setInterval(() => {
+    if ( currentIndex > vascularOneDayTreatmentItemLength - 1 ) {
+      currentIndex = 1;
+    } else {
+      currentIndex++;
+    }
+
+    $(`.vascularOneDayTreatment .item`).removeClass('active');
+    $(`.vascularOneDayTreatment .item._${currentIndex}`).addClass('active');
+
+    const vascularOneDayTreatmentSwiperSlide = document.querySelector('.vascularOneDayTreatmentSlide').swiper;
+    vascularOneDayTreatmentSwiperSlide.slideTo(currentIndex - 1);
+  }, CYCLE_TIME);
+}
+
+const vascularOneDayTreatment = document.querySelector('.vascularOneDayTreatment');
+if ( vascularOneDayTreatment ) {
+  vascularOneDayTreatmentIntervalStart();
+}
+
+// mouse hover 했을 때 interval stop
+$('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneDayTreatmentSlide .item').mouseenter(function () {
+  clearInterval(vascularOneDayTreatmentInterval);
+
+  const currentIndex = this.dataset.index;
+  $(`.vascularOneDayTreatment .item`).removeClass('active');
+  $(`.vascularOneDayTreatment .item._${currentIndex}`).addClass('active');
+
+  const vascularOneDayTreatmentSwiperSlide = document.querySelector('.vascularOneDayTreatmentSlide').swiper;
+  vascularOneDayTreatmentSwiperSlide.slideTo(currentIndex - 1);
+
+  console.log("들어옴", currentIndex);
+
+  if ( deviceWidth < 1140 ) {
+    vascularOneDayTreatmentIntervalStart('mobile', currentIndex);
+  }
+});
+
+// mouse leave 했을 때 interval restart
+$('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneDayTreatmentSlide .item').mouseleave(function () {
+  $(`.vascularOneDayTreatment .item`).removeClass('active');
+  $(`.vascularOneDayTreatment .item._1`).addClass('active');
+
+  console.log("떠남");
+
+  clearInterval(vascularOneDayTreatmentInterval);
+  vascularOneDayTreatmentIntervalStart('restart');
+});
+
+
+/* **************************************** *
  * 06) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
 const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');
 const equipmentSlide = document.querySelector('.equipment');
 const vascularOneTopExaminationSlide = document.querySelector('.vascularOneTopExaminationSlide');
-const atherosclerosisSlide = document.querySelector('.atherosclerosisSlide');
+const vascularOneDayTreatmentSlide = document.querySelector('.vascularOneDayTreatmentSlide');
 
 
 /* 하지정맥류 - 하지정맥류 진단 */
@@ -673,28 +702,19 @@ if ( vascularOneTopExaminationSlide ) {
   });
 }
 
-/* 혈관질환 - 검진 프로세스 */
-if ( atherosclerosisSlide ) {
-  const atherosclerosisSwiper = new Swiper(atherosclerosisSlide, {
+/* 혈관질환 - 원데이 치료 */
+if ( vascularOneDayTreatmentSlide ) {
+  const vascularOneDayTreatmentSwiper = new Swiper(vascularOneDayTreatmentSlide, {
     slidesPerView: 1.35,
     spaceBetween: 22,
     grabCursor: true,
+    allowTouchMove: false,
+    touchRatio: 0,
     breakpoints: {
       1140: {
-        slidesPerView: 2.8,
+        slidesPerView: 4,
         spaceBetween: 10,
       }
     },
-    on: {
-      activeIndexChange: function () {
-        const realIndex = this.realIndex;
-        if ( vascularOneTopExaminationData.length < realIndex + 1 ) {
-          setTimeout(() => {
-            this.slideTo(0, 400);
-          }, 10)
-        }
-        tabSelect('vascularOneTopExaminationSlide', realIndex);
-      },
-    }
   });
 }
