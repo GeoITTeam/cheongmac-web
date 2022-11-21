@@ -99,7 +99,7 @@ function initialization_m() {
         scrollHorizontally: true,
         scrollHorizontallyKey: 'QU5ZX0M5TWMyTnliMnhzU0c5eWFYcHZiblJoYkd4NTEzNQ==',
         onSlideLeave: function (slideindex, anchorlink, index, slideAnchor) {
-            if ( index.index === 1 || index.index === 4 ) { // theme change
+            if ( index.index === 4 ) { // theme change
                 $(".fp-slidesNav").addClass("wh");
                 $("#header").removeClass("transparent");
             } else {

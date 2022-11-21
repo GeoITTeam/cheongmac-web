@@ -32,6 +32,14 @@
         </div>
         <div class="inner">
             <div class="content">
+
+                <a href="<?= URL_MENU_03 ?>/02.php" class="treatment _1">하지정맥류</a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _2">혈관질환-1</a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _3">혈관질환-2</a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _4">혈관질환-3</a>
+
+
+                <!--
                 <a href="<?= URL_MENU_03 ?>/02.php" class="item">
                     <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_varicoseVein.png"
                          alt="bg_sct2_varicoseVein"/>
@@ -60,6 +68,7 @@
                         <p class="showMore">자세히 보기</p>
                     </div>
                 </a>
+                -->
             </div>
         </div>
     </div>
