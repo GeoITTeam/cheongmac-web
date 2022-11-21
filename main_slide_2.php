@@ -33,10 +33,54 @@
         <div class="inner">
             <div class="content">
 
-                <a href="<?= URL_MENU_03 ?>/02.php" class="treatment _1">하지정맥류</a>
-                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _2">혈관질환-1</a>
-                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _3">혈관질환-2</a>
-                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _4">혈관질환-3</a>
+                <a href="<?= URL_MENU_03 ?>/02.php" class="treatment _1">
+                    <div class="imgArea">
+                        <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_01.png" alt="bg_sct2_01" />
+                    </div>
+                    <div class="txtArea">
+                        <div class="titleBox">
+                            <h1>하지정맥류</h1>
+                            <p>건강 자산인 다리혈관을 정확한 진단으로 치료하고 환자의 삶까지 생각합니다.</p>
+                        </div>
+                        <button>자세히 보기<span></span></button>
+                    </div>
+                </a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _2">
+                    <div class="imgArea">
+                        <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_02.png" alt="bg_sct2_02" />
+                    </div>
+                    <div class="txtArea">
+                        <div class="titleBox">
+                            <h1>혈관질환</h1>
+                            <p>건강 자산인 다리혈관을 정확한 진단으로 치료하고 환자의 삶까지 생각합니다.</p>
+                        </div>
+                        <button>자세히 보기<span></span></button>
+                    </div>
+                </a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _3">
+                    <div class="imgArea">
+                        <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_03.png" alt="bg_sct2_03" />
+                    </div>
+                    <div class="txtArea">
+                        <div class="titleBox">
+                            <h1>메이터너</h1>
+                            <p>건강 자산인 다리혈관을 정확한 진단으로 치료하고 환자의 삶까지 생각합니다.</p>
+                        </div>
+                        <button>자세히 보기<span></span></button>
+                    </div>
+                </a>
+                <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _4">
+                    <div class="imgArea">
+                        <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_04.png" alt="bg_sct2_04" />
+                    </div>
+                    <div class="txtArea">
+                        <div class="titleBox">
+                            <h1>PICC</h1>
+                            <p>건강 자산인 다리혈관을 정확한 진단으로 치료하고 환자의 삶까지 생각합니다.</p>
+                        </div>
+                        <button>자세히 보기<span></span></button>
+                    </div>
+                </a>
 
 
                 <!--
