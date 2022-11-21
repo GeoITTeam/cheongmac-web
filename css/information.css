@@ -1276,7 +1276,6 @@ div.gb_title strong {
 }
 .title_wrap .section_title_sub {
     border-bottom: unset;
-    padding-bottom: 0;
 }
 .category {
     width: 100%;
@@ -1306,7 +1305,6 @@ div.gb_title strong {
 }
 .section_title_sub {
     border-bottom: 1px solid #c8c8c8;
-    padding-bottom: 20px;
 }
 .section_title_sub.top:after {
     background-color: transparent;
