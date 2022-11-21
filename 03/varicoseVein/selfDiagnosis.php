@@ -18,8 +18,8 @@
                         <button>가족중에 하지정맥류가 있다.</button>
                         <button>다리에 불룩하게 튀어나온 혈관이 보인다.</button>
                         <button>다리가 늘 무겁고 조금만 걸어도 피곤하다.</button>
-                        <button>기상시 보다 오후, 저녁에 다리의 불편함 증가한다</button>
-                        <button>저녁이 되면 종아리가 묵직하거나 쑤시는 듯한 통증</button>
+                        <button>기상시 보다 오후, 저녁에 다리의 불편함이 증가한다.</button>
+                        <button>저녁이 되면 종아리가 묵직하거나 쑤시는 통증이 있다.</button>
                         <button>눕거나 다리를 올리면 종아리 통증이 완화된다.</button>
                         <button>특히 오후에 다리가 붓고, 밤에 자다 쥐가난다.</button>
                         <button>다리에 피부병이 생기고 잘 낫지 않는다.</button>

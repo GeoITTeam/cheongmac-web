@@ -2,7 +2,7 @@
 <section>
     <div id="page_top" class="title_wrap" style="">
         <div class="section_title_sub sitemap">
-            <a class="sitemap_home" href="<?=URL_청맥?>"></a>
+            <a class="sitemap_home" href="<?=URL_청맥?>/index.php"></a>
             <?php
             if($top_page_name == $now_page_name || $now_page_name == '치료후기'){
                 ?>
@@ -52,26 +52,24 @@
             <?php
             if($top_page_name != $now_page_name && $now_page_name != '치료후기' ){
                 for ($i = 2; $i <= $page_cnt + 1; $i++) {
-                    if(${'MENU_NAME'.'_'.$page.'_'.$i} != ${'MENU_NAME_3_3'}){
+                    ?>
+                    <a class="title_second
+                    <?php
+                    if($now_page_name == ${'MENU_NAME'.'_'.$page.'_'.$i}){
                         ?>
-                        <a class="title_second
-                        <?php
-                        if($now_page_name == ${'MENU_NAME'.'_'.$page.'_'.$i}){
-                            ?>
-                         active
-                        <?php
-                        }
+                     active
+                    <?php
+                    }
+                    ?>
+                    " href="<?=URL_청맥.'/0'.($page).'/0'.($i).'.php'?><?php if('/0'.($page).'/0'.($i) == "/06/06"){echo '?category=01';}?>"><?= ${'MENU_NAME'.'_'.$page.'_'.$i} ?></a>
+                    <?php
+                    if($i != $page_cnt + 1){
                         ?>
-                        " href="<?=URL_청맥.'/0'.($page).'/0'.($i).'.php'?><?php if('/0'.($page).'/0'.($i) == "/06/06"){echo '?category=01';}?>"><?= ${'MENU_NAME'.'_'.$page.'_'.$i} ?></a>
-                        <?php
-                        if($i != $page_cnt + 1){
-                            ?>
-                            <span class="title_line"> / </span>
-                            <?php
-                        }
-                        ?>
+                        <span class="title_line"> / </span>
                         <?php
                     }
+                    ?>
+                    <?php
                 }
             }
             ?>

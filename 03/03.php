@@ -1,7 +1,10 @@
 <?php
 include_once('../head.php');
 include_once('./modal_medical.php');
+include_once('../page_chk.php');
 ?>
+
+<?php include_once('../page_top.php') ?>
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
