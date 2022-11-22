@@ -2,10 +2,12 @@
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <h2>Surgical Clinical Experience</h2>
-                <h1>외과 전문의 치료 경험</h1>
+                <div class="title">
+                    <h2>Surgical Clinical Experience</h2>
+                    <h1>외과 전문의 치료 경험</h1>
+                </div>
+                <p>외과 전문의의 대학병원 임상 경험과 영상의학과 전문의 협진 치료</p>
             </div>
-            <p>외과 전문의의 대학병원 임상 경험과 영상의학과 전문의 협진 치료</p>
         </div>
         <div class="description">
             <div class="inner">

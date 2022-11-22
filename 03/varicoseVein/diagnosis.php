@@ -1,8 +1,10 @@
 <section class="diagnosis">
     <div class="content">
         <div class="mainTitle">
-            <h2>Varicose Veins Diagnosis</h2>
-            <h1>하지정맥류 진단</h1>
+            <div class="title">
+                <h2>Varicose Veins Diagnosis</h2>
+                <h1>하지정맥류 진단</h1>
+            </div>
             <p>정확한 진단은 육안으로는 알 수 없으며 혈관 초음파를 통해서 발병 부위를 면밀히 관찰할 수 있습니다.</p>
         </div>
         <div class="description">

@@ -1,8 +1,10 @@
 <section class="mainCause">
     <div class="content">
         <div class="mainTitle">
-            <h2>Varicose Veins Cause</h2>
-            <h1>하지정맥류의 원인</h1>
+            <div class="title">
+                <h2>Varicose Veins Cause</h2>
+                <h1>하지정맥류의 원인</h1>
+            </div>
             <p>선천적인 부분도 있지만 호르몬 변화 및 생활습관 등 후천적인 요인으로 나타날 수도 있습니다.</p>
         </div>
         <div class="description">
