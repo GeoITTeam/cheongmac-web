@@ -1,7 +1,7 @@
 <section class="selfDiagnosis">
     <div class="content">
         <div class="mainTitle">
-            <div class="titleBox">
+            <div class="titleBox alignCenter">
                 <h2>Self-Diagnosis</h2>
                 <h1>하지정맥류 자가 진단</h1>
                 <p>하지정맥류 의심 증상을 체크해 자가 진단 해보세요.</p>

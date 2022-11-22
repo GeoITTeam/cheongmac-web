@@ -547,7 +547,7 @@ if ( qNa ) {
 /* **************************************** *
  * 05) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
  * **************************************** */
-const CYCLE_TIME = 4000;
+const CYCLE_TIME = 5000;
 const isStop = false;
 const vascularOneDayTreatmentItemLength = document.querySelectorAll('.vascularOneDayTreatment .method .item').length;
 let currentIndex = 1;
@@ -591,8 +591,6 @@ $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneD
   const vascularOneDayTreatmentSwiperSlide = document.querySelector('.vascularOneDayTreatmentSlide').swiper;
   vascularOneDayTreatmentSwiperSlide.slideTo(currentIndex - 1);
 
-  console.log("들어옴", currentIndex);
-
   if ( deviceWidth < 1140 ) {
     vascularOneDayTreatmentIntervalStart('mobile', currentIndex);
   }
@@ -602,8 +600,6 @@ $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneD
 $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneDayTreatmentSlide .item').mouseleave(function () {
   $(`.vascularOneDayTreatment .item`).removeClass('active');
   $(`.vascularOneDayTreatment .item._1`).addClass('active');
-
-  console.log("떠남");
 
   clearInterval(vascularOneDayTreatmentInterval);
   vascularOneDayTreatmentIntervalStart('restart');

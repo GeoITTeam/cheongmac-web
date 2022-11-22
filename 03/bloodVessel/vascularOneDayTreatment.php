@@ -2,10 +2,12 @@
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <h2>Vascular One Day Treatment</h2>
-                <h1>청맥의 원데이 치료</h1>
+                <div class="title">
+                    <h2>Vascular One Day Treatment</h2>
+                    <h1>청맥의 원데이 치료</h1>
+                </div>
+                <p>검사와 시술, 수술까지 해결하는 시스템으로 하루에 안전하고 편안한 치료가 가능합니다.</p>
             </div>
-            <p>검사와 시술, 수술까지 해결하는 시스템으로 하루에 안전하고 편안한 치료가 가능합니다.</p>
         </div>
         <div class="description">
             <div class="inner">
@@ -27,28 +29,27 @@
                 </div>
                 <div class="method">
                     <div class="item _1 active">
-                        <span class="title">1. 상담</span>
+                        <span class="title">1. 상 담</span>
                         <span class="line"></span>
                         <span class="desc">전문의 1대1 상담을 통해 연령, 성별, 가족력, 증상 등을 고려하여 맞춤형  검사 계획이 이루어 집니다.</span>
                     </div>
                     <div class="item _2">
-                        <span class="title">2. 검사</span>
+                        <span class="title">2. 검 사</span>
                         <span class="line"></span>
                         <span class="desc">기초검사 및  혈액검사, 초음파 검사로  주요 병변을 파악하고 검사결과에 따라 정밀검사를 진행합니다.</span>
                     </div>
                     <div class="item _3">
-                        <span class="title">3. 시술</span>
+                        <span class="title">3. 시 술</span>
                         <span class="line"></span>
                         <span class="desc">정밀 검사를 진행 하면서, 진단과 동시에 치료가 가능하여 협진 시스템 통한 스텐트 시술 및 혈관 시술을 진행합니다.</span>
                     </div>
                     <div class="item _4">
-                        <span class="title">4. 관리</span>
+                        <span class="title">4. 관 리</span>
                         <span class="line"></span>
                         <span class="desc">당일 퇴원 후 지속적인 추적 관리 통한 정기 검진 시스템을 구축하여 환자의 안전한 일상을 보장합니다.</span>
                     </div>
                 </div>
                 <div class="innerContents">
-                    <h1>검진 프로세스</h1>
                     <ul class="steps">
                         <li class="item _1 active" data-index="1">
                             <img class="icon" src="<?=$IMG_BASE_URL?>/03_vascularOneDayTreatmentStep1.svg" alt="03_vascularOneDayTreatmentStep1" />

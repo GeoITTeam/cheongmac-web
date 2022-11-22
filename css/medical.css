@@ -57,17 +57,18 @@
 .medicalField { width: 100%; display: flex; flex-direction: column; align-items: center; color: #333333; }
 .medicalField .m_layout { display: none !important; width: 100%; }
 .medicalField section { padding: 100px 0; position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; }
-.medicalField section:first-child { margin-top: -60px; }
+.medicalField section:first-child { margin-top: -80px; }
 .medicalField section:nth-child(odd) { background-color: #F1F2F6; }
 .medicalField section:nth-child(even) { background-color: #FFFFFF; }
 .medicalField .content { max-width: 1550px; width: 100%; display: flex; flex-direction: column; align-items: center; }
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
-.medicalField .mainTitle h2, .medicalField .mainTitle p { padding-left: 4px; }
-.medicalField .mainTitle h2 { font-size: 16px; }
-.medicalField .mainTitle h1 { margin-top: 8px; font-size: 40px; font-weight: 600; }
+.medicalField .mainTitle .title { display: flex; align-items: flex-end; gap: 12px; }
+.medicalField .mainTitle h2 { font-size: 16px; order: 2; }
+.medicalField .mainTitle h1 { font-size: 40px; font-weight: 600; order: 1; }
 .medicalField .mainTitle p { margin-top: 24px; word-break: break-word; font-size: 24px; }
+.medicalField .mainTitle .alignCenter h1 { margin-top: 8px; }
 .medicalField .description { width: 100%; }
-.medicalField .description .inner { padding: 0 120px; width: 100%; }
+.medicalField .description .inner { padding: 0 80px; width: 100%; }
 .medicalField .subTitle { margin: 120px 0; display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .medicalField .subTitle h1 { font-size: 32px; }
 .medicalField .subTitle.alignCenter { margin: 100px 0 60px; flex-direction: column; text-align: center; gap: 12px; }
@@ -206,7 +207,7 @@ section.slogan { padding: 200px 0; }
 .selfDiagnosis .detail img:nth-child(2) { z-index: 2; }
 .selfDiagnosis .detail .weatherRain.active { animation: rainDrop ease 1.6s infinite; }
 .selfDiagnosis .detail .weatherThunder.active { animation: thunderDrop ease 1.6s infinite; }
-.selfDiagnosis .addition { margin: -12px 0 28px; padding: 24px; width: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.selfDiagnosis .addition { margin: -12px 0 28px; padding: 24px; width: 55%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; border-radius: 20px; text-align: center; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
 .selfDiagnosis .addition img { width: 28px; aspect-ratio: 1 / 1; }
 .selfDiagnosis .addition h1 { font-size: 22px; color: #EF6134; }
 
@@ -316,11 +317,10 @@ section.slogan { padding: 200px 0; }
 /* **************************************** *
  * 18) 진료분야-혈관질환-청맥의 원데이 치료
  * **************************************** */
-.vascularOneDayTreatment .description .inner h1 { font-size: 32px; text-align: center; }
 .vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item { filter: brightness(0.4); cursor: pointer; }
 .vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item.active { filter: unset; }
 .vascularOneDayTreatment .description .inner .method { margin-top: 24px; }
-.vascularOneDayTreatment .description .inner .method .item { position: relative; padding: 28px 52px; width: 100%; font-size: 20px; background-color: #F1F2F6; border-radius: 10px; display: none; }
+.vascularOneDayTreatment .description .inner .method .item { position: relative; padding: 28px 52px; width: 100%; font-size: 22px; background-color: #EAEBF1; border-radius: 10px; display: none; }
 .vascularOneDayTreatment .description .inner .method .item::before { content: ''; position: absolute; top: -20px; width: 40px; height: 40px; background: url("https://cheongmac.blob.core.windows.net/medical/03_vascularOneDayTreatmentTriangle.svg") no-repeat center center/cover; transform: rotate(180deg); }
 .vascularOneDayTreatment .description .inner .method .item._1::before { left: 10%; }
 .vascularOneDayTreatment .description .inner .method .item._2::before { left: 35.5%; }
@@ -330,11 +330,11 @@ section.slogan { padding: 200px 0; }
 .vascularOneDayTreatment .description .inner .method .item .line { position: relative; }
 .vascularOneDayTreatment .description .inner .method .item .line::before { content: ''; position: absolute; top: 0; left: 0; width: 1px; height: 100%; background-color: #555B62; }
 .vascularOneDayTreatment .description .inner .method .item.active { display: flex; gap: 24px; }
-.vascularOneDayTreatment .description .inner .innerContents { margin-top: 72px; padding: 0 60px 12px; }
+.vascularOneDayTreatment .description .inner .innerContents { margin-top: 72px; padding: 0 30px 12px; }
 .vascularOneDayTreatment .description .inner .innerContents .steps { margin: 54px 0; position: relative; display: flex; justify-content: space-between; }
 .vascularOneDayTreatment .description .inner .innerContents .steps::before, .vascularOneDayTreatment .description .inner .steps::after { content: ''; position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 100%; height: 2px;  }
 .vascularOneDayTreatment .description .inner .innerContents .steps::before { background-color: #FF8153; z-index: 0; }
-.vascularOneDayTreatment .description .inner .innerContents .steps .item { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; max-width: 180px; width: 100%; aspect-ratio: 1 / 1; border-radius: 180px; border: 2px solid rgba(0, 0, 0, .025); background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, 0.1); z-index: 2; filter: grayscale(100%); cursor: pointer; transition: all .3s; }
+.vascularOneDayTreatment .description .inner .innerContents .steps .item { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; max-width: 220px; width: 100%; aspect-ratio: 1 / 1; border-radius: 180px; border: 2px solid rgba(0, 0, 0, .025); background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, 0.1); z-index: 2; filter: grayscale(100%); cursor: pointer; transition: all .3s; }
 .vascularOneDayTreatment .description .inner .innerContents .steps .item .icon { margin-top: -5px; width: 42%; }
 .vascularOneDayTreatment .description .inner .innerContents .steps .item h2 { margin-top: 8px; font-size: 20px; color: #9D9D9D; }
 .vascularOneDayTreatment .description .inner .innerContents .steps .item span { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); max-width: 100px; width: 24%; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/03_vascularOneDayTreatmentStepCheck.svg") no-repeat center center/cover; opacity: 0; transition: all .3s; }
@@ -392,7 +392,6 @@ section.slogan { padding: 200px 0; }
     /* **************************************** *
      * 03) global style *1600
      * **************************************** */
-    .medicalField section:first-child { margin-top: -88px; }
     .medicalField .content { max-width: 1200px; }
     .medicalField .subTitle h1 { font-size: 27px; }
     .medicalField .subTitle.alignCenter { margin: 80px 0 52px; }
@@ -463,8 +462,7 @@ section.slogan { padding: 200px 0; }
     /* **************************************** *
      * 18) 진료분야-혈관질환-청맥의 원데이 치료 *1600
      * **************************************** */
-    .vascularOneDayTreatment .description .inner h1 { font-size: 24px; }
-    .vascularOneDayTreatment .description .inner .method .item { padding: 16px 28px; font-size: 16px; }
+    .vascularOneDayTreatment .description .inner .method .item { padding: 16px 28px; font-size: 18px; }
     .vascularOneDayTreatment .description .inner .method .item::before { width: 24px; height: 24px; }
     .vascularOneDayTreatment .description .inner .innerContents .steps { margin: 40px 0 48px; }
     .vascularOneDayTreatment .description .inner .innerContents .steps .item { max-width: 140px; }
@@ -487,7 +485,6 @@ section.slogan { padding: 200px 0; }
     .medicalField .mainTitle h2 { font-size: 14px; }
     .medicalField .mainTitle h1 { font-size: 36px; }
     .medicalField .mainTitle p { font-size: 20px; }
-    .medicalField .description .inner { padding: 0 80px; }
 
 
     /* **************************************** *
@@ -528,13 +525,14 @@ section.slogan { padding: 200px 0; }
     .medicalField .pc_layout { display: none !important; }
     .medicalField .m_layout { display: block !important; }
     .medicalField section { padding: 50px 20px; }
-    .medicalField section:first-child { margin-top: 0; }
+    .medicalField section:first-child { margin-top: -50px; }
     .medicalField .content { max-width: 768px; }
     .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
-    .medicalField .mainTitle h2, .medicalField .mainTitle p { padding-left: 0; }
+    .medicalField .mainTitle .title { flex-direction: column; align-items: center; gap: 8px; }
     .medicalField .mainTitle h2 { font-size: 14px; }
-    .medicalField .mainTitle h1 { margin-top: 6px; font-size: 28px; }
+    .medicalField .mainTitle h1 { font-size: 28px; }
     .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
+    .medicalField .mainTitle .alignCenter h1 { margin-top: 6px; }
     .medicalField .description .inner { padding: 0; }
     .medicalField .subTitle { margin: 0 0 28px 0; flex-direction: column; align-items: flex-start; }
     .medicalField .subTitle h1 { font-size: 18px; }
