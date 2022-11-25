@@ -74,7 +74,7 @@
 #fullpage .view_m { display: none; }
 #fullpage .slide { position: relative; }
 #fullpage .slide .video_slide { position: relative; display: inline-block; width: 100%; }
-#fullpage .slide .video_slide video { width: 102%; height: 100%; object-fit: cover; pointer-events: none; }
+#fullpage .slide .video_slide video { width: 102%; height: 100%; object-fit: cover; pointer-events: none; filter: brightness(0.75); }
 #fullpage .slide .outer { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 1320px; height: 67%; text-align: center; }
 #fullpage .slide .inner { position: relative; height: 100%; display: flex; flex-direction: column; }
 #fullpage .slide .subject { position: absolute; top: 0; left: 0; width: 100%; text-align: left; }
@@ -83,6 +83,7 @@
 #fullpage .slide .subject.bk .title { color: #232120; }
 #fullpage .slide .subject .hashtag li { display: inline-block; padding: 7px 13px; margin: 0 10px 10px 0; font-family: 'NanumSquare', 'Noto Sans KR', sans-serif; font-size: 20px; letter-spacing: -0.02em; border-radius: 30px; white-space: nowrap; }
 #fullpage .slide .subject .hashtag li.mb_0 { margin-bottom: 0; }
+#fullpage .slide .subject .hashtag li.wide { letter-spacing: 1px; }
 #fullpage .slide .subject.wh .hashtag li { border: 1px solid #ffffff; color: #ffffff; }
 #fullpage .slide .subject.bk .hashtag li { border: 1px solid #232120; color: #232120; }
 #fullpage .slide .subject .hashtag li.point { background-color: #F8642A; border: 1px solid #F8642A; color: #ffffff; }
@@ -229,7 +230,7 @@
 /* **************************************** *
  * 05) SLIDE 2 (무엇을)
  * **************************************** */
-#fullpage .sct2 { background: url("https://cheongmac.blob.core.windows.net/main/bg_sct2.png") no-repeat center center/cover; }
+#fullpage .sct2 { background: url("https://cheongmac.blob.core.windows.net/main/bg_sct2_test1.jpeg") no-repeat center center/cover; }
 #fullpage .sct2 .subject { position: unset; width: unset; }
 #fullpage .sct2 .subject .hashtag li { margin: 0; }
 #fullpage .sct2 .outer { display: flex; gap: 80px; }
@@ -243,6 +244,7 @@
 #fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 24px; width: 100%; height: 40%; display: flex; justify-content: space-between; align-items: center; background: linear-gradient(360deg, rgba(0, 0, 0, 0.8) 39.68%, rgba(0, 0, 0, 0) 100%); color: #FFFFFF; z-index: 1; }
 #fullpage .sct2 .inner .content .treatment .txtArea h1, #fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; top: 18%; }
 #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 24px; font-weight: bold; }
+#fullpage .sct2 .inner .content .treatment._4 .txtArea h1 { letter-spacing: 2px; }
 #fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; text-align: inherit; background: none; display: flex; align-items: center; gap: 8px; font-size: 16px; color: inherit; }
 #fullpage .sct2 .inner .content .treatment .txtArea button span { position: relative; top: -1px; display: inline-block; width: 26px; height: 13px; background: url("https://cheongmac.blob.core.windows.net/main/btn_sct2_arrowRight.svg") no-repeat center center/cover; }
 #fullpage .sct2 .inner .content .treatment:hover { box-shadow: 0 7px 14px rgba(0, 0, 0, .35); }
@@ -543,7 +545,6 @@
     #fullpage .sct2 .inner .content { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); gap: 24px; }
     #fullpage .sct2 .inner .content .treatment { border-radius: 10px; }
     #fullpage .sct2 .inner .content .treatment._1 { grid-column: unset; }
-    #fullpage .sct2 .inner .content .treatment._1 .imgArea img { object-position: 95%; }
     #fullpage .sct2 .inner .content .treatment._4 .imgArea img { object-position: left; }
     #fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 10px; height: 46%; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
     #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 15px; }
