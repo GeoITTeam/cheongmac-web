@@ -88,8 +88,8 @@
 /* PC - THEME 1 */
 #diagnosis .pc_layout .content.theme_1 .menus { width: 100%; height: 700px; }
 #diagnosis .pc_layout .content.theme_1 .menus .item { position: absolute; transform: translateX(-50%); width: 600px; height: 936px; opacity: 0; animation: zoomInUp .5s forwards; }
-#diagnosis .pc_layout .content.theme_1 .menus .item:nth-child(1) { animation-delay: 1s; left: 33%; }
-#diagnosis .pc_layout .content.theme_1 .menus .item:nth-child(2) { animation-delay: 1.25s; left: 66%; }
+#diagnosis .pc_layout .content.theme_1 .menus .item:nth-child(1) { animation-delay: 1s; left: 37%; }
+#diagnosis .pc_layout .content.theme_1 .menus .item:nth-child(2) { animation-delay: 1.25s; left: 62%; }
 #diagnosis .pc_layout .content.theme_1 .menus .item .inner { transition: all .5s; cursor: pointer; }
 #diagnosis .pc_layout .content.theme_1 .menus .item .inner:hover { transform: translateY(-10%); }
 #diagnosis .pc_layout .content.theme_1 .menus .item .inner img { position: absolute; }
@@ -153,8 +153,8 @@
 #diagnosis .pc_layout .bg.theme_2 svg.wave_3 { z-index: 3; animation-duration: 8s; }
 #diagnosis .pc_layout .bg.theme_2 svg.wave_4 { z-index: 4; animation-duration: 16s; }
 #diagnosis .pc_layout .bg.theme_2 img { position: absolute; width: 27vh; transform: translate(-50%, 0); cursor: pointer; transition: all .3s; }
-#diagnosis .pc_layout .bg.theme_2 img.thum_1 { bottom: 8%; left: 30%; z-index: 3; }
-#diagnosis .pc_layout .bg.theme_2 img.thum_2 { bottom: -2%; right: 16%; z-index: 4; }
+#diagnosis .pc_layout .bg.theme_2 img.thum_1 { bottom: 8%; left: 34%; z-index: 3; }
+#diagnosis .pc_layout .bg.theme_2 img.thum_2 { bottom: -2%; right: 29%; z-index: 4; }
 #diagnosis .pc_layout .bg.theme_2 img:hover { transform: translate(-50%, -10%); }
 #diagnosis .pc_layout .bg.theme_2 .circle_icon { position: absolute; display: inline-block; bottom: 0; opacity: 0; z-index: 2; }
 #diagnosis .pc_layout .bg.theme_2 .large { width: 112px; height: 112px; background: url("https://cheongmac.blob.core.windows.net/common/ic_diagnosis_ellipse_l.svg") no-repeat center center/cover; }
@@ -197,7 +197,6 @@
     /* PC - THEME 1 */
     #diagnosis .pc_layout .content.theme_1 .menus { height: 584px; }
     #diagnosis .pc_layout .content.theme_1 .menus .item { width: 450px; height: 702px; }
-    #diagnosis .pc_layout .content.theme_1 .menus .item:nth-child(1) { left: 20%; }
     #diagnosis .pc_layout .content.theme_1 .menus .item .inner .star_effect .type_1 { width: 18px; height: 24px; }
     #diagnosis .pc_layout .content.theme_1 .menus .item .inner .star_effect .type_2 { width: 8px; height: 7px; background: url("https://cheongmac.blob.core.windows.net/common/ic_diagnosis_star_2.svg") no-repeat center center/cover; }
     #diagnosis .pc_layout .content.theme_1 .menus .item .inner .star_effect span:nth-child(1) { top: -60px; }
