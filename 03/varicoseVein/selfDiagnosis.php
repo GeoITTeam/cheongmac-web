@@ -1,18 +1,18 @@
 <section class="selfDiagnosis">
     <div class="content">
         <div class="mainTitle">
-            <div class="titleBox alignCenter">
+            <div class="titleBox alignCenter anime_maintitle">
                 <h2>Self-Diagnosis</h2>
                 <h1>하지정맥류 자가 진단</h1>
-                <p>하지정맥류 의심 증상을 체크해 자가 진단 해보세요.</p>
             </div>
+            <p class="anime_maintitle">하지정맥류 의심 증상을 체크해 자가 진단 해보세요.</p>
         </div>
-        <div class="addition">
+        <div class="addition anime_maintitle">
             <img src="https://cheongmac.blob.core.windows.net/medical/icon_checkCircle.png" alt="icon_checkCircle">
             <h1>3가지 이상 해당되면 전문의 진료가 필요합니다.</h1>
         </div>
         <div class="description">
-            <div class="inner">
+            <div class="inner anime_maintitle">
                 <div class="detail">
                     <div class="column">
                         <button>가족중에 하지정맥류가 있다.</button>
