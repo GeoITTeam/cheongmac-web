@@ -6,12 +6,15 @@
  *
  * SUMMARY:
  * 01) init
- * 02) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
- * 03) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
- * 04) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
- * 05) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
- * 06) "공통" Q&A 체크 이벤트
- * 06) swiper slide
+ * 02) "하지정맥류 - 하지정맥류란?" 하지정맥류의 진행 부분 최초 로딩 시 모션
+ * 03) "하지정맥류 - 하지정맥류의 원인" 랜덤 이미지
+ * 04) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
+ * 05) "하지정맥류 - 하지정맥류 진단" addition 부분 최초 로딩 시 모션
+ * 06) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
+ * 07) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
+ * 08) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
+ * 09) "공통" Q&A 체크 이벤트
+ * 10) swiper slide
  */
 
 
@@ -244,7 +247,7 @@ if ( vascularOneTopExaminationSlideTab && vascularOneTopExaminationSlideWrapper 
     // swiper slide
     $(vascularOneTopExaminationSlideWrapper).append(
       `
-      <div class="swiper-slide item" onclick="medicalModalOpen('${data.modalName}', 'vascularOneTopExaminationSlide', ${index})">
+      <div class="swiper-slide item anime_img" onclick="medicalModalOpen('${data.modalName}', 'vascularOneTopExaminationSlide', ${index})">
           <img src="https://cheongmac.blob.core.windows.net/medical/${data.imgName}.png" alt="${data.imgName}" />
       </div>
       `
@@ -273,7 +276,45 @@ setTimeout(() => {
 
 
 /* **************************************** *
- * 02) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
+ * 02) "하지정맥류 - 하지정맥류란?" 하지정맥류의 진행 부분 최초 로딩 시 모션
+ * **************************************** */
+const varicoseVein = document.querySelector('.varicoseVein');
+if ( varicoseVein ) {
+window.addEventListener('scroll', () => {
+    const windowYValue = window.scrollY;
+    const damagedStepYValue = window.pageYOffset + varicoseVein.getBoundingClientRect().top;
+    if ( windowYValue > damagedStepYValue ) {
+      $('.damagedStep').addClass('active');
+    }
+  });
+}
+
+
+/* **************************************** *
+ * 03) "하지정맥류 - 하지정맥류의 원인" 랜덤 이미지
+ * **************************************** */
+/*
+0: 가족력
+1: 연령
+2: 임신
+3: 생활습관
+4: 비만
+*/
+const causeImages = $('.mainCause .item');
+const maxImagesLength = 3;
+const IMAGE_BASE_URL = "https://cheongmac.blob.core.windows.net/medical"
+
+if ( causeImages ) {
+  const causeImagesLength = causeImages.length;
+  for (let i=0; i<causeImagesLength; i++) {
+    const randomNumber = Math.floor(Math.random() * maxImagesLength);
+    $(`.mainCause .item._${i} img`).attr("src", `${IMAGE_BASE_URL}/02_cause_${i}_${randomNumber}.png`)
+  }
+}
+
+
+/* **************************************** *
+ * 04) "하지정맥류 - 하지정맥류의 원인" 모바일에서 첫 번째 아이템 left 값 부여
  * **************************************** */
 const mainCauseFirstChild = document.querySelector('.mainCause ._0');
 if ( mainCauseFirstChild && deviceWidth < 1140 ) {
@@ -283,7 +324,22 @@ if ( mainCauseFirstChild && deviceWidth < 1140 ) {
 
 
 /* **************************************** *
- * 03) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
+ * 05) "하지정맥류 - 하지정맥류 진단" addition 부분 최초 로딩 시 모션
+ * **************************************** */
+const diagnosis = document.querySelector('.diagnosis');
+if ( diagnosis ) {
+  window.addEventListener('scroll', () => {
+    const windowYValue = window.scrollY;
+    const damagedStepYValue = window.pageYOffset + diagnosis.getBoundingClientRect().top;
+    if ( windowYValue > damagedStepYValue ) {
+      $('.diagnosis .addition').addClass('active');
+    }
+  });
+}
+
+
+/* **************************************** *
+ * 06) "하지정맥류 - 하지정맥류 치료법" 탭 이벤트
  * **************************************** */
 const tabSelect = (selectedSlide, selectedIndex) => {
   // tab change
@@ -299,7 +355,7 @@ const tabSelect = (selectedSlide, selectedIndex) => {
 
 
 /* **************************************** *
- * 04) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
+ * 07) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
  * **************************************** */
 const weatherSun = document.querySelector('.weatherSun');
 const weatherCloud = document.querySelector('.weatherCloud');
@@ -392,7 +448,7 @@ if ( question ) {
 }
 
 /* **************************************** *
- * 06) "공통" Q&A 체크 이벤트
+ * 09) "공통" Q&A 체크 이벤트
  * **************************************** */
 const timeObj = document.querySelector('span.time');
 const messageArea = document.querySelector('.messageArea');
@@ -545,7 +601,7 @@ if ( qNa ) {
 
 
 /* **************************************** *
- * 05) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
+ * 08) "혈관질환 - 청맥 원데이 치료" setInterval + item hover 이벤트
  * **************************************** */
 const CYCLE_TIME = 5000;
 const isStop = false;
@@ -607,7 +663,7 @@ $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneD
 
 
 /* **************************************** *
- * 06) swiper slide
+ * 10) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
 const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');

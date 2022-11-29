@@ -24,7 +24,7 @@ $(function () {
 
     function soft_scroll() {
 
-        if (is_mobile() || is_mac_os() || is_browser_firefox()) return;
+        if ( /* is_mobile() || */ is_mac_os() || is_browser_firefox()) return;
 
         var $window = $(window);
 
@@ -85,7 +85,7 @@ $(function () {
 
     function motion_control() {
 
-        if (is_mobile()) return;
+        // if (is_mobile()) return;
 
         $('.anime_maintitle').each(function () {
             var $this = $(this);
@@ -192,7 +192,7 @@ $(function () {
     }
 
     function launch_skrollr() {
-        if (!is_mobile()) {
+        // if (!is_mobile()) {
             skr_init();
             $(window).on('load', function () {
                 // load again when img a load
@@ -200,7 +200,7 @@ $(function () {
                     skr.refresh();
                 }
             })
-        }
+        // }
     }
 
     function skr_init() {
@@ -244,8 +244,12 @@ $(function () {
 
 
     var scrollTop = window.scrollY || document.documentElement.scrollTop;
-    var animationPosition = $(".scroll_down_anime").offset().top;
-    var scrollCheck = 0;
+    const objCheck = document.querySelector('.scroll_down_anime');
+    let animationPosition = '';
+    if ( objCheck ) {
+      animationPosition = $(".scroll_down_anime").offset().top;
+    }
+    let scrollCheck = 0;
 
     $(window).scroll(function () {
         scrollCheck++;

@@ -41,8 +41,16 @@
     <?php include_once('./varicoseVein/qNa.php')?>
 </div>
 
+<script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
+<script type='text/javascript' src='<?=JS_URL?>/ScrollToPlugin.min.js'></script>
+<script type='text/javascript' src='<?=JS_URL?>/skrollr.min.js'></script>
+<script type='text/javascript' src='<?=JS_URL?>/SplitTextmin.js'></script>
+<script type='text/javascript' src='<?=JS_URL?>/sub.js'></script>
 <script type="text/javascript" src="<?=JS_URL?>/medical.js"></script>
-
+<script>
+    let anime_dura = 0;
+    let scrollPosition = 0;
+</script>
 <?php
     include_once('../footer.php');
 ?>
