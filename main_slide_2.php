@@ -55,7 +55,7 @@
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
-                    <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _3">
+                    <a href="<?= URL_MENU_03 ?>/03.php#MTS" class="treatment _3">
                         <div class="imgArea">
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_03.png" alt="bg_sct2_03" />
                         </div>
@@ -64,7 +64,7 @@
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
-                    <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _4">
+                    <a href="<?= URL_MENU_03 ?>/03.php#PICC" class="treatment _4">
                         <div class="imgArea">
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_04.png" alt="bg_sct2_04" />
                         </div>

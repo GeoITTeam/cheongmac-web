@@ -13,8 +13,8 @@
             <div class="inner">
                 <div class="pc_layout">
                     <div class="imgContents">
-                        <img onclick="medicalModalOpen('modalMayThurnerSyndrome')" src="https://cheongmac.blob.core.windows.net/medical/03_mayThurnerSyndrome.png" alt="03_mayThurnerSyndrome" />
-                        <img onclick="medicalModalOpen('modalPeripherallyInsertedCentralCatheter')" src="https://cheongmac.blob.core.windows.net/medical/03_peripherallyInsertedCentralCatheter.png" alt="03_peripherallyInsertedCentralCatheter" />
+                        <img id="MTS" onclick="medicalModalOpen('modalMayThurnerSyndrome')" src="https://cheongmac.blob.core.windows.net/medical/03_mayThurnerSyndrome.png" alt="03_mayThurnerSyndrome" />
+                        <img id="PICC" onclick="medicalModalOpen('modalPeripherallyInsertedCentralCatheter')" src="https://cheongmac.blob.core.windows.net/medical/03_peripherallyInsertedCentralCatheter.png" alt="03_peripherallyInsertedCentralCatheter" />
                         <img onclick="medicalModalOpen('modalKlippelTrenaunayWeberSyndrome')" src="https://cheongmac.blob.core.windows.net/medical/03_klippelTrenaunayWeberSyndrome.png" alt="03_klippelTrenaunayWeberSyndrome" />
                     </div>
                 </div>
