@@ -18,13 +18,13 @@
 $(function () {
     var skr;
 
-    soft_scroll();
+    // soft_scroll();
     motion_control();
     launch_skrollr();
 
     function soft_scroll() {
 
-        if ( /* is_mobile() || */ is_mac_os() || is_browser_firefox()) return;
+       if ( is_mobile() || is_mac_os() || is_browser_firefox()) return;
 
         var $window = $(window);
 
