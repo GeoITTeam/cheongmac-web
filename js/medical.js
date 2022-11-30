@@ -301,7 +301,7 @@ window.addEventListener('scroll', () => {
 4: 비만
 */
 const causeImages = $('.mainCause .item');
-const maxImagesLength = 3;
+const maxImagesLength = 5;
 const IMAGE_BASE_URL = "https://cheongmac.blob.core.windows.net/medical"
 
 if ( causeImages ) {
