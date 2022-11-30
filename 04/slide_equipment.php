@@ -175,7 +175,7 @@ include_once('modal_video.php');
                                                 선량 증가 없이 영상의 SNR을 약 4배 향상 시키는 기술을 통해 사용 시간을 단축할 수 있어 전체적인 피폭량을 줄일 수 있다.
                                             </p>
                                             <p>
-                                                테이블의 이동없이 테이블 전체를 커버할 수 있어 환자의 움직임을 최소화하며 진단할 수 있고, 화질의 최적화가 적용되어 화하여 중재적 시술에 특화되어 있다.
+                                                테이블의 이동없이 테이블 전체를 커버할 수 있어 환자의 움직임을 최소화하며 진단할 수 있고, 화질의 최적화가 적용되어 중재적 시술에 특화되어 있다.
                                             </p>
                                             <a class="txt_video video_link media_popup"
                                                onclick="video_open('<iframe src=\'<?=ST_VIDEO_URL?>/root04_1_2_mov.mp4\' title=\'YouTube video player\' frameborder=\'0\' allow=\'control; playsinline; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\' allowfullscreen></iframe>')"

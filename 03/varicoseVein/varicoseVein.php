@@ -1,8 +1,10 @@
 <section class="varicoseVein">
     <div class="content">
         <div class="mainTitle">
-            <h2>Varicose Vein Overview</h2>
-            <h1>하지정맥류란?</h1>
+            <div class="title">
+                <h2>Varicose Vein Overview</h2>
+                <h1>하지정맥류란?</h1>
+            </div>
             <p>정맥 내 판막의 손상으로 심장으로 가야 하는 혈액이 올라가지 못하고 다리에 <b>정체되거나 역류해</b> 생기는 질환</p>
         </div>
         <div class="description">

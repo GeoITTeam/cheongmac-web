@@ -74,7 +74,7 @@
 #fullpage .view_m { display: none; }
 #fullpage .slide { position: relative; }
 #fullpage .slide .video_slide { position: relative; display: inline-block; width: 100%; }
-#fullpage .slide .video_slide video { width: 102%; height: 100%; object-fit: cover; pointer-events: none; }
+#fullpage .slide .video_slide video { width: 102%; height: 100%; object-fit: cover; pointer-events: none; filter: brightness(0.75); }
 #fullpage .slide .outer { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 1320px; height: 67%; text-align: center; }
 #fullpage .slide .inner { position: relative; height: 100%; display: flex; flex-direction: column; }
 #fullpage .slide .subject { position: absolute; top: 0; left: 0; width: 100%; text-align: left; }
@@ -83,6 +83,7 @@
 #fullpage .slide .subject.bk .title { color: #232120; }
 #fullpage .slide .subject .hashtag li { display: inline-block; padding: 7px 13px; margin: 0 10px 10px 0; font-family: 'NanumSquare', 'Noto Sans KR', sans-serif; font-size: 20px; letter-spacing: -0.02em; border-radius: 30px; white-space: nowrap; }
 #fullpage .slide .subject .hashtag li.mb_0 { margin-bottom: 0; }
+#fullpage .slide .subject .hashtag li.wide { letter-spacing: 1px; }
 #fullpage .slide .subject.wh .hashtag li { border: 1px solid #ffffff; color: #ffffff; }
 #fullpage .slide .subject.bk .hashtag li { border: 1px solid #232120; color: #232120; }
 #fullpage .slide .subject .hashtag li.point { background-color: #F8642A; border: 1px solid #F8642A; color: #ffffff; }
@@ -229,27 +230,28 @@
 /* **************************************** *
  * 05) SLIDE 2 (무엇을)
  * **************************************** */
-#fullpage .sct2 { background: url("https://cheongmac.blob.core.windows.net/main/bg_sct2.png") no-repeat center center/cover; }
+#fullpage .sct2 { background: url("https://cheongmac.blob.core.windows.net/main/bg_sct2_test1.jpeg") no-repeat center center/cover; }
 #fullpage .sct2 .subject { position: unset; width: unset; }
 #fullpage .sct2 .subject .hashtag li { margin: 0; }
 #fullpage .sct2 .outer { display: flex; gap: 80px; }
 #fullpage .sct2 .outer .view_pc { display: flex; flex-direction: column; gap: 10px; }
-#fullpage .sct2 .inner { width: 100%; }
-#fullpage .sct2 .inner .content { display: flex; gap: 42px; width: 100%; height: 100%; }
-#fullpage .sct2 .inner .content .item { flex: 1; border-radius: 15px; background-color: #FFFFFF; filter: drop-shadow(5px 5px 20px rgba(0, 0, 0, .1)); overflow: hidden; transition: all .3s; }
-#fullpage .sct2 .inner .content .item { display: flex; flex-direction: column; text-align: start; color: #4E4E4E; }
-#fullpage .sct2 .inner .content .item:hover { transform: scale(1.015); }
-#fullpage .sct2 .inner .content .item img { width: 100%; height: 280px; object-fit: cover; }
-#fullpage .sct2 .inner .content .item p { font-family: "Noto Sans KR", serif; }
-#fullpage .sct2 .inner .content .item .shadow { display: none; }
-#fullpage .sct2 .inner .content .item .contentContainer { display: flex; flex-direction: column; justify-content: space-between; padding: 28px 32px 52px 32px; height: 100%; z-index: 1; }
-#fullpage .sct2 .inner .content .item .badgeTitle { display: flex; justify-content: center; align-items: center; width: 108px; height: 32px; border-radius: 50px; color: #fff; font-size: 14px; font-weight: 700; }
-#fullpage .sct2 .inner .content .item .badgeTitle._1 { background: linear-gradient(to right, #FA7D4C 0%, #FCD593 100%); }
-#fullpage .sct2 .inner .content .item .badgeTitle._2 { background: linear-gradient(to right, #5EBFC8 0%, #73DDA7 100%); }
-#fullpage .sct2 .inner .content .item .title { font-size: 32px; font-weight: 900; padding: 32px 0; }
-#fullpage .sct2 .inner .content .item .desc { font-size: 18px; line-height: 1.4; }
-#fullpage .sct2 .inner .content .item .showMore { position: relative; font-size: 16px; color: #333333; }
-#fullpage .sct2 .inner .content .item .showMore:after { content: ""; position: absolute; top: 4px; left: 82px; width: 22px; height: 12px; background:url("../../images/main/ic_arrow_right.svg") no-repeat center center/cover; }
+#fullpage .sct2 .inner { position: absolute; width: 100%; }
+#fullpage .sct2 .inner .content { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); align-items: stretch; gap: 72px; height: 100%; }
+#fullpage .sct2 .inner .content .treatment { position: relative; display: flex; align-items: flex-end; background-color: #FFFFFF; border-radius: 20px; overflow: hidden; transition: all .3s; }
+#fullpage .sct2 .inner .content .treatment._1 { grid-column: 2 / 4; }
+#fullpage .sct2 .inner .content .treatment .imgArea { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+#fullpage .sct2 .inner .content .treatment .imgArea img { transition: all .3s; width: 100%; height: 100%; object-fit: cover; }
+#fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 24px; width: 100%; height: 40%; display: flex; justify-content: space-between; align-items: center; background: linear-gradient(360deg, rgba(0, 0, 0, 0.8) 39.68%, rgba(0, 0, 0, 0) 100%); color: #FFFFFF; z-index: 1; }
+#fullpage .sct2 .inner .content .treatment .txtArea h1, #fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; top: 18%; }
+#fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 24px; font-weight: bold; }
+#fullpage .sct2 .inner .content .treatment._4 .txtArea h1 { letter-spacing: 2px; }
+#fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; text-align: inherit; background: none; display: flex; align-items: center; gap: 8px; font-size: 16px; color: inherit; }
+#fullpage .sct2 .inner .content .treatment .txtArea button span { position: relative; top: -1px; display: inline-block; width: 26px; height: 13px; background: url("https://cheongmac.blob.core.windows.net/main/btn_sct2_arrowRight.svg") no-repeat center center/cover; }
+#fullpage .sct2 .inner .content .treatment:hover { box-shadow: 0 7px 14px rgba(0, 0, 0, .35); }
+#fullpage .sct2 .inner .content .treatment:hover .imgArea img { transform: scale(1.03); }
+#fullpage .sct2 .inner .content .treatment:hover .txtArea h1 { text-shadow: 0 0 .4px #FFFFFF, 0 0 .4px #FFFFFF; }
+#fullpage .sct2 .inner .content .treatment:hover .txtArea button { color: #F8642A; font-weight: bold; }
+#fullpage .sct2 .inner .content .treatment:hover .txtArea button span { background: url("https://cheongmac.blob.core.windows.net/main/btn_sct2_arrowRightActive.svg") no-repeat center center/cover; }
 
 /* **************************************** *
  * 06) SLIDE 3 (얼마나)
@@ -419,11 +421,10 @@
     /* **************************************** *
      * 03) 메인페이지 글로벌
      * **************************************** */
-    #fullpage .slide .outer { width: 100%; padding: 0 100px; }
-    #fullpage .slide .subject { left: 100px; }
+    #fullpage .slide .outer { width: 100%; padding: 0 160px; }
+    #fullpage .slide .subject { left: 160px; }
     #fullpage .slide .subject .title { font-size: 52px; margin-bottom: 24px; }
     #fullpage .slide .subject .hashtag li { padding: 5px 12px; margin: 0 4px 8px 0; font-size: 18px; }
-
     #fullpage .slide .subject .row { gap: 4px; }
 
     /* **************************************** *
@@ -438,6 +439,10 @@
      * **************************************** */
     #fullpage .sct2 .outer .view_pc { gap: 8px; }
     #fullpage .sct2 .subject .hashtag li { margin: 0; }
+    #fullpage .sct2 .inner { width: calc(100% - 320px); }
+    #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 20px; }
+    #fullpage .sct2 .inner .content .treatment .txtArea button { font-size: 14px; }
+    #fullpage .sct2 .inner .content .treatment .txtArea button span { width: 22px; height: 11px; }
 
     /* **************************************** *
      * 06) SLIDE 3 (얼마나)
@@ -465,8 +470,8 @@
     /* **************************************** *
      * 03) 메인페이지 글로벌
      * **************************************** */
-    #fullpage .slide .outer { width: 100%; padding: 0 60px; }
-    #fullpage .slide .subject { left: 60px; }
+    #fullpage .slide .outer { width: 100%; padding: 0 100px; }
+    #fullpage .slide .subject { left: 100px; transform: scale(0.85); transform-origin: top left; }
 
     /* **************************************** *
      * 04) SLIDE 1 (청맥은)
@@ -475,6 +480,11 @@
     #fullpage .sct1 .inner .pc_slogan { font-size: 20px; }
     #fullpage .sct1 .inner .btn_list button { font-size: 20px; padding: 6px 20px; }
     #fullpage .sct1 .inner .main_title h1 { font-size: 52px; margin-bottom: 56px; }
+
+    /* **************************************** *
+     * 05) SLIDE 2 (무엇을)
+     * **************************************** */
+    #fullpage .sct2 .inner { width: calc(100% - 200px); }
 
     /* **************************************** *
      * 09) SLIDE 6 (footer)
@@ -489,7 +499,7 @@
     #fullpage .slide .outer { padding: 124px 24px 100px; width: 100%; height: 100%; display: flex; flex-direction: column; }
     #fullpage .view_pc { display: none !important; }
     #fullpage .view_m { display: block !important; }
-    #fullpage .slide .subject { position: relative; left: unset; margin-bottom: 20px; }
+    #fullpage .slide .subject { position: relative; left: unset; margin-bottom: 20px; transform: unset; }
     #fullpage .slide .subject .title { font-size: 46px; margin-bottom: 0; }
     #fullpage .slide .subject .hashtag { position: absolute; right: 0; top: 38px; text-align: right; }
     #fullpage .slide .subject .hashtag li { font-size: 17px; }
@@ -531,8 +541,15 @@
      * **************************************** */
     #fullpage .sct2 .outer { gap: unset; }
     #fullpage .sct2 .outer .view_pc { gap: 8px; }
-    #fullpage .sct2 .inner .content { flex-direction: column; gap: 24px; }
-    #fullpage .sct2 .inner .content .item { filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.1)); }
+    #fullpage .sct2 .inner { position: relative; width: 100%; }
+    #fullpage .sct2 .inner .content { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); gap: 24px; }
+    #fullpage .sct2 .inner .content .treatment { border-radius: 10px; }
+    #fullpage .sct2 .inner .content .treatment._1 { grid-column: unset; }
+    #fullpage .sct2 .inner .content .treatment._4 .imgArea img { object-position: left; }
+    #fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 10px; height: 46%; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
+    #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 15px; }
+    #fullpage .sct2 .inner .content .treatment .txtArea button { padding-left: 2px; gap: 4px; font-size: 12px; }
+    #fullpage .sct2 .inner .content .treatment .txtArea button span { width: 16px; height: 8px; }
 
     /* **************************************** *
      * 06) SLIDE 3 (얼마나)
@@ -689,10 +706,6 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list .desc { font-size: 10px; }
     #fullpage .sct1 .inner .m_slogan { padding: 0; }
     #fullpage .sct1 .inner .main_title h1 { font-size: 28px; }
-
-    /* **************************************** *
-     * 05) SLIDE 2 (무엇을)
-     * **************************************** */
 
     /* **************************************** *
      * 08) SLIDE 5 (어디서)

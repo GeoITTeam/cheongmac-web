@@ -1,14 +1,14 @@
 <section class="qNa">
     <div class="content">
         <div class="mainTitle">
-            <div class="titleBox">
-                <h2>Q&A</h2>
-                <h1>자주하는 질문 TOP5</h1>
+            <div class="titleBox alignCenter anime_maintitle">
+                <h2>Q & A</h2>
+                <h1>자주하는 질문 TOP 5</h1>
             </div>
-            <p>하지정맥류와 관련해 궁금하고 걱정되는 고민들</p>
+            <p class="anime_maintitle">하지정맥류와 관련해 궁금하고 걱정되는 고민들</p>
         </div>
     </div>
-    <div class="detail">
+    <div class="detail anime_maintitle">
         <div class="description">
             <div class="content">
                 <div class="column">

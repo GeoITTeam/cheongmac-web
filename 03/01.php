@@ -42,9 +42,6 @@ include_once('../head.php');
 </div>
 <div class="info_back_bg"></div>
 <script>
-    location.replace('./02.php');
-
-
     $(window).resize(function () {
         location.reload();
     });
