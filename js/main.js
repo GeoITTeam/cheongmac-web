@@ -114,7 +114,12 @@ function initialization_m() {
             if ( index.index === 2 ) { // 얼마나 개별
                 $(".sct3 .inner").addClass("active");
             }
-        }
+        },
+      afterRender: function () {
+        const urlParams = document.location.href;
+        const directRoutingMenu = decodeURI(urlParams.split('#')[1]);
+        fullpage_api.moveTo(1, directRoutingMenu);
+      }
     });
 
     m_content_append();
