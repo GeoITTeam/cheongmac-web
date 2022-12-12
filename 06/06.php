@@ -954,36 +954,63 @@ $para_val = $_GET['category'];
                                 <div class="list_table">
                                     <table>
                                         <colgroup>
-                                            <col style="width:15%">
-                                            <col style="width:60%">
-                                            <col style="width:15%">
-                                            <col style="width:20%">
-                                            <col style="width:20%">
+                                            <col style="width:12%"> <!-- 분류 -->
+                                            <col style="width:12%"> <!-- 코드 -->
+                                            <col style="width:26%"> <!-- 명칭 -->
+                                            <col style="width:13%"> <!-- 진료비용 -->
+                                            <col style="width:24%"> <!-- 특이사항 -->
+                                            <col style="width:13%"> <!-- 최종변경일 -->
                                         </colgroup>
                                         <tbody>
                                         <tr>
+                                            <th rowspan="2">분류</th>
                                             <th colspan="2">항목</th>
-                                            <th rowspan="1">진료비용 등<br>(단위:원)</th>
+                                            <th rowspan="2">진료비용 등<br>(단위:원)</th>
                                             <th rowspan="2">특이사항</th>
                                             <th rowspan="2">최종변경일</th>
                                         </tr>
                                         <tr>
                                             <th>코드</th>
                                             <th>명칭</th>
-                                            <th>비용</th>
                                         </tr>
                                         <tr>
+                                            <td>건강검진</td>
+                                            <td>-</td>
+                                            <td>청 검진</td>
+                                            <td>650,000</td>
+                                            <td>두부 제외 전신 혈관CT</td>
+                                            <td>2022.05.10</td>
+                                        </tr>
+                                        <tr>
+                                            <td>건강검진</td>
+                                            <td>-</td>
+                                            <td>맥 검진</td>
+                                            <td>800,000</td>
+                                            <td>두부 포함 전신 혈관CT</td>
+                                            <td>2022.05.10</td>
+                                        </tr>
+                                        <tr>
+                                            <td>건강검진</td>
+                                            <td>-</td>
+                                            <td>청맥검진</td>
+                                            <td>1,200,000</td>
+                                            <td>청검진 + 맥검진 + 초음파</td>
+                                            <td>2022.05.10</td>
+                                        </tr>
+                                        <tr>
+                                            <td>식  대</td>
                                             <td>-</td>
                                             <td>보호자식</td>
                                             <td>6,000</td>
-                                            <td></td>
+                                            <td>-</td>
                                             <td>2019.07.01</td>
                                         </tr>
                                         <tr>
+                                            <td>식  대</td>
                                             <td>-</td>
-                                            <td>공기밥</td>
+                                            <td>공 기 밥</td>
                                             <td>1,000</td>
-                                            <td></td>
+                                            <td>-</td>
                                             <td>2018.04.03</td>
                                         </tr>
                                         </tbody>
