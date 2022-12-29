@@ -13,20 +13,59 @@ include_once('../page_chk.php');
             <div class="item full_width align_left">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
-                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_10.png">
+                        <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_11.png">
+<!--                        <img class="anime_img" src="--><?//=ST_CONTENTS_URL?><!--/page_1_4_10.png">-->
                     </div>
                 </div>
                 <div class="content now">
                     <h1 class="txt-ani"><span class="point">2022</span></h1>
                     <ul>
+                        <div class="month">11월</div>
+                        <div class="list">
+                            <li>43회 대한정맥학회 추계학술대회 발표 및 우수상 수상 :
+                                새로운 만성정맥부전증 등급(Corona Phlebectatica)의 임상적 중요성</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">10월</div>
+                        <div class="list">
+                            <li>하지정맥류 수술 4만례 달성</li>
+                            <li>ASVS 아시아혈관외과학회(Taiwan) 발표</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">09월</div>
+                        <div class="list">
+                            <li>UIP 세계정맥학회 연합학술대회(Turkiye) 발표</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">07월</div>
+                        <div class="list">
+                            <li>'착한 청맥 착한 걸음' 캠페인 기부 물품 부산진구청 전달</li>
+                            <li>L.A.S.T 수술 3천례 달성</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">05월</div>
+                        <div class="list">
+                            <li>12주년 기념 '착한 청맥 착한 걸음' 기부 캠페인 전개</li>
+                            <li>하이클래스 아너소사이어티 부산 6호 가입</li>
+                        </div>
+                    </ul>
+                    <ul>
                         <div class="month">04월</div>
                         <div class="list">
-                            <li>75회 혈관외과 학회 라이브 수술
-                                '클라리베인 치료의 실체'</li>
-                            <li>75회 혈관외과 학회 발표
-                                '하지정맥류 베나실 수술 후 알레르기 반응'</li>
-                            <li>42회 대한정맥학회 발표 ' LAST 치료의 유용성'</li>
-                            <li>42회 대한정맥학회 '패널' 참여</li>
+                            <li>인물지식가이드저널 '위클리피플' 박용범 원장님 선정</li>
+                            <li>개원 12주년</li>
+                            <li>75차 대한혈관외과학회 춘계학술대회 라이브 수술 및 발표</li>
+                            <li>42회 대한정맥학회 춘계학술대회 발표 및 패널 참여</li>
+                        </div>
+                    </ul>
+                    <ul>
+                        <div class="month">01월</div>
+                        <div class="list">
+                            <li>클라우드 전자의무기록(EMR) 도입</li>
                         </div>
                     </ul>
                 </div>
@@ -45,7 +84,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2021 -->
-            <div class="item align_left mt-120">
+            <div class="item align_left mt-180">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_9.png">
@@ -92,7 +131,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2020 -->
-            <div class="item mt-800">
+            <div class="item mt-720">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_8.png">
@@ -164,7 +203,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2018 -->
-            <div class="item mt-1200">
+            <div class="item mt-1080">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_6.png">
@@ -190,10 +229,10 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 더미 -->
-            <div class="item">
+            <div class="item dummy">
             </div>
             <!-- 2015 -->
-            <div class="item mt-520">
+            <div class="item mt-340">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_5.png">
@@ -237,7 +276,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 더미 -->
-            <div class="item">
+            <div class="item dummy">
             </div>
             <!-- 2012 -->
             <div class="item align_left">
@@ -257,7 +296,7 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 2011 -->
-            <div class="item mt-1200">
+            <div class="item mt-1080">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_2.png">
@@ -275,10 +314,10 @@ include_once('../page_chk.php');
                 </div>
             </div>
             <!-- 더미 -->
-            <div class="item">
+            <div class="item dummy">
             </div>
             <!-- 2010 -->
-            <div class="item mb_0 mt-600">
+            <div class="item mb_0 mt-520">
                 <div class="anime_img_wrap">
                     <div class="anime_img_container align_right">
                         <img class="anime_img" src="<?=ST_CONTENTS_URL?>/page_1_4_1.png">
