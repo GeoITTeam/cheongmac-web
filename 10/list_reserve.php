@@ -92,11 +92,13 @@ include_once('module_reserve.php');
                                                 <p>비용 문의</p>
                                             </div>
                                         </li>
+                                        <!--
                                         <li>
                                             <div class="option type1 value4">
                                                 <p>진료 문의</p>
                                             </div>
                                         </li>
+                                        -->
                                     </ul>
                                 </div>
                                 <div class="select_arrow"></div>
@@ -131,6 +133,12 @@ include_once('module_reserve.php');
                                               class="counsel_content" name="post_content"
                                               placeholder="내용(첨부파일은 최대 3개까지 가능)"></textarea>
                             </div>
+                            <a id="exception_telephone" href='tel:051-804-1119'>
+                                <div class="full call">
+                                    <h3>진료 예약은 유선으로 문의바랍니다.</h3>
+                                    <span><img src="https://cheongmac.blob.core.windows.net/btn/btn_telephone.svg" alt="btn_telephone"></span>
+                                </div>
+                            </a>
                             <div class="full">
                                 <div class="m_filebox">
                                     <label for="m_process_input_file_multiple">파일찾기</label>
@@ -173,11 +181,13 @@ include_once('module_reserve.php');
                                                 <p>비용 문의</p>
                                             </div>
                                         </li>
+                                        <!--
                                         <li>
                                             <div id="m_selectbox_select_ul_value4" class="m_selectbox_select_ul_value">
                                                 <p>진료 문의</p>
                                             </div>
                                         </li>
+                                        -->
                                     </ul>
                                 </div>
                                 <div class="m_selectbox_arrow"></div>

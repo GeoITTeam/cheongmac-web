@@ -742,6 +742,14 @@ body{
         align-content: flex-start;
         justify-content: flex-start;
     }
+    /* S -- 2022.12.29 진료 문의 제거하면서 추가 */
+    #counseling #exception_telephone { display: inline-block; width: 100%; }
+    #counseling #exception_telephone .full { margin: 0; padding: 0; height: unset !important; }
+    #counseling #exception_telephone .call { display: flex; flex-direction: row !important; justify-content: space-between; align-items: center; background-color: #F3f3f3; border: 1px solid #EEEEEE; border-radius: 4px; }
+    #counseling #exception_telephone .call h3 { padding-left: 12px; font-size: 13px; color: #F64F19; font-weight: bold; }
+    #counseling #exception_telephone .call span { display: inline-flex; justify-content: center; align-items: center; width: 36px; height: 36px; background-color: #2A3760; border-radius: 4px; }
+    #counseling #exception_telephone .call span img { position: relative; top: -0.5px; right: -0.5px; width: 16px; aspect-ratio: 1 / 1; }
+    /* E -- 2022.12.29 진료 문의 제거하면서 추가 */
     #counseling .full{
         width: 100%;
         margin-bottom: 4px;
@@ -2467,6 +2475,10 @@ body{
     padding: 10px;
     border-radius: 4px;
     resize: none;
+}
+#reserve_write_modal_wrap textarea::placeholder {
+    color: #F47128;
+    font-weight: normal;
 }
 #reserve_write_modal_wrap textarea::-webkit-scrollbar { display: none;}
 #reserve_write_modal_wrap .full:nth-child(4) label{

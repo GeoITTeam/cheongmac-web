@@ -94,12 +94,14 @@
                                                     <p>비용 문의</p>
                                                 </div>
                                             </li>
+                                            <!--
                                             <li>
                                                 <div class="option type1 value4">
                                                     <div class="icon"></div>
                                                     <p>진료 문의</p>
                                                 </div>
                                             </li>
+                                            -->
                                         </ul>
                                     </div>
                                     <div class="select_arrow"></div>
@@ -116,7 +118,7 @@
                             <span style="font-size: 16px; color:#F47128">(첨부파일은 최대 3개)</span>
                             <div class="content_miniwrap">
                                 <textarea rows="3" id="counselPC_content"
-                                          class="counselPC_content" name="counselPC_content" placeholder=""></textarea>
+                                          class="counselPC_content" name="counselPC_content" placeholder="진료 예약은 유선으로 문의바랍니다.&#13;&#10;tel) 051-804-1119"></textarea>
                             </div>
                             <div class="filebox">
                                 <label for="process_input_file_multiple">파일첨부</label>
