@@ -128,9 +128,11 @@
 .history_wrap .history_container .item.full_width .img_body { text-align: center }
 /*.history_wrap .history_container .item.full_width img { width: 100%; }*/
 .history_wrap .history_container .item.mt-120 { margin-top: -120px; }
+.history_wrap .history_container .item.mt-180 { margin-top: -180px; }
 .history_wrap .history_container .item.mt-260 { margin-top: -260px; }
 .history_wrap .history_container .item.mt-340 { margin-top: -340px; }
 .history_wrap .history_container .item.mt-400 { margin-top: -400px; }
+.history_wrap .history_container .item.mt-420 { margin-top: -420px; }
 .history_wrap .history_container .item.mt-480 { margin-top: -480px; }
 .history_wrap .history_container .item.mt-520 { margin-top: -520px; }
 .history_wrap .history_container .item.mt-600 { margin-top: -600px; }
@@ -138,6 +140,7 @@
 .history_wrap .history_container .item.mt-720 { margin-top: -720px; }
 .history_wrap .history_container .item.mt-800 { margin-top: -800px; }
 .history_wrap .history_container .item.mt-980 { margin-top: -980px; }
+.history_wrap .history_container .item.mt-1080 { margin-top: -1080px; }
 .history_wrap .history_container .item.mt-1200 { margin-top: -1200px; }
 .history_wrap .history_container .item .content.custom_width{ margin-left: 72%;}
 @media screen and (max-width: 1560px){
@@ -850,13 +853,12 @@
     /* 청맥연혁 */
     .history_wrap { padding: 0 28px; text-align: left; }
     .history_wrap .history_container .layout { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; }
-    .history_wrap .history_container .item { width: 100%; }
-    .history_wrap .history_container .item { margin-bottom: 80px; }
+    .history_wrap .history_container .item { margin-bottom: 64px; width: 100%; }
     .history_wrap .history_container .item.comingSoon { display: none; }
     .history_wrap .history_container .item .content.custom_width{ margin-left: 12px;}
-    .history_wrap .history_container .item.mt-120, .history_wrap .history_container .item.mt-260, .history_wrap .history_container .item.mt-340, .history_wrap .history_container .item.mt-400, .history_wrap .history_container .item.mt-480, .history_wrap .history_container .item.mt-520, .history_wrap .history_container .item.mt-600, .history_wrap .history_container .item.mt-640, .history_wrap .history_container .item.mt-720, .history_wrap .history_container .item.mt-800, .history_wrap .history_container .item.mt-980, .history_wrap .history_container .item.mt-1200 { margin-top: 0; }
-    .history_wrap .history_container .item.full_width { margin-left: 0; width: 100%; }
-    .history_wrap .history_container .item.full_width .content { margin-left: 0; }
+    .history_wrap .history_container .item.mt-120, .history_wrap .history_container .item.mt-180, .history_wrap .history_container .item.mt-260, .history_wrap .history_container .item.mt-340, .history_wrap .history_container .item.mt-400, .history_wrap .history_container .item.mt-420, .history_wrap .history_container .item.mt-480, .history_wrap .history_container .item.mt-520, .history_wrap .history_container .item.mt-600, .history_wrap .history_container .item.mt-640, .history_wrap .history_container .item.mt-720, .history_wrap .history_container .item.mt-800, .history_wrap .history_container .item.mt-1080, .history_wrap .history_container .item.mt-980, .history_wrap .history_container .item.mt-1200 { margin-top: 0; }
+    .history_wrap .history_container .item.full_width { margin: 0; margin-bottom: 40px; width: 100%; }
+    .history_wrap .history_container .item.full_width .content { margin-left: 12px; }
     .history_wrap .history_container .item .content h1, .history_wrap .history_container .item .content.now h1 { font-size: 44px; }
     .history_wrap .history_container .item .content, .history_wrap .history_container .item .content.now { margin-top: -40px; width: 100%; }
     .history_wrap .history_container .item .content h1 span.point::after, .history_wrap .history_container .item .content.now h1 span::after { right: -40px; top: 20px; width: 30px; height: 27px; }
@@ -867,6 +869,7 @@
     .history_wrap .history_container .item .content ul.mt40 { margin-top: 30px; }
     .history_wrap .history_container .item .content ul .list { top: 2px; }
     .history_wrap .history_container .item .content ul .list .excellent:after { top: 2px; right: -22px; width: 20px; height: 21px; }
+    .history_wrap .history_container .item.dummy { display: none; }
     .history_ending { margin-top: -6%; }
 
 
