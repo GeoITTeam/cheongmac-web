@@ -22,21 +22,21 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">11월</div>
                         <div class="list">
-                            <li>43회 대한정맥학회 추계학술대회 발표 및 우수상 수상 :
-                                새로운 만성정맥부전증 등급(Corona Phlebectatica)의 임상적 중요성</li>
+                            <li>43회 대한정맥학회 추계학술대회 발표 및 우수상 수상
+                                : 새로운 만성정맥부전증 등급(Corona Phlebectatica)의 임상적 중요성</li>
                         </div>
                     </ul>
                     <ul>
                         <div class="month">10월</div>
                         <div class="list">
-                            <li>하지정맥류 수술 4만례 달성</li>
+                            <li class="point"><span class="excellent">하지정맥류 수술 4만례 달성</span></li>
                             <li>ASVS 아시아혈관외과학회(Taiwan) 발표</li>
                         </div>
                     </ul>
                     <ul>
                         <div class="month">09월</div>
                         <div class="list">
-                            <li>UIP 세계정맥학회 연합학술대회(Turkiye) 발표</li>
+                            <li class="point">UIP 세계정맥학회 연합학술대회(Turkiye) 2건 발표</li>
                         </div>
                     </ul>
                     <ul>
@@ -56,8 +56,8 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">04월</div>
                         <div class="list">
-                            <li>인물지식가이드저널 '위클리피플' 박용범 원장님 선정</li>
-                            <li>개원 12주년</li>
+                            <li class="point">인물지식가이드저널 '위클리피플' 박용범 원장님 선정</li>
+                            <li class="point">개원 12주년</li>
                             <li>75차 대한혈관외과학회 춘계학술대회 라이브 수술 및 발표</li>
                             <li>42회 대한정맥학회 춘계학술대회 발표 및 패널 참여</li>
                         </div>
@@ -65,7 +65,8 @@ include_once('../page_chk.php');
                     <ul>
                         <div class="month">01월</div>
                         <div class="list">
-                            <li>클라우드 전자의무기록(EMR) 도입</li>
+                            <li class="point">클라우드 EMR(전자의무기록) 엣지앤넥스트 도입
+                                : 상급종합병원 수준의 의료전자기술 솔루션 구축</li>
                         </div>
                     </ul>
                 </div>
