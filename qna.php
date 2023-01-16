@@ -58,7 +58,7 @@
         .modalWrapper.on .modalCardInner { animation: modalCardInnerFlipInUp .8s cubic-bezier(.12, .08, .18, 1) forwards; animation-delay: 1.4s; }
         .modalCardInner, .modalCard.front, .modalCard.back { width: 100%; aspect-ratio: 1 / 1; }
         .modalCardInner { transition: 0.6s; transform-style: preserve-3d; }
-        .modalCard.front, .modalCard.back { backface-visibility: hidden; position: absolute; top: 0; left: 0; }
+        .modalCard.front, .modalCard.back { backface-visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
         .modalCard.front { background-color: #FFFFFF; z-index: 2; }
         .modalCard.back { transform: rotateY(180deg); display: flex; flex-direction: column; font-family: "Pretendard", sans-serif; color: #000000; }
         .modalCard { padding: 3.2rem; position: absolute; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: center; background-color: #FFFFFF; border-radius: 2rem; }
@@ -98,7 +98,7 @@
 </div>
 
 <script>
-    const datas = [
+    const qNaDatas = [
         {
             id: 0,
             nickname: "kja",
@@ -106,7 +106,7 @@
         },
         {
             id: 1,
-            nanicknameme: "victor_oh",
+            nickname: "victor_oh",
             question: "병원 두 군데를 가보니 한곳은 발거술이 최고라하고 한 곳은 레이저를 추천하더라고요. 헷갈리네요."
         },
         {
@@ -212,15 +212,15 @@
         const selectedCard = document.querySelector('._' + selectedId);
         if ( selectedCard ) {
             $('#selectedCardNumber').text(selectedId + 1);
-            $('#selectedCardNickname').text(datas[selectedId].nickname);
-            $('#selectedCardQuestion').text(datas[selectedId].question);
+            $('#selectedCardNickname').text(qNaDatas[selectedId].nickname);
+            $('#selectedCardQuestion').text(qNaDatas[selectedId].question);
 
             selectedCard.classList.add('disabled');
             selectedCard.removeAttribute('onclick');
         }
     }
 
-    datas.forEach((data) => {
+    qNaDatas.forEach((data) => {
             const div = document.createElement('div');
             div.setAttribute('class', `card _${data.id}`);
             div.setAttribute('onclick', `cardSelect(${data.id})`);
