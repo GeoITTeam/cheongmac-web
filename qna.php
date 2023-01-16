@@ -275,7 +275,6 @@
             commentProfile.style.backgroundColor = qNaDatas[selectedId].bgColor;
 
             selectedCard.classList.add('disabled');
-            selectedCard.removeAttribute('onclick');
         }
     }
 
