@@ -48,25 +48,25 @@
          * 04) modal
          * **************************************** */
         @keyframes jackInTheBox { 0% { transform: scale(.1) rotate(30deg); transform-origin: center bottom; } 50% { transform: rotate(-10deg); } 70% { transform: rotate(3deg); } to { transform: scale(1); } }
-        @keyframes modalCardOuterScaleInUp { 0% { transform: translateY(100%); } 100% { transform: translateY(0); } }
-        @keyframes modalCardInnerFlipInUp { 0% { transform: rotateY(0); } 100% { transform: rotateY(180deg); } }
+        /*@keyframes modalCardOuterScaleInUp { 0% { transform: translateY(100%); } 100% { transform: translateY(0); } }*/
+        /*@keyframes modalCardInnerFlipInUp { 0% { transform: rotateY(0); } 100% { transform: rotateY(180deg); } }*/
         .modalWrapper { position: fixed; top: 0; left: 0; width: 100%; height: 100dvh; background-color: rgba(0, 0, 0, .4); z-index: -1; transition: background-color .8s; }
         .modalWrapper.on { z-index: 100; }
         .modalContainer { position: relative; width: 100%; height: 100%; display: flex; justify-content: center; }
         .modalCardOuter { width: 40%; height: 100%; border-radius: 2rem; display: flex; align-items: center; }
         .modalWrapper.on .modalCardOuter { animation: jackInTheBox 1.2s cubic-bezier(.12, .08, .18, 1) forwards; }
-        .modalWrapper.on .modalCardInner { animation: modalCardInnerFlipInUp .8s cubic-bezier(.12, .08, .18, 1) forwards; animation-delay: 1.4s; }
+        /*.modalWrapper.on .modalCardInner { animation: modalCardInnerFlipInUp .8s cubic-bezier(.12, .08, .18, 1) forwards; animation-delay: 1.4s; }*/
         .modalCardInner, .modalCard.front, .modalCard.back { width: 100%; aspect-ratio: 1 / 1; }
         .modalCardInner { transition: 0.6s; transform-style: preserve-3d; }
         .modalCard.front, .modalCard.back { backface-visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
         .modalCard.front { background-color: #FFFFFF; z-index: 2; }
-        .modalCard.back { transform: rotateY(180deg); display: flex; flex-direction: column; font-family: "Pretendard", sans-serif; color: #000000; }
+        .modalCard.back { display: flex; flex-direction: column; font-family: "Pretendard", sans-serif; color: #000000; }
         .modalCard { padding: 3.2rem; position: absolute; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: center; background-color: #FFFFFF; border-radius: 2rem; }
         .modalCard.front { display: flex; flex-direction: column; justify-content: center; }
         .modalCard.front img { position: absolute; width: 24%; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.15; }
         .modalCard.front h1 { position: relative; z-index: 1; font-size: 4rem; }
         .modalCard.back .modalTitle { font-size: 1.8rem; font-family: inherit; color: inherit; }
-        .modalCard.back .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 2.3rem; font-family: inherit; line-height: 140%; font-weight: bold; word-break: break-all; white-space: pre-line; color: inherit; }
+        .modalCard.back .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 2.3rem; font-family: inherit; line-height: 140%; font-weight: bold; word-break: keep-all; white-space: pre-line; color: inherit; }
         .modalCard.back .modalLogo { width: 3.2rem; }
     </style>
 </head>
@@ -83,10 +83,6 @@
         <div class="modalContainer">
             <div class="modalCardOuter" ontouchstart="this.classList.toggle('hover');">
                 <div class="modalCardInner">
-                    <div class="modalCard front">
-                        <img class="modalLogo" src="https://cheongmac.blob.core.windows.net/temp/logo_symbol.svg" alt="logo_symbol" />
-                        <h1 id="selectedCardNumber"></h1>
-                    </div>
                     <div class="modalCard back">
                         <h1 id="selectedCardNickname" class="modalTitle"></h1>
                         <p id="selectedCardQuestion" class="modalContent"></p>
@@ -211,7 +207,6 @@
 
         const selectedCard = document.querySelector('._' + selectedId);
         if ( selectedCard ) {
-            $('#selectedCardNumber').text(selectedId + 1);
             $('#selectedCardNickname').text(qNaDatas[selectedId].nickname);
             $('#selectedCardQuestion').text(qNaDatas[selectedId].question);
 
@@ -243,7 +238,6 @@
         // modal off
         modalWrapper.classList.remove('on');
 
-        $('#selectedCardNumber').text();
         $('#selectedCardNickname').text();
         $('#selectedCardQuestion').text();
     }
