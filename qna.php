@@ -214,18 +214,12 @@
         modalWrapper.classList.add('on');
 
         const selectedCard = document.querySelector('._' + selectedId);
-        alert("selectedCard 1");
         if ( selectedCard ) {
-            alert("있다");
             selectedCardNumber.innerText = selectedId + 1;
-            alert('1 O');
             selectedCardNickname.innerText = qNaDatas[selectedId].nickname;
-            alert('2 O');
             selectedCardQuestion.innerText = qNaDatas[selectedId].question;
-            alert('3 O');
             selectedCard.classList.add('disabled');
             selectedCard.removeAttribute('onclick');
-            alert("다 끝");
         }
     }
 
