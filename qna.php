@@ -33,7 +33,7 @@
         /* **************************************** *
          * 03) content
          * **************************************** */
-        .wrapper { width: 100%; height: 100vh; background-color: #FFFFFF; }
+        .wrapper { width: 100%; height: 100dvh; background-color: #FFFFFF; }
         .container { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; }
         .title { padding: 6vh 0; width: 100%; display: flex; flex-direction: column; text-align: center; gap: 1.6rem; }
         .title h2 { font-size: 3rem; font-weight: 500; }
@@ -50,7 +50,7 @@
         @keyframes jackInTheBox { 0% { transform: scale(.1) rotate(30deg); transform-origin: center bottom; } 50% { transform: rotate(-10deg); } 70% { transform: rotate(3deg); } to { transform: scale(1); } }
         @keyframes modalCardOuterScaleInUp { 0% { transform: translateY(100%); } 100% { transform: translateY(0); } }
         @keyframes modalCardInnerFlipInUp { 0% { transform: rotateY(0); } 100% { transform: rotateY(180deg); } }
-        .modalWrapper { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background-color: rgba(0, 0, 0, .4); z-index: -1; transition: background-color .8s; }
+        .modalWrapper { position: fixed; top: 0; left: 0; width: 100%; height: 100dvh; background-color: rgba(0, 0, 0, .4); z-index: -1; transition: background-color .8s; }
         .modalWrapper.on { z-index: 100; }
         .modalContainer { position: relative; width: 100%; height: 100%; display: flex; justify-content: center; }
         .modalCardOuter { width: 40%; height: 100%; border-radius: 2rem; display: flex; align-items: center; }
@@ -60,13 +60,13 @@
         .modalCardInner { transition: 0.6s; transform-style: preserve-3d; }
         .modalCard.front, .modalCard.back { backface-visibility: hidden; position: absolute; top: 0; left: 0; }
         .modalCard.front { background-color: #FFFFFF; z-index: 2; }
-        .modalCard.back { transform: rotateY(180deg); display: flex; flex-direction: column; font-family: "Pretendard", sans-serif; }
+        .modalCard.back { transform: rotateY(180deg); display: flex; flex-direction: column; font-family: "Pretendard", sans-serif; color: #000000; }
         .modalCard { padding: 3.2rem; position: absolute; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: center; background-color: #FFFFFF; border-radius: 2rem; }
         .modalCard.front { display: flex; flex-direction: column; justify-content: center; }
         .modalCard.front img { position: absolute; width: 24%; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.15; }
         .modalCard.front h1 { position: relative; z-index: 1; font-size: 4rem; }
-        .modalCard.back .modalTitle { font-size: 1.8rem; font-family: inherit; }
-        .modalCard.back .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 2.3rem; font-family: inherit; line-height: 140%; font-weight: bold; word-break: break-all; white-space: pre-line; }
+        .modalCard.back .modalTitle { font-size: 1.8rem; font-family: inherit; color: inherit; }
+        .modalCard.back .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 2.3rem; font-family: inherit; line-height: 140%; font-weight: bold; word-break: break-all; white-space: pre-line; color: inherit; }
         .modalCard.back .modalLogo { width: 3.2rem; }
     </style>
 </head>
@@ -75,7 +75,7 @@
     <div class="container">
         <div class="title">
             <h2>[혈관구조대 댓글 읽기]</h2>
-            <h1>궁금하면 다 물어보세요!</h1>
+            <h1 onclick="fullscreenOn()">궁금하면 다 물어보세요!</h1>
         </div>
         <div class="cards"></div>
     </div>
@@ -252,6 +252,10 @@
         if ( target === modalWrapper || target === modalContainer ) {
             modalClose();
         }
+    }
+
+    const fullscreenOn = () => {
+        document.documentElement.requestFullscreen();
     }
 </script>
 </body>
