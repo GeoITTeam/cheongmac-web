@@ -53,7 +53,7 @@
         .modalWrapper { position: fixed; top: 0; left: 0; width: 100%; height: 100dvh; background-color: rgba(0, 0, 0, .4); z-index: -1; transition: background-color .8s; }
         .modalWrapper.on { z-index: 100; }
         .modalContainer { position: relative; width: 100%; height: 100%; display: flex; justify-content: center; }
-        .modalCardOuter { width: 40%; height: 100%; border-radius: 2rem; display: flex; align-items: center; }
+        .modalCardOuter { width: 46%; height: 100%; border-radius: 2rem; display: flex; align-items: center; }
         .modalWrapper.on .modalCardOuter { animation: jackInTheBox 1.2s cubic-bezier(.12, .08, .18, 1) forwards; }
         .modalWrapper.on .modalCardInner { animation: modalCardInnerFlipInUp .8s cubic-bezier(.12, .08, .18, 1) forwards; animation-delay: 1.4s; }
         .modalCardInner, .modalCard.front, .modalCard.back { width: 100%; aspect-ratio: 1 / 1; }
