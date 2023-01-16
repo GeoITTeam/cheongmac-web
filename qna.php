@@ -252,11 +252,14 @@
     const modalCardOuter = document.querySelector('.modalCardOuter');
     const modalContainer = document.querySelector('.modalContainer');
     const modalContent = document.querySelector('.modalContent');
+    const modalCardBack = document.querySelector('.modalCard.back');
+    const modalComment = document.querySelector('.comment');
 
     const selectedCardNumber = document.querySelector('#selectedCardNumber');
     const selectedCardNickname = document.querySelector('#selectedCardNickname');
     const selectedCardQuestion = document.querySelector('#selectedCardQuestion');
 
+    let isFirst = true;
 
     // 댓글창
     const commentProfile = document.querySelector('.commentProfile');
@@ -267,6 +270,19 @@
 
         const selectedCard = document.querySelector('._' + selectedId);
         if ( selectedCard ) {
+
+            if ( isFirst ) {
+                selectedCardNumber.innerText = selectedId + 1;
+                selectedCardNickname.innerText = "혈관구조대";
+                selectedCardQuestion.innerText = "질문에 대한 답변을 부탁드려요 ❤️";
+
+                commentProfile.innerText = "혈관";
+                commentProfile.style.backgroundColor = qNaDatas[selectedId].bgColor;
+
+                isFirst = false;
+                return;
+            }
+
             selectedCardNumber.innerText = selectedId + 1;
             selectedCardNickname.innerText = qNaDatas[selectedId].nickname;
             selectedCardQuestion.innerText = qNaDatas[selectedId].question;
@@ -307,7 +323,8 @@
     }
 
     window.onclick = ( { target } ) => {
-        if ( target === modalWrapper || target === modalContainer || target === modalCardOuter || target === modalContent ) {
+        console.log(target);
+        if ( target === modalWrapper || target === modalContainer || target === modalCardOuter || target === modalContent || target === modalCardBack ) {
             modalClose();
         }
     }
