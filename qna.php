@@ -65,6 +65,7 @@
         .modalCard.front h1 { position: relative; z-index: 1; font-size: 8rem; }
         .modalCard.back { transform: rotateY(180deg); }
         .modalCard.back .comment { display: flex; gap: 1.6rem; font-family: "Pretendard", sans-serif; }
+        .modalCard.back .comment.isFirst { transform: scale(1.5); }
         .modalCard.back .commentProfile { width: 52px; height: 52px; border-radius: 40px; display: flex; justify-content: center; align-items: center; font-family: inherit; font-size: 2.4rem; color: #FFFFFF; }
         .modalCard.back .commentDetail { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; font-family: inherit; }
         .modalCard.back .commentDetail .modalTitle { font-family: inherit; font-size: 3rem; font-weight: 300; }
@@ -89,7 +90,7 @@
                         <h1 id="selectedCardNumber"></h1>
                     </div>
                     <div class="modalCard back">
-                        <div class="comment">
+                        <div class="comment isFirst">
                             <h2 class="commentProfile"></h2>
                             <div class="commentDetail">
                                 <h1 id="selectedCardNickname" class="modalTitle"></h1>
@@ -276,8 +277,8 @@
                 selectedCardNickname.innerText = "혈관구조대";
                 selectedCardQuestion.innerText = "질문에 대한 답변을 부탁드려요 ❤️";
 
-                commentProfile.innerText = "혈관";
-                commentProfile.style.backgroundColor = qNaDatas[selectedId].bgColor;
+                commentProfile.innerText = "";
+                commentProfile.style.background = "url('https://cheongmac.blob.core.windows.net/temp/logo_youtube.jpg') no-repeat center center/cover";
 
                 isFirst = false;
                 return;
@@ -288,7 +289,7 @@
             selectedCardQuestion.innerText = qNaDatas[selectedId].question;
 
             commentProfile.innerText = qNaDatas[selectedId].nickname.slice(0, 2);
-            commentProfile.style.backgroundColor = qNaDatas[selectedId].bgColor;
+            commentProfile.style.background = qNaDatas[selectedId].bgColor;
 
             selectedCard.classList.add('disabled');
         }
@@ -314,12 +315,15 @@
     );
 
     const modalClose = () => {
-        // modal off
-        modalWrapper.classList.remove('on');
+        // once
+        modalComment.classList.remove('isFirst');
 
         selectedCardNumber.innerText = "";
         selectedCardNickname.innerText = "";
         selectedCardQuestion.innerText = "";
+
+        // modal off
+        modalWrapper.classList.remove('on');
     }
 
     window.onclick = ( { target } ) => {
@@ -328,6 +332,11 @@
             modalClose();
         }
     }
+
+    setTimeout(()=>{
+        document.body.scrollTop = document.body.scrollHeight;
+        document.body.style.overflow = "hidden";
+    }, 1000)
 </script>
 </body>
 </html>
