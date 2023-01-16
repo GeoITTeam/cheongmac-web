@@ -20,7 +20,7 @@
          * **************************************** */
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: "KIMM_Bold", serif; -webkit-tap-highlight-color : transparent; -webkit-user-drag: none; }
         html { width: 100%; height: 100%; font-size: 62.5%; }
-        body { line-height: 1; color: #333333; }
+        body { line-height: 1; }
         h1, h2, h3, h4, h5, p, span, a, button, input, textarea { color: inherit; text-align: inherit; font-weight: inherit; font-size: 100%; }
         a { text-decoration: none; font-weight: unset; }
         button { border: none; outline: none; background-color: unset; cursor: pointer; }
@@ -66,10 +66,10 @@
         .modalCard.back { transform: rotateY(180deg); }
         .modalCard.back .comment { display: flex; gap: 1.6rem; font-family: "Pretendard", sans-serif; }
         .modalCard.back .comment.isFirst { transform: scale(1.5); }
-        .modalCard.back .commentProfile { width: 52px; height: 52px; border-radius: 40px; display: flex; justify-content: center; align-items: center; font-family: inherit; font-size: 2.4rem; color: #FFFFFF; }
+        .modalCard.back .commentProfile { width: 60px; height: 60px; border-radius: 40px; display: flex; justify-content: center; align-items: center; font-family: inherit; font-size: 2.6rem; color: #FFFFFF; }
         .modalCard.back .commentDetail { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; font-family: inherit; }
-        .modalCard.back .commentDetail .modalTitle { font-family: inherit; font-size: 3rem; font-weight: 300; }
-        .modalCard.back .commentDetail .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 3.2rem; font-family: inherit; line-height: 128%; font-weight: 600; word-break: keep-all; white-space: pre-line; }
+        .modalCard.back .commentDetail .modalTitle { font-family: inherit; font-size: 3.2rem; font-weight: 300; }
+        .modalCard.back .commentDetail .modalContent { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 3.4rem; font-family: inherit; line-height: 128%; font-weight: 600; word-break: keep-all; white-space: pre-line; }
     </style>
 </head>
 <body>
@@ -137,7 +137,7 @@
         {
             id: 4,
             nickname: "라니",
-            question: "영상을 통해 대한정맥학회에서 2021년 4월에 발간한 하지정맥류 임상진료지침서 개정판을 알게 되었고, 다른 영상들도 같이 보면서 궁금한 점이 생겨 질문 청하고자 합니다. 클라리베인 교육센터로 지정되었다는 특별편 영상을 통해 클라리베인을 알게 되었는데요. 클라리베인은 베나실 같이 정맥내 비열치료 방법 중 하나인 경피적 기계화학 정맥폐쇄술이라고 나와있더라고요. 이 치료법도 경화제를 사용하는 것 같은데, 초음파유도 경화요법과 어떤 차이가 있는지 궁금합니다.",
+            question: "영상을 보면서 임상진료지침서를 알게되었고, 영상들도 같이 보면서 궁금한 점이 생겨 질문 청하고자 합니다. 클라리베인은 베나실 같이 비열치료 방법 중 하나라고 나와있더라고요. 클라리베인도 경화제를 사용하는 것 같은데, 초음파유도 경화요법과 어떤 차이가 있는지 궁금합니다.",
             bgColor: "#00BEEA",
             date: "3일 전"
         },
@@ -193,7 +193,7 @@
         {
             id: 12,
             nickname: "준민이아빠ㅋ",
-            question: "안녕하세여 하지정맥류가 있는 39세 남성인데요 살이 177에 98키로정도 나가서, 원래 산을 좋아해서 살 뺄려고 산을 한달 전부터 1시간30분 정도 5.6키로 왕복코스로 1주일에 2번에서 3번 운동 하고 있는데, 하지정맥류 있는 사람은 등산이 안 좋다고들 하셔서 안 해야 하는 게 맞는지 궁금 합니다. 그리고 등산을 해서 그런 건지 모르겠지만 오른쪽 엄지발가락이 좀 둔탁한 느낌이 나는데 혹시 연관이 있을 수도 있나요?",
+            question: "안녕하세여 하지정맥류가 있는 39세 남성인데요 177에 98키로정도나가서, 살 뺄려고 산을 한달 전부터 1시간30분 정도 5.6키로 왕복코스로 1주일에 2번에서 3번 운동 하고 있는데, 하지정맥류 있는 사람은 등산이 안 좋다고들 하셔서 어떻게 하는것이 맞는지 궁금합니다. 그리고 등산을 해서 그런 건지 모르겠지만 오른쪽 엄지발가락이 좀 둔탁한 느낌이 나는데 혹시 연관이 있을 수도 있나요?",
             bgColor: "#3F4987",
             date: "1일 전"
         },
@@ -207,7 +207,7 @@
         {
             id: 14,
             nickname: "강순옥",
-            question: "원장님 어느 병원으로 가야할지 몰라서 질문드립니다. 왼쪽다리 종아리에 걷거나 활동할 때는 모르는데 가만히 있으면 저림이 있고 양손에도 쥐가날 때도 있고요. 양쪽 발목 앞 중앙이랑 팔 양쪽 정강이도 피부가 검게 변색이 있네요. 그리고 팔과다리에 빨간 반점이 생기면서 검버섯으로 변하네요. 붓거나 아프지는 않는데 하지정맥류 때문일까요? 아님 제가 지방간이 있는데 간이 안 좋아서일까요? 하지정맥류 전문병원 가야 할지 아님 제가 다니는 내과로 가야 할지 모르겠습니다. 다리만 저린 게 아니고 팔도 저리니까요.",
+            question: "어느 병원으로 가야할지 몰라서 질문드립니다. 왼쪽다리 종아리에 걷거나 활동할 때는 모르는데 가만히 있으면 저림이 있고 양손에도 쥐가날 때도 있고요. 양쪽 발목 앞 중앙이랑 팔, 정강이도 피부가 검게 변색이 있네요. 그리고 팔과다리에 빨간 반점이 생기면서 검버섯으로 변하네요. 붓거나 아프지는 않는데 하지정맥류 때문일까요? 아님 제가 지방간이 있는데 간이 안 좋아서일까요? 하지정맥류 전문병원 가야 할지 아님 제가 다니는 내과로 가야 할지 모르겠습니다. 다리만 저린 게 아니고 팔도 저리니까요.",
             bgColor: "#00DDB5",
             date: "1개월 전"
         },
@@ -228,7 +228,7 @@
         {
             id: 17,
             nickname: "DaUn 0517 Jung",
-            question: "헉 ㅠ 저 15일전에 경화요법 치료 받았는데 선생님이 심하지 않다고 바로 주사치료하셨어요 ㅠ 꼬이진 않았지만ㅠ 실핏줄같은 정도보단 굵은데 선생님 말씀대로라면 근본적인 치료는 아니네요 ㅠ 그렇게 독한 약을 맞았다니 걱정되네요. 저는 약물 부작용에 대해서 설명 듣지도 못했는데 ㅠ시술 한달 후에 죽은 피를 빼준다는데 ㅠ 시술15일 지났는데 지금도 주사 맞은 곳이 아프고 푸른색이 더 튀어나와 있어요. 그럼 저는 다시 다른 치료를 언제쯤 해야 될까요?",
+            question: "15일전에 경화요법 치료 받았는데 심하지 않다고 바로 주사치료하셨어요 ㅠ 꼬인건 없고, 실핏줄 정도 보단  굵은데 영상을 보면 근본적인 치료는 아니네요 ㅠ 그렇게 독한 약을 맞았다니 걱정되네요. 저는 약물 부작용에 대해서 설명 듣지도 못했는데시술 한달 후에 죽은 피를 빼준다는데 시술15일 지났는데 지금도 주사 맞은 곳이 아프고 푸른색이 더 튀어나와 있어요. 그럼 저는 다시 다른 치료를 언제쯤 해야 될까요?",
             bgColor: "#3F4987",
             date: "1주 전"
         },
@@ -242,7 +242,7 @@
         {
             id: 19,
             nickname: "핸",
-            question: "안녕하세요. 곧 하지정맥시술 받을예정이라서 참고할 겸 찾아보다 이영상을 보게 됐습니다. 저는 왼쪽 무릎아래 대복재정맥은 판막이역류해서 부분 레이저시술을 받기로 했고 나머지는 가지혈관? 망상정맥(제눈에도 보입니다) 이라서 6군데정도는 경화주사치료로 들어간다는데 받아도 되는걸까요... 아님 레이저만 받는게 나을까요.. 아무래도 경화되는 약물을 넣는 거라서 혈전발생가능성때문에 걱정돼서 여쭤봅니다.. 의사선생님은 농도가 짙은거라 걱정말라는데 이게 맞는것인지요;; 만약 레이저시술만한다면 가지혈관은 그대로 냅두는 게 나을까요.. 내년에 결혼계획이 있어 임신 계획이있다면 출산 후 더 심해진다고 결혼전에 치료를 받아 놓는게 좋다고 하셔서요. 해당병원의 의사선생님 말씀도 존중을 합니다만 제가 걱정이 워낙 많아서 이렇게 댓글질문 남깁니다.. 답변해주시면 정말 감사하겠습니다.",
+            question: "안녕하세요. 곧 하지정맥시술 받을예정이라서찾아보다 이영상을 보게 됐습니다. 저는 왼쪽 무릎아래 대복재정맥은 부분 레이저시술을  받기로 했고 나머지는 가지혈관? 망상정맥(제눈에도 보입니다) 이라서 6군데정도는 경화주사치료로 들어간다는데 받아도 되는걸까요... 아님 레이저만 받는게 나을까요.. 아무래도 경화되는 약물을 넣는 거라서 혈전발생가능성때문에 걱정돼서 여쭤봅니다.. 만약 레이저시술만한다면 가지혈관은 냅두는 게 나을까요.. 내년에 결혼계획이 있어 임신 계획이있다면 출산 후 더 심해진다고 결혼전에 치료를 받아 놓는게 좋다고 하셔서요. 답변해주시면 정말 감사하겠습니다.",
             bgColor: "#3F4987",
             date: "1일 전"
         }
