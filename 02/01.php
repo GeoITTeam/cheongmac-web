@@ -359,14 +359,14 @@ include_once('../page_chk.php');
 <div class="m_layout">
     <div class="outer intro">
         <div class="bg">
-            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_0.png" class="intro_bg active_0">
+            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_0.png" class="intro_bg active_0 active">
             <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_3.png" class="intro_bg active_1">
             <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_2.png" class="intro_bg active_2">
         </div>
         <div class="inner">
             <div class="content">
                 <div class="explain_box">
-                    <div class="explain active_0" onclick="doctors_modal_open('recommendation')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_explain_1.svg"></div>
+                    <div class="explain active_0 active" onclick="doctors_modal_open('recommendation')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_explain_1.svg"></div>
                     <div class="explain active_1">
                         <p>"<b>환자의 아픔</b>뿐 아니라,
                             <b>행복한 삶</b>까지 생각합니다."</p>
@@ -380,6 +380,27 @@ include_once('../page_chk.php');
                     <div class="active_bg"></div>
                     <div class="swiper-container menus_slide">
                         <div class="swiper-wrapper">
+                            <div class="swiper-slide" onclick="doctors_modal_open('recommendation')">
+                                <div class="title">
+                                    <h2>Finding head doctor</h2>
+                                    <h1>나에게 맞는 의료진 찾기</h1>
+                                </div>
+                                <div class="icon"></div>
+                            </div>
+                            <div class="swiper-slide" onclick="m_menu_move('doctors');">
+                                <div class="title">
+                                    <h2>medical team</h2>
+                                    <h1>의료진 소개</h1>
+                                </div>
+                                <div class="icon"></div>
+                            </div>
+                            <div class="swiper-slide" onclick="m_menu_move('career');">
+                                <div class="title">
+                                    <h2>presentation of a thesis</h2>
+                                    <h1>의료진 발표 이력</h1>
+                                </div>
+                                <div class="icon"></div>
+                            </div>
                             <div class="swiper-slide" onclick="doctors_modal_open('recommendation')">
                                 <div class="title">
                                     <h2>Finding head doctor</h2>
@@ -598,6 +619,7 @@ include_once('../page_chk.php');
             }
         }
     });
+    const menus_slide_length = document.querySelectorAll('.menus_slide .swiper-slide').length / 2;
     let menus_slide = new Swiper(".menus_slide", {
         slidesPerView: 3,
         loop: true,
@@ -607,11 +629,13 @@ include_once('../page_chk.php');
             disableOnInteraction: false,
         },
         on: {
-            activeIndexChange: function () {
+            activeIndexChange: function (event) {
+                const index = event.realIndex % menus_slide_length;
                 $('.explain').removeClass('active');
                 $('.intro_bg').removeClass('active');
 
-                $('.active_' + this.realIndex ).addClass('active');
+                $('.active_' + index ).addClass('active');
+
             }
         },
     });
