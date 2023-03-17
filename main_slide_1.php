@@ -73,6 +73,10 @@
             .then((res) => {
                 popupActive = res.data;
 
+                if ( popupActive.length === 0 ) {
+                    $('.main_popup_slide_wrap').remove();
+                }
+
                 let insertData = "";
 
                 // let slidetime = []
