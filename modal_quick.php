@@ -25,9 +25,9 @@
                     </div>
                     <div class="contant_info">
                         <span class="info_title">평일</span>
-                        <span class="info_contant">09:00 ~ 18:00</span>
+                        <span class="info_contant">08:00 ~ 17:00</span>
                         <span class="info_title">토요일</span>
-                        <span class="info_contant">09:00 ~ 13:00</span>
+                        <span class="info_contant">08:00 ~ 13:00</span>
                         <span class="info_title">점심시간</span>
                         <span class="info_contant">12:30 ~ 13:30</span>
                         <span class="info_ref">일요일 및 공휴일은 휴진</span>
@@ -111,15 +111,15 @@
             <div class="modal_content_wrap time">
                 <div class="time_section">
                     <span>· 평&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;일&nbsp;&nbsp; : &nbsp;&nbsp;</span>
-                    <span>AM 09:00 ~ PM 06:00</span>
+                    <span>AM 08:00 ~ PM 05:00</span>
                 </div>
                 <div class="time_section">
                     <span>· 토&nbsp;&nbsp;요&nbsp;&nbsp;일&nbsp;&nbsp; : &nbsp;&nbsp;</span>
-                    <span>AM 09:00 ~ PM 01:00</span>
+                    <span>AM 08:00 ~ PM 01:00</span>
                 </div>
                 <div class="time_section">
                     <span>· 점심시간&nbsp;&nbsp; : &nbsp;&nbsp;</span>
-                    <span>PM 01:00 ~ PM 02:00</span>
+                    <span>PM 12:30 ~ PM 01:30</span>
                 </div>
                 <div class="time_notice">
                     <span>

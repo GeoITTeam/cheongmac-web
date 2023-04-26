@@ -20,11 +20,11 @@
                 <div class="view_pc mb_0">
                     <li class="letter_spacing">#진료시간</li>
                     <div>
-                        <p class="type"><strong class="letter_spacing">평&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;일</strong>09:00 ~ 18:00</p>
+                        <p class="type"><strong class="letter_spacing">평&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;일</strong>08:00 ~ 17:00</p>
                         <p class="type"><strong>점심시간</strong>12:30 ~ 13:30</p>
                     </div>
                     <div>
-                        <p class="type"><strong class="sat">토&nbsp;&nbsp;요&nbsp;&nbsp;일</strong>09:00 ~ 13:00</p>
+                        <p class="type"><strong class="sat">토&nbsp;&nbsp;요&nbsp;&nbsp;일</strong>08:00 ~ 13:00</p>
                         <p class="type"><strong class="sun">＊일요일 및 공휴일은 휴진</strong></p>
                     </div>
                 </div>
