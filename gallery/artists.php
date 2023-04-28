@@ -125,7 +125,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
                 // 2. artists list append (init)
                 for (var j=0; j<dataWithMain.length; j++) {
                     $('.gallery.pc .detail .introduce .artist_list').append(
-                        "<div class='item _"+j+"' onclick='pcArtistClickSwiperChange("+dataWithMain[j].id+")'>"+dataWithMain[j].name+"</div>"
+                        "<div class='item _"+j+"' onclick='pcArtistClickSwiperChange("+j+")'>"+dataWithMain[j].name+"</div>"
                     );
                 }
 

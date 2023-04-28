@@ -4,6 +4,18 @@ include_once ('gb_alert.php');
 ?>
 <link rel="stylesheet" href="<?=CSS_URL?>/fullpage.min.css?ver=3.1.2"/>
 <link rel="stylesheet" href="<?=CSS_URL?>/main.css?ver=0.0.1"/>
+
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const pageParam = urlParams.get('page');
+
+    if (pageParam) {
+        console.log(window.location);
+        const origin = window.location.origin;
+        window.location.href = origin + "/05/06.php";
+    }
+</script>
+
 <script>
     const blackList = ['1.252.60.66'];
     if (window.performance && window.performance.navigation.type !== performance.navigation.TYPE_RELOAD) {
