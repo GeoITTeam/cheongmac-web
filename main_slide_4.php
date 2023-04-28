@@ -1,7 +1,7 @@
 <div class="slide sct4" data-anchor="어떻게">
     <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/care.css"/>
     <div class="thumbnail_bg">
-        <div class="thumbnail_bg_1 thumbnail_bg_wrap" id="thumbnail_bg_1"></div>
+        <div class="thumbnail_bg_1 thumbnail_bg_wrap current" id="thumbnail_bg_1"></div>
         <div class="thumbnail_bg_2 thumbnail_bg_wrap" id="thumbnail_bg_2"></div>
         <div class="thumbnail_bg_3 thumbnail_bg_wrap" id="thumbnail_bg_3"></div>
         <div class="thumbnail_bg_4 thumbnail_bg_wrap" id="thumbnail_bg_4"></div>
@@ -100,6 +100,12 @@
                             }
                             ?>
                         </div>
+
+                        <script>
+                            const swiper = document.querySelector('.slide4_swiper').swiper;
+                            console.log(swiper);
+                        </script>
+
                         <div class="swiper-pagination"></div>
                         <div class="swiper-count"><span id="now"></span>/<span id="total"></span></div>
                         <div class="swiper-button-prev"></div>
@@ -107,7 +113,7 @@
 
                         <div class="slide_progress">
                             <div class="progressbar">
-                                <div class="item _1">
+                                <div class="item _1 active">
                                     <span onclick="slide4_episode_select('0')" class="now"></span>
                                     <span onclick="slide4_episode_select('1')"></span>
                                     <span onclick="slide4_episode_select('2')"></span>
@@ -150,9 +156,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="episode">
-                    <h2></h2>
-                    <h1></h1>
+                <div class="episode current">
+                    <h2>Episode 1</h2>
+                    <h1>지팡이 없이도 걸어 다닙니다.</h1>
                     <p></p>
                     <div class="episode_view">더 보기<span></span></div>
                 </div>
