@@ -296,10 +296,11 @@ function slide4_episode_slide() {
                 slidesPerView: "auto",
             },
         },
+        initialSlide: 0,
         on: {
             activeIndexChange: function () {
                 let now_index = this.realIndex +1;
-                let total_index = this.slides.length -6;
+                let total_index = 5;
                 let onclick_attr;
 
                 onclick_attr = $('.swiper-slide.slide_' + now_index).attr('onclick');
@@ -319,7 +320,6 @@ function slide4_episode_slide() {
                 $(".swiper-count #now").text(now_index);
                 $(".swiper-count #total").text(total_index);
 
-                /* autoplay */
                 if ( now_index > total_index ) {
                     now_index = 1;
                 }
