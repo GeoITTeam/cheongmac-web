@@ -729,12 +729,11 @@ include_once('../page_chk.php');
         }
         if ( doctor == 'byun' ) {
             name = '변승재';
-            career.push('원광대학교 의학과 의학(석사)');
-            career.push('원광대학교 의학과 의학과(학사)');
-            career.push('전북대학교 의학과 박사');
-            career.push('원광대학병원 이식, 혈관외과 과장');
-            career.push('대한 혈관외과 보험 상임 이사');
-            career.push('대한 정맥학회 보험 상임 이사');
+            career.push('원광대학교 의과대학 학,석사 졸업');
+            career.push('전북대학교 의학 박사');
+            career.push('원광대학병원 이식·혈관 외과 정교수');
+            career.push('대한혈관외과학회 보험 상임이사');
+            career.push('대한정맥학회 상임이사');
             say = '"환자들의 건강에 도움이 되는 사람이 되고 싶습니다."';
             hashtag.push('#혈관외과전문의');
             hashtag.push('#동맥질환의대가');
