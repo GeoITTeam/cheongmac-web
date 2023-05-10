@@ -835,8 +835,8 @@
     .m_layout .outer.doctors .inner .doctors_box.intro .introduction .desc .title h1 strong { font-size: 19px; font-weight: bold; margin-right: 4px; }
     .m_layout .outer.doctors .inner .doctors_box.intro .introduction .desc .title p { white-space: pre-line; font-size: 16px; color: #303030; line-height: 1.3; }
     .m_layout .outer.doctors .inner .doctors_box.intro .introduction .desc .icon { width: 25px; height: 25px; background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_m_detail_btn.svg") no-repeat center center/cover; animation: btn_pulse 2s linear infinite; }
-    .m_layout .outer.doctors .inner .doctors_box.intro .introduction .flexible_hashtag { font-size: 13px; white-space: nowrap; }
-    .m_layout .outer.doctors .inner .doctors_box.intro .introduction .flexible_hashtag span { font-family: "Noto Sans KR", Sans-serif; margin-right: 4px; padding: 8px 10px; border: 1px solid #C4C4C4; border-radius: 20px; background-color: #ffffff; color: #707070; }
+    .m_layout .outer.doctors .inner .doctors_box.intro .introduction .flexible_hashtag { font-size: 13px; white-space: nowrap; overflow-x: scroll; overflow-y: hidden; }
+    .m_layout .outer.doctors .inner .doctors_box.intro .introduction .flexible_hashtag span { font-family: "Noto Sans KR", Sans-serif; margin-right: 4px; padding: 8px 10px; display: inline-block; border: 1px solid #C4C4C4; border-radius: 20px; background-color: #ffffff; color: #707070; }
     .m_layout .outer.doctors .inner .doctors_box.intro .introduction .flexible_hashtag span:last-child { margin-right: 0; }
     .m_layout .outer.doctors .inner .doctors_box.detail { position: relative; width: 100%; border-radius: 10px; overflow: hidden; display: none; }
     .m_layout .outer.doctors .inner .doctors_box.detail .flexible_video video { width: 100%; max-height: 280px; object-fit: cover; }

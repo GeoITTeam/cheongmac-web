@@ -86,12 +86,10 @@
 </script>
 <script>
     $(document).ready(function(){
-        var tmp = Math.floor(Math.random() * 5) + 1;
-        // 홍신호 원장님 아이콘 뜨지 않게 하기
-        if(tmp == 4){
-            tmp = 1;
-        }
-        $('.doctor_img').attr('src','<?=ST_BTN_URL?>/btn_quick_img_' + tmp + '.png');
+        const doctorLength = 5; // 박, 전, 장, 김, 변 - 2023.05.10 기준
+        const randomIndex = Math.floor(Math.random() * doctorLength) + 1;
+
+        $('.doctor_img').attr('src','<?=ST_BTN_URL?>/quick_img_' + randomIndex + '.png');
 
         let splitUrl = window.location.href.split('/');
         let state = splitUrl[splitUrl.length - 1];
