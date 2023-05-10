@@ -252,8 +252,8 @@
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.park img.character  { animation-delay: 0.7s; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.jang img.character { animation-delay: 1.0s; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.kim img.character { animation-delay: 1.3s; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.hong img.character { animation-delay: 1.6s; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.jeon img.character { animation-delay: 1.9s; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.jeon img.character { animation-delay: 1.6s; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.byun img.character { animation-delay: 1.9s; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.lee img.character { animation-delay: 2.2s; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item.bae img.character { animation-delay: 2.5s; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view.item_2 .row .line .doctor_item:hover img.person { z-index: 1; }
