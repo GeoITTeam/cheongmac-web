@@ -2,7 +2,7 @@
 include_once('../head.php');
 include_once('../page_chk.php');
 
-$myArray = array("2023", "2022", "2021", "2020", "2019", "2018", "2015", "2014", "2012", "2011", "2010");
+$careersData = array("2023", "2022", "2021", "2020", "2019", "2018", "2015", "2014", "2012", "2011", "2010");
 ?>
 <link rel="stylesheet" type="text/css" href="<?= CSS_URL ?>/sub.css"/>
 
@@ -23,14 +23,14 @@ $myArray = array("2023", "2022", "2021", "2020", "2019", "2018", "2015", "2014",
             </div>
             <ul id="careers">
                 <?php
-                for ($i = 0; $i < count($myArray); $i++) {
+                for ($i = 0; $i < count($careersData); $i++) {
                     echo "
                         <li>
                             <figure class='content_img' data-bottom-top='transform: translate3d(0, 0, 0)' data-top-bottom='transform: translate3d(0, 0, 0)'>
                                 <picture>
-                                    <source class='anime_img' media='(max-width: 1140px)' srcset='https://cheongmac.blob.core.windows.net/page01/mobile-" . $myArray[$i] . ".png'>
-                                    <source class='anime_img' media='(min-width: 1141px)' srcset='https://cheongmac.blob.core.windows.net/page01/desktop-" . $myArray[$i] . ".png'>
-                                    <img class='anime_img' alt='year-" . $myArray[$i] . "' src='https://cheongmac.blob.core.windows.net/page01/desktop-" . $myArray[$i] . ".png'>
+                                    <source class='anime_img' media='(max-width: 1140px)' srcset='https://cheongmac.blob.core.windows.net/page01/mobile-" . $careersData[$i] . ".png'>
+                                    <source class='anime_img' media='(min-width: 1141px)' srcset='https://cheongmac.blob.core.windows.net/page01/desktop-" . $careersData[$i] . ".png'>
+                                    <img class='anime_img' alt='year-" . $careersData[$i] . "' src='https://cheongmac.blob.core.windows.net/page01/desktop-" . $careersData[$i] . ".png'>
                                 </picture>
                             </figure>
                         </li>
