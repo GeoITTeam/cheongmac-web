@@ -492,7 +492,7 @@ include_once('../page_chk.php');
                             <div class="swiper-slide flexible_img jang" onclick="doctor_detail('m', 'jang')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png"><div class="name"><b>장지란</b> 원장</div></div>
                             <div class="swiper-slide flexible_img kim" onclick="doctor_detail('m', 'kim')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png"><div class="name"><b>김대중</b> 원장</div></div>
                             <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'jeon')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png"><div class="name"><b>전진원</b> 원장</div></div>
-                            <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'byun')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png"><div class="name"><b>변승재</b> 원장</div></div>
+                            <div class="swiper-slide flexible_img byun" onclick="doctor_detail('m', 'byun')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png"><div class="name"><b>변승재</b> 원장</div></div>
                             <div class="swiper-slide flexible_img lee" onclick="doctor_detail('m', 'lee')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png"><div class="name"><b>이희경</b> 원장</div></div>
                             <div class="swiper-slide flexible_img bae" onclick="doctor_detail('m', 'bae')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png"><div class="name"><b>배병호</b> 원장</div></div>
                         </div>
@@ -735,9 +735,10 @@ include_once('../page_chk.php');
             career.push('원광대학병원 이식, 혈관외과 과장');
             career.push('대한 혈관외과 보험 상임 이사');
             career.push('대한 정맥학회 보험 상임 이사');
-            say = '"정말 괜찮은 혈관병원을 만들어서 도움을 주는 사람이 되고 싶습니다."';
+            say = '"환자들의 건강에 도움이 되는 사람이 되고 싶습니다."';
             hashtag.push('#혈관외과전문의');
-            hashtag.push('#건강한웃음전도사');
+            hashtag.push('#동맥질환의대가');
+            hashtag.push('#하이브리드치료');
         }
         if ( doctor == 'lee' ) {
             name = '이희경';
