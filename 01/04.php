@@ -7,38 +7,41 @@ $careersData = array("2023", "2022", "2021", "2020", "2019", "2018", "2015", "20
 <link rel="stylesheet" type="text/css" href="<?= CSS_URL ?>/sub.css"/>
 
 <div class="history_wrap">
-    <div class="history_container">
-        <?php
-        include_once('../page_top.php');
-        ?>
-        <section id="content">
+    <?php
+    include_once('../page_top.php');
+    ?>
+    <div class="content">
+        <section class="inner">
             <div id="heroImage">
                 <figure class='content_img' data-bottom-top='transform: translate3d(0, 0, 0)' data-top-bottom='transform: translate3d(0, 0, 0)'>
                     <picture>
-                        <source class='anime_img' media="(max-width: 1140px)" srcset="https://cheongmac.blob.core.windows.net/page01/mobile-hero.png">
-                        <source class='anime_img' media="(min-width: 1141px)" srcset="https://cheongmac.blob.core.windows.net/page01/desktop-hero.png">
-                        <img class='anime_img' src="https://cheongmac.blob.core.windows.net/page01/desktop-hero.png" alt="hero">
+                        <source class='anime_img' media="(max-width: 1140px)" srcset="https://cheongmac.blob.core.windows.net/page0104/mobile-hero.png">
+                        <source class='anime_img' media="(min-width: 1141px)" srcset="https://cheongmac.blob.core.windows.net/page0104/desktop-hero.png">
+                        <img class='anime_img' src="https://cheongmac.blob.core.windows.net/page0104/desktop-hero.png" alt="hero">
                     </picture>
                 </figure>
             </div>
-            <ul id="careers">
-                <?php
-                for ($i = 0; $i < count($careersData); $i++) {
-                    echo "
-                        <li>
+        </section>
+
+        <ul id="careers">
+            <?php
+            for ($i = 0; $i < count($careersData); $i++) {
+                echo "
+                    <li>
+                        <div class='inner'>
                             <figure class='content_img' data-bottom-top='transform: translate3d(0, 0, 0)' data-top-bottom='transform: translate3d(0, 0, 0)'>
                                 <picture>
-                                    <source class='anime_img' media='(max-width: 1140px)' srcset='https://cheongmac.blob.core.windows.net/page01/mobile-" . $careersData[$i] . ".png'>
-                                    <source class='anime_img' media='(min-width: 1141px)' srcset='https://cheongmac.blob.core.windows.net/page01/desktop-" . $careersData[$i] . ".png'>
-                                    <img class='anime_img' alt='year-" . $careersData[$i] . "' src='https://cheongmac.blob.core.windows.net/page01/desktop-" . $careersData[$i] . ".png'>
+                                    <source class='anime_img' media='(max-width: 1140px)' srcset='https://cheongmac.blob.core.windows.net/page0104/mobile-" . $careersData[$i] . ".png'>
+                                    <source class='anime_img' media='(min-width: 1141px)' srcset='https://cheongmac.blob.core.windows.net/page0104/desktop-" . $careersData[$i] . ".png'>
+                                    <img class='anime_img' alt='year-" . $careersData[$i] . "' src='https://cheongmac.blob.core.windows.net/page0104/desktop-" . $careersData[$i] . ".png'>
                                 </picture>
                             </figure>
-                        </li>
-                        ";
-                }
-                ?>
-            </ul>
-        </section>
+                        </div>
+                    </li>
+                    ";
+            }
+            ?>
+        </ul>
     </div>
 </div>
 

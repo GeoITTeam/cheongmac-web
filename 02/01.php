@@ -225,6 +225,20 @@ include_once('../page_chk.php');
                         <div class="anti_drag"></div>
                         <div class="swiper doctor_career_slide">
                             <div class="swiper-wrapper">
+                                <!-- 2023 -->
+                                <div class="swiper-slide" data-swiper-autoplay="6000">
+                                    <div class="career_images">
+                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_v.png" /></div>
+                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_h.png" /></div>
+                                    </div>
+                                    <div class="row">
+                                        <h1 class="year">2023</h1>
+                                        <p class="career_list">4월 대한정맥학회 춘계학술대회
+                                            : 정맥부전을 동반한 대복재정맥에서의 근치적 레이저 치료의 유용성 및 안정성
+                                            : 육안적 초기(C0, C1)하지정맥류 진단과 치료 요약</p>
+                                        <p class="career_list">2월 클라리베인 시술 1만례 기념 심포지엄 : 클라리베인 시술 경험과 안전성에 대하여</p>
+                                    </div>
+                                </div>
                                 <!-- 2022 -->
                                 <div class="swiper-slide" data-swiper-autoplay="6000">
                                     <div class="career_images">
@@ -353,7 +367,7 @@ include_once('../page_chk.php');
                             </div>
                         </div>
                         <div class="additional_bar">
-                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now"></span><span class="count_all"> / 7</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
+                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now anime">1</span><span class="count_all"> / 8</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
                             <div class="more_btn" onclick="doctors_modal_open('career')">
                                 이력 전체보기 <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_more.svg">
                             </div>
@@ -509,6 +523,10 @@ include_once('../page_chk.php');
                     <h3>presentation of a thesis</h3>
                     <h1>의료진 발표이력</h1>
                 </div>
+                <div class="doctorsCareers_m">
+                    <img src="https://cheongmac.blob.core.windows.net/page0201/doctorsCareers_m.svg" alt="doctorsCareers_m" />
+                </div>
+                <!--
                 <div class="career_box">
                     <div class="img_area"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_career_main.png"></div>
                     <div class="introduction">
@@ -530,7 +548,7 @@ include_once('../page_chk.php');
                 <div class="row">
                     <div class="more_btn" onclick="doctors_modal_open('career')">발표이력 전체보기 <i class="xi-plus-circle-o"></i></div>
                     <div class="title">
-                        <h1>2022<span>(최근 발표 이력)</span></h1>
+                        <h1>2023<span>(최근 발표 이력)</span></h1>
                     </div>
                     <div class="career_list">
                         <p><b>4월 대한혈관외과학회 춘계학술대회 '라이브수술'</b>
@@ -557,6 +575,7 @@ include_once('../page_chk.php');
                             : 하지정맥류 고위결찰술에 대한 고찰 (근본수술의 장단점)</p>
                     </div>
                 </div>
+                -->
             </div>
         </div>
     </div>
@@ -610,14 +629,14 @@ include_once('../page_chk.php');
             prevEl: ".swiper-button-prev",
         },
     });
+    const doctorCareerSlideLength = 8;
     let doctor_career_slide = new Swiper(".doctor_career_slide", {
-        loop: true,
         touchRatio: 0,
         allowTouchMove: true,
         grabCursor: false,
         effect: 'fade',
         on: {
-            slideChange: function () {
+            activeIndexChange: function () {
                 $('.timeline').removeClass('start');
                 setTimeout(function () {
                     $('.timeline').addClass('start');
@@ -628,10 +647,12 @@ include_once('../page_chk.php');
                     $('.count_now').addClass('anime');
                 }, 100);
                 $('.count_now').text(this.realIndex + 1);
+
+
+                if ( this.realIndex + 1 === doctorCareerSlideLength) {
+                    doctors_modal_open('career');
+                }
             },
-            reachEnd: function () {
-                doctors_modal_open('career');
-            }
         }
     });
     const menus_slide_length = document.querySelectorAll('.menus_slide .swiper-slide').length / 2;
@@ -851,7 +872,7 @@ include_once('../page_chk.php');
 
     // career slide move event
     function slide_move(e) {
-        e == 'prev' ? doctor_career_slide.slidePrev() : doctor_career_slide.slideNext();
+        e === 'prev' ? doctor_career_slide.slidePrev() : doctor_career_slide.slideNext();
         doctor_career_slide.autoplay.start();
     }
 

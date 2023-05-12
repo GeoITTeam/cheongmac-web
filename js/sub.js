@@ -24,7 +24,7 @@ $(function () {
 
     function soft_scroll() {
 
-       if ( is_mobile() || is_mac_os() || is_browser_firefox()) return;
+       if ( is_mobile() || is_mac_os() || is_browser_firefox() ) return;
 
         var $window = $(window);
 
@@ -37,7 +37,6 @@ $(function () {
     }
 
     function soft_scroll_passive() {
-
         var supportsPassive = false;
 
         try {
@@ -54,8 +53,6 @@ $(function () {
     }
 
     function soft_scroll_scrolling(event) {
-
-
         event.preventDefault();
 
         var $window = $(window);
@@ -84,7 +81,6 @@ $(function () {
     }
 
     function motion_control() {
-
         // if (is_mobile()) return;
 
         $('.anime_maintitle').each(function () {
@@ -192,7 +188,7 @@ $(function () {
     }
 
     function launch_skrollr() {
-        // if (!is_mobile()) {
+        if (!is_mobile()) {
             skr_init();
             $(window).on('load', function () {
                 // load again when img a load
@@ -200,7 +196,7 @@ $(function () {
                     skr.refresh();
                 }
             })
-        // }
+        }
     }
 
     function skr_init() {
@@ -261,16 +257,18 @@ $(function () {
         }
     });
 
-    var firstmenu_move = setTimeout(function () {
+    const introductionWrap = document.querySelector('.introduction_wrap');
+    if ( introductionWrap && anime_dura ) {
+      const firstmenu_move = setTimeout(function () {
         if ( scrollCheck == 0 ) { // no scroll
-            if ( $(window).width() >= 1024 && scrollTop == 0 ) { // width 1024 above && scrollTop 0
-                var timer = setTimeout(function () {
-                    $("body").animate({
-                        scrollTop: scrollPosition
-                    }, anime_dura);
-                }, 400)
-            }
+          if ( $(window).width() >= 1024 && scrollTop == 0 ) { // width 1024 above && scrollTop 0
+            var timer = setTimeout(function () {
+              $("body").animate({
+                scrollTop: scrollPosition
+              }, anime_dura);
+            }, 400)
+          }
         }
-    }, 1000);
-
+      }, 1000);
+    }
 });
