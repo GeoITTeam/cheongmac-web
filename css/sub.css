@@ -140,7 +140,7 @@
 .pc_layout .doctors_wrap .content_bg { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
 .pc_layout .doctors_wrap .content_bg .bg_item { position: absolute; top: 0; right: 0; bottom: 0; left: 0; opacity: 0; transition: .3s; }
 .pc_layout .doctors_wrap .content_bg .bg_item.item_1 { background-color: #ffffff; }
-.pc_layout .doctors_wrap .content_bg .bg_item.item_2 { background-color: #F7F7F7; }
+/*.pc_layout .doctors_wrap .content_bg .bg_item.item_2 { background-color: #F7F7F7; }*/
 .pc_layout .doctors_wrap .content_bg .bg_item.item_3 { background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_bg.png") no-repeat center center/cover; }
 .pc_layout .doctors_wrap .content_bg .bg_item.view { opacity: 1; }
 .pc_layout .doctors_wrap .doctors_container { position: absolute; max-width: 1600px; width: 100%; max-height: 75%; padding: 0 100px; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; }
