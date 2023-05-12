@@ -590,7 +590,9 @@ include_once('../page_chk.php');
 
         if ( divece_width <= '1140' ) { // mobile
             if ( patId ) {
-                doctor_detail('m', patId);
+                setTimeout(()=>{
+                    doctor_detail('m', patId);
+                }, 300);
             } else {
                 const doctors = ["park", "jeon", "jang", "kim", "byun", "bae", "lee"];
                 let randomDoctorSelecter = Math.floor(Math.random()*doctors.length);
