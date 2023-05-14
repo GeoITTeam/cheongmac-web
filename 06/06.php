@@ -330,12 +330,12 @@ $para_val = $_GET['category'];
                                             <td>수술 중 초음파</td>
                                             <td></td>
                                             <td></td>
-                                            <td>650,000</td>
                                             <td>800,000</td>
+                                            <td>3,200,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td></td>
-                                            <td>2021.12.16</td>
+                                            <td>2023.05.15</td>
                                         </tr>
                                         </tbody>
                                     </table>
@@ -427,12 +427,12 @@ $para_val = $_GET['category'];
                                             <td>레이저정맥폐쇄술[유도료 포함]</td>
                                             <td></td>
                                             <td></td>
-                                            <td>1,950,000</td>
-                                            <td>6,800,000</td>
+                                            <td>2,000,000</td>
+                                            <td>8,000,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2023.01.01</td>
+                                            <td>2023.05.15</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>
@@ -441,12 +441,12 @@ $para_val = $_GET['category'];
                                             <td>초음파 유도하 혈관경화요법</td>
                                             <td></td>
                                             <td></td>
-                                            <td>150,000</td>
-                                            <td>200,000</td>
+                                            <td>250,000</td>
+                                            <td>250,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
-                                            <td>2021.12.16</td>
+                                            <td>2023.05.15</td>
                                         </tr>
                                         <tr>
                                             <td>처치 및 수술료 등</td>

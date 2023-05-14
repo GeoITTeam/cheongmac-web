@@ -38,7 +38,7 @@ define('naver_id','MxR5NRcaLwAWgOnaqH_0');
 define('naver_pw','Vp4KVqgfJi');
 
 // 스토리지 주소정보
-define('STORAGE_URL', ' https://cheongmaccdn.azureedge.net');
+define('STORAGE_URL', 'https://cheongmaccdn.azureedge.net');
 define('ST_BTN_URL', STORAGE_URL.'/btn');
 define('ST_CONTENTS_URL', STORAGE_URL.'/contents');
 define('ST_COMMON_URL', STORAGE_URL.'/common');

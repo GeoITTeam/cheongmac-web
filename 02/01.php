@@ -40,7 +40,7 @@ include_once('../page_chk.php');
                         <div class="item theme_wh" data-cont=".item_2">
                             <h1 class="title">의료진 소개</h1>
                             <p class="desc">환자의 삶을 재건하는 청맥병원의
-                                전문의 6인을 소개합니다.
+                                전문의 7인을 소개합니다.
                             </p>
                             <ul class="hashtag">
                                 <li onclick="doctor_direct('random')">#외과전문의</li>
@@ -116,6 +116,14 @@ include_once('../page_chk.php');
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
+                                            <div class="doctor_item byun" onclick="doctor_detail('pc', 'byun')">
+                                                <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun.png" />
+                                                <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png" />
+                                                <div class="profile">
+                                                    <p>변승재<span>원장 /혈관외과전문의</span></p>
+                                                    <button><i class="xi-plus-thin"></i></button>
+                                                </div>
+                                            </div>
                                         </div>
                                         <div class="line">
                                             <div class="doctor_item lee" onclick="doctor_detail('pc', 'lee')">
@@ -188,6 +196,12 @@ include_once('../page_chk.php');
                                                     <p>원장 <strong>전진원</strong></p>
                                                     <span>외과 전문의</span>
                                                 </div>
+                                                <div class="bottom_thumbnail byun" onclick="doctor_detail('pc', 'byun')">
+                                                    <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun.png">
+                                                    <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png" />
+                                                    <p>원장 <strong>변승재</strong></p>
+                                                    <span>혈관외과 전문의</span>
+                                                </div>
                                                 <div class="bottom_thumbnail lee" onclick="doctor_detail('pc', 'lee')">
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png" />
@@ -211,6 +225,20 @@ include_once('../page_chk.php');
                         <div class="anti_drag"></div>
                         <div class="swiper doctor_career_slide">
                             <div class="swiper-wrapper">
+                                <!-- 2023 -->
+                                <div class="swiper-slide" data-swiper-autoplay="6000">
+                                    <div class="career_images">
+                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_v.png" /></div>
+                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_h.png" /></div>
+                                    </div>
+                                    <div class="row">
+                                        <h1 class="year">2023</h1>
+                                        <p class="career_list">4월 대한정맥학회 춘계학술대회
+                                            : 정맥부전을 동반한 대복재정맥에서의 근치적 레이저 치료의 유용성 및 안정성
+                                            : 육안적 초기(C0, C1)하지정맥류 진단과 치료 요약</p>
+                                        <p class="career_list">2월 클라리베인 시술 1만례 기념 심포지엄 : 클라리베인 시술 경험과 안전성에 대하여</p>
+                                    </div>
+                                </div>
                                 <!-- 2022 -->
                                 <div class="swiper-slide" data-swiper-autoplay="6000">
                                     <div class="career_images">
@@ -339,7 +367,7 @@ include_once('../page_chk.php');
                             </div>
                         </div>
                         <div class="additional_bar">
-                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now"></span><span class="count_all"> / 7</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
+                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now anime">1</span><span class="count_all"> / 8</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
                             <div class="more_btn" onclick="doctors_modal_open('career')">
                                 이력 전체보기 <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_more.svg">
                             </div>
@@ -478,6 +506,7 @@ include_once('../page_chk.php');
                             <div class="swiper-slide flexible_img jang" onclick="doctor_detail('m', 'jang')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png"><div class="name"><b>장지란</b> 원장</div></div>
                             <div class="swiper-slide flexible_img kim" onclick="doctor_detail('m', 'kim')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png"><div class="name"><b>김대중</b> 원장</div></div>
                             <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'jeon')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png"><div class="name"><b>전진원</b> 원장</div></div>
+                            <div class="swiper-slide flexible_img byun" onclick="doctor_detail('m', 'byun')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png"><div class="name"><b>변승재</b> 원장</div></div>
                             <div class="swiper-slide flexible_img lee" onclick="doctor_detail('m', 'lee')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png"><div class="name"><b>이희경</b> 원장</div></div>
                             <div class="swiper-slide flexible_img bae" onclick="doctor_detail('m', 'bae')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png"><div class="name"><b>배병호</b> 원장</div></div>
                         </div>
@@ -494,6 +523,10 @@ include_once('../page_chk.php');
                     <h3>presentation of a thesis</h3>
                     <h1>의료진 발표이력</h1>
                 </div>
+                <div class="doctorsCareers_m">
+                    <img src="https://cheongmac.blob.core.windows.net/page0201/doctorsCareers_m.svg" alt="doctorsCareers_m" />
+                </div>
+                <!--
                 <div class="career_box">
                     <div class="img_area"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_career_main.png"></div>
                     <div class="introduction">
@@ -515,7 +548,7 @@ include_once('../page_chk.php');
                 <div class="row">
                     <div class="more_btn" onclick="doctors_modal_open('career')">발표이력 전체보기 <i class="xi-plus-circle-o"></i></div>
                     <div class="title">
-                        <h1>2022<span>(최근 발표 이력)</span></h1>
+                        <h1>2023<span>(최근 발표 이력)</span></h1>
                     </div>
                     <div class="career_list">
                         <p><b>4월 대한혈관외과학회 춘계학술대회 '라이브수술'</b>
@@ -542,6 +575,7 @@ include_once('../page_chk.php');
                             : 하지정맥류 고위결찰술에 대한 고찰 (근본수술의 장단점)</p>
                     </div>
                 </div>
+                -->
             </div>
         </div>
     </div>
@@ -556,9 +590,11 @@ include_once('../page_chk.php');
 
         if ( divece_width <= '1140' ) { // mobile
             if ( patId ) {
-                doctor_detail('m', patId);
+                setTimeout(()=>{
+                    doctor_detail('m', patId);
+                }, 300);
             } else {
-                const doctors = ["park", "jeon", "jang", "kim", "bae", "lee"];
+                const doctors = ["park", "jeon", "jang", "kim", "byun", "bae", "lee"];
                 let randomDoctorSelecter = Math.floor(Math.random()*doctors.length);
                 doctor_detail('m', doctors[randomDoctorSelecter], 'no');
             }
@@ -595,14 +631,14 @@ include_once('../page_chk.php');
             prevEl: ".swiper-button-prev",
         },
     });
+    const doctorCareerSlideLength = 8;
     let doctor_career_slide = new Swiper(".doctor_career_slide", {
-        loop: true,
         touchRatio: 0,
         allowTouchMove: true,
         grabCursor: false,
         effect: 'fade',
         on: {
-            slideChange: function () {
+            activeIndexChange: function () {
                 $('.timeline').removeClass('start');
                 setTimeout(function () {
                     $('.timeline').addClass('start');
@@ -613,10 +649,12 @@ include_once('../page_chk.php');
                     $('.count_now').addClass('anime');
                 }, 100);
                 $('.count_now').text(this.realIndex + 1);
+
+
+                if ( this.realIndex + 1 === doctorCareerSlideLength) {
+                    doctors_modal_open('career');
+                }
             },
-            reachEnd: function () {
-                doctors_modal_open('career');
-            }
         }
     });
     const menus_slide_length = document.querySelectorAll('.menus_slide .swiper-slide').length / 2;
@@ -712,6 +750,18 @@ include_once('../page_chk.php');
             hashtag.push('#명료한설명');
             hashtag.push('#긍정전도사');
         }
+        if ( doctor == 'byun' ) {
+            name = '변승재';
+            career.push('원광대학교 의과대학 학,석사 졸업');
+            career.push('전북대학교 의학 박사');
+            career.push('원광대학병원 이식·혈관 외과 정교수');
+            career.push('대한혈관외과학회 보험 상임이사');
+            career.push('대한정맥학회 상임이사');
+            say = '"환자들의 건강에 도움이 되는 사람이 되고 싶습니다."';
+            hashtag.push('#혈관외과전문의');
+            hashtag.push('#동맥질환의대가');
+            hashtag.push('#하이브리드치료');
+        }
         if ( doctor == 'lee' ) {
             name = '이희경';
             career.push('부산대학교 의과대학 졸업');
@@ -741,7 +791,7 @@ include_once('../page_chk.php');
 
         // 원장님 인터뷰 영상
         $('.flexible_video').removeClass('pause');
-        $('.flexible_video').append("<video class='flexible_video_obj' src='<?=ST_UPLOAD_URL?>/" + doctor + ".mp4' poster='<?=ST_UPLOAD_URL?>/" + doctor + ".jpg' controls></video>");
+        $('.flexible_video').append("<video class='flexible_video_obj' src='<?=ST_UPLOAD_URL?>/" + doctor + ".mp4' poster='<?=ST_UPLOAD_URL?>/" + doctor + ".png' controls></video>");
 
         // 성함
         $('.flexible_name').text(name);
@@ -800,7 +850,7 @@ include_once('../page_chk.php');
             if ( tmp == '1' ) { e = 'park'; }
             if ( tmp == '2' ) { e = 'jang'; }
             if ( tmp == '3' ) { e = 'kim'; }
-            if ( tmp == '4' ) { e = 'park'; }
+            if ( tmp == '4' ) { e = 'byun'; }
             if ( tmp == '5' ) { e = 'jeon'; }
         }
         doctor_detail('pc', e);
@@ -824,7 +874,7 @@ include_once('../page_chk.php');
 
     // career slide move event
     function slide_move(e) {
-        e == 'prev' ? doctor_career_slide.slidePrev() : doctor_career_slide.slideNext();
+        e === 'prev' ? doctor_career_slide.slidePrev() : doctor_career_slide.slideNext();
         doctor_career_slide.autoplay.start();
     }
 
