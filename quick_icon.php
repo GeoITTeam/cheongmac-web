@@ -50,7 +50,7 @@
 
         if ( e == 'recommendation' ) {
             $recommendation_modal.show();
-            $(".doctors_modal_content.recommendation").html('<iframe width="100%" height="100%" src="https://xn--6j1bm74b.com/recommendation"' +
+            $(".doctors_modal_content.recommendation").html('<iframe width="100%" height="100%" src="https://cheongmacselftest.azurewebsites.net/recommendation"' +
                 ' title="YouTube video player" frameborder="0" scrolling="no"' +
                 ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
             $('.doctors_modal_wrap .doctors_modal_container .doctors_modal_clost_btn').css('color', '#ffffff');
