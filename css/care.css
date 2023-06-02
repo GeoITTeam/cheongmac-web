@@ -269,6 +269,12 @@ em{
     animation: heartBeat 0.8s;
 }
 
+/* S -- 2023-06-02(Fri) Add */
+#careVideo { position: relative; }
+#careVideo .videoWrapper { width: 100%; aspect-ratio: 16 / 9; }
+#careVideo .videoWrapper iframe { width: 100%; height: 100%; object-fit: cover; }
+/* E -- 2023-06-02(Fri) Add */
+
 @media screen and (max-width: 1140px){
     #care_hero{
         height: 220px;
