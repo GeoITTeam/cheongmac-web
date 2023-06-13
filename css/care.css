@@ -270,10 +270,14 @@ em{
 }
 
 /* S -- 2023-06-02(Fri) Add */
-#careVideo { position: relative; }
+#careVideo { margin: 0 auto; position: relative; width: 66%; border-radius: 0.6rem; overflow: hidden; }
 #careVideo .careVideoWrapper { width: 100%; aspect-ratio: 16 / 9; }
 #careVideo .careVideoWrapper iframe { width: 100%; height: 100%; object-fit: cover; }
 #careVideo .guestForbidden { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10000; cursor: not-allowed; }
+
+@media screen and (max-width: 1140px) {
+    #careVideo { width: 100%; }
+}
 /* E -- 2023-06-02(Fri) Add */
 
 @media screen and (max-width: 1140px){
