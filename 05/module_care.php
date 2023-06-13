@@ -676,6 +676,8 @@
                     nextActive = '';
                 }
 
+                const isFromYoutube = dataActive.contents.includes("youtube.com/embed/");
+
                 // 글자 나누기
                 let titleSplit = dataActive.subject.split(']');
                 let nameuseCheck = false;
@@ -837,7 +839,7 @@
                     "</div>" +
                     "   </div>" +
                     "</span>" +
-                    "<div class=\"view_text\">" +
+                    "<div id=\"reviewContent\" class=\"view_text\">" +
                     "   <div id=\"text_img_mobile\" class=\"text_img\">";
 
                 // 비디오 기능 처리
@@ -849,12 +851,16 @@
                         "</a>" +
                         "<video id=\"video_contents1_m\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
-                    insertData += "" +
-                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    if ( !isFromYoutube ) {
+                        insertData += "" +
+                            "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    }
                 }
                 if(checkPatientName){
-                    insertData += "" +
-                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    if ( !isFromYoutube ) {
+                        insertData += "" +
+                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    }
                 }
                 insertData += "" +
                     "   </div>" +
@@ -882,12 +888,16 @@
                         "</a>" +
                         "<video id=\"video_contents1_pc\" class=\'video_thumbnail contents hide\'  src=\'" + dataActive.detailVideoUrl + "\' playsinline controls />";
                 }else {
-                    insertData += "" +
-                        "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    if ( !isFromYoutube ) {
+                        insertData += "" +
+                            "<img class=\"img_thumbnail\"  src=\"" + dataActive.detailUrl + "\" onerror=\"this.src='<?=ST_COMMON_URL?>/img_root05_thumb_no_detail_care" + thumSelect + ".png'\">";
+                    }
                 }
                 if(checkPatientName){
-                    insertData += "" +
-                        "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    if ( !isFromYoutube ) {
+                        insertData += "" +
+                            "       <span class=\"text_patientName\">" + fixPatientName + "<span>";
+                    }
                 }
                 insertData += "" +
                     "   </div>" +
@@ -1015,7 +1025,20 @@
                 console.log(err);
             });
 
+        // youtube 일부 공개 영상을 비회원이 접근할 경우 영상 재생이 안 되게끔 제어.
+        const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
+        const careVideo = document.querySelector('#careVideo');
 
+        if ( isGuest && careVideo ) {
+            const div = document.createElement('div');
+            div.classList.add('guestForbidden');
+            div.onclick = function() {
+                if (confirm("후기 영상은 로그인 후 확인하실 수 있습니다.\n로그인 하시겠습니까?")) {
+                    window.location.href = 'https://yeshazi.com/10/02.php';
+                }
+            }
+            careVideo.appendChild(div);
+        }
     }
 
     function likesIncrease(seq){
