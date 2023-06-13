@@ -1023,22 +1023,22 @@
             })
             .catch((err) => {
                 console.log(err);
-            });
+            }).finally(() => {
+            // youtube 일부 공개 영상을 비회원이 접근할 경우 영상 재생이 안 되게끔 제어.
+            const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
+            const careVideo = document.querySelector('#careVideo');
 
-        // youtube 일부 공개 영상을 비회원이 접근할 경우 영상 재생이 안 되게끔 제어.
-        const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
-        const careVideo = document.querySelector('#careVideo');
-
-        if ( isGuest && careVideo ) {
-            const div = document.createElement('div');
-            div.classList.add('guestForbidden');
-            div.onclick = function() {
-                if (confirm("후기 영상은 로그인 후 확인하실 수 있습니다.\n로그인 하시겠습니까?")) {
-                    window.location.href = 'https://yeshazi.com/10/02.php';
+            if ( isGuest && careVideo ) {
+                const div = document.createElement('div');
+                div.classList.add('guestForbidden');
+                div.onclick = function() {
+                    if (confirm("후기 영상은 로그인 후 확인하실 수 있습니다.\n로그인 하시겠습니까?")) {
+                        window.location.href = 'https://yeshazi.com/10/02.php';
+                    }
                 }
+                careVideo.appendChild(div);
             }
-            careVideo.appendChild(div);
-        }
+        });
     }
 
     function likesIncrease(seq){
