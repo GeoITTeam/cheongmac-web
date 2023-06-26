@@ -62,7 +62,7 @@
 
     <!-- S -- 2023.06.26 Add -->
     <div id="mainPageEventPopup">
-        <a href="/05/04.php?open=136&cate=1">
+        <a href="/05/02.php?open=135&cate=1">
             <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup.png" alt="mainPageEventPopup" />
         </a>
     </div>
