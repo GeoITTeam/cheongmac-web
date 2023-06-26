@@ -201,6 +201,48 @@
     display: none;
 }
 
+/* S -- 2023.06.26 Add */
+#fullpage .sct1 #mainPageEventPopup { position: absolute; bottom: 130px; right: 40px; width: 300px; transition: all 0.15s ease; z-index: 10; }
+#fullpage .sct1 #mainPageEventPopup:hover { transform: scale(0.975); opacity: 0.7 }
+@media screen and (max-width: 1920px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 260px;
+    }
+}
+@media screen and (max-width: 1600px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 240px;
+    }
+}
+@media screen and (max-width: 1440px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 220px;
+    }
+}
+@media screen and (max-width: 1280px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 172px;
+    }
+}
+@media screen and (max-width: 1140px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        right: 12px;
+        bottom: 132px;
+        width: 132px;
+    }
+}
+@media screen and (max-width: 380px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 124px;
+    }
+}
+@media screen and (max-width: 280px) {
+    #fullpage .sct1 #mainPageEventPopup {
+        width: 72px;
+    }
+}
+/* E -- 2023.06.26 Add */
+
 @media screen and (max-width: 1140px){
     #fullpage .sct1 .sub_popup_wrap .sub_popup_close{
         width: 0;
@@ -632,7 +674,7 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-pagination-fraction { font-size: 16px; }
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list .desc { padding-left: 8px; font-size: 16px; line-height: 1.6; }
     #fullpage .sct1 .inner .m_slogan { padding: 0 4.5%; }
-    #fullpage .sct1 .inner .main_title { margin-top: 40px; }
+    #fullpage .sct1 .inner .main_title { margin-top: 32px; }
 
     /* **************************************** *
      * 06) SLIDE 3 (얼마나)
