@@ -233,6 +233,17 @@ include_once('../page_chk.php');
                                     </div>
                                     <div class="row">
                                         <h1 class="year">2023</h1>
+                                        <p class="career_list">6월 대한혈관외과학회 춘계학술대회
+                                            : 하지정맥류 수술수가 청구방법
+                                            : 동정맥루 수술, 시술관련 행위별 수가 청구방법(hybrid case 중심)</p>
+                                        <p class="career_list">6월 한일 조인트 미팅
+                                            : 서혜부에서의 대복재정맥류 재발 방지를 위한 플러시 레이저 소작술</p>
+                                        <p class="career_list">6월 부산외과학회 춘계학술대회
+                                            : 하지정맥류 진단과 치료의 최신 지견
+                                            : 동정맥루의 생성과 합병증의 진단과 치료</p>
+                                        <p class="career_list">6월 충청호남제주 혈관연구회
+                                            : Clinical session : Tips from the Experts
+                                            : Optimal strategy for management of Varicose vein</p>
                                         <p class="career_list">4월 대한정맥학회 춘계학술대회
                                             : 정맥부전을 동반한 대복재정맥에서의 근치적 레이저 치료의 유용성 및 안정성
                                             : 육안적 초기(C0, C1)하지정맥류 진단과 치료 요약</p>
