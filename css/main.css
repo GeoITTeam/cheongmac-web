@@ -202,11 +202,11 @@
 }
 
 /* S -- 2023.06.26 Add */
-#fullpage .sct1 #mainPageEventPopup { position: absolute; bottom: 130px; right: 40px; width: 300px; transition: all 0.15s ease; z-index: 10; }
+#fullpage .sct1 #mainPageEventPopup { position: absolute; bottom: 130px; right: 40px; width: 400px; transition: all 0.15s ease; z-index: 10; }
 #fullpage .sct1 #mainPageEventPopup:hover { transform: scale(0.975); opacity: 0.7 }
 @media screen and (max-width: 1920px) {
     #fullpage .sct1 #mainPageEventPopup {
-        width: 260px;
+        width: 320px;
     }
 }
 @media screen and (max-width: 1600px) {
@@ -228,12 +228,12 @@
     #fullpage .sct1 #mainPageEventPopup {
         right: 12px;
         bottom: 132px;
-        width: 132px;
+        width: 140px;
     }
 }
 @media screen and (max-width: 380px) {
     #fullpage .sct1 #mainPageEventPopup {
-        width: 124px;
+        width: 136px;
     }
 }
 @media screen and (max-width: 280px) {
