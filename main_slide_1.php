@@ -59,6 +59,14 @@
         <div class="video_obj"></div>
     </div>
     <div class="video_content_bg"></div>
+
+    <!-- S -- 2023.06.26 Add -->
+    <div id="mainPageEventPopup">
+        <a href="/05/02.php?open=135&cate=1">
+            <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup.png" alt="mainPageEventPopup" />
+        </a>
+    </div>
+    <!-- E -- 2023.06.26 Add -->
 </div>
 <script>
     $(document).ready(function(){
