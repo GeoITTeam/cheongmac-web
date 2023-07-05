@@ -95,7 +95,7 @@
                 links.push(link);  // Save the link element
             }
 
-            const timer = 1000;
+            const timer = 5000;
             let currentIndex = 0;
             if(links.length > 1) {
                 links[currentIndex].classList.add('active');
