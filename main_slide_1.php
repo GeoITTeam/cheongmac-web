@@ -61,11 +61,56 @@
     <div class="video_content_bg"></div>
 
     <!-- S -- 2023.06.26 Add -->
-    <div id="mainPageEventPopup">
-        <a href="/05/02.php?open=135&cate=1">
-            <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup.png" alt="mainPageEventPopup" />
-        </a>
-    </div>
+    <ul id="mainPageEventPopup"></ul>
+
+    <script>
+        const eventPopups = {
+            0: {
+                name: "mainPageEventPopup_1",
+                link: "/05/02.php?open=135&cate=1"
+            },
+            1: {
+                name: "mainPageEventPopup_2",
+                link: "/05/03.php?open=135&cate=1"
+            },
+        };
+
+        if (Object.keys(eventPopups).length > 0) {
+            let popupList = document.getElementById('mainPageEventPopup');
+            let links = [];
+            for (let i in eventPopups) {
+                let link = document.createElement('a');
+                link.href = eventPopups[i].link;
+
+                let listItem = document.createElement('li');
+
+                let img = document.createElement('img');
+                img.src = `https://cheongmac.blob.core.windows.net/main/${eventPopups[i].name}.png`;
+                img.alt = eventPopups[i].name;
+
+                listItem.appendChild(img);
+                link.appendChild(listItem);
+                popupList.appendChild(link);
+
+                links.push(link);  // Save the link element
+            }
+
+            const timer = 1000;
+            let currentIndex = 0;
+            if(links.length > 1) {
+                links[currentIndex].classList.add('active');
+
+                setInterval(() => {
+                    for (let link of links) {
+                        link.classList.remove('active');
+                    }
+
+                    currentIndex = (currentIndex + 1) % links.length;
+                    links[currentIndex].classList.add('active');
+                }, timer);
+            }
+        }
+    </script>
     <!-- E -- 2023.06.26 Add -->
 </div>
 <script>
