@@ -71,7 +71,7 @@
             },
             1: {
                 name: "mainPageEventPopup_2",
-                link: "/05/03.php?open=135&cate=1"
+                link: "/05/02.php?open=144&cate=1"
             },
         };
 
