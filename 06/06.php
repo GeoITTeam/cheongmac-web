@@ -75,7 +75,7 @@ $para_val = $_GET['category'];
                                         <tr> <!-- 1 -->
                                             <td>상급병실료차액</td>
                                             <td>상급병실료차액</td>
-                                            <td>ABZ01</td>
+                                            <td>AB902</td>
                                             <td>1인실</td>
                                             <td></td>
                                             <td>150,000</td>
