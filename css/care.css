@@ -2067,12 +2067,13 @@ em{
     left: 50%;
     transform: translate(-50%, -50%);
 }
-.contents_video{
+.contents_video {
     position: relative;
     cursor: pointer;
     width: 100%;
     height: auto;
-    display: inline-block;
+    /*display: inline-block;*/
+    display: none;
 }
 .contents_video:after{
     content:"";
