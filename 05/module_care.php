@@ -302,8 +302,16 @@
                         "      </button>";
 
                     if(heroDataActive[i].detailVideoUrl !== ''){
+                        // S -- 2023.07.26 temp
+                        let videoId;
+                        if(heroDataActive[i].seq === 298) { // 조O진 환자님
+                            videoId = "8MGEHg1zpk8";
+                        } else if(heroDataActive[i].seq === 316) { // 황O립 환자님
+                            videoId = "jISfFBRdqus";
+                        }
+
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"video_open(\'<video id=\\'video_modal1\\'class=\\'video_thumbnail\\'  src=\\'" + heroDataActive[i].detailVideoUrl + "\\' playsinline controls autoplay />\'," + heroDataActive[i].detailVideoPreviewTimeS + ");\">" +
+                            "<button class=\"s_data_btn video\" onclick=\"event.stopPropagation(); youtubeVideoOpen('" + videoId + "')\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
@@ -1570,3 +1578,77 @@
     <div class="video_obj"></div>
 </div>
 <div class="video_content_bg"></div>
+
+
+
+
+<!--2023.07.26 add-->
+
+<style>
+    #youtubeVideo { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; justify-content: center; align-items: center; z-index: 10000; background: rgba(0, 0, 0, 0.7); display: none; }
+    #youtubeVideo.active { display: flex; }
+    #youtubeVideo .content { padding: 0 20px; position: relative; max-width: 800px; width: 100%; display: flex; flex-direction: column; gap: 16px; }
+    #youtubeVideo .content .videoContainer {  width: 100%; aspect-ratio: 16 / 9; background: #000000; border-radius: 6px; }
+    #youtubeVideo .content .videoContainer iframe { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
+    #youtubeVideo .content .closeBtn { padding: 16px 0; border-radius: 6px; font-size: 16px; font-weight: bold; z-index: 10002; transition: transform 0.15s ease; }
+    #youtubeVideo .content .closeBtn:hover { transform: scale(0.98); }
+    #youtubeVideo .content .guestForbidden { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10001; cursor: not-allowed; }
+</style>
+
+
+<div id="youtubeVideo" onclick="youtubeVideoClose()">
+    <div class="content" onclick="event.stopPropagation()">
+        <div class="videoContainer"></div>
+        <button class="closeBtn" onclick="youtubeVideoClose()">닫기</button>
+    </div>
+</div>
+
+
+<script>
+    const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
+    const youtubeVideo = document.querySelector('#youtubeVideo');
+    const videoContent = document.querySelector('#youtubeVideo .content');
+    const videoContainer = document.querySelector("#youtubeVideo .videoContainer");
+    const videoIframe = document.querySelector("#youtubeVideo iframe");
+
+    function youtubeVideoOpen(id) {
+        if ( youtubeVideo ) {
+            youtubeVideo.classList.add('active');
+            const iframe = document.createElement('iframe');
+
+            iframe.src = `https://www.youtube.com/embed/${id}`;
+            iframe.frameBorder = "0";
+            iframe.allowFullscreen = "";
+
+            videoContainer.appendChild(iframe);
+
+            document.body.classList.add('anti_scroll');
+        }
+
+        if ( isGuest && videoContent ) {
+            const div = document.createElement('div');
+            div.classList.add('guestForbidden');
+            div.onclick = function() {
+                if (confirm("후기 영상은 로그인 후 확인하실 수 있습니다.\n로그인 하시겠습니까?")) {
+                    window.location.href = 'https://yeshazi.com/10/02.php';
+                }
+            }
+            videoContent.appendChild(div);
+        }
+    }
+
+    function youtubeVideoClose() {
+        if ( youtubeVideo ) {
+            youtubeVideo.classList.remove('active');
+
+            const videoIframe = document.querySelectorAll("#youtubeVideo iframe");
+            if ( videoIframe.length > 0 ) {
+                videoIframe.forEach((iframe) => {
+                    iframe.parentNode.removeChild(iframe);
+                });
+            }
+
+            document.body.classList.remove('anti_scroll');
+        }
+    }
+</script>
