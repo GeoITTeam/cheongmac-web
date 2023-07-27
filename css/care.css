@@ -610,7 +610,7 @@ em{
     display: block;
 }
 #care_list .notiBox .cont h2{
-    padding: 27px 20px 10px;
+    padding: 27px 20px 18px;
     margin: 0;
     height: unset;
 }
@@ -650,18 +650,20 @@ em{
     -webkit-line-clamp: 1;
     margin-bottom: 20px;
 }
-#care_list .notiBox .cont .s_data{
+#care_list .notiBox .cont .s_data {
     padding: 0 20px 27px;
     font-family: 'Noto Sans KR';
     font-weight: 500;
     font-size: 14px;
     line-height: 19px;
     color: #898989;
-    text-align: right;
+    /*text-align: right;*/
+    text-align: left;
 }
-#care_list .notiBox .cont .s_data .bar{
-    margin: 0 2px;
-}
+#care_list .notiBox .cont .s_data .date { display: none; }
+#care_list .notiBox .cont .s_data .bar{ display: none; /* margin: 0 2px; */ }
+#care_list .notiBox .cont .s_data .hit { display: flex; align-items: center; gap: 3px; }
+#care_list .notiBox .cont .s_data .ico-hit { width: 18px; aspect-ratio: 1 / 1; object-fit: cover; }
 
 @media screen and (max-width: 1140px) {
     #care_list {
@@ -732,6 +734,7 @@ em{
         text-align: left;
         font-size: 10px;
     }
+    #care_list .notiBox .cont .s_data .ico-hit { width: 15px; }
     #care_list .notiBox .cont:hover .textnail:before {
         display: none;
     }

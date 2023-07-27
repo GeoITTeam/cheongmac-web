@@ -567,7 +567,7 @@
                             "              <p class=\"s_data\">" +
                             "                   <span class=\"date\"> " + dataActive[i].createdAt.substr(0, 10) + "</span>" +
                             "                   <span class=\"bar\">|</span>"+
-                            "                   <span class=\"hit\">조회수 "+ dataActive[i].ref +"</span>" +
+                            "                   <span class=\"hit\"><img src='https://cheongmac.blob.core.windows.net/page0506/ico-eye-outline.svg' alt='ico-eye-outline' class='ico-hit' />"+ Number(dataActive[i].ref).toLocaleString() +"</span>" +
                             "               </p>" +
                             "               <button class=\"s_data_btn\" onclick=\"care_modal_open(\'care_view\',\'" + dataActive[i].seq + "\', " + thumSelect + ");\">"+
                             "                   <div class=\"icon_arrow\"></div>"+
