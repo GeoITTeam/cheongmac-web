@@ -1399,6 +1399,8 @@ em{
     position: relative;
     letter-spacing: 1px;
 }
+#care_modal_wrap .text_data .data_date { display: none; }
+#care_modal_wrap .text_data span:nth-child(2) { display: none; }
 #care_modal_wrap .data_bar{
     padding-left: 10px;
     margin-left: 9px;
