@@ -884,7 +884,7 @@
                     "   <p class=\"text_data\">" +
                     "       <span class=\"data_date\"> " + dataActive.createdAt.substr(0, 10) + "</span>" +
                     "       <span class=\"data_bar\"></span>" +
-                    "       <span class=\"data_hit\">조회수 " + dataActive.ref + "</span>" +
+                    "       <span class=\"data_hit\">조회수 " + Number(dataActive.ref).toLocaleString() + "</span>" +
                     "       <span class=\"data_bar\"></span>";
                 insertData += "<span id=\"view_like_num_" + dataActive.seq + "\" class=\"list_likes\" onclick=\"InsertLike(" + dataActive.seq + ");\">";
                 insertData += heartProgress(drowstyle) + "<span class=\"like_text\">" + dataActive.likes + "</span>";
@@ -1023,9 +1023,11 @@
                         }
                     })
                     .then(() => {
-                        $('.data_hit').html('조회수 ' + (dataActive.ref + 1));
+                        /*
+                        $('.data_hit').html('조회수 ' + Number(dataActive.ref + 1).toLocaleString());
                         $('#view_care_num_' + seq + ' .hit').html('조회수 ' + (dataActive.ref + 1));
                         $('#view_like_num_' + seq + ' .hit').html('조회수 ' + (dataActive.ref + 1));
+                         */
 
                         // 구글 분석 코드 추가
                         gtag('event', 'conversion', {'send_to': 'AW-347822477/i-toCITz_IADEI2z7aUB'});
