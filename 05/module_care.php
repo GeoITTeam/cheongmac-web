@@ -59,6 +59,12 @@
                 $("#header").addClass("type2");
             }
         }, 300);
+
+        // add: 2023.07.27
+        const careVideoIframe = document.querySelector("#careVideo iframe");
+        if ( careVideoIframe ) {
+            careVideoIframe.remove();
+        }
     }
 
     function care_modal_open(obj, seq, oddAndEven = 1) {
