@@ -13,7 +13,6 @@ $save_url = $_GET['save_url'];
 $main_domain = explode('/',AUTH_PAGE);
 $check_domain = $main_domain[count($main_domain) - 1];
 $request_url = AUTH_PAGE."/10/02.php";
-$request_url = "/10/02.php";
 
 // 이전페이지 기능 저장 및 이동
 if(empty($save_url)){
