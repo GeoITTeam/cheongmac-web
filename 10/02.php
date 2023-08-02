@@ -13,14 +13,27 @@ $save_url = $_GET['save_url'];
 $main_domain = explode('/',AUTH_PAGE);
 $check_domain = $main_domain[count($main_domain) - 1];
 $request_url = AUTH_PAGE."/10/02.php";
+$request_url = "/10/02.php";
 
 // 이전페이지 기능 저장 및 이동
 if(empty($save_url)){
-
     // 변수처리
     $save_url = $_SERVER['HTTP_REFERER'];
     $save_url_filter_1 = explode("?",$save_url);
-    // $save_url = $save_url_filter_1[0];
+
+    $save_url_params = "";
+    if (isset($save_url_filter_1[1])) { // URL에 파라미터가 있는 경우
+        parse_str($save_url_filter_1[1], $params); // 파라미터를 배열로 변환
+        if (isset($params['save_url'])) { // save_url 파라미터가 있는 경우
+            $save_url = $params['save_url']; // 기존 save_url 값 사용
+        } else { // save_url 파라미터가 없는 경우
+            $save_url = $save_url_filter_1[0]; // 현재 페이지 URL 사용
+        }
+        unset($params['save_url']); // save_url 파라미터 제거
+        $save_url_params = http_build_query($params); // 파라미터를 쿼리 문자열로 변환
+    } else { // URL에 파라미터가 없는 경우
+        $save_url = $save_url_filter_1[0]; // 현재 페이지 URL 사용
+    }
     $save_url_filter_2 = explode("/",$save_url);
 
     // 예외처리
@@ -38,6 +51,10 @@ if(empty($save_url)){
 
     // 인자값 만들기
     $request_url = $request_url."?save_url=$save_url";
+
+    if ($save_url_params != "") { // 파라미터가 있는 경우
+        $request_url = $request_url."&".$save_url_params; // 파라미터 추가
+    }
 
     if($error){
         $request_url = $request_url."&error=$error";
