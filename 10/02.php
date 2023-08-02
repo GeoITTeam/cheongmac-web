@@ -20,7 +20,7 @@ if(empty($save_url)){
     // 변수처리
     $save_url = $_SERVER['HTTP_REFERER'];
     $save_url_filter_1 = explode("?",$save_url);
-    $save_url = $save_url_filter_1[0];
+    // $save_url = $save_url_filter_1[0];
     $save_url_filter_2 = explode("/",$save_url);
 
     // 예외처리
