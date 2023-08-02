@@ -67,7 +67,17 @@
         }
     }
 
+    // 2023.08.02 Add: 파라미터 추가 로직
+    function addUrlParameter(key, value) {
+        let currentUrl = new URL(window.location.href);
+        currentUrl.searchParams.set(key, value);
+        window.history.pushState({path:currentUrl.toString()}, '', currentUrl.toString());
+    }
+
     function care_modal_open(obj, seq, oddAndEven = 1) {
+        // 2023.08.02 Add: 파라미터 추가 로직
+        addUrlParameter("open", `${seq}`);
+
         // 변수 관리
         let modal_wrap = document.getElementById('care_modal_wrap');
         let modal_wrap_jquery = $('#care_modal_wrap');
@@ -111,8 +121,8 @@
 
                 // 뒤로가기 커스텀 이벤트 감지
                 backControl = function (callbackFunction) {
-                    // 뒤로가기 기능 중지
-                    history.pushState({page: "saveURL"}, document.title, location.pathname);
+                    // 2023.08.02 주석: 뒤로가기 기능 중지
+                    // history.pushState({page: "saveURL"}, document.title, location.pathname);
 
                     // 뒤로가기 커스텀 이벤트 추가
                     window.addEventListener('popstate', callbackFunction);
@@ -317,7 +327,7 @@
                         }
 
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"event.stopPropagation(); youtubeVideoOpen('" + videoId + "')\">" +
+                            "<button class=\"s_data_btn video\" onclick=\"event.stopPropagation(); youtubeVideoOpen('" + videoId + "'); addUrlParameter('open', '" + heroDataActive[i].seq + "')\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
