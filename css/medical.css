@@ -27,6 +27,7 @@
  * 17) 진료분야-혈관질환-외과 전문의 치료 경험
  * 18) 진료분야-혈관질환-청맥의 원데이 치료
  * 19) 진료분야-혈관질환-검진 프로세스
+ * 20) 진료분야-대사질환-치료
  */
 
 
@@ -78,6 +79,7 @@
 .medicalField .detail h1 { margin-top: 16px; font-size: 20px; }
 .medicalField .detail p { margin-top: 24px; font-size: 20px; }
 .medicalField .swiper { width: 100%; }
+.medicalField .desktopWidth80 { padding: 0 10%; }
 
 
 /* **************************************** *
@@ -364,6 +366,12 @@ section.slogan { padding: 200px 0; }
 .atherosclerosis { margin-top: -100px; }
 
 
+/* **************************************** *
+ * 20) 진료분야-대사질환-치료
+ * **************************************** */
+#metabolicCure .addition { margin-top: 0; margin-bottom: 120px; }
+
+
 @media screen and (max-width: 1920px) {
     /* **************************************** *
      * 03) global style *1920
@@ -548,6 +556,7 @@ section.slogan { padding: 200px 0; }
     .medicalField .subTitle p { margin-top: 16px; }
     .medicalField .detail h1 { font-size: 18px; }
     .medicalField .detail p { font-size: 16px; }
+    .medicalField .desktopWidth80 { padding: 0; }
 
 
     /* **************************************** *
@@ -707,6 +716,12 @@ section.slogan { padding: 200px 0; }
      * 19) 진료분야-혈관질환-검진 프로세스 *1140
      * **************************************** */
     .atherosclerosis { margin-top: 0; }
+
+
+    /* **************************************** *
+     * 20) 진료분야-대사질환-치료 *1140
+     * **************************************** */
+    #metabolicCure .addition { margin-bottom: 80px; }
 }
 
 @media screen and (max-width: 768px) {
