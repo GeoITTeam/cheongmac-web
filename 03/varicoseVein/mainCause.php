@@ -1,4 +1,4 @@
-<section class="mainCause">
+<section id="mainCause" class="mainCause">
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
