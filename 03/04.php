@@ -9,6 +9,7 @@ include_once('../page_chk.php');
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
+    <!--temp-->
     <!-- metabolicAbout: 정의 -->
 <!--    --><?php //include_once('./metabolic/about.php')?>
 
