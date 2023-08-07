@@ -98,7 +98,7 @@ const DifferenceOfCheongmacData = [
   {
     "id": 0,
     "title": "전문의 책임 진료",
-    "desc": "청맥은 4인의 외과전문의가 환자 상담부터 치료까지 책임집니다."
+    "desc": "청맥은 5인의 외과전문의가 환자 상담부터 치료까지 책임집니다."
   },
   {
     "id": 1,
@@ -300,7 +300,7 @@ window.addEventListener('scroll', () => {
 3: 생활습관
 4: 비만
 */
-const causeImages = $('.mainCause .item');
+const causeImages = $('#mainCause .item');
 const maxImagesLength = 5;
 const IMAGE_BASE_URL = "https://cheongmac.blob.core.windows.net/medical"
 
@@ -308,7 +308,7 @@ if ( causeImages ) {
   const causeImagesLength = causeImages.length;
   for (let i=0; i<causeImagesLength; i++) {
     const randomNumber = Math.floor(Math.random() * maxImagesLength);
-    $(`.mainCause .item._${i} img`).attr("src", `${IMAGE_BASE_URL}/02_cause_${i}_${randomNumber}.png`)
+    $(`#mainCause .item._${i} img`).attr("src", `${IMAGE_BASE_URL}/02_cause_${i}_${randomNumber}.png`)
   }
 }
 
@@ -330,7 +330,7 @@ const diagnosis = document.querySelector('.diagnosis');
 if ( diagnosis ) {
   window.addEventListener('scroll', () => {
     const windowYValue = window.scrollY;
-    const damagedStepYValue = window.pageYOffset + diagnosis.getBoundingClientRect().top;
+    const damagedStepYValue = window.pageYOffset + diagnosis.getBoundingClientRect().top - 480;
     if ( windowYValue > damagedStepYValue ) {
       $('.diagnosis .addition').addClass('active');
     }
