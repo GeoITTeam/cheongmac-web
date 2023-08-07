@@ -10,16 +10,16 @@ include_once('../page_chk.php');
 
 <div class="medicalField">
     <!-- metabolicAbout: 정의 -->
-    <?php include_once('./metabolic/about.php')?>
+<!--    --><?php //include_once('./metabolic/about.php')?>
 
     <!-- metabolicDiagnosis: 진단 -->
-    <?php include_once('./metabolic/diagnosis.php')?>
+<!--    --><?php //include_once('./metabolic/diagnosis.php')?>
 
     <!-- metabolicCause: 원인 -->
-    <?php include_once('./metabolic/cause.php')?>
+<!--    --><?php //include_once('./metabolic/cause.php')?>
 
     <!-- metabolicCure: 치료 -->
-    <?php include_once('./metabolic/cure.php')?>
+<!--    --><?php //include_once('./metabolic/cure.php')?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
@@ -31,6 +31,10 @@ include_once('../page_chk.php');
 <script>
     let anime_dura = 0;
     let scrollPosition = 0;
+
+
+    // 2023.08.07 temp
+    window.location.href = "/";
 </script>
 <?php
 include_once('../footer.php');
