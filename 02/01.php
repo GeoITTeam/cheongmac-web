@@ -86,7 +86,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park_c.png" />
                                                 <div class="profile">
-                                                    <p>박용범<span>원장 /외과전문의</span></p>
+                                                    <p>박용범<span>원장 /혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -94,7 +94,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png" />
                                                 <div class="profile">
-                                                    <p>장지란<span>원장 /외과전문의</span></p>
+                                                    <p>장지란<span>원장 /혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -104,7 +104,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png" />
                                                 <div class="profile">
-                                                    <p>김대중<span>원장 /외과전문의</span></p>
+                                                    <p>김대중<span>원장 /혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -112,7 +112,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png" />
                                                 <div class="profile">
-                                                    <p>전진원<span>원장 /외과전문의</span></p>
+                                                    <p>전진원<span>원장 /혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -120,7 +120,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png" />
                                                 <div class="profile">
-                                                    <p>변승재<span>원장 /혈관외과전문의</span></p>
+                                                    <p>변승재<span>원장 /혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -138,7 +138,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png" />
                                                 <div class="profile">
-                                                    <p>배병호<span>원장 /영상의학과원장</span></p>
+                                                    <p>배병호<span>원장 /영상의학과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
