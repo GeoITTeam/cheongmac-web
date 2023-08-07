@@ -188,9 +188,9 @@ $para_val = $_GET['category'];
                                             <td>EB489</td>
                                             <td>혈관-사지혈관 도플러초음파-하지정맥류 검사</td>
                                             <td></td>
+                                            <td></td>
+                                            <td>70,000</td>
                                             <td>100,000</td>
-                                            <td></td>
-                                            <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
