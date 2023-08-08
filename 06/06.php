@@ -387,9 +387,9 @@ $para_val = $_GET['category'];
                                                 (한 가닥 당)
                                             </td>
                                             <td></td>
+                                            <td></td>
                                             <td>750,000</td>
-                                            <td></td>
-                                            <td></td>
+                                            <td>3,000,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
@@ -477,8 +477,8 @@ $para_val = $_GET['category'];
                                             <td>경피적 기계화학 정맥폐색술</td>
                                             <td></td>
                                             <td></td>
-                                            <td>2,500,000</td>
-                                            <td>8,500,000</td>
+                                            <td>2,000,000</td>
+                                            <td>9,000,000</td>
                                             <td>O</td>
                                             <td>O</td>
                                             <td></td>
