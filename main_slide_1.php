@@ -44,7 +44,7 @@
             <div class="m_slogan"><span>대한정맥학회 치료 가이드라인의</span> <span>권고안을</span> <span>준수합니다.</span></div>
             <div class="main_title">
                 <h1><strong>청맥은</strong>
-                    하지정맥류, 그리고 환자만을
+                    혈관질환, 그리고 환자만을
                     생각합니다.</h1>
                 <div class="btn_list">
                     <button class="video_play_btn">영상보기<i class="xi-angle-right-min"></i></button>
