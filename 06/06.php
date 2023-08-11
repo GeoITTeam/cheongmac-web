@@ -382,13 +382,10 @@ $para_val = $_GET['category'];
                                             <td>초음파 검사료</td>
                                             <td>초음파 검사료</td>
                                             <td>EZ985</td>
-                                            <td>수술 중 초음파
-                                                <br/>
-                                                (한 가닥 당)
-                                            </td>
+                                            <td>수술 중 초음파</td>
                                             <td></td>
                                             <td></td>
-                                            <td>750,000</td>
+                                            <td>1,500,000</td>
                                             <td>3,000,000</td>
                                             <td>X</td>
                                             <td>X</td>
