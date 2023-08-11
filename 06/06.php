@@ -5,6 +5,19 @@ include_once('../page_chk.php');
 // 카테고리 추가
 $para_val = $_GET['category'];
 ?>
+
+<script>
+    // 2023.08.11 추가
+    document.addEventListener("DOMContentLoaded", function() {
+        var currentURL = window.location.href;
+
+        if (!currentURL.includes("?category=")) {
+            window.location.href = currentURL + "?category=01";
+        }
+    });
+</script>
+
+
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/information.css"/>
 <div class="wrap">
     <div id="contents">
@@ -1029,9 +1042,11 @@ $para_val = $_GET['category'];
 <script>
     window.onload = function () {
         const now_url = new URLSearchParams(location.search);
-        var pra_value = now_url.get('category');
+        const pra_value = now_url.get('category');
 
-        document.getElementById(pra_value).className += 'on';
+        if ( pra_value ) {
+            document.getElementById(pra_value).className += 'on';
+        }
     }
 
     function category_change(e) {
