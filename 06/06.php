@@ -398,12 +398,12 @@ $para_val = $_GET['category'];
                                             <td>수술 중 초음파</td>
                                             <td></td>
                                             <td></td>
-                                            <td>750,000</td>
-                                            <td>3,000,000</td>
+                                            <td>900,000</td>
+                                            <td>4,300,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2023.11.01</td>
+                                            <td>2023.11.08</td>
                                         </tr>
                                         </tbody>
                                     </table>
