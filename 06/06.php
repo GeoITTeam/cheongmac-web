@@ -844,6 +844,13 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2023.09.06</td>
                                         </tr>
+                                        <tr> <!-- 11 -->
+                                            <td>674800031</td>
+                                            <td>셀레나제100μg프로주사</td>
+                                            <td>30,000</td>
+                                            <td></td>
+                                            <td>2023.12.04</td>
+                                        </tr>
                                         </tbody>
                                     </table>
                                 </div>
