@@ -108,7 +108,7 @@ include_once('../page_chk.php');
                         <p class="anime_description">
                             청맥은 환자의 혈관에 맞는 치료법으로
                             <br>
-                            통증 최소화, 재발율 없는 수술을 원칙으로
+                            통증 최소화, 재발률 없는 수술을 원칙으로
                             <br>
                             끊임없이 노력하며 연구합니다.
                             <br>
