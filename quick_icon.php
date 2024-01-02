@@ -86,7 +86,7 @@
 </script>
 <script>
     $(document).ready(function(){
-        const doctorLength = 5; // 박, 전, 장, 김, 변 - 2023.05.10 기준
+        const doctorLength = 4; // 1-박, 2-전, 3-장, 4-변 - 2024.01.02 기준
         const randomIndex = Math.floor(Math.random() * doctorLength) + 1;
 
         $('.doctor_img').attr('src','<?=ST_BTN_URL?>/quick_img_' + randomIndex + '.png');
