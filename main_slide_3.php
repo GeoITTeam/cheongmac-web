@@ -48,10 +48,10 @@
                 <div class="content">
                     <span class="icon"></span>
                     <p class="cnt">
-                        <span class="num" id="main3Num1"></span>년
+                        <span class="num" id="main3Num2"></span>명
                     </p>
                     <p class="desc">
-                        <span id="main3Num2"></span>인 전문의 총경력
+                        혈관외과 전문의
                     </p>
                 </div>
             </div>
