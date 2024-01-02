@@ -153,8 +153,8 @@ include_once ('config.php');
         #sns_root .m_layout .content { margin-bottom: 8%; }
         #sns_root .m_layout .content .item { margin-bottom: 3%; text-align: center; opacity: 0; animation: flipInX forwards .8s; }
         #sns_root .m_layout .content .item:nth-child(2) { animation-delay: .35s; }
-        #sns_root .m_layout .content .item:nth-child(3) { animation-delay: .7s; }
-        #sns_root .m_layout .content .item:last-child { animation-delay: 1.05s; margin-bottom: 0; }
+        #sns_root .m_layout .content .item:nth-child(3) { animation-delay: .7s; margin-bottom: 0; }
+        /* #sns_root .m_layout .content .item:nth-child(4) { animation-delay: 1.05s; } */
         #sns_root .m_layout .logo { text-align: center; }
         #sns_root .m_layout .logo img { position: relative; left: -2px; width: 46%; }
     }
@@ -202,9 +202,11 @@ include_once ('config.php');
                 <div class="item" onclick="doctorSelect('jang')">
                     <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_jang.svg"/>
                 </div>
-                <div class="item" onclick="doctorSelect('kim')">
-                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_kim.svg"/>
+                <!--
+                <div class="item" onclick="doctorSelect('k_im')">
+                    <img class="thumbnail" src="<?=ST_COMMON_URL?>/img_sns_doctor_k_im.svg"/>
                 </div>
+                -->
             </div>
         </div>
     </div>
@@ -217,7 +219,7 @@ include_once ('config.php');
             <div class="item" onclick="doctorSelect('park')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_park_m.svg"></div>
             <div class="item" onclick="doctorSelect('jeon')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jeon_m.svg"></div>
             <div class="item" onclick="doctorSelect('jang')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_jang_m.svg"></div>
-            <div class="item" onclick="doctorSelect('kim')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_kim_m.svg"></div>
+            <!-- <div class="item" onclick="doctorSelect('k_im')"><img src="<?=ST_COMMON_URL?>/img_sns_doctor_k_im_m.svg"></div> -->
         </div>
         <a href="https://www.yeshazi.com" class="logo"><img src="<?=ST_COMMON_URL?>/ic_header_logo.svg"></a>
     </div>
