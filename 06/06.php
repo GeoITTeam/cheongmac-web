@@ -416,7 +416,7 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
-                                            <td>급여 인정기준 외 실시한 경우 비급여</td>
+                                            <td></td>
                                             <td>2023.12.22</td>
                                         </tr>
                                         </tbody>
@@ -541,7 +541,7 @@ $para_val = $_GET['category'];
                                             <td>1,400,000</td>
                                             <td></td>
                                             <td></td>
-                                            <td>급여 인증 기준 외 실시한 경우 비급여</td>
+                                            <td></td>
                                             <td>2023.12.22</td>
                                         </tr>
                                         </tbody>
