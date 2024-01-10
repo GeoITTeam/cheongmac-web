@@ -405,6 +405,20 @@ $para_val = $_GET['category'];
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
                                             <td>2023.12.07</td>
                                         </tr>
+                                        <tr> <!-- 16 -->
+                                            <td>초음파 검사료</td>
+                                            <td>초음파 검사료</td>
+                                            <td>EZ994</td>
+                                            <td>혈관 내 초음파</td>
+                                            <td></td>
+                                            <td>200,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>X</td>
+                                            <td>X</td>
+                                            <td>급여 인정기준 외 실시한 경우 비급여</td>
+                                            <td>2023.12.22</td>
+                                        </tr>
                                         </tbody>
                                     </table>
                                 </div>
@@ -488,6 +502,52 @@ $para_val = $_GET['category'];
                     ?>
                     <div class="clinical_content fade_in_up">
                         <ul class="005_list" style="max-width: 1200px; margin: 0 auto;">
+                            <li class="fade_in_up">
+                                <h5 class="sub_tit02">혈관 내 영상 카테타</h5>
+                                <div class="list_table">
+                                    <table>
+                                        <colgroup>
+                                            <col style="width:17%">
+                                            <col style="width:*">
+                                            <col style="width:23%">
+                                            <col style="width:6%">
+                                            <col style="width:8%">
+                                            <col style="width:9%">
+                                            <col style="width:9%">
+                                            <col style="width:11%">
+                                            <col style="width:8%">
+                                        </colgroup>
+                                        <tbody>
+                                        <tr>
+                                            <th rowspan="2">중분류</th>
+                                            <th colspan="2">항목</th>
+                                            <th colspan="4">진료비용 등<br>(단위:원)</th>
+                                            <th rowspan="2">특이사항</th>
+                                            <th rowspan="2">최종변경일</th>
+                                        </tr>
+                                        <tr>
+                                            <th>코드</th>
+                                            <th>명칭</th>
+                                            <th>구분</th>
+                                            <th>비용</th>
+                                            <th>최저비용</th>
+                                            <th>최고비용</th>
+                                        </tr>
+                                        <tr>
+                                            <td>혈관 내 영상 카테타</td>
+                                            <td>BJ4504BM</td>
+                                            <td>OPTICROSS 18 PERIPHERAL IMAGING CATHETER</td>
+                                            <td></td>
+                                            <td>1,400,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>급여 인증 기준 외 실시한 경우 비급여</td>
+                                            <td>2023.12.22</td>
+                                        </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </li>
                             <li class="fade_in_up">
                                 <h5 class="sub_tit02">불투명, 투명멸균드레싱 재료</h5>
                                 <div class="list_table">
