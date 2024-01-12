@@ -1122,9 +1122,9 @@ $para_val = $_GET['category'];
                                             <td>식  대</td>
                                             <td>-</td>
                                             <td>보호자식</td>
-                                            <td>6,000</td>
+                                            <td>7,000</td>
                                             <td>-</td>
-                                            <td>2019.07.01</td>
+                                            <td>2024.01.15</td>
                                         </tr>
                                         <tr>
                                             <td>식  대</td>
