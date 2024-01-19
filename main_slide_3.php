@@ -51,7 +51,7 @@
                         <span class="num" id="main3Num2"></span>명
                     </p>
                     <p class="desc">
-                        혈관외과 전문의
+                        혈관 전문 의료진
                     </p>
                 </div>
             </div>
