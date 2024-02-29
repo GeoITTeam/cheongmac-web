@@ -93,6 +93,31 @@ if ( path === "03" ) {
   ];
 }
 
+if ( path === "04" ) {
+  qNaData = [
+    {
+      "id": 0,
+      "q": "1. 발병률은 어떻게 되나요?",
+      "a": "전체 인구의 1/3 정도에서 골반 정맥 또는 생식기계 정맥의 이상이 발생할 수 있으며,\n이로 인해 증상을 야기하는 정도는 10~15%가 해당됩니다."
+    },
+    {
+      "id": 1,
+      "q": "2. 여성 발병률이 더 높은 편인가요?",
+      "a": "골반정맥류는 여성 10명 중 3~4명에게서 나타날 정도로 발병률이 높은 질환입니다.\n특히 출산 경험이 있는 여성이 겪는 만성골반통의 대표적인 원인이기도 합니다."
+    },
+    {
+      "id": 2,
+      "q": "3. 당장 치료하지 않으면 위험한가요?",
+      "a": "당장 치료하지 않는다고 해서 생명에 위협이 되는 질환은 아니지만 삶의 질을 저하하는 큰 요인이 될 수 있습니다.\n따라서 원인 모를 허리 통증이 있다면 전문 혈관 외과를 방문하는 것을 권장드립니다."
+    },
+    {
+      "id": 3,
+      "q": "4. 치료 후 당일 퇴원이 가능한가요?",
+      "a": "치료 후 당일 퇴원도 가능하며 시술 시간도 길지 않아 일생생활에 지장이 없습니다."
+    },
+  ];
+}
+
 /* 하지정맥류 - 청맥병원의 다른 점 data setting */
 const DifferenceOfCheongmacData = [
   {
@@ -663,7 +688,22 @@ $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneD
 
 
 /* **************************************** *
- * 10) swiper slide
+ * 10) "골반정맥류 - 03" step 부분 순차 로딩
+ * **************************************** */
+const treatment = document.querySelector('.treatment');
+if ( treatment ) {
+  window.addEventListener('scroll', () => {
+    const windowYValue = window.scrollY;
+    const damagedStepYValue = window.pageYOffset + treatment.getBoundingClientRect().top;
+    if ( windowYValue > damagedStepYValue ) {
+      $('.damagedStep').addClass('active');
+    }
+  });
+}
+
+
+/* **************************************** *
+ * 11) swiper slide
  * **************************************** */
 const diagnosisSlide = document.querySelector('.diagnosis');
 const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');

@@ -18,7 +18,7 @@
             $page_cnt = 0;
             break;
         case 3 :
-            $page_cnt = 2;
+            $page_cnt = 3;
             break;
         case 4 :
             $page_cnt = 5;
