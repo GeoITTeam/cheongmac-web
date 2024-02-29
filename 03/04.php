@@ -9,18 +9,23 @@ include_once('../page_chk.php');
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
-    <!--temp-->
-    <!-- metabolicAbout: 정의 -->
-<!--    --><?php //include_once('./metabolic/about.php')?>
+    <!-- 01: - -->
+    <?php include_once('./pelvic/01.php') ?>
 
-    <!-- metabolicDiagnosis: 진단 -->
-<!--    --><?php //include_once('./metabolic/diagnosis.php')?>
+    <!-- 02: - -->
+    <?php include_once('./pelvic/02.php') ?>
 
-    <!-- metabolicCause: 원인 -->
-<!--    --><?php //include_once('./metabolic/cause.php')?>
+    <!-- 03: - -->
+    <?php include_once('./pelvic/03.php') ?>
 
-    <!-- metabolicCure: 치료 -->
-<!--    --><?php //include_once('./metabolic/cure.php')?>
+    <!-- 04: - -->
+    <?php include_once('./pelvic/04.php') ?>
+
+    <!-- 05: - -->
+    <?php include_once('./pelvic/05.php') ?>
+
+    <!-- 05: - -->
+    <?php include_once('./pelvic/06.php') ?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
@@ -32,10 +37,6 @@ include_once('../page_chk.php');
 <script>
     let anime_dura = 0;
     let scrollPosition = 0;
-
-
-    // 2023.08.07 temp
-    window.location.href = "/";
 </script>
 <?php
 include_once('../footer.php');

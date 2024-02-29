@@ -22,6 +22,13 @@ include_once('../head.php');
                 </a>
             </li>
             <br/>
+            <li info_div="info_bg_2">
+                <a href="<?=URL_MENU_03?>/04.php">
+                    <p>pelvic congestion syndrome</p>
+                    <h2><?=$MENU_NAME_3_4?></h2>
+                </a>
+            </li>
+            <br/>
             <br/>
             <a class="info_play_btn">"우리 몸의 뿌리, 하지정맥류" 전체 영상 <img src="<?=ST_BTN_URL?>/btn_root03_video_play_in.png"></a>
         </ul>
