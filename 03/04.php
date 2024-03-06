@@ -24,8 +24,11 @@ include_once('../page_chk.php');
     <!-- 05: - -->
     <?php include_once('./pelvic/05.php') ?>
 
-    <!-- 05: - -->
+    <!-- 06: - -->
     <?php include_once('./pelvic/06.php') ?>
+
+    <!-- 07: - -->
+    <?php include_once('./pelvic/07.php') ?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
