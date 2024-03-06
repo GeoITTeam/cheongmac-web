@@ -11,43 +11,17 @@
         </div>
         <div class="description">
             <div class="inner">
+                <div class="contentHeader anime_maintitle">
+                    <div class="title">
+                        <span>코일 색전술</span>
+                    </div>
+                    <div class="desc"><span>혈관 중재술인 코일 색전술은 우측 팔 또는 서혜부 정맥으로 아주 작은 카테터를 이용해
+                            문제 되는 역류 정맥에 코일과 경화요법을 병행하여 혈류를 차단하는 시술입니다.</span>
+                    </div>
+                </div>
+
                 <div class="illustImage">
                     <img class="anime_img" src="<?=$IMG_BASE_URL?>/04_04_01.png" alt="04_04_01" />
-                </div>
-                <div class="damagedStep">
-                    <h1>치료 순서</h1>
-                    <div class="step">
-                        <div class="item">
-                            <span>01</span>
-                            <div class="introduce">
-                                <h2>문제 혈관 발견</h2>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <span>02</span>
-                            <div class="introduce">
-                                <h2>색전술 시행</h2>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <span>03</span>
-                            <div class="introduce">
-                                <h2>문제 혈관 코일 삽입</h2>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <span>04</span>
-                            <div class="introduce">
-                                <h2>문제 혈관 폐쇄</h2>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <span>05</span>
-                            <div class="introduce">
-                                <h2>증상 완화</h2>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>

@@ -1,79 +1,51 @@
-<section class="vascularOneDayTreatment">
-    <div class="content">
-        <div class="mainTitle">
-            <div class="titleBox">
-                <div class="title anime_maintitle">
-                    <h2>Vascular One Day Treatment</h2>
-                    <h1>청맥의 원데이 치료</h1>
-                </div>
-                <p class="anime_maintitle">검사와 시술, 수술까지 해결하는 시스템으로 하루에 안전하고 편안한 치료가 가능합니다.</p>
+<section class="slogan pelvicSlogan">
+    <div class="messageBox">
+        <h1 class="anime_maintitle">청맥의 코일 색전술 치료</h1>
+        <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로  안전한 치료를 시행합니다.</p>
+    </div>
+
+    <div class="items">
+        <div class="item">
+            <div class="icon">
+                <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_1.svg" alt="04_05_01_ico_1" />
+            </div>
+            <div class="desc">
+                <span>시술시간</span>
+                <span>약 20~30분</span>
             </div>
         </div>
-        <div class="description">
-            <div class="inner">
-                <div class="swiper vascularOneDayTreatmentSlide">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide item _1 active anime_img" data-index="1">
-                            <img src="<?=$IMG_BASE_URL?>/03_AtherosclerosisStep0.png" alt="03_AtherosclerosisStep0" />
-                        </div>
-                        <div class="swiper-slide item _2 anime_img" data-index="2">
-                            <img src="<?=$IMG_BASE_URL?>/03_AtherosclerosisStep1.png" alt="03_AtherosclerosisStep1" />
-                        </div>
-                        <div class="swiper-slide item _3 anime_img" data-index="3">
-                            <img src="<?=$IMG_BASE_URL?>/03_AtherosclerosisStep2.png" alt="03_AtherosclerosisStep2" />
-                        </div>
-                        <div class="swiper-slide item _4 anime_img" data-index="4">
-                            <img src="<?=$IMG_BASE_URL?>/03_AtherosclerosisStep3.png" alt="03_AtherosclerosisStep3" />
-                        </div>
-                    </div>
-                </div>
-                <div class="method">
-                    <div class="item _1 active anime_maintitle">
-                        <span class="title">1. 상 담</span>
-                        <span class="line"></span>
-                        <span class="desc">전문의 1대1 상담을 통해 연령, 성별, 가족력, 증상 등을 고려하여 맞춤형  검사 계획이 이루어 집니다.</span>
-                    </div>
-                    <div class="item _2 anime_maintitle">
-                        <span class="title">2. 검 사</span>
-                        <span class="line"></span>
-                        <span class="desc">기초검사 및  혈액검사, 초음파 검사로  주요 병변을 파악하고 검사결과에 따라 정밀검사를 진행합니다.</span>
-                    </div>
-                    <div class="item _3 anime_maintitle">
-                        <span class="title">3. 시 술</span>
-                        <span class="line"></span>
-                        <span class="desc">정밀 검사를 진행 하면서, 진단과 동시에 치료가 가능하여 협진 시스템 통한 스텐트 시술 및 혈관 시술을 진행합니다.</span>
-                    </div>
-                    <div class="item _4 anime_maintitle">
-                        <span class="title">4. 관 리</span>
-                        <span class="line"></span>
-                        <span class="desc">당일 퇴원 후 지속적인 추적 관리 통한 정기 검진 시스템을 구축하여 환자의 안전한 일상을 보장합니다.</span>
-                    </div>
-                </div>
-                <div class="innerContents">
-                    <ul class="steps anime_maintitle">
-                        <li class="item _1 active" data-index="1">
-                            <img class="icon" src="<?=$IMG_BASE_URL?>/03_vascularOneDayTreatmentStep1.svg" alt="03_vascularOneDayTreatmentStep1" />
-                            <h2>상담</h2>
-                            <span class="checkIcon"></span>
-                        </li>
-                        <li class="item _2" data-index="2">
-                            <img class="icon" src="<?=$IMG_BASE_URL?>/03_vascularOneDayTreatmentStep2.svg" alt="03_vascularOneDayTreatmentStep2" />
-                            <h2>검사</h2>
-                            <span class="checkIcon"></span>
-                        </li>
-                        <li class="item _3" data-index="3">
-                            <img class="icon" src="<?=$IMG_BASE_URL?>/03_vascularOneDayTreatmentStep3.svg" alt="03_vascularOneDayTreatmentStep3" />
-                            <h2>시술</h2>
-                            <span class="checkIcon"></span>
-                        </li>
-                        <li class="item _4" data-index="4">
-                            <img class="icon" src="<?=$IMG_BASE_URL?>/03_vascularOneDayTreatmentStep4.svg" alt="03_vascularOneDayTreatmentStep4" />
-                            <h2>관리</h2>
-                            <span class="checkIcon"></span>
-                        </li>
-                    </ul>
-                </div>
+        <div class="item">
+            <div class="icon">
+                <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_2.svg" alt="04_05_01_ico_2" />
+            </div>
+            <div class="desc">
+                <span>전신마취</span>
+                <span>필요 없음</span>
+            </div>
+        </div>
+        <div class="item">
+            <div class="icon">
+                <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_3.svg" alt="04_05_01_ico_3" />
+            </div>
+            <div class="desc">
+                <span>절개 없는</span>
+                <span>무통증 시술</span>
+            </div>
+        </div>
+        <div class="item">
+            <div class="icon">
+                <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_4.svg" alt="04_05_01_ico_4" />
+            </div>
+            <div class="desc">
+                <span>시술 후</span>
+                <span>일상복귀 가능</span>
             </div>
         </div>
     </div>
+
+    <div class="blend"></div>
+    <div class="bg"></div>
 </section>
+
+<!-- 홀수 섹션만 배경이 적용되기에 슬로건에는 적용시키지 않도록 더미 섹션 추가 -->
+<section class="dummy" style="display: none;"></section>
