@@ -399,32 +399,14 @@ section.slogan { padding: 200px 0; }
 /* **************************************** *
  * 23) 진료분야-골반정맥류-04
  * **************************************** */
-.treatment .contentHeader { padding: 60px 0; display: flex; flex-direction: column; align-items: center; background: #FFFFFF; line-height: 1; border-radius: 24px; }
-.treatment .contentHeader .title { padding: 16px 52px; border-radius: 50px; font-size: 36px; font-weight: bold; background: #FF8153; color: #FFFFFF; }
-.treatment .contentHeader .desc { margin-top: 40px; padding: 0 80px; font-size: 28px; line-height: 160%; white-space: pre-line; text-align: center; }
-.treatment .illustImage { margin-top: 40px; }
-/*
-.treatment .damagedStep { margin-top: 60px; display: flex; flex-direction: column; justify-content: center; opacity: 0; transition: opacity .3s; }
-.treatment .damagedStep h1 { padding-left: 14px; font-size: 24px; }
-.treatment .damagedStep .step { margin-top: 24px; display: flex; gap: 24px; }
-.treatment .damagedStep .step .item { flex: 1; padding: 16px; display: flex; justify-content: center; align-items: center; gap: 16px; border-radius: 16px; background-color: #FFFFFF; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); opacity: 0; }
-.treatment .damagedStep .step .item span { display: flex; justify-content: center; align-items: center; width: 46px; aspect-ratio: 1 / 1; font-size: 18px; color: #FFFFFF; border-radius: 5px; box-shadow: 4px 4px 10px rgba(239, 122, 80, .5); }
-.treatment .damagedStep .step .item:nth-child(1) span { background-color: #E55F28; }
-.treatment .damagedStep .step .item:nth-child(2) span { background-color: #E04836; }
-.treatment .damagedStep .step .item:nth-child(3) span { background-color: #DC3238; }
-.treatment .damagedStep .step .item:nth-child(4) span { background-color: #D92843; }
-.treatment .damagedStep .step .item:nth-child(5) span { background-color: #C21F4C; }
-.treatment .damagedStep .step .item .introduce { flex: 1; display: flex; flex-direction: column; gap: 6px; }
-.treatment .damagedStep .step .item .introduce h2 { font-size: 18px; }
-.treatment .damagedStep .step .item .introduce p { font-size: 16px; }
-.treatment .damagedStep .step .item .chevron { display: none; }
-.treatment .damagedStep.active { opacity: 1; transition-delay: .5s; }
-.treatment .damagedStep.active .step .item { animation: flipInX 1.5s forwards; animation-delay: .3s; }
-.treatment .damagedStep.active .step .item:nth-child(2) { animation-delay: .6s; }
-.treatment .damagedStep.active .step .item:nth-child(3) { animation-delay: .9s; }
-.treatment .damagedStep.active .step .item:nth-child(4) { animation-delay: 1.2s; }
-.treatment .damagedStep.active .step .item:nth-child(5) { animation-delay: 1.5s; }
-*/
+.treatment .infoBox { position: relative; width: 100%; border-radius: 20px; line-height: 1; overflow: hidden; box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25); }
+.treatment .infoBox .titleBox { padding: 20px 0; display: flex; justify-content: center; align-items: center; background: #FF8153; color: #FFFFFF; }
+.treatment .infoBox .titleBox .symbolBox { margin-right: 8px; position: relative; top: 3px; width: 40px; aspect-ratio: 1 / 0.85; }
+.treatment .infoBox .titleBox .symbolBox img { background: url("https://cheongmac.blob.core.windows.net/medical/04_04_symbol.svg") no-repeat center center/cover; }
+.treatment .infoBox .titleBox .main { font-weight: bold; font-size: 36px; }
+.treatment .infoBox .titleBox .sub { position: relative; top: 2px; left: -5px; font-size: 24px; }
+.treatment .infoBox .imageBox { padding: 60px 40px; background: #FFFFFF; }
+.treatment .infoBox .descBox { padding-bottom: 40px; white-space: pre-line; line-height: 150%; text-align: center; font-size: 28px; background: #FFFFFF; }
 
 
 /* **************************************** *
@@ -494,7 +476,7 @@ section.slogan { padding: 200px 0; }
     /* **************************************** *
      * 06) 진료분야-하지정맥류-하지정맥류 진단 *1600
      * **************************************** */
-    .diagnosis .description .inner h1 { font-size: 20px; }
+    .diagnosis .description .inner h1 { font-size: 20px; line-height: 140%; }
     .diagnosis .description .inner p { font-size: 16px; }
     .diagnosis .description .inner .detail .item h2 { font-size: 18px; }
     .diagnosis .description .inner .detail .item p { font-size: 16px; }
@@ -599,15 +581,29 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
+     * 22) 진료분야-골반정맥류-02 *1440
+     * **************************************** */
+    .symptom .description .inner .items .item .itemTitle { font-size: 18px; }
+    .symptom .description .inner .items .item .itemDesc { font-size: 16px; }
+
+
+    /* **************************************** *
      * 23) 진료분야-골반정맥류-04 *1440
      * **************************************** */
-    /*
-    .treatment .damagedStep h1 { padding-left: 0; text-align: center; font-size: 20px; }
-    .treatment .damagedStep .step .item span { width: 36px; font-size: 15px; }
-    .treatment .damagedStep .step .item .introduce h2 { font-size: 16px; }
-    .treatment .damagedStep .step .item .introduce p { font-size: 14px; }
-    .treatment .damagedStep .step { flex-direction: column; }
-    */
+    .treatment .infoBox .titleBox { padding: 16px 0; }
+    .treatment .infoBox .titleBox .symbolBox { top: 2px; width: 28px; }
+    .treatment .infoBox .titleBox .main { font-size: 22px; }
+    .treatment .infoBox .titleBox .sub { font-size: 18px; }
+    .treatment .infoBox .imageBox { padding: 32px; }
+    .treatment .infoBox .descBox { padding-bottom: 36px; font-size: 17px; }
+
+
+    /* **************************************** *
+     * 24) 진료분야-골반정맥류-05
+     * **************************************** */
+    .pelvicSlogan .items .item .icon { max-width: 88px; }
+    .pelvicSlogan .items .item .desc { margin-top: 2px; font-size: 16px; }
+    .pelvicSlogan .items .item .desc span:last-child { font-size: 18px; }
 }
 
 @media screen and (max-width: 1280px) {
@@ -833,15 +829,14 @@ section.slogan { padding: 200px 0; }
     /* **************************************** *
      * 23) 진료분야-골반정맥류-04 *1140
      * **************************************** */
-    .treatment .contentHeader { padding: 32px 0; }
-    .treatment .contentHeader .title { padding: 10px 28px; font-size: 17px; }
-    .treatment .contentHeader .desc { margin-top: 24px; padding: 0 24px; font-size: 16px; }
-    /*
-    .treatment .damagedStep { margin-top: 50px; }
-    .treatment .damagedStep .step { margin-top: 16px; gap: 16px; }
-    .treatment .damagedStep .step .item { position: relative; }
-    .treatment .damagedStep .step .item .chevron { position: absolute; top: 112%; left: 50%; transform: translate(-50%, -50%); width: 40px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/04_chevron_down2.svg") no-repeat center center/cover; display: flex; }
-    */
+    .treatment .infoBox { border-radius: 16px; }
+    .treatment .infoBox .titleBox { padding: 16px 0; }
+    .treatment .infoBox .titleBox .symbolBox { margin-right: 4px; width: 18px; }
+    .treatment .infoBox .titleBox .main { font-size: 20px; }
+    .treatment .infoBox .titleBox .sub { top: 1px; font-size: 14px; }
+    .treatment .infoBox .imageBox { padding: 16px 20px; }
+    .treatment .infoBox .descBox { padding: 0 20px 20px; white-space: normal; font-size: 16px; }
+
 
     /* **************************************** *
      * 24) 진료분야-골반정맥류-05

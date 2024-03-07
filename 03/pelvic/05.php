@@ -1,11 +1,11 @@
 <section class="slogan pelvicSlogan">
     <div class="messageBox">
         <h1 class="anime_maintitle">청맥의 코일 색전술 치료</h1>
-        <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로  안전한 치료를 시행합니다.</p>
+        <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로 안전한 치료를 시행합니다.</p>
     </div>
 
     <div class="items">
-        <div class="item">
+        <div class="item anime_maintitle">
             <div class="icon">
                 <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_1.svg" alt="04_05_01_ico_1" />
             </div>
@@ -14,7 +14,7 @@
                 <span>약 20~30분</span>
             </div>
         </div>
-        <div class="item">
+        <div class="item anime_maintitle">
             <div class="icon">
                 <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_2.svg" alt="04_05_01_ico_2" />
             </div>
@@ -23,7 +23,7 @@
                 <span>필요 없음</span>
             </div>
         </div>
-        <div class="item">
+        <div class="item anime_maintitle">
             <div class="icon">
                 <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_3.svg" alt="04_05_01_ico_3" />
             </div>
@@ -32,7 +32,7 @@
                 <span>무통증 시술</span>
             </div>
         </div>
-        <div class="item">
+        <div class="item anime_maintitle">
             <div class="icon">
                 <img class="icon" src="<?=$IMG_BASE_URL?>/04_05_01_ico_4.svg" alt="04_05_01_ico_4" />
             </div>
