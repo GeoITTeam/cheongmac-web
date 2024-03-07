@@ -11,17 +11,26 @@
         </div>
         <div class="description">
             <div class="inner">
-                <div class="contentHeader anime_maintitle">
-                    <div class="title">
-                        <span>코일 색전술</span>
+                <div class="infoBox anime_maintitle">
+                    <div class="titleBox">
+                        <div class="symbolBox">
+                            <img src="<?=$IMG_BASE_URL?>/04_04_symbol.svg" />
+                        </div>
+                        <div class="main">
+                            <span>코일 색전술</span>
+                        </div>
+                        <div class="sub">
+                            <span>〔coil embolization〕</span>
+                        </div>
                     </div>
-                    <div class="desc"><span>혈관 중재술인 코일 색전술은 우측 팔 또는 서혜부 정맥으로 아주 작은 카테터를 이용해
-                            문제 되는 역류 정맥에 코일과 경화요법을 병행하여 혈류를 차단하는 시술입니다.</span>
-                    </div>
-                </div>
 
-                <div class="illustImage">
-                    <img class="anime_img" src="<?=$IMG_BASE_URL?>/04_04_01.png" alt="04_04_01" />
+                    <div class="imageBox">
+                        <img src="<?=$IMG_BASE_URL?>/03_04_01_1.png" />
+                    </div>
+
+                    <div class="descBox"><span>혈관 중재술은 우측 팔 또는 서혜부 정맥으로 카테터를 이용해
+                            역류 정맥에 코일과 경화요법을 병행하여 혈류를 차단하는 시술입니다.</span>
+                    </div>
                 </div>
             </div>
         </div>
