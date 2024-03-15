@@ -3,7 +3,7 @@
  * File       : medical.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2022-11-01
+ * Update : 2024-03-15
  *
  * Dependency : 진료분야 스타일
  *
@@ -27,7 +27,17 @@
  * 17) 진료분야-혈관질환-외과 전문의 치료 경험
  * 18) 진료분야-혈관질환-청맥의 원데이 치료
  * 19) 진료분야-혈관질환-검진 프로세스
- * 20) 진료분야-대사질환-치료
+ * 20) 진료분야-골반정맥류-01
+ * 21) 진료분야-골반정맥류-02
+ * 22) 진료분야-골반정맥류-04
+ * 23) 진료분야-골반정맥류-05
+ * 24) 진료분야-대사증후군-대사증후군이란?
+ * 25) 진료분야-대사증후군-대사증후군 원인
+ * 26) 진료분야-대사증후군-대사증후군 진단
+ * 27) 진료분야-대사증후군-원장님 소개
+ * 28) 진료분야-대사증후군-청맥병원의 검사법
+ * 29) 진료분야-대사증후군-청맥병원의 치료법
+ * 30) 진료분야-대사증후군-유튜브
  */
 
 
@@ -367,13 +377,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 20) 진료분야-대사질환-치료
- * **************************************** */
-#metabolicCure .addition { margin-top: 0; margin-bottom: 120px; }
-
-
-/* **************************************** *
- * 21) 진료분야-골반정맥류-01
+ * 20) 진료분야-골반정맥류-01
  * **************************************** */
 .pelvic { margin-top: -80px; position: relative; overflow: visible !important; }
 .pelvic::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
@@ -384,7 +388,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 22) 진료분야-골반정맥류-02
+ * 21) 진료분야-골반정맥류-02
  * **************************************** */
 .symptom .description .inner { display: flex; flex-direction: column; align-items: center; }
 .symptom .description .inner h1 { font-size: 24px; color: #EF6134; }
@@ -397,7 +401,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 23) 진료분야-골반정맥류-04
+ * 22) 진료분야-골반정맥류-04
  * **************************************** */
 .treatment .infoBox { position: relative; width: 100%; border-radius: 20px; line-height: 1; overflow: hidden; box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25); }
 .treatment .infoBox .titleBox { padding: 20px 0; display: flex; justify-content: center; align-items: center; background: #FF8153; color: #FFFFFF; }
@@ -410,7 +414,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 24) 진료분야-골반정맥류-05
+ * 23) 진료분야-골반정맥류-05
  * **************************************** */
 .pelvicSlogan .messageBox { padding: 0 !important; }
 .pelvicSlogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/04_05_01.png") no-repeat 83% 100%/cover fixed; }
@@ -420,6 +424,117 @@ section.slogan { padding: 200px 0; }
 .pelvicSlogan .items .item .icon { max-width: 120px; width: 100%; aspect-ratio: 1 / 1;  }
 .pelvicSlogan .items .item .desc { margin-top: 4px; display: flex; flex-direction: column; align-items: center; font-size: 22px; color: #FFFFFF; line-height: 160%; }
 .pelvicSlogan .items .item .desc span:last-child { font-weight: bold; font-size: 24px; }
+
+
+/* **************************************** *
+ * 24) 진료분야-대사증후군-대사증후군이란?
+ * **************************************** */
+.metabolicAbout { margin-top: -80px; position: relative; overflow: visible !important; line-height: 1; }
+.metabolicAbout::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
+.metabolicAbout .contentBox { width: 100%; display: grid; grid-template-columns: 30% 1fr 1fr 1fr; align-items: center; gap: 52px; }
+.metabolicAbout .contentBox .heroItem { grid-row: 1 / 3; }
+.metabolicAbout .contentBox .item { display: flex; flex-direction: column; align-items: center; gap: 16px; font-size: 26px; }
+.metabolicAbout .contentBox .item .image { width: 100%; aspect-ratio: 1 / 1; padding: 48px; border: 3px solid #FF8153; border-radius: 56px; }
+.metabolicAbout .contentBox .item .image img { width: 100%; height: 100%; object-fit: cover; }
+.metabolicAbout .description .inner .addition { width: 100%; }
+
+
+/* **************************************** *
+ * 25) 진료분야-대사증후군-대사증후군 원인
+ * **************************************** */
+section.metabolicCause { padding: 150px 0; }
+.metabolicCause .description { margin-top: 24px; display: flex; }
+.metabolicCause .description .inner { display: grid; grid-template-columns: repeat(5, 1fr); }
+.metabolicCause .description .inner .item { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.metabolicCause .description .inner .item:last-child::after { content: unset; }
+.metabolicCause .description .inner .item img { max-width: 160px; width: 100%; aspect-ratio: 1 / 1; border-radius: 160px; box-shadow: 2px 2px 8px rgba(0, 0, 0, .3); }
+.metabolicCause .description .inner .item h1 { margin-top: 28px; }
+.metabolicCause .description .inner .item p { margin-top: 12px; font-size: 16px; }
+
+
+/* **************************************** *
+ * 26) 진료분야-대사증후군-대사증후군 진단
+ * **************************************** */
+.metabolicDiagnosis .contentBox { display: flex; align-items: center; gap: 100px; }
+.metabolicDiagnosis .contentBox > div { flex: 1; }
+.metabolicDiagnosis .contentBox .items { display: flex; flex-direction: column; gap: 28px; }
+.metabolicDiagnosis .contentBox .items .item { width: 100%; display: flex; align-items: center; border-radius: 20px; box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); overflow: hidden; }
+.metabolicDiagnosis .contentBox .items .item .itemHeader { padding: 26px 30px; display: flex; align-items: center; gap: 6px; background: #FF8153; color: #FFFFFF; }
+.metabolicDiagnosis .contentBox .items .item .itemHeader .icon { width: 60px; aspect-ratio: 1 / 1; }
+.metabolicDiagnosis .contentBox .items .item .itemHeader .title { display: flex; flex-direction: column; line-height: 160%; font-size: 20px; }
+.metabolicDiagnosis .contentBox .items .item .itemHeader .title span:first-of-type { font-size: 26px; }
+.metabolicDiagnosis .contentBox .items .item .itemBody { flex: 1; padding: 0 30px; display: flex; flex-direction: column; justify-content: center; gap: 14px; font-size: 22px; }
+
+
+/* **************************************** *
+ * 27) 진료분야-대사증후군-원장님 소개
+ * **************************************** */
+@font-face {
+    font-family: 'Cafe24Shiningstar';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Shiningstar.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+.metabolicDoctor { padding: 0 !important; position: relative; line-height: 1; }
+.metabolicDoctor .innerBox { position: absolute; max-width: 1550px; padding: 0 80px; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; z-index: 1; }
+.metabolicDoctor .innerBox .messageBox { width: 76%; color: #FFFFFF; }
+.metabolicDoctor .innerBox .messageBox .title { display: flex; flex-direction: column; gap: 16px; }
+.metabolicDoctor .innerBox .messageBox .title .sub { font-size: 32px; }
+.metabolicDoctor .innerBox .messageBox .title .main { font-weight: bold; font-size: 64px; }
+.metabolicDoctor .innerBox .messageBox .desc { margin-top: 40px; white-space: pre-line; line-height: 160%; font-size: 32px; }
+.metabolicDoctor .innerBox .messageBox .keywords { margin-top: 80px; display: flex; gap: 20px; }
+.metabolicDoctor .innerBox .messageBox .keywords li { padding: 12px 32px; border-radius: 100px; background: rgba(255, 129, 83, 0.5); font-family: "Cafe24Shiningstar" !important; font-size: 48px; }
+.metabolicDoctor .innerBox .doctorImage { position: absolute; right: 40px; bottom: 0; width: auto; height: 80%; }
+.metabolicDoctor .bgImageBox { position: relative; max-height: 800px; }
+.metabolicDoctor .bgImageBox .desktopImage { display: block; }
+.metabolicDoctor .bgImageBox .mobileImage { display: none; }
+
+
+/* **************************************** *
+ * 28) 진료분야-대사증후군-청맥병원의 검사법
+ * **************************************** */
+.metabolicExamination .contentBox { line-height: 1; }
+.metabolicExamination .contentBox .items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.metabolicExamination .contentBox .items .item { width: 100%; display: flex; flex-direction: column; }
+.metabolicExamination .contentBox .items .item .imageBox { width: 100%; aspect-ratio: 4 / 3; box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25); }
+.metabolicExamination .contentBox .items .item .imageBox img { width: 100%; height: 100%; object-fit: cover; }
+.metabolicExamination .contentBox .items .item .titleBox { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
+.metabolicExamination .contentBox .items .item .titleBox .main { font-weight: bold; font-size: 30px;}
+.metabolicExamination .contentBox .items .item .titleBox .desc { line-height: 160%; font-size: 24px; }
+
+
+/* **************************************** *
+ * 29) 진료분야-대사증후군-청맥병원의 치료법
+ * **************************************** */
+.metabolicManagement { line-height: 1; }
+.metabolicManagement .contentBox .items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 80px; }
+.metabolicManagement .contentBox .items .item { width: 100%; display: flex; flex-direction: column; }
+.metabolicManagement .contentBox .items .item .imageBox { width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25); }
+.metabolicManagement .contentBox .items .item .imageBox img { width: 100%; height: 100%; object-fit: cover; }
+.metabolicManagement .contentBox .items .item .titleBox { margin-top: 32px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.metabolicManagement .contentBox .items .item .titleBox .main { font-weight: bold; font-size: 30px;}
+.metabolicManagement .contentBox .items .item .titleBox .desc { line-height: 160%; text-align: center; font-size: 24px; }
+
+
+/* **************************************** *
+ * 30) 진료분야-대사증후군-유튜브
+ * **************************************** */
+.metabolicYoutube { line-height: 1; }
+.metabolicYoutube .logo { text-align: center; }
+.metabolicYoutube .logo img { width: 220px; }
+.metabolicYoutube .message { text-align: center; }
+.metabolicYoutube .message a { text-decoration: underline; }
+.metabolicYoutube .contentBox .profile { display: flex; align-items: center; }
+.metabolicYoutube .contentBox .profile .imageBox { margin-right: 24px; width: 160px; aspect-ratio: 1 / 1; border-radius: 50%; overflow: hidden; }
+.metabolicYoutube .contentBox .profile .imageBox img { width: 100%; height: 100%; object-fit: cover; }
+.metabolicYoutube .contentBox .profile .infoBox { display: flex; flex-direction: column; }
+.metabolicYoutube .contentBox .profile .infoBox .main { font-weight: bold; font-size: 36px; }
+.metabolicYoutube .contentBox .profile .infoBox .name { margin-top: 12px; font-weight: 400; font-size: 16px; color: #AAAAAA; }
+.metabolicYoutube .contentBox .profile .infoBox .summary { margin-top: 20px; display: flex; align-items: center; gap: 8px; font-weight: 400; font-size: 16px; color: #AAAAAA; }
+.metabolicYoutube .contentBox .items { margin-top: 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.metabolicYoutube .contentBox .items .item .imageBox { border-radius: 16px; overflow: hidden; transition: all 0.15s ease; }
+.metabolicYoutube .contentBox .items .item .imageBox:hover { opacity: 0.75; transform: scale(0.987); }
+.metabolicYoutube .contentBox .items .item .imageBox img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 
 
 @media screen and (max-width: 1920px) {
@@ -545,12 +660,68 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥류-02 *1600
+     * 21) 진료분야-골반정맥류-02 *1600
      * **************************************** */
     .symptom .description .inner h1 { font-size: 20px; }
     .symptom .description .inner p { font-size: 16px; }
     .symptom .description .inner .items .item h2 { font-size: 18px; }
     .symptom .description .inner .items .item p { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 24) 진료분야-대사증후군-대사증후군이란?
+     * **************************************** */
+    .metabolicAbout .contentBox .item .image { padding: 32px; }
+
+
+    /* **************************************** *
+     * 25) 진료분야-대사증후군-대사증후군 원인 *1600
+     * **************************************** */
+    .metabolicCause .description .inner .item img { max-width: 120px; }
+    .metabolicCause .description .inner .item h1 { margin-top: 16px; }
+    .metabolicCause .description .inner .item p { margin-top: 12px; font-size: 16px; }
+
+
+    /* **************************************** *
+     * 26) 진료분야-대사증후군-대사증후군 진단 *1600
+     * **************************************** */
+    .metabolicDiagnosis .contentBox { gap: 60px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .icon { width: 40px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .title { font-size: 16px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .title span:first-of-type { font-size: 20px; }
+    .metabolicDiagnosis .contentBox .items .item .itemBody { font-size: 18px; }
+
+    /* **************************************** *
+     * 27) 진료분야-대사증후군-원장님 소개 *1600
+     * **************************************** */
+    .metabolicDoctor .innerBox .messageBox .title .main { font-size: 48px; }
+    .metabolicDoctor .innerBox .messageBox .title .sub { font-size: 24px; }
+    .metabolicDoctor .innerBox .messageBox .desc { font-size: 22px; }
+    .metabolicDoctor .innerBox .messageBox .keywords li { font-size: 32px; }
+
+
+    /* **************************************** *
+     * 28) 진료분야-대사증후군-청맥병원의 검사법 *1600
+     * **************************************** */
+    .metabolicExamination .contentBox .items .item .titleBox .main { font-size: 20px; }
+    .metabolicExamination .contentBox .items .item .titleBox .desc { font-size: 18px; }
+
+
+    /* **************************************** *
+     * 29) 진료분야-대사증후군-청맥병원의 치료법 *1600
+     * **************************************** */
+    .metabolicManagement .contentBox .items .item .titleBox .main { font-size: 20px; }
+    .metabolicManagement .contentBox .items .item .titleBox .desc { font-size: 18px; }
+
+
+    /* **************************************** *
+     * 30) 진료분야-대사증후군-유튜브
+     * **************************************** */
+    .metabolicYoutube .logo img { width: 160px; }
+    .metabolicYoutube .contentBox .profile .imageBox { width: 140px; }
+    .metabolicYoutube .contentBox .profile .infoBox .main { font-size: 28px; }
+    .metabolicYoutube .contentBox .profile .infoBox .name { font-size: 14px; }
+    .metabolicYoutube .contentBox .profile .infoBox .summary { font-size: 14px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -581,14 +752,14 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥류-02 *1440
+     * 21) 진료분야-골반정맥류-02 *1440
      * **************************************** */
     .symptom .description .inner .items .item .itemTitle { font-size: 18px; }
     .symptom .description .inner .items .item .itemDesc { font-size: 16px; }
 
 
     /* **************************************** *
-     * 23) 진료분야-골반정맥류-04 *1440
+     * 22) 진료분야-골반정맥류-04 *1440
      * **************************************** */
     .treatment .infoBox .titleBox { padding: 16px 0; }
     .treatment .infoBox .titleBox .symbolBox { top: 2px; width: 28px; }
@@ -599,7 +770,7 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 24) 진료분야-골반정맥류-05
+     * 23) 진료분야-골반정맥류-05 *1440
      * **************************************** */
     .pelvicSlogan .items .item .icon { max-width: 88px; }
     .pelvicSlogan .items .item .desc { margin-top: 2px; font-size: 16px; }
@@ -661,11 +832,10 @@ section.slogan { padding: 200px 0; }
      * **************************************** */
     .mainCause .description { flex-wrap: wrap; justify-content: space-between; }
     .mainCause .description .inner { grid-template-columns: repeat(2, 1fr); gap: 52px 16px; }
-    .mainCause .description .inner ._0 { grid-row: 1; grid-column: 1 / 3; flex-direction: row; }
+    .mainCause .description .inner ._0 { margin-bottom: 8px; padding: 0 24px; grid-row: 1; grid-column: 1 / 3; flex-direction: row; gap: 28px; text-align: left; }
+    .mainCause .description .inner ._0 h1 { margin-top: 0; }
     .mainCause .description .inner ._1, .mainCause .description .inner ._2 { grid-row: 2; }
     .mainCause .description .inner ._3, .mainCause .description .inner ._4 { grid-row: 3; }
-    .mainCause .description .inner ._0 { margin-bottom: 8px; gap: 28px; text-align: left; }
-    .mainCause .description .inner ._0 h1 { margin-top: 0; }
 
 
     /* **************************************** *
@@ -802,15 +972,9 @@ section.slogan { padding: 200px 0; }
      * **************************************** */
     .atherosclerosis { margin-top: 0; }
 
-
+    
     /* **************************************** *
-     * 20) 진료분야-대사질환-치료 *1140
-     * **************************************** */
-    #metabolicCure .addition { margin-bottom: 80px; }
-
-
-    /* **************************************** *
-     * 21) 진료분야-골반정맥류-01 *1140
+     * 20) 진료분야-골반정맥류-01 *1140
      * **************************************** */
     .pelvic { margin-top: -50px; }
     .pelvic .twoChild { flex-direction: column; gap: 36px; overflow: hidden; }
@@ -819,7 +983,7 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥류-02 *1140
+     * 21) 진료분야-골반정맥류-02 *1140
      * **************************************** */
     .symptom .description .inner .items { grid-template-columns: repeat(2, 1fr); column-gap: 32px; row-gap: 40px; }
     .symptom .description .inner .items .item .itemTitle { margin-top: 12px; font-size: 16px; }
@@ -827,7 +991,7 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 23) 진료분야-골반정맥류-04 *1140
+     * 22) 진료분야-골반정맥류-04 *1140
      * **************************************** */
     .treatment .infoBox { border-radius: 16px; }
     .treatment .infoBox .titleBox { padding: 16px 0; }
@@ -839,7 +1003,7 @@ section.slogan { padding: 200px 0; }
 
 
     /* **************************************** *
-     * 24) 진료분야-골반정맥류-05
+     * 23) 진료분야-골반정맥류-05
      * **************************************** */
     .pelvicSlogan { padding: 80px 0 !important; }
     .pelvicSlogan .items { margin-top: 40px; padding: 0 20px !important; grid-template-columns: repeat(2, 1fr); gap: 28px; }
@@ -847,6 +1011,91 @@ section.slogan { padding: 200px 0; }
     .pelvicSlogan .items .item .icon { max-width: 72px; }
     .pelvicSlogan .items .item .desc { margin-top: 0; font-size: 16px; }
     .pelvicSlogan .items .item .desc span:last-child { font-size: 18px; }
+
+
+    /* **************************************** *
+     * 24) 진료분야-대사증후군-대사증후군이란? *1140
+     * **************************************** */
+    .metabolicAbout { margin-top: -50px; }
+    .metabolicAbout .contentBox { grid-template-columns: repeat(3, 1fr); gap: 14px; overflow-wrap: anywhere; }
+    .metabolicAbout .contentBox .heroItem { grid-row: 1 / 1; grid-column: 1 / 4; margin-bottom: 20px; text-align: center; }
+    .metabolicAbout .contentBox .heroItem img { width: 33.3vw; }
+    .metabolicAbout .contentBox .item { gap: 6px; font-size: 14px; }
+    .metabolicAbout .contentBox .item .image { padding: 20px; border-radius: 24px; border-width: 1.4px; }
+
+
+    /* **************************************** *
+     * 25) 진료분야-대사증후군-대사증후군 원인 *1140
+     * **************************************** */
+    .metabolicCause .description { flex-wrap: wrap; justify-content: space-between; }
+    .metabolicCause .description .inner { grid-template-columns: repeat(2, 1fr); gap: 52px 16px; }
+    .metabolicCause .description .inner ._0 { margin-bottom: 8px; padding: 0 24px; grid-row: 1; grid-column: 1 / 3; flex-direction: row; gap: 28px; text-align: left; }
+    .metabolicCause .description .inner ._0 h1 { margin-top: 0; }
+    .metabolicCause .description .inner ._1, .metabolicCause .description .inner ._2 { grid-row: 2; }
+    .metabolicCause .description .inner ._3, .metabolicCause .description .inner ._4 { grid-row: 3; }
+
+
+    /* **************************************** *
+     * 26) 진료분야-대사증후군-대사증후군 진단 *1140
+     * **************************************** */
+    .metabolicDiagnosis .contentBox .image { display: none; }
+    .metabolicDiagnosis .contentBox .items { gap: 12px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader { padding: 16px 28px; flex-direction: column; gap: 2px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .icon { width: 40px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .title { align-items: center; font-size: 12px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader .title span:first-of-type { font-size: 16px; }
+    .metabolicDiagnosis .contentBox .items .item .itemBody { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 27) 진료분야-대사증후군-원장님 소개 *1140
+     * **************************************** */
+    .metabolicDoctor .innerBox { padding: 50px 20px; justify-content: flex-start; }
+    .metabolicDoctor .innerBox .messageBox { width: 100%; }
+    .metabolicDoctor .innerBox .messageBox .title { align-items: center; gap: 10px; }
+    .metabolicDoctor .innerBox .messageBox .title .sub { font-size: 16px; }
+    .metabolicDoctor .innerBox .messageBox .title .main { font-size: 32px; }
+    .metabolicDoctor .innerBox .messageBox .desc { margin-top: 20px; white-space: normal; text-align: center; font-size: 16px; }
+    .metabolicDoctor .innerBox .messageBox .keywords { margin-top: 72px; width: 45%; flex-direction: column; align-items: flex-start; }
+    .metabolicDoctor .innerBox .messageBox .keywords li { padding: 8px 24px; font-size: 22px; }
+    .metabolicDoctor .innerBox .doctorImage { right: 0; height: unset; width: 45%; }
+    .metabolicDoctor .bgImageBox { max-height: unset; }
+    .metabolicDoctor .bgImageBox .desktopImage { display: none; }
+    .metabolicDoctor .bgImageBox .mobileImage { display: block; height: 500px; }
+
+
+    /* **************************************** *
+     * 28) 진료분야-대사증후군-청맥병원의 검사법 *1140
+     * **************************************** */
+    .metabolicExamination .contentBox .items { grid-template-columns: repeat(1, 1fr); gap: 12px; }
+    .metabolicExamination .contentBox .items .item { flex-direction: row; background: #FFFFFF; border-radius: 12px; box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); overflow: hidden; }
+    .metabolicExamination .contentBox .items .item .imageBox { width: 40%; box-shadow: unset; }
+    .metabolicExamination .contentBox .items .item .titleBox { flex: 1; margin-top: 0; padding: 0 12px; justify-content: center; gap: 6px; }
+    .metabolicExamination .contentBox .items .item .titleBox .main { font-size: 16px; }
+    .metabolicExamination .contentBox .items .item .titleBox .desc { line-height: 140%; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 29) 진료분야-대사증후군-청맥병원의 치료법 *1140
+     * **************************************** */
+    .metabolicManagement .contentBox .items { grid-template-columns: repeat(2, 1fr); row-gap: 30px; column-gap: 36px; }
+    .metabolicManagement .contentBox .items .item { gap: 20px; }
+    .metabolicManagement .contentBox .items .item .imageBox { width: 100%; }
+    .metabolicManagement .contentBox .items .item .titleBox { flex: 1; margin-top: 0; padding: 0; justify-content: center; gap: 6px; }
+    .metabolicManagement .contentBox .items .item .titleBox .main { font-size: 16px; }
+    .metabolicManagement .contentBox .items .item .titleBox .desc { line-height: 140%; font-size: 14px; }
+
+    /* **************************************** *
+     * 30) 진료분야-대사증후군-유튜브 *1140
+     * **************************************** */
+    .metabolicYoutube .logo img { width: 120px; }
+    .metabolicYoutube .contentBox { margin-top: 12px; }
+    .metabolicYoutube .contentBox .profile .imageBox { width: 120px; }
+    .metabolicYoutube .contentBox .profile .infoBox .main { font-size: 22px; }
+    .metabolicYoutube .contentBox .profile .infoBox .name { font-size: 14px; }
+    .metabolicYoutube .contentBox .profile .infoBox .summary { font-size: 12px; }
+    .metabolicYoutube .contentBox .items { margin-top: 24px; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .metabolicYoutube .contentBox .items .item .imageBox { border-radius: 6px; }
 }
 
 @media screen and (max-width: 768px) {

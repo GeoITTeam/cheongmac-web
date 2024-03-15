@@ -1,55 +1,132 @@
-<section id="metabolicDiagnosis" class="mainCause">
+<section class="metabolicDiagnosis">
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Metabolic Syndrome Diagnosis</h2>
-                <h1>진단</h1>
+                <h2>metabolic syndrome Diagnosis</h2>
+                <h1>대사증후군 진단</h1>
             </div>
-            <p class="anime_maintitle">가장 큰 원인은 복부비만으로 나타났으며 아래 5가지 인자들 중 3개 이상을 만족하면 진단하게 됩니다.</p>
+            <p class="anime_maintitle">일반적으로 아래 기준 중 3가지 이상 해당되면 대사증후군으로 정의합니다.</p>
         </div>
-        <div class="description anime_maintitle">
+        <div class="description">
             <div class="inner">
-                <div class="item _0">
-                    <img src="<?=$IMG_BASE_URL?>/04_cause_0.png" alt="허리둘레" />
-                    <div class="titleBox">
-                        <h1>허리둘레</h1>
-                        <p>남성 90cm,
-                            여성 85cm 이상</p>
+                <div class="contentBox anime_maintitle">
+                    <div class="image">
+                        <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_obesityguy.png"
+                             alt="page_metabolic_diagnosis_obesityguy"/>
                     </div>
-                </div>
-                <div class="item _1">
-                    <img src="<?=$IMG_BASE_URL?>/04_cause_1.png" alt="공복혈당" />
-                    <div class="titleBox">
-                        <h1>공복혈당</h1>
-                        <p>100mg/dL 이상,
-                            당뇨병 병력 유무</p>
-                    </div>
-                </div>
-                <div class="item _2">
-                    <img src="<?=$IMG_BASE_URL?>/04_cause_2.png" alt="혈압" />
-                    <div class="titleBox">
-                        <h1>혈압</h1>
-                        <p>130/85mmHg 이상,
-                            고혈압 병력 유무</p>
-                    </div>
-                </div>
-                <div class="item _3">
-                    <img src="<?=$IMG_BASE_URL?>/04_cause_3.png" alt="중성지방" />
-                    <div class="titleBox">
-                        <h1>중성지방</h1>
-                        <p>150 mg/dL 이상</p>
-                    </div>
-                </div>
-                <div class="item _4">
-                    <img src="<?=$IMG_BASE_URL?>/04_cause_4.png" alt="고밀도지질단백질(HDL)" />
-                    <div class="titleBox">
-                        <h1>고밀도지질단백질(HDL)</h1>
-                        <p>남자 40 mg/dL,
-                            여자 50 mg/dL 이하만</p>
+                    <div class="items">
+                        <!-- 1/5 -->
+                        <div class="item">
+                            <div class="itemHeader">
+                                <div class="icon">
+                                    <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_obesity.svg"
+                                         alt="page_metabolic_diagnosis_obesity"/>
+                                </div>
+                                <div class="title">
+                                    <span>복부비만</span>
+                                    <span>(허리둘레)</span>
+                                </div>
+
+                            </div>
+                            <div class="itemBody">
+                                <span>남성 90cm 이상</span>
+                                <span>여성 80cm 이상</span>
+                            </div>
+                        </div>
+                        <!-- 2/5 -->
+                        <div class="item">
+                            <div class="itemHeader">
+                                <div class="icon">
+                                    <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_bloodpressure.svg"
+                                         alt="page_metabolic_diagnosis_bloodpressure"/>
+                                </div>
+                                <div class="title">
+                                    <span>혈압</span>
+                                </div>
+
+                            </div>
+                            <div class="itemBody">
+                                <span>수축 130 mmHg 이상</span>
+                                <span>이완 85mmHg 이상</span>
+                            </div>
+                        </div>
+                        <!-- 3/5 -->
+                        <div class="item">
+                            <div class="itemHeader">
+                                <div class="icon">
+                                    <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_bloodsugar.svg"
+                                         alt="page_metabolic_diagnosis_bloodsugar"/>
+                                </div>
+                                <div class="title">
+                                    <span>혈당</span>
+                                </div>
+
+                            </div>
+                            <div class="itemBody">
+                                <span>공복 100mmHg/dL 이상</span>
+                            </div>
+                        </div>
+                        <!-- 4/5 -->
+                        <div class="item">
+                            <div class="itemHeader">
+                                <div class="icon">
+                                    <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_fat.svg"
+                                         alt="page_metabolic_diagnosis_fat"/>
+                                </div>
+                                <div class="title">
+                                    <span>중성지방</span>
+                                </div>
+
+                            </div>
+                            <div class="itemBody">
+                                <span>150mg/dL 이상</span>
+                            </div>
+                        </div>
+                        <!-- 5/5 -->
+                        <div class="item">
+                            <div class="itemHeader">
+                                <div class="icon">
+                                    <img src="<?= $IMG_BASE_URL ?>/page_metabolic_diagnosis_obesity.svg"
+                                         alt="page_metabolic_diagnosis_obesity"/>
+                                </div>
+                                <div class="title">
+                                    <span>고밀도지방</span>
+                                    <span>(HDL)</span>
+                                </div>
+
+                            </div>
+                            <div class="itemBody">
+                                <span>남성 40mg/dL 미만</span>
+                                <span>여성 50mg/dL 미만</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
 </section>
+
+<script>
+    const equalizeSize = () => {
+        const getItemHeaderWidth = $(".metabolicDiagnosis .itemHeader").map(function () {
+            return $(this).width();
+        }).get();
+        const itemHeaderItemMaxWidth = Math.max.apply(Math, getItemHeaderWidth);
+        $(".metabolicDiagnosis .itemHeader").width(itemHeaderItemMaxWidth);
+
+        const getItemHeaderHeight = $(".metabolicDiagnosis .itemHeader").map(function () {
+            return $(this).height();
+        }).get();
+        const itemHeaderItemMaxHeight = Math.max.apply(Math, getItemHeaderHeight);
+        $(".metabolicDiagnosis .itemHeader").height(itemHeaderItemMaxHeight);
+    }
+
+    window.onload = () => {
+        equalizeSize();
+    }
+
+    window.onresize = () => {
+        equalizeSize();
+    }
+</script>
 
