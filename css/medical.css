@@ -1040,7 +1040,7 @@ section.metabolicCause { padding: 150px 0; }
      * **************************************** */
     .metabolicDiagnosis .contentBox .image { display: none; }
     .metabolicDiagnosis .contentBox .items { gap: 12px; }
-    .metabolicDiagnosis .contentBox .items .item .itemHeader { padding: 16px 28px; flex-direction: column; gap: 2px; }
+    .metabolicDiagnosis .contentBox .items .item .itemHeader { padding: 16px 28px; flex-direction: column; justify-content: center; gap: 2px; }
     .metabolicDiagnosis .contentBox .items .item .itemHeader .icon { width: 40px; }
     .metabolicDiagnosis .contentBox .items .item .itemHeader .title { align-items: center; font-size: 12px; }
     .metabolicDiagnosis .contentBox .items .item .itemHeader .title span:first-of-type { font-size: 16px; }
