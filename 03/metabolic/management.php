@@ -14,6 +14,7 @@
                 </div>
             </div>
         </div>
+    </div>
 </section>
 
 <script>
@@ -48,7 +49,7 @@
 <script>
     const managementItemsContainer = document.querySelector('.metabolicManagement .items');
 
-    if ( managementItemsContainer && metabolicManagementData.length > 0 ) {
+    if (managementItemsContainer && metabolicManagementData.length > 0) {
         metabolicManagementData.forEach(item => {
             const itemDiv = document.createElement('div');
             itemDiv.className = 'item anime_maintitle';
