@@ -2,16 +2,16 @@
     <div class="innerBox">
         <div class="messageBox anime_maintitle">
             <div class="title">
-                <span class="sub">환자 상태를 정교하게 진단하는</span>
-                <span class="main">장지란 원장입니다.</span>
+                <span class="sub">건강을 찾아가면 아름다움도 따라옵니다!</span>
+                <span class="main"><b>장지란 원장</b> 진료</span>
             </div>
-            <div class="desc"><span>청맥에서는 부족한 순환 능력과 신체 기능의 균형을 유지하는 것이
-                    어려운 분들에게 도움을 드리고 있습니다. </span>
+            <div class="desc"><span>청맥은 오직 혈관만 생각하고 연구하였습니다.
+                    개인의 혈액 순환 능력에 맞는 치료법으로 대사비만 문제를 해결합니다.</span>
             </div>
             <ul class="keywords">
-                <li>#외과전문의</li>
-                <li>#하지정맥류</li>
-                <li>#대사정맥류</li>
+                <li>#혈관외과전문의</li>
+                <li>#순환장애</li>
+                <li>#대사비만</li>
             </ul>
         </div>
 
