@@ -3,9 +3,9 @@
         <div class="mainTitle">
             <div class="titleBox alignCenter anime_maintitle">
                 <h2>Q & A</h2>
-                <h1>자주하는 질문</h1>
+                <h1>자주하는 질문 TOP 4</h1>
             </div>
-            <p class="anime_maintitle">대사증후군 관련해 궁금하고 걱정되는 고민들</p>
+            <p class="anime_maintitle">대사질환 관련해 궁금하고 걱정되는 고민들</p>
         </div>
     </div>
     <div class="detail anime_maintitle">
@@ -69,9 +69,9 @@
                                         <div class="initAnswer">
                                             <img src="<?=$IMG_BASE_URL?>/02_qNaMessageCoverImage.png" alt="02_qNaMessageCoverImage" />
                                             <p>안녕하세요 청맥병원입니다.
-                                                그동안 대사증후군에 대해 궁금하셨던 부분들을 시원하게 풀어드릴게요!
+                                                그동안 대사질환에 대해 궁금하셨던 부분들을 시원하게 풀어드릴게요!
 
-                                                아래에 자주 묻는 질문들을 클릭하셔서 대사증후군에 대한 오해와 진실을 알아보세요.</p>
+                                                아래에 자주 묻는 질문들을 클릭하셔서 대사질환에 대한 오해와 진실을 알아보세요.</p>
                                         </div>
                                     </div>
                                 </div>

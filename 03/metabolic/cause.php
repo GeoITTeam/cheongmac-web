@@ -5,7 +5,7 @@
                 <h2>Metabolic Obesity Cause</h2>
                 <h1>대사비만 원인</h1>
             </div>
-            <p class="anime_maintitle">다양한 원인 가운데 비만과 연관된 인슐린 저항성이 근본적인 원인으로 작용합니다.</p>
+            <p class="anime_maintitle">대사질환의 다양한 원인 가운데 비만과 연관된 인슐린 저항성이 근본적인 원인으로 작용합니다.</p>
         </div>
         <div class="description anime_maintitle">
             <div class="inner">

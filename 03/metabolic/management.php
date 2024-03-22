@@ -3,7 +3,7 @@
         <div class="mainTitle">
             <div class="title anime_maintitle">
                 <h2>Metabolic Obesity Management</h2>
-                <h1>청맥병원의 대사비만 치료법</h1>
+                <h1>청맥의 대사비만 치료법</h1>
             </div>
             <p class="anime_maintitle">대사비만 극복을 위해서는 적극적인 치료와 환자의 생활습관 개선이 중요합니다.</p>
         </div>
