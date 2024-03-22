@@ -509,14 +509,15 @@ section.metabolicCause { padding: 150px 0; }
 .metabolicManagement { line-height: 1.1; }
 .metabolicManagement .contentBox .desktopContent { display: block; }
 .metabolicManagement .contentBox .desktopContent .items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 80px; }
-.metabolicManagement .contentBox .desktopContent .items .item { position: relative; padding-bottom: 60px; width: 100%; display: flex; flex-direction: column; }
-.metabolicManagement .contentBox .desktopContent .items .item.active::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 16px solid transparent; border-right: 16px solid transparent; border-bottom: 24px solid #F1F2F6;}
+.metabolicManagement .contentBox .desktopContent .items .item { position: relative; padding-bottom: 40px; width: 100%; display: flex; flex-direction: column; opacity: 0.3; transition: opacity 0.15s ease; }
+.metabolicManagement .contentBox .desktopContent .items .item.active { opacity: 1; }
+.metabolicManagement .contentBox .desktopContent .items .item.active::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 16px solid transparent; border-right: 16px solid transparent; border-bottom: 24px solid #EDEDED;}
 .metabolicManagement .contentBox .desktopContent .items .item .imageBox { width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; cursor: pointer }
 .metabolicManagement .contentBox .desktopContent .items .item .imageBox img { width: 100%; height: 100%; object-fit: cover; }
 .metabolicManagement .contentBox .desktopContent .items .item .titleBox { margin-top: 32px; position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .metabolicManagement .contentBox .desktopContent .items .item .titleBox .main { font-weight: bold; font-size: 22px;}
 .metabolicManagement .contentBox .desktopContent .items .item .titleBox .desc { display: none; }
-.metabolicManagement .contentBox .desktopDesc li { padding: 28px 40px; border-radius: 20px; font-size: 20px; background: #F1F2F6; display: none; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
+.metabolicManagement .contentBox .desktopDesc li { padding: 28px 40px; border-radius: 20px; font-size: 20px; background: #EDEDED; display: none; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
 .metabolicManagement .contentBox .desktopDesc li.active { display: block; }
 .metabolicManagement .contentBox .desktopDesc li span { position: relative; display: inline-block; padding-left: 20px; line-height: 150%; }
 .metabolicManagement .contentBox .desktopDesc li span::before { content: ''; position: absolute; top: 0; left: 0; width: 5px; height: calc(100% + 2px); background: #EF6134; }

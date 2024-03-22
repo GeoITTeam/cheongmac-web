@@ -58,7 +58,7 @@
 </script>
 
 <script>
-    const intervalDelay = 3500;
+    const intervalDelay = 3000;
 
     if (window.innerWidth > 1139) { // Desktop
         const managementItemsContainer = document.querySelector('.metabolicManagement .desktopContent .items');
