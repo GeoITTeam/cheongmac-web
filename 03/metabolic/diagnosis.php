@@ -2,7 +2,7 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Metabolic Syndrome Diagnosis</h2>
+                <h2>Metabolic Obesity Diagnosis</h2>
                 <h1>대사비만 진단</h1>
             </div>
             <p class="anime_maintitle">아래 기준 중 세 가지 이상이면 대사증후군으로 진단하며 대사비만에 대한 치료가 필요합니다.</p>
@@ -45,7 +45,7 @@
 
                             </div>
                             <div class="itemBody">
-                                <span>수축기 130 mmHg 이상</span>
+                                <span>수축기 130mmHg 이상</span>
                                 <span>이완기 85mmHg 이상</span>
                             </div>
                         </div>

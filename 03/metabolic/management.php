@@ -2,7 +2,7 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Metabolic Syndrome Management</h2>
+                <h2>Metabolic Obesity Management</h2>
                 <h1>청맥병원의 대사비만 치료법</h1>
             </div>
             <p class="anime_maintitle">대사비만 극복을 위해서는 적극적인 치료와 환자의 생활습관 개선이 중요합니다.</p>
@@ -52,7 +52,7 @@
             id: 4,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/page_metabolic_management_treatment_04.png",
             title: "지속적인 관리",
-            desc: "치료 후에도 지속적인 관리가 이루어 질 수 있도록 전문의의 상담과 소통으로 체중을 유지 할 수 있도록 합니다."
+            desc: "치료 후에도 지속적인 관리가 이루어질 수 있도록 전문의의 상담과 소통으로 체중을 유지할 수 있도록 합니다."
         },
     ]
 </script>
@@ -107,7 +107,6 @@
         let currentIndex = 0;
         const items = document.querySelectorAll('.metabolicManagement .desktopContent .item');
         const listItems = document.querySelectorAll('.metabolicManagement .desktopDesc li');
-
 
         const changeActiveItem = () => {
             items.forEach(item => item.classList.remove('active'));
