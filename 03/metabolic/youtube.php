@@ -37,6 +37,7 @@
                         <div class="qrCode">
                             <img src="<?= $IMG_BASE_URL ?>/page_metabolic_youtube_qrCode.png"
                                  alt="page_metabolic_youtube_qrCode"/>
+                            <span>QR 찍고 바로가기</span>
                         </div>
                     </div>
 

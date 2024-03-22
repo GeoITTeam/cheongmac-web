@@ -9,13 +9,13 @@ include_once('../page_chk.php');
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">
-    <!-- about: 대사증후군이란? -->
+    <!-- about: 대사질환이란? -->
     <?php include_once('./metabolic/about.php') ?>
 
-    <!-- cause: 대사증후군 원인 -->
+    <!-- cause: 대사질환 원인 -->
     <?php include_once('./metabolic/cause.php') ?>
 
-    <!-- diagnosis: 대사증후군 진단 -->
+    <!-- diagnosis: 대사질환 진단 -->
     <?php include_once('./metabolic/diagnosis.php') ?>
 
     <!-- doctor: 원장님 소개 -->
@@ -43,6 +43,12 @@ include_once('../page_chk.php');
 <script>
     let anime_dura = 0;
     let scrollPosition = 0;
+</script>
+
+<script>
+    $(window).resize(function () {
+        location.reload();
+    });
 </script>
 <?php
 include_once('../footer.php');

@@ -13,7 +13,7 @@ $MENU_NAME_3_1 = "진료 분야";
 $MENU_NAME_3_2 = "하지정맥류";
 $MENU_NAME_3_3 = "혈관 질환";
 $MENU_NAME_3_4 = "골반정맥류";
-$MENU_NAME_3_5 = "대사증후군";
+$MENU_NAME_3_5 = "대사 질환";
 
 $MENU_NAME_4_1 = "시설및장비";
 $MENU_NAME_4_2 = "특수장비";
