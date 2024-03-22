@@ -6,7 +6,7 @@
                 <span class="main"><b>장지란 원장</b> 진료</span>
             </div>
             <div class="desc"><span>청맥은 오직 혈관만 생각하고 연구하였습니다.
-                    개인의 혈액 순환 능력에 맞는 치료법으로 대사비만 문제를 해결합니다.</span>
+                    개인의 혈액순환 능력에 맞는 치료법으로 대사비만 문제를 해결합니다.</span>
             </div>
             <ul class="keywords">
                 <li>#혈관외과전문의</li>
