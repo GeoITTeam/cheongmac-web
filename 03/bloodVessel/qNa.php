@@ -69,7 +69,7 @@
                                         <div class="initAnswer">
                                             <img src="<?=$IMG_BASE_URL?>/02_qNaMessageCoverImage.png" alt="02_qNaMessageCoverImage" />
                                             <p>안녕하세요 청맥병원입니다.
-                                                그동안 혈관질환에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
+                                                그동안 혈관질환에 대해 궁금하셨던 부분들을 시원하게 풀어드릴게요!
 
                                                 아래에 자주 묻는 질문들을 클릭하셔서 혈관질환에 대한 오해와 진실을 알아보세요.</p>
                                         </div>

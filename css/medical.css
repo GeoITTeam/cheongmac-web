@@ -517,7 +517,7 @@ section.metabolicCause { padding: 150px 0; }
 .metabolicManagement .contentBox .desktopContent .items .item .titleBox .desc { display: none; }
 .metabolicManagement .contentBox .desktopDesc li { padding: 28px 40px; border-radius: 20px; font-size: 20px; background: #F1F2F6; display: none; }
 .metabolicManagement .contentBox .desktopDesc li.active { display: block; }
-.metabolicManagement .contentBox .desktopDesc li span { position: relative; display: inline-block; padding-left: 20px; }
+.metabolicManagement .contentBox .desktopDesc li span { position: relative; display: inline-block; padding-left: 20px; line-height: 150%; }
 .metabolicManagement .contentBox .desktopDesc li span::before { content: ''; position: absolute; top: 0; left: 0; width: 5px; height: calc(100% + 2px); background: #EF6134; }
 .metabolicManagement .contentBox .mobileContent { display: none; }
 
@@ -717,6 +717,8 @@ section.metabolicCause { padding: 150px 0; }
     .metabolicYoutube .contentBox .youtubeHeader .profile .infoBox .main { font-size: 28px; }
     .metabolicYoutube .contentBox .youtubeHeader .profile .infoBox .name { font-size: 14px; }
     .metabolicYoutube .contentBox .youtubeHeader .profile .infoBox .summary { font-size: 14px; }
+    .metabolicYoutube .contentBox .heroVideo .innerLayout .desc { }
+    .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span, .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span b { font-size: 16px;}
 }
 
 @media screen and (max-width: 1440px) {
@@ -1095,7 +1097,6 @@ section.metabolicCause { padding: 150px 0; }
     .metabolicYoutube .contentBox .heroVideo { margin: 24px 0; padding: 24px 0; }
     .metabolicYoutube .contentBox .heroVideo .innerLayout { flex-direction: column; gap: 12px; }
     .metabolicYoutube .contentBox .heroVideo .innerLayout .desc { width: 100%; }
-    .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span, .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span b { font-size: 16px; }
     .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span:not(:first-child) { display: none; }
     .metabolicYoutube .contentBox .items { padding: 0; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .metabolicYoutube .contentBox .items .item .imageBox { border-radius: 6px; }

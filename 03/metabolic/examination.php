@@ -2,7 +2,7 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Metabolic Syndrome Examination</h2>
+                <h2>Metabolic Obesity Examination</h2>
                 <h1>청맥병원의 대사비만 검사법</h1>
             </div>
             <p class="anime_maintitle">체계적인 검사로 환자에게 필요한 의료 서비스를 제공합니다.</p>
@@ -40,7 +40,7 @@
         {
             id: 4,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/page_metabolic_examination_04.png",
-            title: "발목상완지수· 정맥 초음파 검사",
+            title: "발목상완지수·정맥 초음파 검사",
             desc: "동맥과 정맥 기능을 평가하여 혈액 순환 상태를 확인합니다."
         },
     ]

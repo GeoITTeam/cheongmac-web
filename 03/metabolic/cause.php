@@ -2,7 +2,7 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Metabolic Syndrome Cause</h2>
+                <h2>Metabolic Obesity Cause</h2>
                 <h1>대사비만 원인</h1>
             </div>
             <p class="anime_maintitle">다양한 원인 가운데 비만과 연관된 인슐린 저항성이 근본적인 원인으로 작용합니다.</p>
@@ -31,7 +31,7 @@
                     <div class="titleBox">
                         <h1>신체활동 감소</h1>
                         <p>신체활동 부족에 의한
-                            근육 인슐린 감소</p>
+                            근육과 인슐린 감소</p>
                     </div>
                 </div>
                 <div class="item _3">
