@@ -63,6 +63,8 @@
     if (window.innerWidth > 1139) { // Desktop
         const managementItemsContainer = document.querySelector('.metabolicManagement .desktopContent .items');
         const desktopDescList = document.querySelector('.metabolicManagement .desktopDesc');
+        const desktopIntervalStartObj = document.querySelector('.metabolicManagement');
+        let isIntervalStarted = false;
         let interval;
 
         if (managementItemsContainer && desktopDescList && metabolicManagementData.length > 0) {
@@ -117,6 +119,7 @@
         };
 
         const startInterval = () => {
+            alert("시작 !!");
             interval = setInterval(changeActiveItem, intervalDelay);
         };
 
@@ -140,14 +143,28 @@
         });
 
         changeActiveItem();
-        startInterval();
+
+        if ( desktopIntervalStartObj ) {
+            window.addEventListener('scroll', () => {
+                const windowYValue = window.scrollY;
+                const desktopIntervalObjYValue = window.pageYOffset + desktopIntervalStartObj.getBoundingClientRect().top;
+                if (windowYValue > desktopIntervalObjYValue - 200 && !isIntervalStarted) {
+                    isIntervalStarted = true;
+                    startInterval();
+                    return;
+                }
+            });
+        }
+
     } else { // mobile
         const swiperWrapper = document.querySelector('.metabolicManagement .metabolicManagementSwiperSlide .swiper-wrapper');
+        let isMobileSwiperStarted = false;
 
         if (swiperWrapper && metabolicManagementData.length > 0) {
             metabolicManagementData.forEach(item => {
                 const swiperSlide = document.createElement('div');
                 swiperSlide.className = 'swiper-slide';
+                swiperSlide.setAttribute('data-swiper-autoplay', intervalDelay.toString());
 
                 const itemDiv = document.createElement('div');
                 itemDiv.className = 'item';
@@ -183,10 +200,19 @@
                 spaceBetween: 40,
                 grabCursor: true,
                 loop: true,
-                autoplay: {
-                    delay: intervalDelay
-                }
             });
+
+            if ( swiperWrapper ) {
+                window.addEventListener('scroll', () => {
+                    const windowYValue = window.scrollY;
+                    const desktopIntervalObjYValue = window.pageYOffset + swiperWrapper.getBoundingClientRect().top;
+                    if (windowYValue > desktopIntervalObjYValue - 320 && !isMobileSwiperStarted) {
+                        metabolicManagementSwiper.autoplay.start();
+                        isMobileSwiperStarted = true;
+                        return;
+                    }
+                });
+            }
         }
     }
 </script>
