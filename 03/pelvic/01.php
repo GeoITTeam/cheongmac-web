@@ -27,8 +27,7 @@
                 </div>
 
                 <div class="notice">
-                    <img src="<?=$IMG_BASE_URL?>/icon_checkCircle.png" alt="icon_checkCircle" />
-                    <span>다양한 골반 속 정맥질환 발생된 부위와 원인이 되는 정맥에 따라 분류됩니다.</span>
+                    <span><span class="firstLetter">골반<span> 속 다양한 정맥질환은 <b>발생된 부위</b>와 <b>원인이 되는 정맥</b>에 따라 분류됩니<span class="lastLetter">다.</span></span>
                 </div>
             </div>
         </div>
