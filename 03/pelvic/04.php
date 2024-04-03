@@ -1,3 +1,5 @@
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/Suite/font-face.css" />
+
 <section class="treatment">
     <div class="content">
         <div class="mainTitle">

@@ -392,9 +392,11 @@ section.slogan { padding: 200px 0; }
 .pelvic .twoChild .mainP { margin-top: 28px; font-weight: bold; font-size: 32px; }
 .pelvic .twoChild .subP { margin-top: 20px; padding-top: 20px; border-top: 1px solid #AAAAAA; font-size: 24px; line-height: 160%; }
 .pelvic .imageBox .mobileImage { display: none; }
-.pelvic .notice { padding: 32px 24px; display: flex; justify-content: center; align-items: center; gap: 16px; background: #F9FAFD; border-radius: 20px; overflow: hidden; }
-.pelvic .notice img { width: 32px; aspect-ratio: 1 / 1; }
-.pelvic .notice span { font-size: 24px; font-weight: 500; color: #EF6134; }
+.pelvic .notice { padding: 32px 24px; display: flex; justify-content: center; }
+.pelvic .notice span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 500; z-index: 1; }
+.pelvic .notice span b { font-family: "SUITE" !important; color: #FF8153; }
+.pelvic .notice span .firstLetter::before { content: ''; position: absolute; top: -18px; left: -22px; width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
+.pelvic .notice span .lastLetter::before { content: ''; position: absolute; bottom: -18px; right: -22px; transform: rotate(180deg); width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
 
 
 /* **************************************** *
@@ -629,7 +631,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
      * 06) 진료분야-하지정맥류-하지정맥류 진단 *1600
      * **************************************** */
-    .diagnosis .description .inner h1 { font-size: 20px; line-height: 140%; }
+    .diagnosis .description .inner h1 { font-size: 18px; line-height: 140%; }
     .diagnosis .description .inner p { font-size: 16px; }
     .diagnosis .description .inner .detail .item h2 { font-size: 18px; }
     .diagnosis .description .inner .detail .item p { font-size: 16px; }
@@ -695,6 +697,14 @@ section.metabolicCause { padding: 150px 0; }
      * 19) 진료분야-혈관질환-검진 프로세스 *1600
      * **************************************** */
     .atherosclerosis { margin-top: -140px; }
+
+
+    /* **************************************** *
+     * 20) 진료분야-골반정맥류-01 *1600
+     * **************************************** */
+    .pelvic .notice span { font-size: 20px; line-height: 160%; }
+    .pelvic .notice span .firstLetter::before { top: -12px; left: -18px; width: 26px; }
+    .pelvic .notice span .lastLetter::before { bottom: -12px; right: -18px; width: 26px; }
 
 
     /* **************************************** *
@@ -1015,8 +1025,11 @@ section.metabolicCause { padding: 150px 0; }
     .pelvic .twoChild .subP { margin-top: 12px; padding-top: 12px; font-size: 16px; }
     .pelvic .imageBox .desktopImage { display: none; }
     .pelvic .imageBox .mobileImage { display: block; }
-    .pelvic .notice { padding: 24px; }
-    .pelvic .notice span { font-size: 18px; line-height: 140%; }
+    .pelvic .notice { padding: 24px; text-align: center; }
+    .pelvic .notice div { font-size: 18px; line-height: 140%; }
+    .pelvic .notice span { font-size: 18px; }
+    .pelvic .notice span .firstLetter::before { top: -12px; left: -13px; width: 22px; }
+    .pelvic .notice span .lastLetter::before { bottom: -8px; right: -13px; width: 22px; }
 
 
     /* **************************************** *
