@@ -39,7 +39,7 @@
             id: 4,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_02.png",
             title: "비뇨기계 증상",
-            desc: " 잦은 배뇨나 야간 배뇨"
+            desc: "잦은 배뇨나 야간 배뇨"
         },
         {
             id: 5,
@@ -51,7 +51,7 @@
             id: 6,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_06.png",
             title: "그 외 증상들",
-            desc: " 변비, 소화불량, 신경통 유사증상"
+            desc: "변비, 소화불량, 신경통 유사증상"
         },
     ]
 </script>
