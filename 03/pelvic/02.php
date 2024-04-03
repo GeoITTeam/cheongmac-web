@@ -25,7 +25,7 @@
         },
         {
             id: 2,
-            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_04.png",
+            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_02.png",
             title: "하지정맥류 유사 증상",
             desc: "하지의 무거움, 부종, 경련 등"
         },
@@ -37,7 +37,7 @@
         },
         {
             id: 4,
-            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_02.png",
+            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_04.png",
             title: "비뇨기계 증상",
             desc: "잦은 배뇨나 야간 배뇨"
         },
