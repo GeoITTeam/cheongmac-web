@@ -41,7 +41,7 @@
                     <div class="item _3 anime_maintitle">
                         <span class="title">3. 시 술</span>
                         <span class="line"></span>
-                        <span class="desc">정밀 검사를 진행 하면서, 진단과 동시에 치료가 가능하여 코일과 경화요법으로 혈류를 차단합니다.</span>
+                        <span class="desc">골반 내 혈관 조영술을 이용해 확진과 동시에 치료가 가능하여 색전술로 역류되는 정맥을 차단합니다.</span>
                     </div>
                     <div class="item _4 anime_maintitle">
                         <span class="title">4. 관 리</span>
