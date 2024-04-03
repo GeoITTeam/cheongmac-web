@@ -5,7 +5,7 @@
                 <h2>Pelvic Vein Incompetence Symptom</h2>
                 <h1>골반정맥질환 증상</h1>
             </div>
-            <p class="anime_maintitle">골반정맥류의 증상은 신체의 전반적인 다양한 곳에서 통증을 동반하여 나타납니다.</p>
+            <p class="anime_maintitle">주로 신체 하부에 나타나는 만성적 통증 및 비뇨기계 증상 등 다양한 곳에서 나타납니다.</p>
         </div>
         <div class="description">
             <div class="inner">
@@ -20,38 +20,38 @@
         {
             id: 1,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_01.png",
-            title: "지속되는 통증",
-            desc: "아랫배, 골반, 음부 또는 고환, 엉치부위의 통증"
+            title: "만성통증",
+            desc: "하복부, 골반, 옆구리, 외음부, 고환 등에 지속되는 통증"
         },
         {
             id: 2,
-            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_04.png",
-            title: "하지, 하복부 부종",
-            desc: "혈액이 원활히 순환되지 않아 하체로 피가 몰리면서 발생"
+            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_02.png",
+            title: "하지정맥류 유사 증상",
+            desc: "하지의 무거움, 부종, 경련 등"
         },
         {
             id: 3,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_03.png",
-            title: "생식계 질환",
-            desc: "생리불순, 극심한 생리통, 잦은 질염, 방광염, 회음부 통증"
+            title: "두드러진 정맥",
+            desc: "음부나 고환, 엉덩이, 허벅지 뒷쪽에 만져지거나 보이는 정맥"
         },
         {
             id: 4,
-            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_02.png",
-            title: "두드러진 정맥",
-            desc: "음부 또는 고환에 만져지거나 보이는 혈관 발생"
+            imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_04.png",
+            title: "비뇨기계 증상",
+            desc: "잦은 배뇨나 야간 배뇨"
         },
         {
             id: 5,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_05.png",
-            title: "두통, 만성피로, 불면증",
-            desc: "잦은 두통 및 만성피로가 발생하며, 심할 경우 불면증 동반"
+            title: "생식기계 증상",
+            desc: "생리통, 잦은 질염, 성교통, 고환통증"
         },
         {
             id: 6,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_06.png",
             title: "그 외 증상들",
-            desc: "그 외 소화불량, 식도염, 배뇨장애, 성교통 등"
+            desc: "변비, 소화불량, 신경통 유사증상"
         },
     ]
 </script>

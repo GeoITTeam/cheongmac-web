@@ -5,21 +5,21 @@
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox">
-                <div class="title anime_maintitle">
+                <div class="title">
                     <h2>Metabolic Disease Overview</h2>
                     <h1>대사질환이란?</h1>
                 </div>
-                <p class="anime_maintitle">고혈당, 고혈압, 고지혈증, 비만, 죽상경화증 등의 여러 질환이 한 개인에게서 한꺼번에 나타나는 상태</p>
+                <p>고혈당, 고혈압, 고지혈증, 비만, 죽상경화증 등의 여러 질환이 한 개인에게서 한꺼번에 나타나는 상태</p>
             </div>
         </div>
         <div class="description">
             <div class="inner">
                 <div class="twoChild">
                     <div class="image">
-                        <img class="left anime_img" src="<?=$IMG_BASE_URL?>/page_metabolic_about_01.png" alt="page_metabolic_about_01" />
+                        <img class="left" src="<?=$IMG_BASE_URL?>/page_metabolic_about_01.png" alt="page_metabolic_about_01" />
                     </div>
                     <div class="image">
-                        <img class="left anime_img" src="<?=$IMG_BASE_URL?>/page_metabolic_about_02.png" alt="page_metabolic_about_02" />
+                        <img class="left" src="<?=$IMG_BASE_URL?>/page_metabolic_about_02.png" alt="page_metabolic_about_02" />
                     </div>
                 </div>
 

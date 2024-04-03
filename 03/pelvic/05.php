@@ -1,7 +1,7 @@
 <section class="slogan pelvicSlogan">
     <div class="messageBox">
-        <h1 class="anime_maintitle">청맥의 코일 색전술 치료</h1>
-        <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로 안전한 치료를 시행합니다.</p>
+        <h1 class="anime_maintitle">청맥의 색전술 치료</h1>
+        <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로  안전한 치료를 시행합니다.</p>
     </div>
 
     <div class="items">
@@ -38,7 +38,7 @@
             </div>
             <div class="desc">
                 <span>시술 후</span>
-                <span>일상복귀 가능</span>
+                <span>빠른 일상 복귀</span>
             </div>
         </div>
     </div>
