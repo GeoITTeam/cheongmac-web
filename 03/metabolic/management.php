@@ -119,7 +119,6 @@
         };
 
         const startInterval = () => {
-            alert("시작 !!");
             interval = setInterval(changeActiveItem, intervalDelay);
         };
 
