@@ -239,7 +239,6 @@ section.slogan { padding: 200px 0; }
  * **************************************** */
 @keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
 .qNa { position: relative; }
-.qNa::before { content: ''; position: absolute; right: 12%; bottom: 0; width: 220px; aspect-ratio: 1 / 1.1612903226; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaWoman.png") no-repeat center center/cover;  }
 .qNa::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaBgCircle.png") no-repeat center center/cover; mix-blend-mode: multiply; }
 .qNa .detail { z-index: 1 !important; }
 .qNa .mainTitle { text-align: center; }
@@ -292,6 +291,7 @@ section.slogan { padding: 200px 0; }
 .qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
 .qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
 .qNa .description .qNaList.pc li { position: relative; padding: 16px 60px 16px 40px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
+.qNa .description .qNaList.pc li:first-child::before { content: ''; position: absolute; bottom: 100%; right: 22%; width: 108px; aspect-ratio: 1 / 1.6315789474; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaSearchingWoman.png") no-repeat center center/cover; }
 .qNa .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF; }
 .qNa .description .qNaList.pc li:not([disabled])::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
 .qNa .description .qNaList.pc li:not([disabled]):hover::after { content: ''; }
@@ -676,6 +676,12 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
+     * 13) 진료분야-하지정맥류-자주하는 질문 *1600
+     * **************************************** */
+    .qNa .description .qNaList.pc li:first-child::before { width: 92px; }
+
+
+    /* **************************************** *
      * 15) 진료분야-혈관질환-청맥의 원탑 검사 *1600
      * **************************************** */
     .vascularOneTopExamination .description .vascularOneTopExaminationSlide { margin-top: 40px; }
@@ -950,7 +956,6 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
      * 13) 진료분야-하지정맥류-자주하는 질문 *1140
      * **************************************** */
-    .qNa::before { content: unset; }
     .qNa::after { content: unset; }
     .qNa .description .content { padding: 0 8px; flex-direction: column; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
@@ -958,6 +963,7 @@ section.metabolicCause { padding: 150px 0; }
     .qNa .description .mobileDevice { aspect-ratio: 1 / 2; overflow-y: scroll; }
     .qNa .description .mobileDevice::before { content: unset; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
+    .qNa .description .qNaList.pc li:first-child::before { content: unset; }
     .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
     .qNa .description .qNaList.m::before { content: ''; position: absolute; top: 16px; left: 50%; transform: translateX(-50%); width: 32px; height: 3px; border-radius: 5px; background-color: #C5C5C5; }
     .qNa .description .qNaList.m li p { margin: 0; }
