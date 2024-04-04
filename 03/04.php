@@ -6,6 +6,7 @@ include_once('../page_chk.php');
 
 <?php include_once('../page_top.php') ?>
 
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/Suite/font-face.css" />
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
 <div class="medicalField">

@@ -393,7 +393,7 @@ section.slogan { padding: 200px 0; }
 .pelvic .twoChild .subP { margin-top: 20px; padding-top: 20px; border-top: 1px solid #AAAAAA; font-size: 24px; line-height: 160%; }
 .pelvic .imageBox .mobileImage { display: none; }
 .pelvic .notice { padding: 32px 24px; display: flex; justify-content: center; }
-.pelvic .notice span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 500; z-index: 1; }
+.pelvic .notice span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 600; z-index: 1; }
 .pelvic .notice span b { font-family: "SUITE" !important; color: #FF8153; }
 .pelvic .notice span .firstLetter::before { content: ''; position: absolute; top: -18px; left: -22px; width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
 .pelvic .notice span .lastLetter::before { content: ''; position: absolute; bottom: -18px; right: -22px; transform: rotate(180deg); width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
