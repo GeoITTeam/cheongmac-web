@@ -21,7 +21,7 @@
             id: 1,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_01.png",
             title: "만성통증",
-            desc: "하복부, 골반, 옆구리, 외음부, 고환 등에 지속되는 통증"
+            desc: "하복부, 골반, 옆구리 등 지속적 통증"
         },
         {
             id: 2,
@@ -33,25 +33,25 @@
             id: 3,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_03.png",
             title: "두드러진 정맥",
-            desc: "음부나 고환, 엉덩이, 허벅지 뒷쪽에 만져지거나 보이는 정맥"
+            desc: "음부, 엉덩이, 후대퇴부에 보이는 정맥"
         },
         {
             id: 4,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_04.png",
             title: "비뇨기계 증상",
-            desc: "잦은 배뇨나 야간 배뇨"
+            desc: "잦은 배뇨나 야간 배뇨, 방광염 등"
         },
         {
             id: 5,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_05.png",
             title: "생식기계 증상",
-            desc: "생리통, 잦은 질염, 성교통, 고환통증"
+            desc: "생리통, 잦은 질염, 성교통, 고환 통증"
         },
         {
             id: 6,
             imageUrl: "https://cheongmac.blob.core.windows.net/medical/04_02_06.png",
             title: "그 외 증상들",
-            desc: "변비, 소화불량, 신경통 유사증상"
+            desc: "변비, 소화불량, 신경통 유사 증상"
         },
     ]
 </script>
