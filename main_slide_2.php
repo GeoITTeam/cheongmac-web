@@ -51,7 +51,7 @@
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_02.png" alt="bg_sct2_02" />
                         </div>
                         <div class="txtArea">
-                            <h1>동맥혈관</h1>
+                            <h1>혈관질환</h1>
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
