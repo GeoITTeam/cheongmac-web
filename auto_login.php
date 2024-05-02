@@ -148,7 +148,7 @@ switch($state) {
                             <input type='hidden' name='user_name' value=''>
                             <input type='hidden' name='id_check' value=''>
                         </form>
-                        <script src='https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js'></script>
+                        <script src='https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js'></script>
                         <script>              
                             // 폼 확인
                             let frm = document.formSession;     
@@ -447,7 +447,7 @@ switch($state) {
                         <input type='hidden' name='user_name' value=''>
                         <input type='hidden' name='id_check' value=''>
                     </form>
-                    <script src='https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js'></script>            
+                    <script src='https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js'></script>            
                     <script>
                         // 폼 확인
                         let frm = document.formSession;     
@@ -665,7 +665,7 @@ switch($state) {
                 <input type='hidden' name='user_name' value=''>
                 <input type='hidden' name='id_check' value=''>
             </form>
-            <script src='https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js'></script>            
+            <script src='https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js'></script>            
             <script>
                 // 폼 확인
                 let frm = document.formSession;     

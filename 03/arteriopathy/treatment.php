@@ -114,7 +114,7 @@
             swiperContainer.appendChild(swiperWrapper);
             arteriopathyTreatmentItems.appendChild(swiperContainer);
 
-            const swiperInstance = new Swiper('.arteriopathyTreatmentSwiper', {
+            const arteriopathyTreatmentSwiper = new Swiper('.arteriopathyTreatmentSwiper', {
                 effect: 'cards',
                 grabCursor: true,
                 slidesPerView: 1,
@@ -151,7 +151,7 @@
             const steps = document.querySelectorAll('.arteriopathyTreatment .step');
             steps.forEach((step, index) => {
                 step.addEventListener('click', function() {
-                    swiperInstance.slideTo(index);
+                    arteriopathyTreatmentSwiper.slideTo(index);
                 });
             });
         }
