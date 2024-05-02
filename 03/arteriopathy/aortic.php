@@ -1,4 +1,4 @@
-<section class="arteriopathyAortic anime_maintitle">
+<section id="arteriopathyAortic" class="arteriopathyAortic anime_maintitle">
     <div class="content">
         <div class="mainTitle">
             <div class="title">

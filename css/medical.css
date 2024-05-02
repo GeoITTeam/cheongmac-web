@@ -606,7 +606,8 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyOverview .images, .arteriopathyOverview .symptoms { display: flex; gap: 80px; }
 .arteriopathyOverview .images > div, .arteriopathyOverview .symptoms > div { flex: 1; }
 .arteriopathyOverview .symptoms { margin-top: 52px; }
-.arteriopathyOverview .symptoms > div { border-radius: 16px; border: 2px solid #FF8153; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); overflow: hidden; }
+.arteriopathyOverview .symptoms > div { border-radius: 16px; border: 2px solid #FF8153; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); overflow: hidden; transition: all 0.15s ease; }
+.arteriopathyOverview .symptoms > div:hover { transform: scale(0.98); opacity: 0.75; }
 .arteriopathyOverview .symptoms .title, .arteriopathyOverview .symptoms .desc { display: flex; justify-content: center; align-items: center; }
 .arteriopathyOverview .symptoms .title { padding: 0 20px; background: #FF8153; }
 .arteriopathyOverview .symptoms .title span { padding: 20px 0; font-weight: bold; font-size: 26px; color: #FFFFFF; }

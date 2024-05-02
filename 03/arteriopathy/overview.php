@@ -25,20 +25,24 @@
 
                 <div class="symptoms">
                     <div class="symptom">
-                        <div class="title">
-                            <span>말초 동맥 폐쇄성 질환</span>
-                        </div>
-                        <div class="desc">
-                            <span>노폐물이 쌓이거나 혈전으로  좁아지거나 막혀서 발생</span>
-                        </div>
+                        <a href="#arteriopathyPAOD">
+                            <div class="title">
+                                <span>말초 동맥 폐쇄성 질환</span>
+                            </div>
+                            <div class="desc">
+                                <span>노폐물이 쌓이거나 혈전으로  좁아지거나 막혀서 발생</span>
+                            </div>
+                        </a>
                     </div>
                     <div class="symptom">
-                        <div class="title">
-                            <span>복부 대동맥류</span>
-                        </div>
-                        <div class="desc">
-                            <span>대동맥 벽이 여러 원인에 의해 약해져 늘어나서 발생</span>
-                        </div>
+                        <a href="#arteriopathyAortic">
+                            <div class="title">
+                                <span>복부 대동맥류</span>
+                            </div>
+                            <div class="desc">
+                                <span>대동맥 벽이 여러 원인에 의해 약해져 늘어나서 발생</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
 

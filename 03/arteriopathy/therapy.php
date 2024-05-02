@@ -59,7 +59,7 @@
         const navButton = document.createElement('button');
         navButton.textContent = item.title;
         navButton.onclick = function() {
-            swiper.slideTo(index);
+            arteriopathyTherapySwiper.slideTo(index);
         };
         arteriopathyTherapyNavs.appendChild(navButton);
 
@@ -77,7 +77,7 @@
         for (let i = 0; i < 2; i++) {
             const dummyDiv = document.createElement('div');
             dummyDiv.className = 'item swiper-slide';
-            dummyDiv.style.visibility = 'hidden'; // 더미 슬라이드는 숨깁니다.
+            dummyDiv.style.visibility = 'hidden';
             arteriopathyTherapyItems.appendChild(dummyDiv);
         }
     }
@@ -94,7 +94,7 @@
     swiperContainer.appendChild(swiperWrapper);
     arteriopathyTherapyItems.appendChild(swiperContainer);
 
-    const swiper = new Swiper(".arteriopathyTherapySwiper", {
+    const arteriopathyTherapySwiper = new Swiper(".arteriopathyTherapySwiper", {
         slidesPerView: 1.25,
         spaceBetween: 20,
         grabCursor: true,

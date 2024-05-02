@@ -1,4 +1,4 @@
-<section class="arteriopathyPAOD anime_maintitle">
+<section id="arteriopathyPAOD" class="arteriopathyPAOD anime_maintitle">
     <div class="content">
         <div class="mainTitle">
             <div class="title">
@@ -78,7 +78,6 @@
             items[currentIndex].classList.add('active');
         }
 
-        // 각 아이템에 hover 이벤트 리스너 추가
         items.forEach((item, index) => {
             item.addEventListener('mouseenter', () => {
                 clearInterval(autoPlayInterval);

@@ -27,14 +27,14 @@
 
 <script>
     const arteriopathyDiagnosisItems = document.querySelector('.arteriopathyDiagnosis .items');
-    const isMobile = window.innerWidth < 1140;
+    const diagnosisIsMobile = window.innerWidth < 1140;
 
     if (arteriopathyDiagnosisItems) {
         diagnosisData.forEach(item => {
             const itemDiv = document.createElement('div');
             itemDiv.className = 'item';
 
-            const imgFileName = isMobile ? item.imgFileName.replace('.png', '_m.png') : item.imgFileName;
+            const imgFileName = diagnosisIsMobile ? item.imgFileName.replace('.png', '_m.png') : item.imgFileName;
 
             const img = document.createElement('img');
             img.src = `https://cheongmac.blob.core.windows.net/medical/${imgFileName}`;
@@ -53,7 +53,7 @@
             arteriopathyDiagnosisItems.appendChild(itemDiv);
         });
 
-        if (isMobile) {
+        if (diagnosisIsMobile) {
             arteriopathyDiagnosisItems.classList.add('arteriopathyDiagnosisSwiper');
             const swiperWrapper = document.createElement('div');
             swiperWrapper.className = 'swiper-wrapper';
@@ -67,7 +67,7 @@
 
             arteriopathyDiagnosisItems.appendChild(swiperWrapper);
 
-            const swiper = new Swiper(".arteriopathyDiagnosisSwiper", {
+            const arteriopathyDiagnosisSwiper = new Swiper(".arteriopathyDiagnosisSwiper", {
                 slidesPerView: 1.25,
                 spaceBetween: 16,
                 grabCursor: true,
