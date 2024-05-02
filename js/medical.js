@@ -475,7 +475,7 @@ if ( question ) {
 
       if ( selfCheckLength === 6 ) {
         weatherRain.classList.add('active');
-      } else if ( selfCheckLength === 8 ) {
+      } else if ( selfCheckLength >= 7 ) {
         weatherThunder.classList.add('active');
       } else {
         weatherRain.classList.remove('active');

@@ -3,7 +3,7 @@
  * File       : medical.css
  * Author     : SMART GEO
  * Guideline  : -
- * Update : 2024-03-15
+ * Update : 2024-04-30
  *
  * Dependency : 진료분야 스타일
  *
@@ -18,7 +18,7 @@
  * 08) 진료분야-하지정맥류-수술적 방법 비교
  * 09) 진료분야-하지정맥류-병원슬로건
  * 10) 진료분야-하지정맥류-청맥병원의 차별화된 치료법
- * 11) 진료분야-하지정맥류-청맥병원의 다른 점환
+ * 11) 진료분야-하지정맥류-청맥병원의 다른 점
  * 12) 진료분야-하지정맥류-하지정맥류 자가 진단
  * 13) 진료분야-하지정맥류-자주하는 질문
  * 14) 진료분야-혈관질환-공통
@@ -27,10 +27,10 @@
  * 17) 진료분야-혈관질환-외과 전문의 치료 경험
  * 18) 진료분야-혈관질환-청맥의 원데이 치료
  * 19) 진료분야-혈관질환-검진 프로세스
- * 20) 진료분야-골반정맥질환-01
- * 21) 진료분야-골반정맥질환-02
- * 22) 진료분야-골반정맥질환-04
- * 23) 진료분야-골반정맥질환-05
+ * 20) 진료분야-골반정맥류-01
+ * 21) 진료분야-골반정맥류-02
+ * 22) 진료분야-골반정맥류-04
+ * 23) 진료분야-골반정맥류-05
  * 24) 진료분야-대사질환-대사질환이란?
  * 25) 진료분야-대사질환-대사질환 원인
  * 26) 진료분야-대사질환-대사질환 진단
@@ -38,6 +38,17 @@
  * 28) 진료분야-대사질환-청맥병원의 검사법
  * 29) 진료분야-대사질환-청맥병원의 치료법
  * 30) 진료분야-대사질환-유튜브
+ * 31) 진료분야-동맥혈관-공통
+ * 32) 진료분야-동맥혈관-동맥혈관질환
+ * 33) 진료분야-동맥혈관-동맥혈관질환의 원인
+ * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란?
+ * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상
+ * 36) 진료분야-동맥혈관-말초동맥폐쇄증 진단
+ * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료
+ * 38) 진료분야-동맥혈관-청맥의 원스톱 치료
+ * 39) 진료분야-동맥혈관-복부대동맥류란?
+ * 40) 진료분야-동맥혈관-복부대동맥류 진단
+ * 41) 진료분야-동맥혈관-복부대동맥류 치료
  */
 
 
@@ -214,7 +225,7 @@ section.slogan { padding: 200px 0; }
 @keyframes rainDrop { 0% { transform: translate(-50%, -81%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
 @keyframes thunderDrop { 0% { transform: translate(-50%, -74.8%); } 80% { transform: translate(-50%, 60%); } 100% { transform: translate(-50%, 60%); } }
 .selfDiagnosis .mainTitle { text-align: center; }
-.selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; overflow: hidden; }
+.selfDiagnosis .detail { margin-top: 32px; justify-content: space-evenly; }
 .selfDiagnosis .detail .column { position: relative; }
 .selfDiagnosis .detail .column:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 28px;  }
 .selfDiagnosis .detail .column:first-child button { padding-left: 32px; position: relative; text-align: left; font-size: 20px; }
@@ -382,7 +393,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 20) 진료분야-골반정맥질환-01
+ * 20) 진료분야-골반정맥류-01
  * **************************************** */
 .pelvic { margin-top: -80px; position: relative; overflow: visible !important; }
 .pelvic::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
@@ -400,7 +411,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 21) 진료분야-골반정맥질환-02
+ * 21) 진료분야-골반정맥류-02
  * **************************************** */
 .symptom .description .inner { display: flex; flex-direction: column; align-items: center; }
 .symptom .description .inner h1 { font-size: 24px; color: #EF6134; }
@@ -413,7 +424,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 22) 진료분야-골반정맥질환-04
+ * 22) 진료분야-골반정맥류-04
  * **************************************** */
 .treatment .infoBox { position: relative; width: 100%; border-radius: 20px; line-height: 1; overflow: hidden; box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.10); }
 .treatment .infoBox .titleBox { padding: 20px 0; display: flex; justify-content: center; align-items: center; background: #FF8153; color: #FFFFFF; }
@@ -434,7 +445,7 @@ section.slogan { padding: 200px 0; }
 
 
 /* **************************************** *
- * 23) 진료분야-골반정맥질환-05
+ * 23) 진료분야-골반정맥류-05
  * **************************************** */
 .pelvicSlogan .messageBox { padding: 0 !important; }
 .pelvicSlogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/04_05_01.png") no-repeat 83% 100%/cover fixed; }
@@ -577,6 +588,165 @@ section.metabolicCause { padding: 150px 0; }
 .metabolicYoutube .contentBox .items .item .imageBox img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 
 
+/* **************************************** *
+ * 31) 진료분야-동맥혈관-공통
+ * **************************************** */
+.arteriopathy .desktopObject { display: block; }
+.arteriopathy .mobileObject { display: none; }
+.arteriopathy .notice { margin: 52px auto 0; padding: 24px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; width: 80%; border-radius: 20px; background-color: #F9FAFD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); }
+.arteriopathy .notice img { width: 60px; aspect-ratio: 1 / 1; }
+.arteriopathy .notice p { padding: 0 28px; text-align: center; line-height: 160%; font-size: 24px; }
+
+
+/* **************************************** *
+ * 32) 진료분야-동맥혈관-동맥혈관질환
+ * **************************************** */
+.arteriopathyOverview { margin-top: -80px; position: relative; overflow: visible !important; }
+.arteriopathyOverview::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
+.arteriopathyOverview .images, .arteriopathyOverview .symptoms { display: flex; gap: 80px; }
+.arteriopathyOverview .images > div, .arteriopathyOverview .symptoms > div { flex: 1; }
+.arteriopathyOverview .symptoms { margin-top: 52px; }
+.arteriopathyOverview .symptoms > div { border-radius: 16px; border: 2px solid #FF8153; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); overflow: hidden; transition: all 0.15s ease; }
+.arteriopathyOverview .symptoms > div:hover { transform: scale(0.98); opacity: 0.75; }
+.arteriopathyOverview .symptoms .title, .arteriopathyOverview .symptoms .desc { display: flex; justify-content: center; align-items: center; }
+.arteriopathyOverview .symptoms .title { padding: 0 20px; background: #FF8153; }
+.arteriopathyOverview .symptoms .title span { padding: 20px 0; font-weight: bold; font-size: 26px; color: #FFFFFF; }
+.arteriopathyOverview .symptoms .desc { padding: 0 20px; background: #FFFFFF; }
+.arteriopathyOverview .symptoms .desc span { padding: 24px 0; line-height: 140%; text-align: center; font-size: 24px; }
+
+
+/* **************************************** *
+ * 33) 진료분야-동맥혈관-동맥혈관질환의 원인
+ * **************************************** */
+.arteriopathyCause .items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 52px; }
+.arteriopathyCause .items .item { display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.arteriopathyCause .items .item img { max-width: 216px; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
+.arteriopathyCause .items .item span { font-size: 24px; }
+
+
+/* **************************************** *
+ * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란?
+ * **************************************** */
+.arteriopathyPAOD .images, .arteriopathyPAOD .symptoms { display: flex; gap: 80px; }
+.arteriopathyPAOD .images > div, .arteriopathyPAOD .symptoms > div { flex: 1; }
+.arteriopathyPAOD .message { padding: 32px 24px; display: flex; justify-content: center; }
+.arteriopathyPAOD .message span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 600; z-index: 1; }
+.arteriopathyPAOD .message span b { font-family: "SUITE" !important; color: #FF8153; }
+.arteriopathyPAOD .message span .firstLetter::before { content: ''; position: absolute; top: -18px; left: -22px; width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
+.arteriopathyPAOD .message span .lastLetter::before { content: ''; position: absolute; bottom: -18px; right: -22px; transform: rotate(180deg); width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
+.arteriopathyPAOD .items { margin-top: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.arteriopathyPAOD .items .item { padding: 16px; border-radius: 16px; border: 2px solid #EF6134; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.15s ease; }
+.arteriopathyPAOD .items .item:not(.active) { opacity: 0.5; border-color: #FFFFFF; }
+/*.arteriopathyPAOD .items:hover .item { opacity: 0.5; }*/
+.arteriopathyPAOD .items .item:hover { opacity: 1; }
+.arteriopathyPAOD .items .item .thumbnail { position: relative; }
+.arteriopathyPAOD .items .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 44px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_03_ico_arrow.svg") no-repeat center center/cover; z-index: 1; }
+.arteriopathyPAOD .items .item .thumbnail img { border-radius: 8px; filter: brightness(0.8); }
+.arteriopathyPAOD .items .item span { display: inline-block; margin-top: 26px; font-weight: bold; font-size: 26px; }
+
+
+/* **************************************** *
+ * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상
+ * **************************************** */
+.arteriopathySymptom { line-height: 1; }
+.arteriopathySymptom .items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.arteriopathySymptom .item { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.arteriopathySymptom .item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.arteriopathySymptom .item span { display: inline-block; font-size: 24px; }
+.arteriopathySymptom .selfDiagnosis { margin-top: 56px; }
+.arteriopathySymptom .selfDiagnosis .mainTitle { margin-bottom: 0; }
+.arteriopathySymptom .selfDiagnosis p { font-weight: bold; font-size: 30px; }
+.arteriopathySymptom .selfDiagnosis .addition { margin: 32px auto 0; }
+
+
+/* **************************************** *
+ * 36) 진료분야-동맥혈관-말초동맥폐쇄증 진단
+ * **************************************** */
+.arteriopathyDiagnosis { line-height: 1; }
+.arteriopathyDiagnosis .items { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 32px; row-gap: 42px; }
+.arteriopathyDiagnosis .item h1 { margin-top: 16px; font-weight: bold; font-size: 28px; }
+.arteriopathyDiagnosis .item p { margin-top: 12px; font-size: 24px; }
+
+
+/* **************************************** *
+* 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료
+* **************************************** */
+.arteriopathyTherapy { line-height: 1; }
+.arteriopathyTherapy .navs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.arteriopathyTherapy .navs button { padding: 16px; font-size: 24px; border-radius: 12px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
+.arteriopathyTherapy .navs button.active { background: #EF6134; color: #FFFFFF; }
+.arteriopathyTherapy .arteriopathyTherapySwiper { margin-top: 40px; overflow: visible; }
+.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide { opacity: 0.35; height: auto; }
+.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide-active { opacity: 1; border-color: #EF6134; }
+.arteriopathyTherapy .item { padding: 24px 24px 46px; border-radius: 16px; border: 2px solid #FFFFFF; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); cursor: pointer; }
+.arteriopathyTherapy .item .thumbnail { position: relative; }
+.arteriopathyTherapy .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 170px; aspect-ratio: 1 / 0.2647058824; background: url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_06_icon_more.svg") no-repeat center center/cover; z-index: 1; }
+.arteriopathyTherapy .item .thumbnail img { filter: brightness(0.8); }
+.arteriopathyTherapy .item h1 { margin-top: 24px; font-weight: bold; font-size: 26px; }
+.arteriopathyTherapy .item p { margin-top: 12px; line-height: 150%; font-size: 24px; }
+
+
+/* **************************************** *
+* 38) 진료분야-동맥혈관-청맥의 원스톱 치료
+* **************************************** */
+.arteriopathyTreatment { line-height: 1; }
+.arteriopathyTreatment .steps { display: none; }
+.arteriopathyTreatment .items { display: flex; gap: 8px; }
+.arteriopathyTreatment .item { flex: 1; padding: 24px; height: auto; border-radius: 16px; border: 2px solid #DEDEDE; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
+.arteriopathyTreatment .item img { filter: grayscale(1); opacity: 0.6; }
+.arteriopathyTreatment .item h1 { margin-top: 16px; padding: 16px 12px; background: #DEDEDE; border-radius: 12px; font-weight: bold; text-align: center; font-size: 24px; color: rgba(51, 51, 51, 0.33); }
+.arteriopathyTreatment .item p { margin-top: 16px; line-height: 150%; font-size: 22px; }
+.arteriopathyTreatment .item.active { border-color: #EF6134; }
+.arteriopathyTreatment .item.active img { filter: unset; opacity: 1; }
+.arteriopathyTreatment .item.active h1 { background: #FF8153; color: #FFFFFF; }
+.arteriopathyTreatment .arrow { align-self: center; width: 86px; aspect-ratio: 1 / 1; filter: grayscale(1); opacity: 0.5; }
+.arteriopathyTreatment .arrow.active { filter: unset; opacity: 1; }
+.arteriopathyTreatment .arteriopathyTreatmentSwiper { width: 100%; }
+
+
+/* **************************************** *
+* 39) 진료분야-동맥혈관-복부대동맥류란?
+* **************************************** */
+.arteriopathyAortic { line-height: 1; }
+.arteriopathyAortic .images { display: flex; gap: 80px; }
+.arteriopathyAortic .images > div { flex: 1; }
+.arteriopathyAortic .steps { margin-top: 32px; display: flex; gap: 20px; }
+.arteriopathyAortic .step { flex: 1; padding: 16px 10px; display: flex; justify-content: center; align-items: center; gap: 10px; border-radius: 10px; background: #FFFFFF; }
+.arteriopathyAortic .step:nth-of-type(1) { opacity: 0.55; }
+.arteriopathyAortic .step:nth-of-type(2) { opacity: 0.7; }
+.arteriopathyAortic .step:nth-of-type(3) { opacity: 0.85; }
+.arteriopathyAortic .step:nth-of-type(4) { opacity: 1; }
+.arteriopathyAortic .step span { display: inline-block; width: 36px; aspect-ratio: 1 / 1; display: flex; justify-content: center; align-items: center; background: #EF6134; border-radius: 5px; color: #ffffff; }
+
+
+/* **************************************** *
+* 40) 진료분야-동맥혈관-복부대동맥류 진단
+* **************************************** */
+.arteriopathyDiagnosis2 { line-height: 1; }
+.arteriopathyDiagnosis2 .items { display: flex; gap: 40px; }
+.arteriopathyDiagnosis2 .items h1 { margin-top: 16px; font-weight: bold; font-size: 28px; }
+.arteriopathyDiagnosis2 .items p { margin-top: 12px; font-size: 24px; }
+
+
+/* **************************************** *
+* 41) 진료분야-동맥혈관-복부대동맥류 치료
+* **************************************** */
+.arteriopathyTherapy2 { line-height: 1; }
+.arteriopathyTherapy2 .navs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+.arteriopathyTherapy2 .navs button { padding: 16px; font-size: 24px; border-radius: 12px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
+.arteriopathyTherapy2 .navs button.active { background: #EF6134; color: #FFFFFF; }
+.arteriopathyTherapy2 .arteriopathyTherapy2Swiper { margin-top: 40px; overflow: visible; }
+.arteriopathyTherapy2 .arteriopathyTherapy2Swiper .swiper-slide { opacity: 0.35; height: auto; }
+.arteriopathyTherapy2 .arteriopathyTherapy2Swiper .active { opacity: 1; border-color: #EF6134; }
+.arteriopathyTherapy2 .item { padding: 24px 24px 46px; border-radius: 16px; border: 2px solid #FFFFFF; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); cursor: pointer; }
+.arteriopathyTherapy2 .item .thumbnail { position: relative; }
+.arteriopathyTherapy2 .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 170px; aspect-ratio: 1 / 0.2647058824; background: url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_06_icon_more.svg") no-repeat center center/cover; z-index: 1; }
+.arteriopathyTherapy2 .item .thumbnail img { filter: brightness(0.8); }
+.arteriopathyTherapy2 .item h1 { margin-top: 24px; font-weight: bold; font-size: 26px; }
+.arteriopathyTherapy2 .item p { margin-top: 12px; line-height: 150%; font-size: 24px; }
+
+
+
 @media screen and (max-width: 1920px) {
     /* **************************************** *
      * 03) global style *1920
@@ -706,7 +876,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 20) 진료분야-골반정맥질환-01 *1600
+     * 20) 진료분야-골반정맥류-01 *1600
      * **************************************** */
     .pelvic .notice span { font-size: 20px; line-height: 160%; }
     .pelvic .notice span .firstLetter::before { top: -12px; left: -18px; width: 26px; }
@@ -714,7 +884,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 21) 진료분야-골반정맥질환-02 *1600
+     * 21) 진료분야-골반정맥류-02 *1600
      * **************************************** */
     .symptom .description .inner h1 { font-size: 20px; }
     .symptom .description .inner p { font-size: 16px; }
@@ -723,7 +893,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥질환-04 *1600
+     * 22) 진료분야-골반정맥류-04 *1600
      * **************************************** */
     .treatment .infoBox .descBox { font-size: 22px; }
     .treatment .infoBox .imageBox .imageBoxLayout > ul li { font-size: 16px; }
@@ -766,6 +936,66 @@ section.metabolicCause { padding: 150px 0; }
     .metabolicYoutube .contentBox .youtubeHeader .profile .infoBox .summary { font-size: 14px; }
     .metabolicYoutube .contentBox .heroVideo .innerLayout .desc { }
     .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span, .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span b { font-size: 16px;}
+
+
+    /* **************************************** *
+     * 31) 진료분야-동맥혈관-공통 *1600
+     * **************************************** */
+    .arteriopathy .notice img { width: 40px; }
+    .arteriopathy .notice p { font-size: 22px; }
+
+
+    /* **************************************** *
+     * 32) 진료분야-동맥혈관-동맥혈관질환 *1600
+     * **************************************** */
+    .arteriopathyOverview .symptoms .title span { padding: 18px 0; font-size: 22px; }
+    .arteriopathyOverview .symptoms .desc span { padding: 18px 0; font-size: 20px; }
+
+
+    /* **************************************** *
+     * 33) 진료분야-동맥혈관-동맥혈관질환의 원인 *1600
+     * **************************************** */
+    .arteriopathyCause .items .item img { max-width: 160px; }
+    .arteriopathyCause .items .item span { font-size: 22px; }
+
+
+    /* **************************************** *
+     * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란? *1600
+     * **************************************** */
+    .arteriopathyPAOD .items .item span { margin-top: 20px; font-size: 22px; }
+    .arteriopathyPAOD .items .item .thumbnail::before { right: 16px; bottom: 16px; width: 24px; }
+
+
+    /* **************************************** *
+     * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상  *1600
+     * **************************************** */
+    .arteriopathySymptom .selfDiagnosis p { font-size: 26px; }
+
+
+    /* **************************************** *
+     * 36) 진료분야-동맥혈관-말초동맥폐쇄증 진단 *1600
+     * **************************************** */
+    .arteriopathyDiagnosis .item h1 { font-size: 24px; }
+    .arteriopathyDiagnosis .item p { font-size: 20px; }
+
+
+    /* **************************************** *
+    * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료 *1600
+    * **************************************** */
+    .arteriopathyTherapy .item .thumbnail::before { width: 120px; }
+
+
+    /* **************************************** *
+    * 40) 진료분야-동맥혈관-복부대동맥류 진단 *1600
+    * **************************************** */
+    .arteriopathyDiagnosis2 .items h1 { font-size: 24px; }
+    .arteriopathyDiagnosis2 .items p { font-size: 20px; }
+
+
+    /* **************************************** *
+    * 41) 진료분야-동맥혈관-복부대동맥류 치료 *1600
+    * **************************************** */
+    .arteriopathyTherapy2 .item .thumbnail::before { width: 120px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -796,14 +1026,14 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 21) 진료분야-골반정맥질환-02 *1440
+     * 21) 진료분야-골반정맥류-02 *1440
      * **************************************** */
     .symptom .description .inner .items .item .itemTitle { font-size: 18px; }
     .symptom .description .inner .items .item .itemDesc { font-size: 16px; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥질환-04 *1440
+     * 22) 진료분야-골반정맥류-04 *1440
      * **************************************** */
     .treatment .infoBox .titleBox { padding: 16px 0; }
     .treatment .infoBox .titleBox .symbolBox { top: 2px; width: 28px; }
@@ -815,11 +1045,52 @@ section.metabolicCause { padding: 150px 0; }
     .treatment .infoBox .descBox { padding: 24px 0; font-size: 17px; }
 
     /* **************************************** *
-     * 23) 진료분야-골반정맥질환-05 *1440
+     * 23) 진료분야-골반정맥류-05 *1440
      * **************************************** */
     .pelvicSlogan .items .item .icon { max-width: 88px; }
     .pelvicSlogan .items .item .desc { margin-top: 2px; font-size: 16px; }
     .pelvicSlogan .items .item .desc span:last-child { font-size: 18px; }
+
+
+    /* **************************************** *
+     * 31) 진료분야-동맥혈관-공통 *1440
+     * **************************************** */
+    .arteriopathy .notice p { font-size: 20px; }
+
+
+    /* **************************************** *
+     * 32) 진료분야-동맥혈관-동맥혈관질환 *1440
+     * **************************************** */
+    .arteriopathyOverview .symptoms .title span { padding: 16px 0; font-size: 20px; }
+    .arteriopathyOverview .symptoms .desc span { padding: 16px 0; font-size: 18px; }
+
+
+    /* **************************************** *
+     * 33) 진료분야-동맥혈관-동맥혈관질환의 원인 *1440
+     * **************************************** */
+    .arteriopathyCause .items .item img { max-width: 140px; }
+    .arteriopathyCause .items .item span { font-size: 20px; }
+
+
+    /* **************************************** *
+     * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상 *1440
+     * **************************************** */
+    .arteriopathySymptom .item span { font-size: 20px; }
+
+
+    /* **************************************** *
+    * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료 *1440
+    * **************************************** */
+    .arteriopathyTherapy .navs button { font-size: 22px; }
+    .arteriopathyTherapy .item h1 { margin-top: 20px; font-size: 22px; }
+    .arteriopathyTherapy .item p { margin-top: 10px; font-size: 18px; }
+
+
+    /* **************************************** *
+    * 38) 진료분야-동맥혈관-청맥의 원스톱 치료 *1440
+    * **************************************** */
+    .arteriopathyTreatment .item h1 { margin-top: 20px; font-size: 22px; }
+    .arteriopathyTreatment .item p { margin-top: 10px; font-size: 18px; }
 }
 
 @media screen and (max-width: 1280px) {
@@ -847,7 +1118,7 @@ section.metabolicCause { padding: 150px 0; }
     .medicalField .content { max-width: 768px; }
     .medicalField .mainTitle { margin-bottom: 24px; flex-direction: column; text-align: center; }
     .medicalField .mainTitle .title { flex-direction: column; align-items: center; gap: 8px; }
-    .medicalField .mainTitle h2 { font-size: 14px; }
+    .medicalField .mainTitle h2 { line-height: 140%; font-size: 14px; }
     .medicalField .mainTitle h1 { font-size: 28px; }
     .medicalField .mainTitle p { margin-top: 18px; font-size: 16px; }
     .medicalField .mainTitle .alignCenter h1 { margin-top: 6px; }
@@ -950,7 +1221,7 @@ section.metabolicCause { padding: 150px 0; }
     .selfDiagnosis .detail .column:last-child { margin-top: 8px; max-width: unset; aspect-ratio: 1 / 0.76; overflow: hidden; }
     .selfDiagnosis .addition { margin: 4px 0 16px 0; padding: 16px; width: 100%; }
     .selfDiagnosis .addition img { width: 24px; }
-    .selfDiagnosis .addition h1 { font-size: 18px; }
+    .selfDiagnosis .addition h1 { line-height: 150%; font-size: 18px; }
 
 
     /* **************************************** *
@@ -1020,9 +1291,9 @@ section.metabolicCause { padding: 150px 0; }
      * **************************************** */
     .atherosclerosis { margin-top: 0; }
 
-    
+
     /* **************************************** *
-     * 20) 진료분야-골반정맥질환-01 *1140
+     * 20) 진료분야-골반정맥류-01 *1140
      * **************************************** */
     .pelvic { margin-top: -50px; }
     .pelvic .inner { gap: 20px; }
@@ -1039,7 +1310,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 21) 진료분야-골반정맥질환-02 *1140
+     * 21) 진료분야-골반정맥류-02 *1140
      * **************************************** */
     .symptom .description .inner .items { grid-template-columns: repeat(2, 1fr); column-gap: 32px; row-gap: 40px; }
     .symptom .description .inner .items .item .itemTitle { margin-top: 12px; padding: 0 2px; font-size: 16px; }
@@ -1047,7 +1318,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 22) 진료분야-골반정맥질환-04 *1140
+     * 22) 진료분야-골반정맥류-04 *1140
      * **************************************** */
     .treatment .infoBox { border-radius: 16px; }
     .treatment .infoBox .titleBox { padding: 16px 0; }
@@ -1066,7 +1337,7 @@ section.metabolicCause { padding: 150px 0; }
 
 
     /* **************************************** *
-     * 23) 진료분야-골반정맥질환-05
+     * 23) 진료분야-골반정맥류-05 *1140
      * **************************************** */
     .pelvicSlogan { padding: 80px 0 !important; }
     .pelvicSlogan .items { margin-top: 40px; padding: 0 20px !important; grid-template-columns: repeat(2, 1fr); gap: 28px; }
@@ -1168,6 +1439,129 @@ section.metabolicCause { padding: 150px 0; }
     .metabolicYoutube .contentBox .heroVideo .innerLayout .desc span:not(:first-child) { display: none; }
     .metabolicYoutube .contentBox .items { padding: 0; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .metabolicYoutube .contentBox .items .item .imageBox { border-radius: 6px; }
+
+
+    /* **************************************** *
+     * 31) 진료분야-동맥혈관-공통 *1140
+     * **************************************** */
+    .arteriopathy .desktopObject { display: none; }
+    .arteriopathy .mobileObject { display: block; }
+    .arteriopathy .notice { margin-top: 52px; padding: 20px; width: 100%; gap: 16px; }
+    .arteriopathy .notice img { width: 36px; }
+    .arteriopathy .notice p { padding: 0; font-size: 16px; }
+
+
+    /* **************************************** *
+     * 32) 진료분야-동맥혈관-동맥혈관질환 *1140
+     * **************************************** */
+    .arteriopathyOverview { margin-top: -50px; }
+    .arteriopathyOverview .images { flex-direction: column; gap: 36px; }
+    .arteriopathyOverview .symptoms { margin-top: 20px; gap: 12px; }
+    .arteriopathyOverview .symptoms > div { border: unset; border-radius: 6px; }
+    .arteriopathyOverview .symptoms .title { height: 100%; padding: 0 8px; }
+    .arteriopathyOverview .symptoms .title span { padding: 10px 0; font-size: 14px; }
+    .arteriopathyOverview .symptoms .desc { display: none; }
+
+
+    /* **************************************** *
+     * 33) 진료분야-동맥혈관-동맥혈관질환의 원인 *1140
+     * **************************************** */
+    .arteriopathyCause .items { padding: 0 12px; grid-template-columns: repeat(2, 1fr); column-gap: 0; row-gap: 36px; }
+    .arteriopathyCause .items .item { gap: 12px; width: 90%; }
+    .arteriopathyCause .items .item:nth-of-type(even) { justify-self: flex-end; }
+    .arteriopathyCause .items .item img { max-width: unset; width: 88%; }
+    .arteriopathyCause .items .item span { font-size: 16px; }
+
+
+    /* **************************************** *
+     * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란? *1140
+     * **************************************** */
+    .arteriopathyPAOD .images { flex-direction: column; gap: 36px; }
+    .arteriopathyPAOD .message { margin-top: 24px;  padding: 24px; text-align: center; }
+    .arteriopathyPAOD .message div { font-size: 18px; line-height: 140%; }
+    .arteriopathyPAOD .message span { display: inline-block; font-size: 18px; }
+    .arteriopathyPAOD .message span .firstLetter::before { top: -12px; left: -13px; width: 22px; }
+    .arteriopathyPAOD .message span .lastLetter::before { bottom: -8px; right: -13px; width: 22px; }
+    .arteriopathyPAOD .items { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .arteriopathyPAOD .items .item { padding: 10px; border-width: 1px; }
+    .arteriopathyPAOD .items .item span { margin-top: 12px; font-size: 16px; }
+    .arteriopathyPAOD .items .item .thumbnail::before { width: 26px; }
+
+
+    /* **************************************** *
+     * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상 *1140
+     * **************************************** */
+    .arteriopathySymptom .items { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .arteriopathySymptom .item { gap: 16px; }
+    .arteriopathySymptom .item span { font-size: 16px; }
+    .arteriopathySymptom .selfDiagnosis .detail .column:last-child { margin-top: 16px; }
+    .arteriopathySymptom .selfDiagnosis .detail .column:first-child { margin-top: 20px; }
+
+
+    /* **************************************** *
+     * 36) 진료분야-동맥혈관-말초동맥폐쇄증 진단 *1140
+     * **************************************** */
+    .arteriopathyDiagnosis .item h1 { margin-top: 10px; font-size: 16px; }
+    .arteriopathyDiagnosis .item p { margin-top: 8px; font-size: 14px; }
+
+
+    /* **************************************** *
+    * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료 *1140
+    * **************************************** */
+    .arteriopathyTherapy .navs { gap: 16px; }
+    .arteriopathyTherapy .navs button { padding: 12px 8px; width: 100%; font-size: 16px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); overflow: auto; }
+    .arteriopathyTherapy .item .thumbnail::before { bottom: 12px; right: 12px; width: 100px; }
+    .arteriopathyTherapy .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; }
+    .arteriopathyTherapy .item h1 { margin-top: 12px; font-size: 16px; }
+    .arteriopathyTherapy .item p { margin-top: 6px; font-size: 14px; }
+
+
+    /* **************************************** *
+    * 38) 진료분야-동맥혈관-청맥의 원스톱 치료 *1140
+    * **************************************** */
+    .arteriopathyTreatment .steps { margin-bottom: 32px; position: relative; display: flex; justify-content: space-between; align-items: center; gap: 10%; }
+    .arteriopathyTreatment .steps::before { content: ''; position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 100%; height: 1px; background: #FF8153; }
+    .arteriopathyTreatment .step { position: relative; flex: 1; aspect-ratio: 1 / 1; border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; background: #F4F4F4; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); z-index: 1; }
+    .arteriopathyTreatment .step svg { width: 32px; aspect-ratio: 1 / 1; fill: none; }
+    .arteriopathyTreatment .step path { stroke: #9D9D9D; }
+    .arteriopathyTreatment .step path.customFill { fill: #9D9D9D; }
+    .arteriopathyTreatment .step circle { stroke: #9D9D9D; }
+    .arteriopathyTreatment .step span { color: #9D9D9D; }
+    .arteriopathyTreatment .step.active { background: #FF8153; }
+    .arteriopathyTreatment .step.active path { stroke: #FFFFFF; }
+    .arteriopathyTreatment .step.active path.customFill { fill: #FFFFFF; }
+    .arteriopathyTreatment .step.active circle { stroke: #FFFFFF; }
+    .arteriopathyTreatment .step.active span { color: #FFFFFF; }
+    .arteriopathyTreatment .item { flex: none; padding: 16px 16px 26px; border-width: 1px; border-radius: 5px; }
+    .arteriopathyTreatment .item h1 { margin-top: 12px; padding: 12px; font-size: 16px; }
+    .arteriopathyTreatment .item p { margin-top: 10px; font-size: 16px; }
+
+
+    /* **************************************** *
+    * 39) 진료분야-동맥혈관-복부대동맥류란? *1140
+    * **************************************** */
+    .arteriopathyAortic .images { flex-direction: column; gap: 36px; }
+    .arteriopathyAortic .steps { flex-direction: column; gap: 12px; }
+    .arteriopathyAortic .step { padding: 10px 16px; justify-content: flex-start; width: 100%; }
+    .arteriopathyAortic .step span { width: 24px; }
+
+
+    /* **************************************** *
+     * 40) 진료분야-동맥혈관-복부대동맥류 진단 *1140
+     * **************************************** */
+    .arteriopathyDiagnosis2 .item h1 { margin-top: 10px; font-size: 16px; }
+    .arteriopathyDiagnosis2 .item p { margin-top: 8px; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 41) 진료분야-동맥혈관-복부대동맥류 치료 *1140
+     * **************************************** */
+    .arteriopathyTherapy2 .navs { gap: 16px; }
+    .arteriopathyTherapy2 .navs button { padding: 12px 8px; width: 100%; font-size: 16px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); overflow: auto; }
+    .arteriopathyTherapy2 .item .thumbnail::before { bottom: 12px; right: 12px; width: 100px; }
+    .arteriopathyTherapy2 .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; }
+    .arteriopathyTherapy2 .item h1 { margin-top: 12px; font-size: 16px; }
+    .arteriopathyTherapy2 .item p { margin-top: 6px; font-size: 14px; }
 }
 
 @media screen and (max-width: 768px) {

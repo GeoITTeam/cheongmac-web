@@ -20,7 +20,7 @@ include_once ('config.php');
 <script type="text/javascript" src="<?=JS_URL?>/jquery-1.11.3.min.js"></script>
 <script type="text/javascript" src="<?=JS_URL?>/common.js"></script>
 <script type="text/javascript" src="<?=JS_URL?>/TweenMax.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js"></script>
 <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=0a5bddc209655b3871860327e96c67b9&libraries=services,clusterer,drawing"></script>
 <!--<script type="text/javascript">
