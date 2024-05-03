@@ -260,9 +260,6 @@
         const arteriopathyModal = document.querySelector('.arteriopathyModal');
         const data = arteriopathyModalData.find(d => d.id === itemId);
 
-        console.log("itemId: ", itemId)
-        console.log("data: ", data);
-
         if (!data) return;
 
         arteriopathyModal.innerHTML = `
@@ -289,6 +286,7 @@
                                 ${data.firstGroup.items.map(item => `<li class="item"><p>${item}</p></li>`).join('')}
                             </ul>
                         </div>
+<!--
                         <div class="group secondGroup">
                             <div class="groupTitle">
                                 <span></span>
@@ -298,6 +296,8 @@
                                 ${data.secondGroup.items.map(item => `<li class="item"><p>${item}</p></li>`).join('')}
                             </ul>
                         </div>
+-->
+
                     </div>
                 </div>
                 <button class="closeButton" onclick="arteriopathyModalClose()">
