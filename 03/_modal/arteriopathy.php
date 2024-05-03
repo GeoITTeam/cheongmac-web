@@ -1,7 +1,7 @@
 <style>
     .arteriopathyModal { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.4); display: none; }
     .arteriopathyModal.open { display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 10001; }
-    .arteriopathyModal .container { position: relative; width: 33.3vw; height: 82vh; padding: 100px; background: #FFFFFF; border-radius: 24px; overflow: hidden; font-family: "Noto Sans KR", Sans-serif, serif !important; line-height: 1; }
+    .arteriopathyModal .container { position: relative; width: 1644px; height: 82vh; padding: 100px; background: #FFFFFF; border-radius: 24px; overflow: hidden; font-family: "Noto Sans KR", Sans-serif, serif !important; line-height: 1; }
     .arteriopathyModal .inner { width: 100%; height: 100%; padding-bottom: 80px; overflow-x: hidden; overflow-y: scroll;  }
     .arteriopathyModal .inner .title { display: flex; align-items: flex-end; gap: 12px; }
     .arteriopathyModal .inner .title h1 { font-weight: 600; font-size: 40px; }
@@ -260,9 +260,6 @@
         const arteriopathyModal = document.querySelector('.arteriopathyModal');
         const data = arteriopathyModalData.find(d => d.id === itemId);
 
-        console.log("itemId: ", itemId)
-        console.log("data: ", data);
-
         if (!data) return;
 
         arteriopathyModal.innerHTML = `
@@ -289,6 +286,7 @@
                                 ${data.firstGroup.items.map(item => `<li class="item"><p>${item}</p></li>`).join('')}
                             </ul>
                         </div>
+<!--
                         <div class="group secondGroup">
                             <div class="groupTitle">
                                 <span></span>
@@ -298,6 +296,8 @@
                                 ${data.secondGroup.items.map(item => `<li class="item"><p>${item}</p></li>`).join('')}
                             </ul>
                         </div>
+-->
+
                     </div>
                 </div>
                 <button class="closeButton" onclick="arteriopathyModalClose()">
