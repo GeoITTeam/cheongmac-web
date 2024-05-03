@@ -2,8 +2,8 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Pelvic Congestion Syndrome Diagnosis</h2>
-                <h1>골반울혈증후군 진단</h1>
+                <h2>Pelvic Vein Incompetence Diagnosis</h2>
+                <h1>골반정맥질환 진단</h1>
             </div>
             <p class="anime_maintitle">진단은 초음파 검사 및 혈관 CT를 통해서 발병 부위를 면밀히 파악하고 관찰할 수 있습니다.</p>
         </div>
