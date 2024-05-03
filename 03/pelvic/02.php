@@ -2,8 +2,8 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title anime_maintitle">
-                <h2>Pelvic Vein Incompetence Symptom</h2>
-                <h1>골반정맥질환 증상</h1>
+                <h2>Pelvic Congestion Syndrome</h2>
+                <h1>골반울혈증후군 증상</h1>
             </div>
             <p class="anime_maintitle">주로 신체 하부에 나타나는 만성적 통증 및 비뇨기계 증상 등 다양한 곳에서 나타납니다.</p>
         </div>

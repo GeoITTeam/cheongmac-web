@@ -3,8 +3,8 @@
         <div class="mainTitle">
             <div class="titleBox">
                 <div class="title anime_maintitle">
-                    <h2>Pelvic Vein Incompetence treatment</h2>
-                    <h1>골반정맥류 치료법</h1>
+                    <h2>Pelvic Congestion Syndrome Treatment</h2>
+                    <h1>골반울혈증후군 치료법</h1>
                 </div>
                 <p class="anime_maintitle">울혈이 일어난 정맥의 혈류를 차단하여, 주변 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
             </div>
