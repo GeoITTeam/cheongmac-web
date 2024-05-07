@@ -408,11 +408,11 @@ const tabSelect = (selectedSlide, selectedIndex) => {
 /* **************************************** *
  * 07) "하지정맥류 - 하지정맥류 자가 진단" 이벤트
  * **************************************** */
-const weatherSun = document.querySelector('.weatherSun');
-const weatherCloud = document.querySelector('.weatherCloud');
-const weatherRain = document.querySelector('.weatherRain');
-const weatherThunder = document.querySelector('.weatherThunder');
-const question = document.querySelectorAll('.selfDiagnosis button');
+const weatherSun = document.querySelector('#varicoseVeinSelfDiagnosis .weatherSun');
+const weatherCloud = document.querySelector('#varicoseVeinSelfDiagnosis .weatherCloud');
+const weatherRain = document.querySelector('#varicoseVeinSelfDiagnosis .weatherRain');
+const weatherThunder = document.querySelector('#varicoseVeinSelfDiagnosis .weatherThunder');
+const question = document.querySelectorAll('#varicoseVeinSelfDiagnosis button');
 
 const weatherXVariable = 7;
 const weatherYVariable = 6.2;
@@ -475,7 +475,7 @@ if ( question ) {
 
       if ( selfCheckLength === 6 ) {
         weatherRain.classList.add('active');
-      } else if ( selfCheckLength >= 7 ) {
+      } else if ( selfCheckLength === 8 ) {
         weatherThunder.classList.add('active');
       } else {
         weatherRain.classList.remove('active');

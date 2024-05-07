@@ -49,6 +49,7 @@
  * 39) 진료분야-동맥혈관-복부대동맥류란?
  * 40) 진료분야-동맥혈관-복부대동맥류 진단
  * 41) 진료분야-동맥혈관-복부대동맥류 치료
+ * 42) 진료분야-동맥혈관-자주하는 질문 TOP5
  */
 
 
@@ -631,12 +632,12 @@ section.metabolicCause { padding: 150px 0; }
  * **************************************** */
 .arteriopathyPAOD .images, .arteriopathyPAOD .symptoms { display: flex; gap: 80px; }
 .arteriopathyPAOD .images > div, .arteriopathyPAOD .symptoms > div { flex: 1; }
-.arteriopathyPAOD .message { padding: 32px 24px; display: flex; justify-content: center; }
+.arteriopathyPAOD .message { margin-top: 72px; padding: 32px 24px; display: flex; justify-content: center; }
 .arteriopathyPAOD .message span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 600; z-index: 1; }
 .arteriopathyPAOD .message span b { font-family: "SUITE" !important; color: #FF8153; }
 .arteriopathyPAOD .message span .firstLetter::before { content: ''; position: absolute; top: -18px; left: -22px; width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
 .arteriopathyPAOD .message span .lastLetter::before { content: ''; position: absolute; bottom: -18px; right: -22px; transform: rotate(180deg); width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
-.arteriopathyPAOD .items { margin-top: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.arteriopathyPAOD .items { margin-top: 72px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 .arteriopathyPAOD .items .item { padding: 16px; border-radius: 16px; border: 2px solid #DEDEDE; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.15s ease; }
 .arteriopathyPAOD .items .item.active { border-color: #EF6134; }
 .arteriopathyPAOD .items .item .thumbnail { position: relative; }
@@ -675,15 +676,15 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyTherapy .navs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .arteriopathyTherapy .navs button { padding: 16px; font-size: 24px; border-radius: 12px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
 .arteriopathyTherapy .navs button.active { background: #EF6134; color: #FFFFFF; }
-.arteriopathyTherapy .arteriopathyTherapySwiper { margin-top: 40px; overflow: visible; }
-.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide { opacity: 0.35; height: auto; }
-.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide-active { opacity: 1; border-color: #EF6134; }
-.arteriopathyTherapy .item { padding: 24px 24px 46px; border-radius: 16px; border: 2px solid #FFFFFF; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); cursor: pointer; }
+.arteriopathyTherapy .arteriopathyTherapySwiper { margin-top: 40px; }
+.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide { opacity: 0.7; height: auto; }
+.arteriopathyTherapy .arteriopathyTherapySwiper .swiper-slide-active { opacity: 1; }
+.arteriopathyTherapy .item { cursor: pointer; }
 .arteriopathyTherapy .item .thumbnail { position: relative; }
 .arteriopathyTherapy .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 170px; aspect-ratio: 1 / 0.2647058824; background: url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_06_icon_more.svg") no-repeat center center/cover; z-index: 1; }
 .arteriopathyTherapy .item .thumbnail img { filter: brightness(0.8); }
-.arteriopathyTherapy .item h1 { margin-top: 24px; font-weight: bold; font-size: 26px; }
-.arteriopathyTherapy .item p { margin-top: 12px; line-height: 150%; font-size: 24px; }
+.arteriopathyTherapy .item h1 { margin-top: 20px; padding: 0 12px; font-weight: bold; font-size: 26px; }
+.arteriopathyTherapy .item p { margin-top: 8px; padding: 0 12px; line-height: 150%; font-size: 24px; }
 
 
 /* **************************************** *
@@ -712,10 +713,15 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyAortic .images > div { flex: 1; }
 .arteriopathyAortic .steps { margin-top: 32px; display: flex; gap: 20px; }
 .arteriopathyAortic .step { flex: 1; padding: 16px 10px; display: flex; justify-content: center; align-items: center; gap: 10px; border-radius: 10px; background: #FFFFFF; }
-.arteriopathyAortic .step:nth-of-type(1) { opacity: 0.55; }
-.arteriopathyAortic .step:nth-of-type(2) { opacity: 0.7; }
-.arteriopathyAortic .step:nth-of-type(3) { opacity: 0.85; }
-.arteriopathyAortic .step:nth-of-type(4) { opacity: 1; }
+.arteriopathyAortic .step:nth-of-type(1) { opacity: 0; }
+.arteriopathyAortic .step:nth-of-type(2) { opacity: 0; }
+.arteriopathyAortic .step:nth-of-type(3) { opacity: 0; }
+.arteriopathyAortic .step:nth-of-type(4) { opacity: 0; }
+.arteriopathyAortic .steps.active .step { animation: flipInX 0.75s forwards; }
+.arteriopathyAortic .steps.active .step:nth-of-type(1) { animation-delay: .3s; }
+.arteriopathyAortic .steps.active .step:nth-of-type(2) { animation-delay: .6s; }
+.arteriopathyAortic .steps.active .step:nth-of-type(3) { animation-delay: .9s; }
+.arteriopathyAortic .steps.active .step:nth-of-type(4) { animation-delay: 1.2s; }
 .arteriopathyAortic .step span { display: inline-block; width: 36px; aspect-ratio: 1 / 1; display: flex; justify-content: center; align-items: center; background: #EF6134; border-radius: 5px; color: #ffffff; }
 
 
@@ -746,6 +752,12 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyTherapy2 .item p { margin-top: 12px; line-height: 150%; font-size: 24px; }
 
 
+/* **************************************** *
+* 42) 진료분야-동맥혈관-자주하는 질문 TOP5
+* **************************************** */
+#arteriopathyQNA .description .qNaList.pc li { background: #f1f2f6; }
+#arteriopathyQNA .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF;}
+#arteriopathyQNA .description .qNaList.pc li[disabled] { background-color: #CDCED4; color: #818181; }
 
 @media screen and (max-width: 1920px) {
     /* **************************************** *
@@ -983,6 +995,8 @@ section.metabolicCause { padding: 150px 0; }
     * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료 *1600
     * **************************************** */
     .arteriopathyTherapy .item .thumbnail::before { width: 120px; }
+    .arteriopathyTherapy .item h1 { font-size: 24px; }
+    .arteriopathyTherapy .item p { font-size: 20px; }
 
 
     /* **************************************** *
@@ -1470,7 +1484,7 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyCause .items { padding: 0 12px; grid-template-columns: repeat(2, 1fr); column-gap: 0; row-gap: 36px; }
     .arteriopathyCause .items .item { gap: 12px; width: 90%; }
     .arteriopathyCause .items .item:nth-of-type(even) { justify-self: flex-end; }
-    .arteriopathyCause .items .item img { max-width: unset; width: 88%; }
+    .arteriopathyCause .items .item img { max-width: unset; width: 88%; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathyCause .items .item span { font-size: 18px; }
 
 
@@ -1478,13 +1492,13 @@ section.metabolicCause { padding: 150px 0; }
      * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란? *1140
      * **************************************** */
     .arteriopathyPAOD .images { flex-direction: column; gap: 36px; }
-    .arteriopathyPAOD .message { margin-top: 24px;  padding: 24px; text-align: center; }
+    .arteriopathyPAOD .message { margin-top: 36px;  padding: 24px; text-align: center; }
     .arteriopathyPAOD .message div { font-size: 18px; line-height: 140%; }
     .arteriopathyPAOD .message span { display: inline-block; font-size: 18px; }
     .arteriopathyPAOD .message span .firstLetter::before { top: -12px; left: -13px; width: 22px; }
     .arteriopathyPAOD .message span .lastLetter::before { bottom: -8px; right: -13px; width: 22px; }
-    .arteriopathyPAOD .items { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .arteriopathyPAOD .items .item { padding: 10px; border-width: 1px; }
+    .arteriopathyPAOD .items { margin-top: 36px; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .arteriopathyPAOD .items .item { padding: 10px; border-width: 1px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathyPAOD .items .item span { margin-top: 12px; font-size: 16px; }
     .arteriopathyPAOD .items .item .thumbnail::before { width: 26px; }
 
@@ -1512,10 +1526,10 @@ section.metabolicCause { padding: 150px 0; }
     * **************************************** */
     .arteriopathyTherapy .navs { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .arteriopathyTherapy .navs button { padding: 12px 8px; width: 100%; font-size: 16px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); overflow: auto; }
+    .arteriopathyTherapy .arteriopathyTherapySwiper { margin-top: 20px; }
     .arteriopathyTherapy .item .thumbnail::before { bottom: 12px; right: 12px; width: 100px; }
-    .arteriopathyTherapy .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; }
-    .arteriopathyTherapy .item h1 { margin-top: 12px; font-size: 16px; }
-    .arteriopathyTherapy .item p { margin-top: 6px; font-size: 14px; }
+    .arteriopathyTherapy .item h1 { margin-top: 12px; text-align: center; font-size: 16px; }
+    .arteriopathyTherapy .item p { margin-top: 8px; text-align: center; font-size: 14px; }
 
 
     /* **************************************** *
@@ -1533,9 +1547,9 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyTreatment .step.active path { stroke: #FFFFFF; }
     .arteriopathyTreatment .step.active path.customFill { fill: #FFFFFF; }
     .arteriopathyTreatment .step.active circle { stroke: #FFFFFF; }
-    .arteriopathyTreatment .step.active span { color: #FFFFFF; }
-    .arteriopathyTreatment .items { margin: 0 auto; width: 83.3%; }
-    .arteriopathyTreatment .item { flex: none; padding: 16px 16px 26px; border-width: 1px; border-radius: 5px; }
+    .arteriopathyTreatment .step.active span { font-weight: bold; color: #FFFFFF; }
+    .arteriopathyTreatment .items { margin: 0 auto; width: 80%; }
+    .arteriopathyTreatment .item { flex: none; padding: 16px 16px 26px; border-width: 1px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathyTreatment .item h1 { margin-top: 12px; padding: 12px; font-size: 16px; }
     .arteriopathyTreatment .item p { margin-top: 10px; font-size: 16px; }
 
@@ -1546,15 +1560,6 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyAortic .images { flex-direction: column; gap: 36px; }
     .arteriopathyAortic .steps { flex-direction: column; gap: 12px; }
     .arteriopathyAortic .step { padding: 10px 16px; justify-content: flex-start; width: 100%; }
-    .arteriopathyAortic .step:nth-of-type(1) { opacity: 0; }
-    .arteriopathyAortic .step:nth-of-type(2) { opacity: 0; }
-    .arteriopathyAortic .step:nth-of-type(3) { opacity: 0; }
-    .arteriopathyAortic .step:nth-of-type(4) { opacity: 0; }
-    .arteriopathyAortic .steps.active .step { animation: flipInX 0.75s forwards; }
-    .arteriopathyAortic .steps.active .step:nth-of-type(1) { animation-delay: .3s; }
-    .arteriopathyAortic .steps.active .step:nth-of-type(2) { animation-delay: .6s; }
-    .arteriopathyAortic .steps.active .step:nth-of-type(3) { animation-delay: .9s; }
-    .arteriopathyAortic .steps.active .step:nth-of-type(4) { animation-delay: 1.2s; }
     .arteriopathyAortic .step span { width: 24px; }
 
 
@@ -1571,7 +1576,7 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyTherapy2 .navs { gap: 16px; }
     .arteriopathyTherapy2 .navs button { padding: 12px 8px; width: 100%; font-size: 16px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); overflow: auto; }
     .arteriopathyTherapy2 .item .thumbnail::before { bottom: 12px; right: 12px; width: 100px; }
-    .arteriopathyTherapy2 .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; }
+    .arteriopathyTherapy2 .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathyTherapy2 .item h1 { margin-top: 12px; font-size: 16px; }
     .arteriopathyTherapy2 .item p { margin-top: 6px; font-size: 14px; }
 }

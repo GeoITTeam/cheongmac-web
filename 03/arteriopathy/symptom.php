@@ -12,7 +12,7 @@
             <div class="inner">
                 <div class="items"></div>
 
-                <div class="selfDiagnosis anime_maintitle">
+                <div id="arteriopathySelfDiagnosis" class="selfDiagnosis anime_maintitle">
                     <div class="mainTitle">
                         <p>말초동맥폐쇄증이 의심 된다면 자가진단 해보세요.</p>
                     </div>
@@ -80,6 +80,83 @@
             itemDiv.appendChild(span);
 
             arteriopathySymptomItems.appendChild(itemDiv);
+        });
+    }
+
+
+
+    // 자가진단
+    const arteriopathyWeatherSun = document.querySelector('#arteriopathySelfDiagnosis .weatherSun');
+    const arteriopathyWeatherCloud = document.querySelector('#arteriopathySelfDiagnosis .weatherCloud');
+    const arteriopathyWeatherRain = document.querySelector('#arteriopathySelfDiagnosis .weatherRain');
+    const arteriopathyWeatherThunder = document.querySelector('#arteriopathySelfDiagnosis .weatherThunder');
+    const arteriopathyQuestion = document.querySelectorAll('#arteriopathySelfDiagnosis button');
+
+    const arteriopathyWeatherXVariable = 7;
+    const arteriopathyWeatherYVariable = 6.2;
+    const arteriopathyWeatherScaleVariable = 0.132;
+
+    const arteriopathyWeatherSunStyle = [
+        { "id": 0, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 },
+        { "id": 1, "x": `${arteriopathyWeatherXVariable * 4}%`, "y": `${arteriopathyWeatherYVariable * 4}%`, "scale": `${1 - arteriopathyWeatherScaleVariable * 3}`, opacity: 1 },
+        { "id": 2, "x": `${arteriopathyWeatherXVariable}%`, "y": `${arteriopathyWeatherYVariable * 2}%`, "scale": `${1 - arteriopathyWeatherScaleVariable * 6}`, opacity: 1 },
+        { "id": 3, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        { "id": 4, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+    ]
+
+    const arteriopathyWeatherCloudStyle = [
+        { "id": 0, "x": `0%`, "y": `0%`, "scale": 0, opacity: 0 },
+        { "id": 1, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* appear */
+        { "id": 2, "x": `0%`, "y": `0%`, "scale": 1, opacity: 1 }, /* moveUp */
+        { "id": 3, "x": `0%`, "y": `${arteriopathyWeatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+        { "id": 4, "x": `0%`, "y": `${arteriopathyWeatherYVariable * 4}%`, "scale": 1, opacity: 1 },
+    ]
+
+    const arteriopathyWeatherRainStyle = [
+        { "id": 0, "x": `0%`, "y": `31%`, opacity: 0 },
+        { "id": 1, "x": `0%`, "y": `31%`, opacity: 0 },
+        { "id": 2, "x": `0%`, "y": `31%`, opacity: 0 },
+        { "id": 3, "x": `0%`, "y": `-60%`, opacity: 1 }, /* appear */
+        { "id": 4, "x": `0%`, "y": `-60%`, opacity: 0 },
+    ]
+
+    const arteriopathyWeatherThunderStyle = [
+        { "id": 0, "x": `0%`, "y": `24.8%`, opacity: 0 },
+        { "id": 1, "x": `0%`, "y": `24.8%`, opacity: 0 },
+        { "id": 2, "x": `0%`, "y": `24.8%`, opacity: 0 },
+        { "id": 3, "x": `0%`, "y": `24.8%`, opacity: 0 },
+        { "id": 4, "x": `0%`, "y": `-60%`, opacity: 1 }, /* moveDown */
+    ]
+
+    if ( arteriopathyQuestion ) {
+        arteriopathyQuestion.forEach((ele) => {
+            ele.addEventListener('click', (e) => {
+                ele.classList.toggle('selfCheck');
+
+                const selfCheckLength = document.querySelectorAll('.selfCheck').length;
+
+                if ( selfCheckLength === 3 ) {
+                    arteriopathyWeatherRain.classList.add('active');
+                } else if ( selfCheckLength >= 4 ) {
+                    arteriopathyWeatherThunder.classList.add('active');
+                } else {
+                    arteriopathyWeatherRain.classList.remove('active');
+                    arteriopathyWeatherThunder.classList.remove('active');
+                }
+
+                /* sun */
+                arteriopathyWeatherSun.style.transform = `translate(calc(-50% - ${arteriopathyWeatherSunStyle[selfCheckLength].x}), calc(-50% - ${arteriopathyWeatherSunStyle[selfCheckLength].y})) scale(${arteriopathyWeatherSunStyle[selfCheckLength].scale})`;
+                arteriopathyWeatherSun.style.opacity = `${arteriopathyWeatherSunStyle[selfCheckLength].opacity}`;
+                /* cloud */
+                arteriopathyWeatherCloud.style.transform = `translate(calc(-50% - ${arteriopathyWeatherCloudStyle[selfCheckLength].x}), calc(-50% - ${arteriopathyWeatherCloudStyle[selfCheckLength].y})) scale(${arteriopathyWeatherCloudStyle[selfCheckLength].scale})`;
+                arteriopathyWeatherCloud.style.opacity = `${arteriopathyWeatherCloudStyle[selfCheckLength].opacity}`;
+                /* rain */
+                arteriopathyWeatherRain.style.transform = `translate(calc(-50% - ${arteriopathyWeatherRainStyle[selfCheckLength].x}), calc(-50% - ${arteriopathyWeatherRainStyle[selfCheckLength].y}))`;
+                arteriopathyWeatherRain.style.opacity = `${arteriopathyWeatherRainStyle[selfCheckLength].opacity}`;
+                /* thunder */
+                arteriopathyWeatherThunder.style.transform = `translate(calc(-50% - ${arteriopathyWeatherThunderStyle[selfCheckLength].x}), calc(-50% - ${arteriopathyWeatherThunderStyle[selfCheckLength].y}))`;
+                arteriopathyWeatherThunder.style.opacity = `${arteriopathyWeatherThunderStyle[selfCheckLength].opacity}`;
+            });
         });
     }
 </script>

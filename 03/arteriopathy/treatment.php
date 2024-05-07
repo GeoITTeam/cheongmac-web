@@ -11,7 +11,7 @@
         <div class="description">
             <div class="inner">
                 <div class="steps">
-                    <button class="step">
+                    <button class="step active">
                         <svg viewBox="0 0 112 112">
                             <path d="M28.6401 18.0147C31.4056 18.0147 33.6475 15.7728 33.6475 13.0073C33.6475 10.2419 31.4056 8 28.6401 8C25.8747 8 23.6328 10.2419 23.6328 13.0073C23.6328 15.7728 25.8747 18.0147 28.6401 18.0147Z" class="customFill"/>
                             <path d="M50.3466 18.0147C53.112 18.0147 55.3539 15.7728 55.3539 13.0073C55.3539 10.2419 53.112 8 50.3466 8C47.5811 8 45.3392 10.2419 45.3392 13.0073C45.3392 15.7728 47.5811 18.0147 50.3466 18.0147Z" class="customFill"/>
@@ -118,10 +118,6 @@
                 effect: 'cards',
                 grabCursor: true,
                 slidesPerView: 1,
-                autoplay: {
-                    delay: 5000,
-                },
-                loop: true,
                 on: {
                     init: function() {
                         this.slides[0].classList.add('active');

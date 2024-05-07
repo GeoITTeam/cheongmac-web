@@ -1,4 +1,4 @@
-<section class="qNa">
+<section id="arteriopathyQNA" class="qNa">
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox alignCenter anime_maintitle">

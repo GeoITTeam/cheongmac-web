@@ -100,8 +100,8 @@
         grabCursor: true,
         breakpoints: {
             1140: {
-                slidesPerView: 3,
-                spaceBetween: 30
+                slidesPerView: 3.3,
+                spaceBetween: 20
             }
         },
         on: {
