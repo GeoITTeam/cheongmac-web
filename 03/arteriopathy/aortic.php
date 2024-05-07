@@ -70,7 +70,7 @@
         window.addEventListener('scroll', () => {
             const windowYValue = window.scrollY;
             const damagedStepYValue = window.pageYOffset + arteriopathyAorticSteps.getBoundingClientRect().top - arteriopathyAreaInnerHeight;
-            if ( window.innerWidth < 1140 && windowYValue > damagedStepYValue ) {
+            if ( windowYValue > damagedStepYValue ) {
                 $(arteriopathyAorticSteps).addClass('active');
             }
         });
