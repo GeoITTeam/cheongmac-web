@@ -44,8 +44,9 @@
             <div class="m_slogan"><span>대한정맥학회 치료 가이드라인의</span> <span>권고안을</span> <span>준수합니다.</span></div>
             <div class="main_title">
                 <h1><strong>청맥은</strong>
-                    혈관질환, 그리고 환자만을
-                    생각합니다.</h1>
+                    20년 이상 대학병원 경험을 갖춘
+                    혈관 전문 의료진과 함께
+                    환자 중심의 진료를 제공합니다.</h1>
                 <div class="btn_list">
                     <button class="video_play_btn">영상보기<i class="xi-angle-right-min"></i></button>
                     <button onclick="location.href='<?=URL_MENU_03?>/02.php'">진료분야<i class="xi-angle-right-min"></i>
