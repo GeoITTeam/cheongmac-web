@@ -33,6 +33,7 @@
 @keyframes fadeInUp { 0% { opacity: 0; transform: translate3d(0, 100%, 0) } to { opacity: 1; transform: translateZ(0) } }
 @keyframes lightSpeedInLeft { 0% { transform: translate3d(-100%, 0, 0) skewX(30deg); opacity: 0; } 60% { transform: skewX(-20deg); } 80% { transform: skewX(5deg) } to { transform: translateZ(0); opacity: 1 } }
 @keyframes progress_animation { 0% { width: 0; } 100% { width: 100%; } }
+@keyframes borderBottomFadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
 
 /* **************************************** *
  * 02) 풀페이지 네비게이션
@@ -76,7 +77,7 @@
 #fullpage .slide .video_slide { position: relative; display: inline-block; width: 100%; }
 #fullpage .slide .video_slide video { width: 102%; height: 100%; object-fit: cover; pointer-events: none; filter: brightness(0.75); }
 #fullpage .slide .outer { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 1320px; height: 67%; text-align: center; }
-#fullpage .slide .inner { position: relative; height: 100%; display: flex; flex-direction: column; }
+#fullpage .slide .inner { position: relative; height: 100%; display: flex; flex-direction: column; align-items: flex-start; }
 #fullpage .slide .subject { position: absolute; top: 0; left: 0; width: 100%; text-align: left; }
 #fullpage .slide .subject .title { font-family: 'Noto Sans KR', sans-serif; font-size: 58px; line-height: 1.4; margin-bottom: 32px; letter-spacing: -0.02em; }
 #fullpage .slide .subject.wh .title { color: #ffffff; }
@@ -123,6 +124,7 @@
 #fullpage .sct1 .main_popup_slide_container .swiper-pagination-fraction .swiper-pagination-current { font-weight: bold; }
 #fullpage .sct1 .video_slide video { filter: brightness(90%); }
 #fullpage .sct1 .inner .pc_slogan { display: inline-block; position: relative; color: #ffffff; font-size: 28px; margin: 112px 0 100px; opacity: 0; }
+#fullpage .sct1.active .inner .pc_slogan::before { content: ''; position: absolute; top: 150%; left: 0; width: 100%; height: 2px; background: #FFFFFF; opacity: 0; animation: borderBottomFadeIn .5s ease-in-out forwards; animation-delay: 3s; }
 #fullpage .sct1.active .inner .pc_slogan span { display: inline-block; opacity: 0; }
 #fullpage .sct1 .inner .m_slogan { display: none; }
 #fullpage .sct1 .inner { text-align: left; }
@@ -133,7 +135,8 @@
 #fullpage .sct1 .inner .btn_list button i { position: relative; top: 3px; padding-left: 28px; }
 #fullpage .sct1 .inner .btn_list button:hover { background: rgba(0, 0, 0, .4); border: 2px solid transparent; color: #ffffff; }
 #fullpage .sct1 .inner .main_title { text-align: left; }
-#fullpage .sct1 .inner .main_title h1 { white-space: pre-line; font-size: 72px; line-height: 1.25; letter-spacing: -0.02em; font-family: 'Noto Sans KR', sans-serif; color: #ffffff; margin-bottom: 80px; }
+#fullpage .sct1 .inner .main_title h1 { white-space: pre-line; font-size: 60px; line-height: 1.25; letter-spacing: -0.02em; font-family: 'Noto Sans KR', sans-serif; color: #ffffff; margin-bottom: 80px; }
+#fullpage .sct1 .inner .main_title h1 strong { font-size: 72px; }
 #fullpage .sct1 .video_content { position: absolute; width: 800px; border: 1px solid #dddddd; visibility: hidden; padding: 20px; opacity: 0; transition: .3s ease; top: calc(50vh - 45vh); left: calc(50vw - 400px); background-color: #ffffff; z-index: 99999; }
 #fullpage .sct1 .video_content.show { visibility: visible; opacity: 1; top: calc(50vh - 300px); border-radius: 15px; }
 #fullpage .sct1 .video_content iframe { width: 100%; }
@@ -440,6 +443,7 @@
      * 04) SLIDE 1 (청맥은)
      * **************************************** */
     #fullpage .sct1 .inner .pc_slogan { margin: 60px 0; }
+    #fullpage .sct1.active .inner .pc_slogan::before { top: 138%; }
 }
 
 @media screen and (max-width: 1800px) {
@@ -473,8 +477,9 @@
     /* **************************************** *
      * 04) SLIDE 1 (청맥은)
      * **************************************** */
-    #fullpage .sct1 .inner .pc_slogan { margin: 28px 0 60px; }
-    #fullpage .sct1 .inner .main_title h1 { font-size: 55px; }
+    #fullpage .sct1 .inner .pc_slogan { margin: 28px 0 60px; font-size: 22px; }
+    #fullpage .sct1 .inner .main_title h1 { font-size: 46px; }
+    #fullpage .sct1 .inner .main_title h1 strong { font-size: 52px; }
     #fullpage .sct1 .inner .btn_list button { font-size: 22px; }
 
     /* **************************************** *
@@ -521,8 +526,10 @@
      * **************************************** */
     #fullpage .sct1 .main_popup_slide_wrap { padding: 0 24px; }
     #fullpage .sct1 .inner .pc_slogan { font-size: 20px; }
+    #fullpage .sct1.active .inner .pc_slogan::before { top: 124%; }
     #fullpage .sct1 .inner .btn_list button { font-size: 20px; padding: 6px 20px; }
-    #fullpage .sct1 .inner .main_title h1 { font-size: 52px; margin-bottom: 56px; }
+    #fullpage .sct1 .inner .main_title h1 { font-size: 40px; margin-bottom: 56px; }
+    #fullpage .sct1 .inner .main_title h1 strong { font-size: 44px; }
 
     /* **************************************** *
      * 05) SLIDE 2 (무엇을)
@@ -565,7 +572,8 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list { padding-left: 44px; height: 60px; }
     #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list img { height: 80px; }
     #fullpage .sct1 .inner .pc_slogan { display: none; }
-    #fullpage .sct1 .inner .m_slogan { display: block; padding: 0 5.5%; color: #ffffff; opacity: 0; }
+    #fullpage .sct1 .inner .m_slogan { position: relative; display: block; padding: 0 5.5%; color: #ffffff; opacity: 0; }
+    #fullpage .sct1.active .inner .m_slogan::before { content: ''; position: absolute; top: 110%; left: 0; width: 100%; height: 1px; background: #FFFFFF; opacity: 0; animation: borderBottomFadeIn .5s ease-in-out forwards; animation-delay: 3s; }
     #fullpage .sct1 .inner .m_slogan span { opacity: 0; }
     #fullpage .sct1.active .inner .m_slogan { opacity: 1; }
     #fullpage .sct1.active .inner .m_slogan span { animation: lightSpeedInLeft 1s ease-in-out forwards; }
@@ -575,7 +583,8 @@
     #fullpage .sct1 .inner .btn_list button { font-size: 16px; padding: 6px 16px; }
     #fullpage .sct1 .inner .btn_list button i { padding-left: 20px; }
     #fullpage .sct1 .inner .main_title { margin-top: 60px; }
-    #fullpage .sct1 .inner .main_title h1 { font-size: 40px; margin-bottom: 36px; }
+    #fullpage .sct1 .inner .main_title h1 { line-height: 145%; font-size: 6.5vw; margin-bottom: 36px; }
+    #fullpage .sct1 .inner .main_title h1 strong { font-size: 7.2vw; }
     #fullpage .sct1 .pc{ display: none; }
     #fullpage .sct1 .sub_popup_wrap { position: absolute; z-index: 1; right: 40px; bottom: 145px; width: 84px; height: auto; }
 
@@ -703,7 +712,7 @@
     #fullpage .sct1 .inner .m_slogan { padding: 0 1%; }
     #fullpage .sct1 .inner .btn_list button { font-size: 14px; padding: 5px 12px; }
     #fullpage .sct1 .inner .btn_list button i { top: 1px; padding-left: 12px; }
-    #fullpage .sct1 .inner .main_title h1 { font-size: 32px; margin-bottom: 24px; }
+    #fullpage .sct1 .inner .main_title h1 { margin-bottom: 24px; }
 
     /* **************************************** *
      * 05) SLIDE 2 (무엇을)
@@ -748,7 +757,6 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list { padding-left: 28px; }
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list .desc { font-size: 10px; }
     #fullpage .sct1 .inner .m_slogan { padding: 0; }
-    #fullpage .sct1 .inner .main_title h1 { font-size: 28px; }
 
     /* **************************************** *
      * 08) SLIDE 5 (어디서)
