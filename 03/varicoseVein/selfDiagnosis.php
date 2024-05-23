@@ -1,4 +1,4 @@
-<section class="selfDiagnosis">
+<section id="varicoseVeinSelfDiagnosis" class="selfDiagnosis">
     <div class="content">
         <div class="mainTitle">
             <div class="titleBox alignCenter anime_maintitle">
