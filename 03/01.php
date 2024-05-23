@@ -16,7 +16,7 @@ include_once('../head.php');
             </li>
             <li info_div="info_bg_2">
                 <a href="<?=URL_MENU_03?>/03.php">
-                    <p>Atherosclerosis</p>
+                    <p>Arteriopathy</p>
                     <h2><?=$MENU_NAME_3_3?></h2>
                 </a>
             </li>

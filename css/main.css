@@ -282,7 +282,7 @@
 #fullpage .sct2 .outer { display: flex; gap: 80px; }
 #fullpage .sct2 .outer .view_pc { display: flex; flex-direction: column; gap: 10px; }
 #fullpage .sct2 .inner { position: absolute; width: 100%; }
-#fullpage .sct2 .inner .content { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); align-items: stretch; gap: 72px; height: 100%; }
+#fullpage .sct2 .inner .content { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); align-items: stretch; gap: 72px; height: 100%; }
 #fullpage .sct2 .inner .content .treatment { position: relative; display: flex; align-items: flex-end; background-color: #FFFFFF; border-radius: 20px; overflow: hidden; transition: all .3s; }
 #fullpage .sct2 .inner .content .treatment._1 { grid-column: 2 / 4; }
 #fullpage .sct2 .inner .content .treatment .imgArea { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
