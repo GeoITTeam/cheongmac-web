@@ -6,23 +6,42 @@ include_once('../page_chk.php');
 
 <?php include_once('../page_top.php') ?>
 
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/Suite/font-face.css" />
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
-<div class="medicalField">
-    <!-- vascularHospital: 혈관 병원 -->
-    <?php include_once('./bloodVessel/vascularHospital.php')?>
+<div class="medicalField arteriopathy">
+    <!-- overview: 동맥혈관질환 -->
+    <?php include_once('./arteriopathy/overview.php') ?>
 
-    <!-- vascularOneTopExamination: 청맥의 원탑 검사 -->
-    <?php include_once('./bloodVessel/vascularOneTopExamination.php')?>
+    <!-- cause: 동맥혈관질환의 원인 -->
+    <?php include_once('./arteriopathy/cause.php') ?>
 
-    <!-- surgicalClinicalExperience: 외과 전문의 치료 경험 -->
-    <?php include_once('./bloodVessel/surgicalClinicalExperience.php')?>
+    <!-- paod: 말초동맥폐쇄질환이란? -->
+    <?php include_once('./arteriopathy/paod.php') ?>
 
-    <!-- vascularOneDayTreatment: 청맥의 원데이 치료? -->
-    <?php include_once('./bloodVessel/vascularOneDayTreatment.php')?>
+    <!-- symptom: 말초동맥폐쇄증 증상 -->
+    <?php include_once('./arteriopathy/symptom.php') ?>
 
-    <!-- qNa : 자주하는 질문 -->
-    <?php include_once('./bloodVessel/qNa.php')?>
+    <!-- diagnosis: 말초동맥폐쇄증 진단 -->
+    <?php include_once('./arteriopathy/diagnosis.php') ?>
+
+    <!-- therapy: 말초동맥폐쇄증 치료 -->
+    <?php include_once('./arteriopathy/therapy.php') ?>
+
+    <!-- treatment: 청맥의 원스톱 치료 -->
+    <?php include_once('./arteriopathy/treatment.php') ?>
+
+    <!-- aortic: 복부대동맥류란? -->
+    <?php include_once('./arteriopathy/aortic.php') ?>
+
+    <!-- diagnosis2: 복부대동맥류 진단 -->
+    <?php include_once('./arteriopathy/diagnosis2.php') ?>
+
+    <!-- therapy2: 복부대동맥류 치료 -->
+    <?php include_once('./arteriopathy/therapy2.php') ?>
+
+    <!-- faq: 자주하는 질문 TOP5 -->
+    <?php include_once('./arteriopathy/faq.php') ?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
@@ -35,6 +54,8 @@ include_once('../page_chk.php');
     let anime_dura = 0;
     let scrollPosition = 0;
 </script>
+
 <?php
+include_once('./_modal/arteriopathy.php');
 include_once('../footer.php');
 ?>
