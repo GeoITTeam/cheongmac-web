@@ -280,7 +280,7 @@ section.slogan { padding: 200px 0; }
 .qNa .description .messageArea .date { margin-bottom: 20px; padding-top: 8px; display: flex; justify-content: center; }
 .qNa .description .messageArea .date .info { padding: 5px 16px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; border-radius: 100px; background-color: rgba(0, 0, 0, .15); font-size: 13px; color: #FFFFFF; cursor: not-allowed; }
 .qNa .description .messageArea .message { margin-bottom: 20px; display: flex; gap: 6px; white-space: pre-line; }
-.qNa .description .messageArea .message .thumbnail { width: 34px; height: 34px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaMessageThumbnail.png") no-repeat center center/cover; }
+.qNa .description .messageArea .message .thumbnail { flex-shrink: 0; width: 34px; height: 34px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaMessageThumbnail.png") no-repeat center center/cover; }
 .qNa .description .messageArea .message .spinner { display: flex; gap: 5px; }
 .qNa .description .messageArea .message .spinner span { width: 5px; height: 5px; border-radius: 5px; background-color: #555B62; animation: flash ease-in-out 1s infinite; }
 .qNa .description .messageArea .message .spinner span:nth-child(2) { animation-delay: .2s; }
