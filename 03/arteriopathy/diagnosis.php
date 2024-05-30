@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Peripheral arterial occlusive disease Diagnosis</h2>
                 <h1>말초동맥폐쇄증 진단</h1>
             </div>
             <p>초음파 검사 및 혈관 CT를 통해서 발병 부위를 면밀히 파악하고 진단할 수 있습니다.</p>
@@ -18,10 +17,10 @@
 
 <script>
     const diagnosisData = [
-        { id: 1, imgFileName: "arteriopathy_05_01.png", title: "상완동맥지수검사(ABI)", desc: "양팔, 양다리 혈압을 동시에 측정해 차이를 계산하는 방법으로 말초동맥폐쇄증을 진단하는 가장 빠른 검사입니다." },
-        { id: 2, imgFileName: "arteriopathy_05_02.png", title: "도플러 초음파 검사", desc: "말초 동맥 내부에 노폐물의 침착 상태나 좁아진 부위를 찾고, 폐색 여부와 혈전이 있는지 판별 진단합니다." },
-        { id: 3, imgFileName: "arteriopathy_05_03.png", title: "전신 혈관 CT", desc: "3D 영상으로 동맥류, 정맥류, 미세혈관 외에 다른 질병의 유무나 각종 종양까지 진단이 가능한 대학병원 급 검사입니다. " },
-        { id: 4, imgFileName: "arteriopathy_05_04.png", title: "혈관 조형술", desc: "초음파 검사에서 협착이 발견 되었을 때, 정확한 위치를 파악하여진단과 동시에 혈관 개통술과 병행해서 시행합니다." },
+        { id: 1, imgFileName: "arteriopathy_05_01.png", title: "발목상완지수검사(ABI)", desc: "양팔, 양다리 혈압을 동시에 측정하여 차이를 계산하는 방법으로 말초동맥폐쇄증에서 가장 빨리 진단할 수 있는 비침습적 검사입니다." },
+        { id: 2, imgFileName: "arteriopathy_05_02.png", title: "도플러 초음파 검사", desc: "말초동맥의 폐색 부위와 혈류 상태를 확인할 수 있습니다." },
+        { id: 3, imgFileName: "arteriopathy_05_03.png", title: "혈관 CT", desc: "혈관의 정확한 해부학적 위치와 주위 장기와의 관계, 동맥의 폐색 정도 및 상태를 파악하며 향후 치료 계획 수립을 위한 유용한 검사 방법입니다." },
+        { id: 4, imgFileName: "arteriopathy_05_04.png", title: "혈관 조영술", desc: "여러 가지 검사로 병변이 확인되었을 때 정확한 위치를 파악하여 진단과 동시에 혈관개통술을 시행합니다. 일반적으로 정확한 방법으로 조영제를 사용하지만 콩팥 질환이 있는 환자분에게는 영향이 적은 이산화탄소를 활용할 수 있습니다." },
     ];
 </script>
 

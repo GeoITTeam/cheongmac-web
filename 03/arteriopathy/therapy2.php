@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Abdominal Aortic Aneurysm Disease Diagnosis Therapy</h2>
                 <h1>복부대동맥류 치료</h1>
             </div>
             <p>분야별 전문의 협진 시스템 및 선진 의료 기술로 안전한 치료를 우선으로 합니다.</p>

@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Arteriopathy Cause</h2>
                 <h1>동맥혈관질환의 원인</h1>
             </div>
             <p>선천적인 부분도 있지만, 생활습관 및 후천적인 요인으로 나타날 수 있습니다.</p>

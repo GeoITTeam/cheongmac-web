@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Peripheral Arterial Occlusive Disease, PAOD</h2>
                 <h1>말초동맥폐쇄질환이란?</h1>
             </div>
         </div>
@@ -32,8 +31,8 @@
     const arteriopathyPAODData = [
         {id: 0, imgFileName: "arteriopathy_paod_03.png", title: "하지동맥폐쇄증"},
         {id: 1, imgFileName: "arteriopathy_paod_04.png", title: "동맥색전증"},
-        {id: 2, imgFileName: "arteriopathy_paod_05.png", title: "당뇨발"},
-        {id: 3, imgFileName: "arteriopathy_paod_06.png", title: "버거씨병"}
+        {id: 2, imgFileName: "arteriopathy_paod_05.png", title: "당뇨발과 합병증"},
+        {id: 3, imgFileName: "arteriopathy_paod_06.png", title: "레이노이드 증후군"}
     ];
 </script>
 

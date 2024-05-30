@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Abdominal aortic Aneurysm</h2>
                 <h1>복부대동맥류란?</h1>
             </div>
         </div>
@@ -42,9 +41,7 @@
 
                 <div class="notice">
                     <img src="<?=$IMG_BASE_URL?>/arteriopathy_08_ico_check.png" alt="arteriopathy_08_ico_check" />
-                    <p>가장 큰 위험 요인은 ‘흡연’ 입니다.
-                        고혈압, 고지혈증, 남성, 음주, 비만 등이 직접적인 원인입니다.
-                    </p>
+                    <p>위험인자는 흡연, 고혈압, 고지혈증, 남성, 음주, 비만, 가족력 등이 있습니다.</p>
                 </div>
 
             </div>
