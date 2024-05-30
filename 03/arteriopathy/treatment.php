@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Vascular One Stop Treatment</h2>
                 <h1>청맥의 원스톱 치료</h1>
             </div>
             <p>진단, 검사, 치료 관리까지 한번에 해결하는 청맥의 치료 시스템입니다.</p>

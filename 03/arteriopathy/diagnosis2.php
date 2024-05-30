@@ -2,7 +2,6 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>abdominal aortic aneurysm disease Diagnosis</h2>
                 <h1>복부대동맥류 진단</h1>
             </div>
             <p>초음파 검사 및 혈관 CT를 통해 현재의 상태를 면밀히 파악할 수 있습니다.</p>

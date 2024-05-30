@@ -5,10 +5,9 @@
     <div class="content">
         <div class="mainTitle">
             <div class="title">
-                <h2>Arteriopathy Overview</h2>
                 <h1>동맥혈관질환</h1>
             </div>
-            <p>동맥경화에 의한 동맥폐색증과 대동맥이 확장으로 발생하는 질환 등이 있습니다.</p>
+            <p>동맥경화에 의한 동맥 협착 또는 폐색증과 대동맥 및 장골동맥의 확장으로 발생하는 대동맥류 질환 등이 있습니다.</p>
         </div>
 
         <div class="description">
@@ -30,7 +29,7 @@
                                 <span>말초 동맥<br/> 폐쇄성 질환</span>
                             </div>
                             <div class="desc">
-                                <span>노폐물이 쌓이거나 혈전으로  좁아지거나 막혀서 발생</span>
+                                <span>노폐물이 쌓이거나 혈전으로 좁아지거나 막혀서 발생</span>
                             </div>
                         </a>
                     </div>
