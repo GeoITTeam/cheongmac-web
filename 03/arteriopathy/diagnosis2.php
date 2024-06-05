@@ -17,9 +17,9 @@
 
 <script>
     const diagnosis2Data = [
-        { id: 1, imgFileName: "arteriopathy_09_01.png", title: "전문의 상담과 신체검사", desc: "상담으로 수술이력, 질병 유무를 확인 후 환자의 신체 상태를 확인합니다." },
-        { id: 2, imgFileName: "arteriopathy_09_02.png", title: "혈관초음파", desc: "대동맥류를 발견하고 늘어난 크기를 측정 정확하게 파악할 수 있습니다." },
-        { id: 3, imgFileName: "arteriopathy_09_03.png", title: "혈관 CT", desc: "복강 내 모든 해부학적 상태를 확인하여 치료방법을 결정하는 검사입니다." },
+        { id: 1, imgFileName: "arteriopathy_09_01.png" },
+        { id: 2, imgFileName: "arteriopathy_09_02.png" },
+        { id: 3, imgFileName: "arteriopathy_09_03.png" },
     ];
 </script>
 
@@ -36,17 +36,9 @@
 
             const img = document.createElement('img');
             img.src = `https://cheongmac.blob.core.windows.net/medical/${imgFileName}`;
-            img.alt = `arteriopathy_02_0${item.id}`;
-
-            const h1 = document.createElement('h1');
-            h1.textContent = item.title;
-
-            const p = document.createElement('p');
-            p.textContent = item.desc;
+            img.alt = `arteriopathy_09_0${item.id}`;
 
             itemDiv.appendChild(img);
-            itemDiv.appendChild(h1);
-            itemDiv.appendChild(p);
 
             arteriopathyDiagnosis2Items.appendChild(itemDiv);
         });

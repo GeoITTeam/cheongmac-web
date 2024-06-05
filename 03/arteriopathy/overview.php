@@ -7,7 +7,7 @@
             <div class="title">
                 <h1>동맥혈관질환</h1>
             </div>
-            <p>동맥경화에 의한 동맥 협착 또는 폐색증과 대동맥 및 장골동맥의 확장으로 발생하는 대동맥류 질환 등이 있습니다.</p>
+            <p>동맥경화에 의한 협착 또는 폐색증과 대동맥 및 장골동맥의 확장으로 발생하는 대동맥류 등이 있습니다.</p>
         </div>
 
         <div class="description">
@@ -39,7 +39,7 @@
                                 <span>복부<br/> 대동맥류</span>
                             </div>
                             <div class="desc">
-                                <span>대동맥 벽이 여러 원인에 의해 약해져 늘어나서 발생</span>
+                                <span>대동맥 혈관 벽이 여러 원인에 의해 약해져 늘어나서 발생</span>
                             </div>
                         </a>
                     </div>
@@ -47,7 +47,7 @@
 
                 <div class="notice">
                     <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="arteriopathy_01_ico_check" />
-                    <p>청맥은 동맥혈관에 특화된 분야별 전문의 시스템과 최상의 의료 기술로 안전한 치료를 제공합니다.</p>
+                    <p>청맥은 동맥혈관에 특화된 분야별 전문의 구성과 최상의 의료 기술로 안전한 치료를 제공합니다.</p>
                 </div>
             </div>
         </div>

@@ -18,7 +18,7 @@
 
 <script>
     const arteriopathyTherapy2Data = [
-        { id: 10, imgFileName: "arteriopathy_10_01.png", title: "스텐트 그라프트 삽입술", desc: "사타구니의 대퇴동맥으로 인조혈관에 직물로 둘러쌓인 금속망을 대동맥류에 삽입하는 시술" },
+        { id: 10, imgFileName: "arteriopathy_10_01.png", title: "스텐트 그라프트 삽입술", desc: "대퇴동맥으로 인조혈관에 직물로 둘러쌓인 금속망을 대동맥류에 삽입하는 시술" },
         { id: 11, imgFileName: "arteriopathy_10_02.png", title: "복부 대동맥류 개복수술", desc: "흉복부를 개복하여 대동맥류를 제거하고 반영구적인 인조혈관으로 대체 연결하는 수술" },
     ];
 </script>
