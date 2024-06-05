@@ -117,6 +117,9 @@
                 effect: 'cards',
                 grabCursor: true,
                 slidesPerView: 1,
+                autoplay: {
+                    delay: 4000,
+                },
                 on: {
                     init: function() {
                         this.slides[0].classList.add('active');
@@ -174,6 +177,6 @@
             currentIndex = (currentIndex + 1) % items.length;
         }
         activateItem();
-        setInterval(activateItem, 5000);
+        setInterval(activateItem, 4000);
     }
 </script>
