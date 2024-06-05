@@ -616,6 +616,7 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyOverview .symptoms .title span br { display: none; }
 .arteriopathyOverview .symptoms .desc { padding: 0 20px; background: #FFFFFF; }
 .arteriopathyOverview .symptoms .desc span { padding: 24px 0; line-height: 140%; text-align: center; font-size: 24px; }
+.arteriopathyOverview .notice { background: #F6F7FD; }
 
 
 /* **************************************** *
@@ -668,7 +669,7 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyDiagnosis .items { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 32px; row-gap: 42px; }
 .arteriopathyDiagnosis .item h1 { margin-top: 16px; padding-left: 2px; font-weight: bold; font-size: 28px; }
 .arteriopathyDiagnosis .item p { margin-top: 12px; padding-left: 2px; font-size: 24px; }
-
+.arteriopathyDiagnosis .notice { background: #F6F7FD; }
 
 /* **************************************** *
 * 37) 진료분야-동맥혈관-말초동맥폐쇄증 치료
