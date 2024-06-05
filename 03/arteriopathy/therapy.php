@@ -42,7 +42,6 @@
         img.src = `https://cheongmac.blob.core.windows.net/medical/${item.imgFileName}`;
         img.alt = `arteriopathy_06_0${item.id}`;
 
-
         div.appendChild(img);
         itemDiv.appendChild(div);
 
