@@ -642,8 +642,8 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyPAOD .items .item.active { border-color: #EF6134; }
 .arteriopathyPAOD .items .item .thumbnail { position: relative; }
 .arteriopathyPAOD .items .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 44px; aspect-ratio: 1 / 1; background: rgba(255, 255, 255, 0.5) url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_03_ico_arrow.svg") no-repeat center center/cover; z-index: 1; }
-.arteriopathyPAOD .items .item .thumbnail img { border-radius: 8px; filter: brightness(0.8); }
-.arteriopathyPAOD .items .item span { display: inline-block; margin-top: 26px; font-weight: bold; font-size: 26px; }
+.arteriopathyPAOD .items .item .thumbnail img { filter: brightness(0.8); }
+.arteriopathyPAOD .items .item span { display: inline-block; margin: 26px 0 15px; font-weight: bold; font-size: 26px; }
 
 
 /* **************************************** *
@@ -742,7 +742,7 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyTherapy2 .navs button { padding: 16px; font-size: 24px; border-radius: 12px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
 .arteriopathyTherapy2 .navs button.active { background: #EF6134; color: #FFFFFF; }
 .arteriopathyTherapy2 .arteriopathyTherapy2Swiper { margin-top: 40px; overflow: visible; }
-.arteriopathyTherapy2 .arteriopathyTherapy2Swiper .swiper-slide { opacity: 0.35; height: auto; }
+.arteriopathyTherapy2 .arteriopathyTherapy2Swiper .swiper-slide { opacity: 0.65; height: auto; }
 .arteriopathyTherapy2 .arteriopathyTherapy2Swiper .active { opacity: 1; border-color: #EF6134; }
 .arteriopathyTherapy2 .item { padding: 24px 24px 46px; border-radius: 16px; border: 2px solid #FFFFFF; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); cursor: pointer; }
 .arteriopathyTherapy2 .item .thumbnail { position: relative; }
@@ -758,6 +758,8 @@ section.metabolicCause { padding: 150px 0; }
 #arteriopathyQNA .description .qNaList.pc li { background: #f1f2f6; }
 #arteriopathyQNA .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF;}
 #arteriopathyQNA .description .qNaList.pc li[disabled] { background-color: #CDCED4; color: #818181; }
+#arteriopathyQNA.qNa .description .qNaList.pc li:not([disabled])::after { background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff_gray.svg") no-repeat center center/cover; }
+
 
 @media screen and (max-width: 1920px) {
     /* **************************************** *
@@ -974,7 +976,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
      * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란? *1600
      * **************************************** */
-    .arteriopathyPAOD .items .item span { margin-top: 20px; font-size: 22px; }
+    .arteriopathyPAOD .items .item span { margin: 20px 0 10px; font-size: 22px; }
     .arteriopathyPAOD .items .item .thumbnail::before { right: 14px; bottom: 14px; width: 24px; }
 
 
@@ -1497,8 +1499,8 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyPAOD .message span .firstLetter::before { top: -12px; left: -13px; width: 22px; }
     .arteriopathyPAOD .message span .lastLetter::before { bottom: -8px; right: -13px; width: 22px; }
     .arteriopathyPAOD .items { margin-top: 36px; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .arteriopathyPAOD .items .item { padding: 10px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
-    .arteriopathyPAOD .items .item span { margin-top: 12px; font-size: 16px; }
+    .arteriopathyPAOD .items .item { padding: 10px; border-width: 1px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
+    .arteriopathyPAOD .items .item span { margin: 12px 0 6px; font-size: 16px; }
     .arteriopathyPAOD .items .item .thumbnail::before { width: 26px; }
 
 
