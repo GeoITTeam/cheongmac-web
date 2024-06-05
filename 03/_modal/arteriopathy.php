@@ -4,6 +4,7 @@
     .arteriopathyModal .container { position: relative; max-width: 600px; width: 100%; max-height: 80%; background: #FFFFFF; border-radius: 20px; overflow: hidden; animation: backInUp .6s cubic-bezier(.52, .08, .18, 1) forwards; }
     .arteriopathyModal .inner { height: 100%; display: flex; flex-direction: column; }
     .arteriopathyModal .content { overflow-y: scroll; }
+    .arteriopathyModal .content::-webkit-scrollbar { display: none !important; } { overflow-y: scroll; }
     .arteriopathyModal .closeButton { padding-top: 20px; padding-bottom: 36px; display: flex; justify-content: center; }
     .arteriopathyModal .closeButton button { padding: 13px 0; width: 86%; border-radius: 8px; background: #F9642A; font-weight: bold; font-size: 18px; color: #FFFFFF; transition: all 0.15s ease;  }
     .arteriopathyModal .closeButton button:hover { transform: scale(0.985); opacity: 0.85; }
