@@ -58,9 +58,9 @@
 
 <script>
     const arteriopathyTreatmentData = [
-        { id: 1, imgFileName: "arteriopathy_07_01.png", title: "1. 진 단", desc: "전문의 1 : 1 상담 및 기초 검사 진행 진단 후 환자 맞춤형 치료 계획 수립" },
-        { id: 2, imgFileName: "arteriopathy_07_02.png", title: "2. 치 료", desc: "치료 계획에 따른 정밀하고 정확한 분석  개인 혈관 상태에 맞는 안전한 치료 진행" },
-        { id: 3, imgFileName: "arteriopathy_07_03.png", title: "3. 관 리", desc: "퇴원 후 지속적인 추적 관찰 프로그램 정기 검진을 통한 사후 케어 시스템" },
+        { id: 1, imgFileName: "arteriopathy_07_01.png", title: "1. 진 단", desc: "전문의 1:1 상담 및 기초 검사 진행 진단 후, 환자 맞춤 치료 계획 수립" },
+        { id: 2, imgFileName: "arteriopathy_07_02.png", title: "2. 치 료", desc: "정확한 분석을 통한 정밀한 치료 첨단 장비를 통한 안전한 치료 진행" },
+        { id: 3, imgFileName: "arteriopathy_07_03.png", title: "3. 관 리", desc: "치료 후, 정기 검진을 통한 사후 관리 지속적인 추적 관찰 프로그램 시행" },
     ];
 </script>
 

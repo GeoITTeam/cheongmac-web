@@ -4,7 +4,7 @@
             <div class="title">
                 <h1>말초동맥폐쇄증 증상</h1>
             </div>
-            <p>혈액이 말초까지 흐르지 못해 산소와 영양분이 공급되지 않아 나타나는 상태 입니다.</p>
+            <p>혈액이 말초까지 흐르지 못해 산소와 영양분이 공급되지 않아 나타나는 상태입니다.</p>
         </div>
 
         <div class="description">
@@ -18,7 +18,7 @@
 
                     <div class="addition">
                         <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="icon_checkCircle">
-                        <h1>2가지 이상 해당되면 전문의 진료가 필요합니다.</h1>
+                        <h1>2가지 이상 해당된다면, 전문의 진료가 필요합니다.</h1>
                     </div>
 
                     <div class="description">
@@ -51,10 +51,10 @@
 
 <script>
     const diseaseData = [
-        { id: 1, imgFileName: "arteriopathy_04_01.png", title: "다리의 경련과 통증" },
-        { id: 2, imgFileName: "arteriopathy_04_02.png", title: "팔, 다리의 상처 지연" },
+        { id: 1, imgFileName: "arteriopathy_04_01.png", title: "경련과 통증" },
+        { id: 2, imgFileName: "arteriopathy_04_02.png", title: "사지의 상처 지연" },
         { id: 3, imgFileName: "arteriopathy_04_03.png", title: "수족 냉증과 저림" },
-        { id: 4, imgFileName: "arteriopathy_04_04.png", title: "(피부 변색 및 무감각)" },
+        { id: 4, imgFileName: "arteriopathy_04_04.png", title: "피부 괴사" },
     ];
 </script>
 
@@ -68,7 +68,7 @@
 
             const img = document.createElement('img');
             img.src = `https://cheongmac.blob.core.windows.net/medical/${item.imgFileName}`;
-            img.alt = `arteriopathy_02_0${item.id}`;
+            img.alt = `arteriopathy_04_0${item.id}`;
 
             const span = document.createElement('span');
             span.textContent = item.title;

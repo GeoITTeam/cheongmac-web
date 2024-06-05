@@ -19,11 +19,11 @@
 <script>
     const arteriopathyTherapyData = [
         { id: 4, imgFileName: "arteriopathy_06_01.png", title: "풍선성형술", desc: "좁아진 혈관 내에 풍선을 부풀려 혈관을 넓히는 시술" },
-        { id: 5, imgFileName: "arteriopathy_06_02.png", title: "스텐트 삽입술", desc: "풍선확장술 시술 후에도 효과적으로 확장이 되지 않을 시, 그물망의 스텐트를 삽입하는 시술" },
-        { id: 6, imgFileName: "arteriopathy_06_03.png", title: "죽종 제거술", desc: "혈관을 절개하여 직접 제거하는 수술적 방법과 기계를 통해 죽종을 흡입하는 방법" },
-        { id: 7, imgFileName: "arteriopathy_06_04.png", title: "혈전 제거술", desc: "혈관을 절개하여 혈전을 직접 제거하는 수술적 방법과 도관을 통해 용해 및 흡입하는 기계적 시술" },
-        { id: 8, imgFileName: "arteriopathy_06_05.png", title: "혈관 우회로 조성술", desc: "다른 부위의 정맥 또는 인조혈관을 사용하여 우회로를 만들어 혈액순환이 되도록 하는 수술" },
-        { id: 9, imgFileName: "arteriopathy_06_06.png", title: "고압산소치료", desc: "대기보다 높은 고농도의 산소를 전신의 세포에 공급하여 손상된 장기 및 조직세포를 치유" },
+        { id: 5, imgFileName: "arteriopathy_06_02.png", title: "스텐트 삽입술", desc: "풍선이 효과적 확장이 되지 않을 시, 그물망의 스텐트를 삽입하는 시술" },
+        { id: 6, imgFileName: "arteriopathy_06_03.png", title: "죽종 제거술", desc: "절개를 통한 직접 제거하는 수술과 기계로 죽종을 흡입하는 시술" },
+        { id: 7, imgFileName: "arteriopathy_06_04.png", title: "혈전 제거술", desc: "혈전을 직접 제거하는 수술 방법과도관을 통해 용해 및 흡입하는 시술" },
+        { id: 8, imgFileName: "arteriopathy_06_05.png", title: "혈관 우회로 조성술", desc: "다른 부위의 정맥 또는 인조혈관을 사용하여 우회로를 만드는 수술" },
+        { id: 9, imgFileName: "arteriopathy_06_06.png", title: "고압산소치료", desc: "고농도의 산소를 전신 세포에 공급하여 장기 및 조직 세포를 치료" },
     ];
 </script>
 
