@@ -18,14 +18,16 @@
 
 <script>
     const arteriopathyTherapy2Data = [
-        { id: 10, imgFileName: "arteriopathy_10_01.png", title: "스텐트 그라프트 삽입술", desc: "대퇴동맥으로 인조혈관에 직물로 둘러쌓인 금속망을 대동맥류에 삽입하는 시술" },
-        { id: 11, imgFileName: "arteriopathy_10_02.png", title: "복부 대동맥류 개복수술", desc: "흉복부를 개복하여 대동맥류를 제거하고 반영구적인 인조혈관으로 대체 연결하는 수술" },
+        { id: 10, imgFileName: "arteriopathy_10_01.png", title: "스텐트 그라프트 삽입술" },
+        { id: 11, imgFileName: "arteriopathy_10_02.png", title: "복부 대동맥류 개복수술" },
     ];
 </script>
 
 <script>
     const arteriopathyTherapy2Navs = document.querySelector('.arteriopathyTherapy2 .navs');
     const arteriopathyTherapy2Items = document.querySelector('.arteriopathyTherapy2 .items');
+
+    const arteriopathyTherapy2IsMobile = window.innerWidth < 1140;
 
     arteriopathyTherapy2Data.forEach((item, index) => {
         const itemDiv = document.createElement('div');
@@ -34,20 +36,14 @@
         const div = document.createElement('div');
         div.className = 'thumbnail';
 
+        const imgFileName = arteriopathyTherapy2IsMobile ? item.imgFileName.replace('.png', '_m.png') : item.imgFileName;
+
         const img = document.createElement('img');
-        img.src = `https://cheongmac.blob.core.windows.net/medical/${item.imgFileName}`;
+        img.src = `https://cheongmac.blob.core.windows.net/medical/${imgFileName}`;
         img.alt = `arteriopathy_10_0${item.id}`;
-
-        const h1 = document.createElement('h1');
-        h1.textContent = item.title;
-
-        const p = document.createElement('p');
-        p.textContent = item.desc;
 
         div.appendChild(img);
         itemDiv.appendChild(div);
-        itemDiv.appendChild(h1);
-        itemDiv.appendChild(p);
 
         arteriopathyTherapy2Items.appendChild(itemDiv);
 

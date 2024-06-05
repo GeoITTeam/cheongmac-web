@@ -746,8 +746,6 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyTherapy2 .arteriopathyTherapy2Swiper .active { opacity: 1; border-color: #EF6134; }
 .arteriopathyTherapy2 .item { padding: 24px 24px 46px; border-radius: 16px; border: 2px solid #FFFFFF; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); cursor: pointer; }
 .arteriopathyTherapy2 .item .thumbnail { position: relative; }
-.arteriopathyTherapy2 .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 170px; aspect-ratio: 1 / 0.2647058824; background: url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_06_icon_more.svg") no-repeat center center/cover; z-index: 1; }
-.arteriopathyTherapy2 .item .thumbnail img { filter: brightness(0.8); }
 .arteriopathyTherapy2 .item h1 { margin-top: 24px; font-weight: bold; font-size: 26px; }
 .arteriopathyTherapy2 .item p { margin-top: 12px; line-height: 150%; font-size: 24px; }
 
@@ -1005,12 +1003,6 @@ section.metabolicCause { padding: 150px 0; }
     * **************************************** */
     .arteriopathyDiagnosis2 .items h1 { font-size: 24px; }
     .arteriopathyDiagnosis2 .items p { font-size: 20px; }
-
-
-    /* **************************************** *
-    * 41) 진료분야-동맥혈관-복부대동맥류 치료 *1600
-    * **************************************** */
-    .arteriopathyTherapy2 .item .thumbnail::before { width: 120px; }
 }
 
 @media screen and (max-width: 1440px) {
@@ -1575,8 +1567,7 @@ section.metabolicCause { padding: 150px 0; }
      * **************************************** */
     .arteriopathyTherapy2 .navs { gap: 16px; }
     .arteriopathyTherapy2 .navs button { padding: 12px 8px; width: 100%; font-size: 16px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); overflow: auto; }
-    .arteriopathyTherapy2 .item .thumbnail::before { bottom: 12px; right: 12px; width: 100px; }
-    .arteriopathyTherapy2 .item { padding: 16px 16px 28px; border-radius: 6px; border-width: 1px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
+    .arteriopathyTherapy2 .item { padding: 0; border-radius: unset; border: unset; box-shadow: unset; background: unset; }
     .arteriopathyTherapy2 .item h1 { margin-top: 12px; font-size: 16px; }
     .arteriopathyTherapy2 .item p { margin-top: 6px; font-size: 14px; }
 }
