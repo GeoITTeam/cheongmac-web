@@ -18,10 +18,6 @@
                 </div>
 
                 <div class="items"></div>
-
-                <div class="message">
-                    <span><b><span class="firstLetter">발생된<span> 동맥 부위</b>와 <b>원인</b>에 따라 분류됩니<span class="lastLetter">다.</span></span>
-                </div>
             </div>
         </div>
     </div>
