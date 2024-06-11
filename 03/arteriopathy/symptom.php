@@ -13,12 +13,12 @@
 
                 <div id="arteriopathySelfDiagnosis" class="selfDiagnosis anime_maintitle">
                     <div class="mainTitle">
-                        <p>말초동맥폐쇄증이 의심 된다면 자가진단 해보세요.</p>
+                        <p>말초동맥폐쇄증이 의심 된다면 <br/><b>자</b><b>가</b><b>진</b><b>단</b> 해보세요.</p>
                     </div>
 
                     <div class="addition">
                         <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="icon_checkCircle">
-                        <h1>2가지 이상 해당된다면, 전문의 진료가 필요합니다.</h1>
+                        <h1>3가지 이상 해당된다면, 전문의 진료가 필요합니다.</h1>
                     </div>
 
                     <div class="description">
