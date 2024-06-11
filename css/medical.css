@@ -642,7 +642,6 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyPAOD .items .item { padding: 16px; border: 2px solid #DEDEDE; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.15s ease; }
 .arteriopathyPAOD .items .item.active { border-color: #EF6134; }
 .arteriopathyPAOD .items .item .thumbnail { position: relative; }
-.arteriopathyPAOD .items .item .thumbnail::before { content: ''; position: absolute; right: 20px; bottom: 20px; width: 44px; aspect-ratio: 1 / 1; background: rgba(255, 255, 255, 0.5) url("https://cheongmac.blob.core.windows.net/medical/arteriopathy_03_ico_arrow.svg") no-repeat center center/cover; z-index: 1; }
 .arteriopathyPAOD .items .item .thumbnail img { filter: brightness(0.8); }
 .arteriopathyPAOD .items .item span { display: inline-block; margin: 26px 0 15px; font-weight: bold; font-size: 26px; }
 
@@ -658,7 +657,10 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathySymptom .addition { background: #FFFFFF; }
 .arteriopathySymptom .selfDiagnosis { margin-top: 56px; }
 .arteriopathySymptom .selfDiagnosis .mainTitle { margin-bottom: 0; }
-.arteriopathySymptom .selfDiagnosis p { font-weight: bold; font-size: 30px; }
+.arteriopathySymptom .selfDiagnosis p { margin-top: 60px; font-weight: bold; font-size: 30px; }
+.arteriopathySymptom .selfDiagnosis p b { position: relative; color: #EF6134; }
+.arteriopathySymptom .selfDiagnosis p b::before { content: ""; position: absolute; top: -8px; left: 50%; transform: translateX(-50%); width: 6px; aspect-ratio: 1 / 1; border-radius: 50%; background: #EF6134; }
+.arteriopathySymptom .selfDiagnosis p br { display: none; }
 .arteriopathySymptom .selfDiagnosis .addition { margin: 32px auto 0; }
 
 
@@ -976,13 +978,12 @@ section.metabolicCause { padding: 150px 0; }
      * 34) 진료분야-동맥혈관-말초동맥폐쇄질환이란? *1600
      * **************************************** */
     .arteriopathyPAOD .items .item span { margin: 20px 0 10px; font-size: 22px; }
-    .arteriopathyPAOD .items .item .thumbnail::before { right: 14px; bottom: 14px; width: 24px; }
 
 
     /* **************************************** *
      * 35) 진료분야-동맥혈관-말초동맥폐쇄증 증상  *1600
      * **************************************** */
-    .arteriopathySymptom .selfDiagnosis p { font-size: 26px; }
+    .arteriopathySymptom .selfDiagnosis p { margin-top: 52px; font-size: 26px; }
 
 
     /* **************************************** *
@@ -1494,7 +1495,6 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyPAOD .items { margin-top: 36px; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .arteriopathyPAOD .items .item { padding: 10px; border-width: 1px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathyPAOD .items .item span { margin: 12px 0 6px; font-size: 16px; }
-    .arteriopathyPAOD .items .item .thumbnail::before { width: 26px; }
 
 
     /* **************************************** *
@@ -1504,6 +1504,9 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathySymptom .item { gap: 16px; }
     .arteriopathySymptom .item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
     .arteriopathySymptom .item span { font-size: 16px; }
+    .arteriopathySymptom .selfDiagnosis p { line-height: 190%; font-size: 21px; }
+    .arteriopathySymptom .selfDiagnosis p br { display: block; }
+    .arteriopathySymptom .selfDiagnosis p b::before { top: -3.5px; width: 5px; }
     .arteriopathySymptom .selfDiagnosis .detail .column:last-child { margin-top: 16px; }
     .arteriopathySymptom .selfDiagnosis .detail .column:first-child { margin-top: 20px; }
 
@@ -1553,7 +1556,8 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyAortic .images { flex-direction: column; gap: 36px; }
     .arteriopathyAortic .steps { flex-direction: column; gap: 12px; }
     .arteriopathyAortic .step { padding: 10px 16px; justify-content: flex-start; width: 100%; }
-    .arteriopathyAortic .step span { width: 24px; }
+    .arteriopathyAortic .step span { width: 28px; font-size: 16px; }
+    .arteriopathyAortic .step p { font-size: 16px; }
 
 
     /* **************************************** *
