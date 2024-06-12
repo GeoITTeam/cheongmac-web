@@ -21,7 +21,7 @@
                         </div>
                         <div class="row">
                             <li>#대사질환</li>
-                            <li class="wide">#투석혈관</li>
+                            <li>#투석혈관</li>
                         </div>
                     </div>
                     <div class="view_m">
