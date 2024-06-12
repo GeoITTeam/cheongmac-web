@@ -597,7 +597,7 @@
     #fullpage .sct2 .inner .content { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); gap: 24px; }
     #fullpage .sct2 .inner .content .treatment { border-radius: 10px; }
     #fullpage .sct2 .inner .content .treatment._1 { grid-column: unset; }
-    #fullpage .sct2 .inner .content .treatment._4 .imgArea img { object-position: left; }
+    /*#fullpage .sct2 .inner .content .treatment._4 .imgArea img { object-position: left; }*/
     #fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 10px; height: 46%; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
     #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 15px; }
     #fullpage .sct2 .inner .content .treatment .txtArea button { padding-left: 2px; gap: 4px; font-size: 12px; }

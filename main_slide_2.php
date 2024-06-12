@@ -16,21 +16,21 @@
                             <li class="point">#하지정맥류</li>
                         </div>
                         <div class="row">
-                            <li>#혈관질환</li>
-                            <li>#동맥질환</li>
+                            <li>#동맥혈관</li>
+                            <li>#골반정맥질환</li>
                         </div>
                         <div class="row">
-                            <li>#메이터너증후군</li>
-                            <li class="wide">#PICC</li>
+                            <li>#대사질환</li>
+                            <li class="wide">#투석혈관</li>
                         </div>
                     </div>
                     <div class="view_m">
                         <li class="point">#하지정맥류</li>
-                        <li>#메이터너증후군</li>
+                        <li>#골반정맥질환</li>
                         <br>
-                        <li class="mb_0">#혈관질환</li>
-                        <li class="mb_0">#동맥질환</li>
-                        <li class="mb_0 wide">#PICC</li>
+                        <li class="mb_0">#동맥혈관</li>
+                        <li class="mb_0">#대사질환</li>
+                        <li class="mb_0">#투석혈관</li>
                     </div>
                 </ul>
             </div>
