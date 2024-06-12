@@ -290,7 +290,7 @@
 #fullpage .sct2 .inner .content .treatment .txtArea { padding: 0 24px; width: 100%; height: 40%; display: flex; justify-content: space-between; align-items: center; background: linear-gradient(360deg, rgba(0, 0, 0, 0.8) 39.68%, rgba(0, 0, 0, 0) 100%); color: #FFFFFF; z-index: 1; }
 #fullpage .sct2 .inner .content .treatment .txtArea h1, #fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; top: 18%; }
 #fullpage .sct2 .inner .content .treatment .txtArea h1 { font-size: 24px; font-weight: bold; }
-#fullpage .sct2 .inner .content .treatment._4 .txtArea h1 { letter-spacing: 2px; }
+/*#fullpage .sct2 .inner .content .treatment._4 .txtArea h1 { letter-spacing: 2px; }*/
 #fullpage .sct2 .inner .content .treatment .txtArea button { position: relative; text-align: inherit; background: none; display: flex; align-items: center; gap: 8px; font-size: 16px; color: inherit; }
 #fullpage .sct2 .inner .content .treatment .txtArea button span { position: relative; top: -1px; display: inline-block; width: 26px; height: 13px; background: url("https://cheongmac.blob.core.windows.net/main/btn_sct2_arrowRight.svg") no-repeat center center/cover; }
 #fullpage .sct2 .inner .content .treatment:hover { box-shadow: 0 7px 14px rgba(0, 0, 0, .35); }
