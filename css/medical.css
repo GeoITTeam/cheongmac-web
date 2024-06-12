@@ -642,7 +642,6 @@ section.metabolicCause { padding: 150px 0; }
 .arteriopathyPAOD .items .item { padding: 16px; border: 2px solid #DEDEDE; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.15s ease; }
 .arteriopathyPAOD .items .item.active { border-color: #EF6134; }
 .arteriopathyPAOD .items .item .thumbnail { position: relative; }
-.arteriopathyPAOD .items .item .thumbnail img { filter: brightness(0.8); }
 .arteriopathyPAOD .items .item span { display: inline-block; margin: 26px 0 15px; font-weight: bold; font-size: 26px; }
 
 
