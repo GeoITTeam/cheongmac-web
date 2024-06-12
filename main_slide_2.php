@@ -55,21 +55,21 @@
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
-                    <a href="<?= URL_MENU_03 ?>/03.php#MTS" class="treatment _3">
+                    <a href="<?= URL_MENU_03 ?>/04.php" class="treatment _3">
                         <div class="imgArea">
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_03.png" alt="bg_sct2_03" />
                         </div>
                         <div class="txtArea">
-                            <h1>메이터너 증후군</h1>
+                            <h1>골반정맥질환</h1>
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
-                    <a href="<?= URL_MENU_03 ?>/03.php#PICC" class="treatment _4">
+                    <a href="<?= URL_MENU_03 ?>/05.php" class="treatment _4">
                         <div class="imgArea">
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_04.png" alt="bg_sct2_04" />
                         </div>
                         <div class="txtArea">
-                            <h1>PICC</h1>
+                            <h1>대사질환</h1>
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
