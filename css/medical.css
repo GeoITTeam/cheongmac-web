@@ -801,7 +801,7 @@ section.metabolicCause { padding: 150px 0; }
 .avfRevision .beforeAfter .item .images { position: relative; border-radius: 12px; overflow: hidden; }
 .avfRevision .beforeAfter .item .beforeImage, .avfRevision .beforeAfter .item .afterImage { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.35s ease-in-out; opacity: 0; }
 .avfRevision .beforeAfter .item .beforeImage.active, .avfRevision .beforeAfter .item .afterImage.active { position: relative; opacity: 1; }
-.avfRevision .beforeAfter .item .buttons { margin-top: 20px; display: flex; gap: 12px; align-items: center; }
+.avfRevision .beforeAfter .item .buttons { margin-top: 12px; display: flex; gap: 12px; align-items: center; }
 .avfRevision .beforeAfter .item .buttons .compareIcon { display: inline-block; width: 44px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/avf_revision_icon_arrow.svg") no-repeat center center/cover; }
 .avfRevision .beforeAfter .item .buttons button { flex: 1; padding: 10px 16px; border-radius: 8px; font-size: 24px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
 .avfRevision .beforeAfter .item .buttons button.active { background: #FF8153; font-weight: bold; color: #FFFFFF; }
@@ -1748,7 +1748,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
     * 48) 진료분야-투석혈관-청맥만의 차별점 *1140
     * **************************************** */
-    .avfDifference .notice { margin-top: 32px; padding: 20px; width: 100%; gap: 16px; }
+    .avfDifference .notice { margin-top: 36px; padding: 20px; width: 100%; gap: 16px; }
     .avfDifference .notice img { width: 36px; }
     .avfDifference .notice p { padding: 0; white-space: pre-line; font-size: 16px; }
 
