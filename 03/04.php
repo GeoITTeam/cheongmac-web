@@ -9,27 +9,39 @@ include_once('../page_chk.php');
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/Suite/font-face.css" />
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
-<div class="medicalField">
-    <!-- 01: - -->
-    <?php include_once('./pelvic/01.php') ?>
+<div class="medicalField arteriopathy">
+    <!-- overview: 동맥혈관질환 -->
+    <?php include_once('./arteriopathy/overview.php') ?>
 
-    <!-- 02: - -->
-    <?php include_once('./pelvic/02.php') ?>
+    <!-- cause: 동맥혈관질환의 원인 -->
+    <?php include_once('./arteriopathy/cause.php') ?>
 
-    <!-- 03: - -->
-    <?php include_once('./pelvic/03.php') ?>
+    <!-- paod: 말초동맥폐쇄질환이란? -->
+    <?php include_once('./arteriopathy/paod.php') ?>
 
-    <!-- 04: - -->
-    <?php include_once('./pelvic/04.php') ?>
+    <!-- symptom: 말초동맥폐쇄증 증상 -->
+    <?php include_once('./arteriopathy/symptom.php') ?>
 
-    <!-- 05: - -->
-    <?php include_once('./pelvic/05.php') ?>
+    <!-- diagnosis: 말초동맥폐쇄증 진단 -->
+    <?php include_once('./arteriopathy/diagnosis.php') ?>
 
-    <!-- 06: - -->
-    <?php include_once('./pelvic/06.php') ?>
+    <!-- therapy: 말초동맥폐쇄증 치료 -->
+    <?php include_once('./arteriopathy/therapy.php') ?>
 
-    <!-- 07: - -->
-    <?php include_once('./pelvic/07.php') ?>
+    <!-- treatment: 청맥의 원스톱 치료 -->
+    <?php include_once('./arteriopathy/treatment.php') ?>
+
+    <!-- aortic: 복부대동맥류란? -->
+    <?php include_once('./arteriopathy/aortic.php') ?>
+
+    <!-- diagnosis2: 복부대동맥류 진단 -->
+    <?php include_once('./arteriopathy/diagnosis2.php') ?>
+
+    <!-- therapy2: 복부대동맥류 치료 -->
+    <?php include_once('./arteriopathy/therapy2.php') ?>
+
+    <!-- faq: 자주하는 질문 TOP5 -->
+    <?php include_once('./arteriopathy/faq.php') ?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
@@ -42,6 +54,8 @@ include_once('../page_chk.php');
     let anime_dura = 0;
     let scrollPosition = 0;
 </script>
+
 <?php
+include_once('./_modal/arteriopathy.php');
 include_once('../footer.php');
 ?>
