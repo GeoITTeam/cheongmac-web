@@ -16,12 +16,12 @@
                             <li class="point">#하지정맥류</li>
                         </div>
                         <div class="row">
-                            <li>#동맥혈관</li>
                             <li>#골반정맥질환</li>
+                            <li>#동맥혈관</li>
                         </div>
                         <div class="row">
-                            <li>#대사질환</li>
                             <li>#투석혈관</li>
+                            <li>#대사질환</li>
                         </div>
                     </div>
                     <div class="view_m">
@@ -29,8 +29,8 @@
                         <li>#골반정맥질환</li>
                         <br>
                         <li class="mb_0">#동맥혈관</li>
-                        <li class="mb_0">#대사질환</li>
                         <li class="mb_0">#투석혈관</li>
+                        <li class="mb_0">#대사질환</li>
                     </div>
                 </ul>
             </div>
@@ -46,21 +46,21 @@
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>
-                    <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _2">
-                        <div class="imgArea">
-                            <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_02.png" alt="bg_sct2_02" />
-                        </div>
-                        <div class="txtArea">
-                            <h1>동맥혈관</h1>
-                            <button>자세히 보기<span></span></button>
-                        </div>
-                    </a>
                     <a href="<?= URL_MENU_03 ?>/04.php" class="treatment _3">
                         <div class="imgArea">
                             <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_03.png" alt="bg_sct2_03" />
                         </div>
                         <div class="txtArea">
                             <h1>골반정맥질환</h1>
+                            <button>자세히 보기<span></span></button>
+                        </div>
+                    </a>
+                    <a href="<?= URL_MENU_03 ?>/03.php" class="treatment _2">
+                        <div class="imgArea">
+                            <img src="https://cheongmac.blob.core.windows.net/main/bg_sct2_02.png" alt="bg_sct2_02" />
+                        </div>
+                        <div class="txtArea">
+                            <h1>동맥혈관</h1>
                             <button>자세히 보기<span></span></button>
                         </div>
                     </a>

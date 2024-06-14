@@ -50,6 +50,15 @@
  * 40) 진료분야-동맥혈관-복부대동맥류 진단
  * 41) 진료분야-동맥혈관-복부대동맥류 치료
  * 42) 진료분야-동맥혈관-자주하는 질문 TOP5
+ * 43) 진료분야-투석혈관-공통
+ * 44) 진료분야-투석혈관-청맥의 투석혈관
+ * 45) 진료분야-투석혈관-투석혈관의 조성
+ * 46) 진료분야-투석혈관-투석혈관의 교정술
+ * 47) 진료분야-투석혈관-투석혈관의 개통술
+ * 48) 진료분야-투석혈관-청맥만의 차별점
+ * 49) 진료분야-투석혈관-펌카테터 삽입 & 제거술
+ * 50) 진료분야-투석혈관-투석혈관 관리
+ * 51) 진료분야-투석혈관-자주하는 질문 TOP4
  */
 
 
@@ -88,7 +97,7 @@
 .medicalField .mainTitle .title { display: flex; align-items: flex-end; gap: 12px; }
 .medicalField .mainTitle h2 { font-size: 16px; order: 2; }
 .medicalField .mainTitle h1 { font-size: 40px; font-weight: 600; order: 1; }
-.medicalField .mainTitle p { margin-top: 24px; word-break: break-word; font-size: 24px; }
+.medicalField .mainTitle p { margin-top: 24px; word-break: keep-all; font-size: 24px; }
 .medicalField .mainTitle .alignCenter h1 { margin-top: 8px; }
 .medicalField .description { width: 100%; }
 .medicalField .description .inner { padding: 0 80px; width: 100%; }
@@ -759,6 +768,110 @@ section.metabolicCause { padding: 150px 0; }
 #arteriopathyQNA .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF;}
 #arteriopathyQNA .description .qNaList.pc li[disabled] { background-color: #CDCED4; color: #818181; }
 #arteriopathyQNA.qNa .description .qNaList.pc li:not([disabled])::after { background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff_gray.svg") no-repeat center center/cover; }
+
+
+/* **************************************** *
+* 43) 진료분야-투석혈관-공통
+* **************************************** */
+.avf .desktopObject { display: block; }
+.avf .mobileObject { display: none; }
+
+
+/* **************************************** *
+* 44) 진료분야-투석혈관-청맥의 투석혈관
+* **************************************** */
+.avfAbout { margin-top: -80px; position: relative; overflow: visible !important; }
+.avfAbout::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
+.avfAbout .images { display: flex; gap: 80px; }
+.avfAbout .images > div { flex: 1; }
+
+
+/* **************************************** *
+* 45) 진료분야-투석혈관-투석혈관의 조성
+* **************************************** */
+.avfCompare { padding: 100px 0 0 !important; }
+.avfCompare .complications { margin-top: 100px; padding: 100px 20px; width: 100%; display: flex; justify-content: center; background: url("https://cheongmac.blob.core.windows.net/medical/avf_compare_complications_bg.png") no-repeat center center/cover; }
+
+
+/* **************************************** *
+* 46) 진료분야-투석혈관-투석혈관의 교정술
+* **************************************** */
+.avfRevision .beforeAfter { display: flex; align-items: center; gap: 40px; }
+.avfRevision .beforeAfter .item { flex: 1; padding: 16px; height: auto; display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #F1F2F6; }
+.avfRevision .beforeAfter .item .images { position: relative; border-radius: 12px; overflow: hidden; }
+.avfRevision .beforeAfter .item .beforeImage, .avfRevision .beforeAfter .item .afterImage { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.35s ease-in-out; opacity: 0; }
+.avfRevision .beforeAfter .item .beforeImage.active, .avfRevision .beforeAfter .item .afterImage.active { position: relative; opacity: 1; }
+.avfRevision .beforeAfter .item .buttons { margin-top: 20px; display: flex; gap: 12px; align-items: center; }
+.avfRevision .beforeAfter .item .buttons .compareIcon { display: inline-block; width: 44px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/avf_revision_icon_arrow.svg") no-repeat center center/cover; }
+.avfRevision .beforeAfter .item .buttons button { flex: 1; padding: 10px 16px; border-radius: 8px; font-size: 24px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); }
+.avfRevision .beforeAfter .item .buttons button.active { background: #FF8153; font-weight: bold; color: #FFFFFF; }
+.avfRevision .beforeAfter .item .info { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; padding: 0 4px; }
+.avfRevision .beforeAfter .item .info h1 { font-weight: bold; font-size: 26px; }
+.avfRevision .beforeAfter .item .info span { line-height: 150%; font-size: 24px; }
+
+
+/* **************************************** *
+* 47) 진료분야-투석혈관-투석혈관의 개통술
+* **************************************** */
+.avfAccess .items { display: flex; flex-direction: column; gap: 72px; }
+.avfAccess .items .item { position: relative; padding: 20px; display: flex; flex-direction: column; gap: 36px; border-radius: 16px; background: #FFFFFF; box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.15); overflow: hidden;}
+.avfAccess .items .item::before { content: ''; position: absolute; left: 0; bottom: 0; width: 100%; height: 40%; background: #707070; z-index: 0; }
+.avfAccess .items .item:nth-of-type(even) .info { flex-direction: row-reverse; }
+.avfAccess .items .item .info { position: relative; display: flex; gap: 20px; z-index: 1; }
+.avfAccess .items .item .info > div { flex: 1; }
+.avfAccess .items .item .info .thumbnail { border-radius: 12px; overflow: hidden; }
+.avfAccess .items .item .info .thumbnail img { width: 100%; aspect-ratio: 16 / 9; }
+.avfAccess .items .item .info .detail { margin-top: 8px; display: flex; flex-direction: column; gap: 20px; }
+.avfAccess .items .item .info .detail h1 { padding: 0 20px; font-weight: bold; font-size: 26px; }
+.avfAccess .items .item .info .detail span { padding: 0 20px; display: inline-block; line-height: 150%; font-size: 24px; }
+.avfAccess .items .item .beforeAfter { position: relative; z-index: 1; }
+.avfAccess .items .item .beforeAfter .images { display: flex; gap: 18px; }
+.avfAccess .items .item .beforeAfter .images > div { flex: 1; border-radius: 16px; overflow: hidden; }
+.avfAccess .items .item .beforeAfter .images > div img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.avfAccess .items .item .beforeAfter .images > div span { padding: 20px; display: inline-block; width: 100%; text-align: center; background: #FFFFFF; line-height: 120%; font-weight: bold; font-size: 26px; }
+.avfAccess .items .item .beforeAfter .images div:last-child span { background: #FF8153; color: #FFFFFF; }
+.avfAccess .items .item .buttons { display: none; }
+
+
+/* **************************************** *
+* 48) 진료분야-투석혈관-청맥만의 차별점
+* **************************************** */
+.avfDifference .notice { margin: 52px auto 0; padding: 24px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; width: 80%; border-radius: 20px; background-color: #F6F7FD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); opacity: 0; }
+.avfDifference .notice.active { animation: backInUp 1s forwards; }
+.avfDifference .notice img { width: 60px; aspect-ratio: 1 / 1; }
+.avfDifference .notice p { padding: 0 28px; text-align: center; line-height: 160%; font-size: 24px; }
+
+
+/* **************************************** *
+* 49) 진료분야-투석혈관-펌카테터 삽입 & 제거술
+* **************************************** */
+.avfInsertion .images { display: flex; gap: 80px; }
+.avfInsertion .images > div { flex: 1; }
+
+
+/* **************************************** *
+* 50) 진료분야-투석혈관-투석혈관 관리
+* **************************************** */
+.avfManagement .images { display: flex; gap: 80px; }
+.avfManagement .images > div { flex: 1; }
+.avfManagement .accordion { margin-top: 80px; }
+.avfManagement .accordion .title { display: flex; text-align: center; }
+.avfManagement .accordion .title span { line-height: 1; width: 100%; font-weight: bold; font-size: 30px; }
+.avfManagement .accordion .title br { display: none; }
+.avfManagement .accordion .items { margin-top: 60px; display: flex; gap: 20px; }
+.avfManagement .accordion .items details { flex: 1; }
+.avfManagement .accordion .items details summary { position: relative; padding: 8px 16px; display: flex; align-items: center; gap: 4px; border-radius: 12px; background: #F1F2F6; overflow: hidden; pointer-events: none; }
+.avfManagement .accordion .items details summary img { width: 44px; aspect-ratio: 1 / 1; }
+.avfManagement .accordion .items details summary span { font-weight: bold; font-size: 26px; }
+.avfManagement .accordion .items details ul { margin-top: 6px; }
+.avfManagement .accordion .items details ul li { position: relative; padding: 14px 16px 14px 44px; line-height: 1; font-size: 24px; }
+.avfManagement .accordion .items details ul li::before { content: ''; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 12px; aspect-ratio: 1 / 1; border-radius: 2px; background: #333333; }
+
+
+/* **************************************** *
+* 51) 진료분야-투석혈관-자주하는 질문 TOP4
+* **************************************** */
+#avfQNA {}
 
 
 @media screen and (max-width: 1920px) {
@@ -1574,6 +1687,93 @@ section.metabolicCause { padding: 150px 0; }
     .arteriopathyTherapy2 .item { padding: 0; border-radius: unset; border: unset; box-shadow: unset; background: unset; }
     .arteriopathyTherapy2 .item h1 { margin-top: 12px; font-size: 16px; }
     .arteriopathyTherapy2 .item p { margin-top: 6px; font-size: 14px; }
+
+
+    /* **************************************** *
+     * 43) 진료분야-투석혈관-공통 *1140
+     * **************************************** */
+    .avf .desktopObject { display: none; }
+    .avf .mobileObject { display: block; }
+
+
+    /* **************************************** *
+     * 44) 진료분야-투석혈관-청맥의 투석혈관 *1140
+     * **************************************** */
+    .avfAbout { margin-top: -50px; }
+    .avfAbout .images { flex-direction: column; gap: 36px; }
+
+
+    /* **************************************** *
+    * 45) 진료분야-투석혈관-투석혈관의 조성 *1140
+    * **************************************** */
+    .avfCompare { padding: 50px 20px !important; }
+    .avfCompare .complications { margin-top: 60px; padding: 60px 40px; width: calc(100vw + 20px + 20px); }
+
+
+    /* **************************************** *
+    * 46) 진료분야-투석혈관-투석혈관의 교정술 *1140
+    * **************************************** */
+    .avfRevision .beforeAfter { flex-direction: column; gap: 20px; }
+    .avfRevision .beforeAfter .item { padding: 12px; }
+    .avfRevision .beforeAfter .item .buttons { margin-top: 8px; gap: 8px; }
+    .avfRevision .beforeAfter .item .buttons .compareIcon { width: 26px; }
+    .avfRevision .beforeAfter .item .buttons button { padding: 8px; border-radius: 4px; font-size: 14px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); }
+    .avfRevision .beforeAfter .item .info { margin-top: 20px; gap: 8px; }
+    .avfRevision .beforeAfter .item .info h1 { font-size: 16px; }
+    .avfRevision .beforeAfter .item .info span { font-size: 14px; }
+
+    /* **************************************** *
+    * 47) 진료분야-투석혈관-투석혈관의 개통술 *1140
+    * **************************************** */
+    .avfAccess .items { gap: 32px; }
+    .avfAccess .items .item { padding: 8px; border-radius: 4px; gap: 0; }
+    .avfAccess .items .item::before { height: 33.3%; }
+    .avfAccess .items .item:nth-of-type(even) .info { flex-direction: column; }
+    .avfAccess .items .item .info { flex-direction: column; gap: 0; }
+    .avfAccess .items .item .info .thumbnail { border-radius: 4px; }
+    .avfAccess .items .item .info .detail { gap: 0; }
+    .avfAccess .items .item .info .detail h1 { margin-top: 8px; padding: 0 4px; font-size: 16px; }
+    .avfAccess .items .item .info .detail span { margin-top: 8px; padding: 0 4px; font-size: 14px; }
+    .avfAccess .items .item .beforeAfter { margin-top: 20px; }
+    .avfAccess .items .item .beforeAfter .images { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 4px; }
+    .avfAccess .items .item .beforeAfter .images > div { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 4px; }
+    .avfAccess .items .item .beforeAfter .images .beforeImage, .avfAccess .items .item .beforeAfter .images .afterImage { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.35s ease-in-out; opacity: 0; }
+    .avfAccess .items .item .beforeAfter .images .beforeImage.active, .avfAccess .items .item .beforeAfter .images .afterImage.active { position: relative; opacity: 1; }
+    .avfAccess .items .item .buttons { position: relative; margin-top: 8px; display: flex; align-items: center; gap: 8px; z-index: 1 }
+    .avfAccess .items .item .buttons .compareIcon { display: inline-block; width: 26px; height: 26px; background: url("https://cheongmac.blob.core.windows.net/medical/avf_access_icon_arrow.svg") no-repeat center center/cover; }
+    .avfAccess .items .item .buttons button { flex: 1; padding: 8px; border-radius: 4px; background: #FFFFFF; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); font-size: 14px; }
+    .avfAccess .items .item .buttons button.active { background: #FF8153; font-weight: bold; color: #FFFFFF; }
+
+
+    /* **************************************** *
+    * 48) 진료분야-투석혈관-청맥만의 차별점 *1140
+    * **************************************** */
+    .avfDifference .notice { margin-top: 32px; padding: 20px; width: 100%; gap: 16px; }
+    .avfDifference .notice img { width: 36px; }
+    .avfDifference .notice p { padding: 0; white-space: pre-line; font-size: 16px; }
+
+
+    /* **************************************** *
+    * 49) 진료분야-투석혈관-펌카테터 삽입 & 제거술 *1140
+    * **************************************** */
+    .avfInsertion .images { flex-direction: column; gap: 20px; }
+
+
+    /* **************************************** *
+    * 50) 진료분야-투석혈관-투석혈관 관리  *1140
+    * **************************************** */
+    .avfManagement .images { flex-direction: column; gap: 36px; }
+    .avfManagement .accordion { margin-top: 52px; }
+    .avfManagement .accordion .title span { line-height: 150%; font-size: 20px; }
+    .avfManagement .accordion .title br { display: block; }
+    .avfManagement .accordion .items { margin-top: 40px; flex-direction: column; gap: 8px; }
+    .avfManagement .accordion .items details summary { padding: 8px; pointer-events: unset; }
+    .avfManagement .accordion .items details summary::before { content: ''; position: absolute; top: 50%; right: 12px; transform: translateY(-50%) scaleY(-1); width: 20px; aspect-ratio: 1 / 1; background: url("https://cheongmac.blob.core.windows.net/medical/avf_management_icon_arrow.svg") no-repeat center center/cover; transition: transform 0.15s ease; }
+    .avfManagement .accordion .items details[open] summary::before { transform: translateY(-50%); }
+    .avfManagement .accordion .items details summary img { width: 30px; }
+    .avfManagement .accordion .items details summary span { font-size: 16px; }
+    .avfManagement .accordion .items details ul li { padding: 8px 12px 8px 32px; font-size: 14px; }
+    .avfManagement .accordion .items details ul li::before { width: 8px; }
 }
 
 @media screen and (max-width: 768px) {
