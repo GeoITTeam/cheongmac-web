@@ -1,5 +1,5 @@
 <section class="avfManagement">
-    <div class="content">
+    <div class="content anime_maintitle">
         <div class="mainTitle">
             <div class="titleBox">
                 <div class="title">

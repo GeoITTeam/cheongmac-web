@@ -1,5 +1,5 @@
 <section class="avfCompare">
-    <div class="content">
+    <div class="content anime_maintitle">
         <div class="mainTitle">
             <div class="titleBox">
                 <div class="title">
@@ -21,7 +21,7 @@
         </div>
     </div>
 
-    <div class="complications">
+    <div class="complications anime_maintitle">
         <div class="content">
             <div class="description">
                 <div class="inner">
