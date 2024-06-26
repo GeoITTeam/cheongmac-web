@@ -23,7 +23,7 @@
 
                 <div class="accordion">
                     <div class="title">
-                        <span>다음과 같은 증상이 있다면 <br />투석혈관 검진을 받아야 합니다.</span>
+                        <span>다음과 같은 증상이 있다면 <br /><b>투</b><b>석</b><b>혈</b><b>관</b> <b>검</b><b>진</b>을 받아야 합니다.</span>
                     </div>
 
                     <div class="items">
