@@ -1,3 +1,6 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.5/lottie.min.js"></script>
+<script></script>
+
 <section class="avfDifference">
     <div class="content anime_maintitle">
         <div class="mainTitle">
@@ -12,9 +15,9 @@
         <div class="description">
             <div class="inner">
 
-                <div>
-                    <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_difference_01.png" alt="avf_difference_01" />
-                    <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_difference_01_m.png" alt="avf_difference_01_m" />
+                <div class="lottie">
+                    <div id="lottie-desktop" class="desktopObject"></div>
+                    <div id="lottie-mobile" class="mobileObject"></div>
                 </div>
 
                 <div class="notice">
@@ -40,4 +43,21 @@
         });
     }
 </script>
-<script></script>
+
+<script>
+    lottie.loadAnimation({
+        container: document.getElementById('lottie-desktop'),
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: './avf/lottie/hybrid_pc.json'
+    });
+
+    lottie.loadAnimation({
+        container: document.getElementById('lottie-mobile'),
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: './avf/lottie/hybrid_mobile.json'
+    });
+</script>
