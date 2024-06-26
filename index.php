@@ -18,6 +18,7 @@ include_once ('gb_alert.php');
 
 <script>
     const blackList = ['1.252.60.66'];
+    /* 2024-06-26(수) 11:16 - geoLocation 사용 중단 결정.
     if (window.performance && window.performance.navigation.type !== performance.navigation.TYPE_RELOAD) {
         $.ajax({
             url: "https://geolocation-db.com/jsonp",
@@ -37,6 +38,7 @@ include_once ('gb_alert.php');
             }
         });
     }
+    */
 </script>
 <div id="fullpage">
     <div class="section">
