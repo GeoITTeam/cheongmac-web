@@ -843,6 +843,7 @@ section.metabolicCause { padding: 150px 0; }
 /* **************************************** *
 * 48) 진료분야-투석혈관-청맥만의 차별점
 * **************************************** */
+.avfDifference .message { display: none; }
 .avfDifference .notice { margin: 52px auto 0; padding: 24px 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; width: 80%; border-radius: 20px; background-color: #F6F7FD; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); opacity: 0; }
 .avfDifference .notice.active { animation: backInUp 1s forwards; }
 .avfDifference .notice img { width: 60px; aspect-ratio: 1 / 1; }
@@ -1135,6 +1136,7 @@ section.metabolicCause { padding: 150px 0; }
     .avfRevision .beforeAfter .item .buttons button { padding: 8px 14px; font-size: 20px; }
     .avfRevision .beforeAfter .item .info h1 { font-size: 22px; }
     .avfRevision .beforeAfter .item .info span { font-size: 20px; }
+    .avfRevision .notice img { width: 40px; }
 
 
     /* **************************************** *
@@ -1143,6 +1145,12 @@ section.metabolicCause { padding: 150px 0; }
     .avfAccess .items .item .info .detail h1 { font-size: 22px; }
     .avfAccess .items .item .info .detail span { font-size: 20px; }
     .avfAccess .items .item .beforeAfter .images > div span { padding: 14px; font-size: 22px; }
+
+
+    /* **************************************** *
+    * 48) 진료분야-투석혈관-청맥만의 차별점
+    * **************************************** */
+    .avfDifference .notice img { width: 40px; }
 
 
     /* **************************************** *
@@ -1741,7 +1749,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
     * 45) 진료분야-투석혈관-투석혈관의 조성 *1140
     * **************************************** */
-    .avfCompare { padding: 50px 20px !important; }
+    .avfCompare { padding: 50px 20px 0 !important; }
     .avfCompare .complications { margin-top: 60px; padding: 60px 40px; width: calc(100vw + 20px + 20px); }
 
 
@@ -1789,6 +1797,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
     * 48) 진료분야-투석혈관-청맥만의 차별점 *1140
     * **************************************** */
+    .avfDifference .message { margin-top: 20px; display: flex; text-align: center; font-size: 12px; }
     .avfDifference .notice { margin-top: 36px; padding: 20px; width: 100%; gap: 16px; }
     .avfDifference .notice img { width: 36px; }
     .avfDifference .notice p { padding: 0; white-space: pre-line; font-size: 16px; }

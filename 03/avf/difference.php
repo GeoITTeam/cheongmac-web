@@ -20,6 +20,8 @@
                     <div id="lottie-mobile" class="mobileObject"></div>
                 </div>
 
+                <span class="message">시술(비수술)과 수술을 결합한 치료로 부위별로 복합적인 치료가 필요한 경우 동시에 시행하는 치료를 의미합니다.</span>
+
                 <div class="notice">
                     <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="arteriopathy_01_ico_check" />
                     <p>청맥은 투석혈관에 특화된 분야별 전문의 시스템과 최상의 의료 기술로 안전한 치료를 제공합니다.</p>
