@@ -3,14 +3,19 @@
         <div class="mainTitle">
             <div class="titleBox">
                 <div class="title">
-                    <h1>투석혈관의 교정술</h1>
+                    <h1>투석혈관 교정술 및 축소술</h1>
                 </div>
-                <p>적당한 크기와 올바른 경로로 다듬는 축소술 및 교정술을 시행합니다.</p>
+                <p>혈류의 방해가 일어나 투석이 불가능할 경우 등 적당한 크기와 경로로 다듬는 수술입니다.</p>
             </div>
         </div>
 
         <div class="description">
             <div class="inner">
+
+                <div>
+                    <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_revision_01.png" alt="avf_revision_01" />
+                    <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_revision_01_m.png" alt="avf_revision_01_m" />
+                </div>
 
                 <div class="beforeAfter">
                     <div class="item">
@@ -24,30 +29,13 @@
                             <span class="compareIcon"></span>
                             <button class="afterButton">치료 후</button>
                         </div>
-
-                        <div class="info">
-                            <h1>투석혈관 축소술</h1>
-                            <span>투석혈관이 심장에 부담을 주어 심부전 유발, 혈전 발생, 지혈 능력 저하 등으로 이어질 수 있어 적당한 크기와 경로로 다듬는 수술입니다.</span>
-                        </div>
                     </div>
 
-                    <div class="item">
-                        <div class="images">
-                            <img class="beforeImage active" src="<?=$IMG_BASE_URL?>/avf_revision_02_before.png" alt="avf_revision_02_before" />
-                            <img class="afterImage" src="<?=$IMG_BASE_URL?>/avf_revision_02_after.png" alt="avf_revision_02_after" />
-                        </div>
+                </div>
 
-                        <div class="buttons">
-                            <button class="beforeButton active">치료 전</button>
-                            <span class="compareIcon"></span>
-                            <button class="afterButton">치료 후</button>
-                        </div>
-
-                        <div class="info">
-                            <h1>동맥류 교정술</h1>
-                            <span>투석혈관을 오래 사용하다 보면 혈관이 점점 커지게 되어 생활에 불편을 일으킬 수도 있습니다. 동맥류가 지나치게 확장되었거나 금방이라도 터질 것 처럼 보이는 경우 시행하는 수술입니다.</span>
-                        </div>
-                    </div>
+                <div class="notice">
+                    <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="arteriopathy_01_ico_check" />
+                    <p>투석혈관이 늘어나 터짐의 위험이 있거나, <br class="mobileObject" />혈류량 증가로 <br class="desktopObject" />심부전을 유발할 경우, <br class="mobileObject" />혈관의 꼬임 등이 있을 경우 시행합니다.</p>
                 </div>
 
             </div>
@@ -85,4 +73,16 @@
     });
 </script>
 
-<script></script>
+<script>
+    const avfRevisionNoticeInnerHeight = window.innerHeight;
+    const avfRevisionNotice = document.querySelector('.avfRevision .notice');
+    if ( avfRevisionNotice ) {
+        window.addEventListener('scroll', () => {
+            const windowYValue = window.scrollY;
+            const damagedStepYValue = window.pageYOffset + avfRevisionNotice.getBoundingClientRect().top - avfRevisionNoticeInnerHeight;
+            if ( windowYValue > damagedStepYValue ) {
+                $(avfRevisionNotice).addClass('active');
+            }
+        });
+    }
+</script>

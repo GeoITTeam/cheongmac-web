@@ -15,10 +15,10 @@ include_once('../page_chk.php');
     <!-- compare: 투석혈관의 조성 -->
     <?php include_once('./avf/compare.php') ?>
 
-    <!-- revision: 투석혈관의 교정술 -->
+    <!-- revision: 투석혈관 교정술 및 축소술 -->
     <?php include_once('./avf/revision.php') ?>
 
-    <!-- access: 투석혈관의 개통술 -->
+    <!-- access: 혈관개통술 -->
     <?php include_once('./avf/access.php') ?>
 
     <!-- difference: 청맥만의 차별점 -->
