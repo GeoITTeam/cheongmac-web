@@ -25,17 +25,10 @@
         <div class="content">
             <div class="description">
                 <div class="inner">
-
                     <div>
                         <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_compare_complications_01.png" alt="avf_compare_complications_01" />
                         <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_compare_complications_01_m.png" alt="avf_compare_complications_01_m" />
                     </div>
-
-                    <div>
-                        <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_compare_complications_02.png" alt="avf_compare_complications_02" />
-                        <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_compare_complications_02_m.png" alt="avf_compare_complications_02_m" />
-                    </div>
-
                 </div>
             </div>
         </div>
