@@ -12,10 +12,7 @@
         <div class="description">
             <div class="inner">
 
-                <div>
-                    <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_revision_01.png" alt="avf_revision_01" />
-                    <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_revision_01_m.png" alt="avf_revision_01_m" />
-                </div>
+                <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_revision_01.png" alt="avf_revision_01" />
 
                 <div class="beforeAfter">
                     <div class="item">
