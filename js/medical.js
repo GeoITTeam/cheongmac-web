@@ -659,13 +659,14 @@ const qMessageAdd = (index) => {
 
 
 /* Q&A scroll event */
+const qNaInnerHeight = window.innerHeight;
 const qNa = document.querySelector('.qNa');
 if ( qNa ) {
   window.addEventListener('scroll', () => {
     const windowYValue = window.scrollY;
-    const qNaYValue = window.pageYOffset + qNa.getBoundingClientRect().top;
+    const qNaYValue = window.pageYOffset + qNa.getBoundingClientRect().top - qNaInnerHeight;
 
-    if ( windowYValue + 460 > qNaYValue ) {
+    if ( windowYValue > qNaYValue ) {
       setTimeout(() => {
         $('.initAnswer').addClass('view');
         $('.spinner.init').remove();

@@ -1797,7 +1797,7 @@ section.metabolicCause { padding: 150px 0; }
     /* **************************************** *
     * 48) 진료분야-투석혈관-청맥만의 차별점 *1140
     * **************************************** */
-    .avfDifference .message { margin-top: 20px; display: flex; text-align: center; align-items: center; font-size: 14px; }
+    .avfDifference .message { margin-top: 20px; display: flex; justify-content: center; text-align: center; font-size: 14px; }
     .avfDifference .notice { margin-top: 36px; padding: 20px; width: 100%; gap: 16px; }
     .avfDifference .notice img { width: 36px; }
     .avfDifference .notice p { padding: 0; white-space: pre-line; font-size: 16px; }
