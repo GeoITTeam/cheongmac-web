@@ -33,7 +33,7 @@ let path = window.location.pathname;
 path = path.split('.')[0].slice(-2);
 
 let qNaData = '';
-if ( path === "02" ) {
+if ( path === "02" ) { // 하지정맥류
   qNaData = [
     {
       "id": 0,
@@ -63,32 +63,7 @@ if ( path === "02" ) {
   ];
 }
 
-if ( path === "03" ) {
-  qNaData = [
-    {
-      "id": 0,
-      "q": "1. 흡연과 음주 중에 어떤 것이 더 위험한가요?",
-      "a": "흡연은 혈관과 직접적인 관계가 있습니다.\n질병이 있을 경우 무조건적인 금연을 권유합니다."
-    },
-    {
-      "id": 1,
-      "q": "2. 척추디스크 증상과 어떻게 구분할 수 있나요?",
-      "a": "걸을 때 지팡이나 카트에 기대어 걸었을 때 증상 호전이 있을 경우 척추 관련 증상일 수 있습니다.\n혈관성 파행은 자세와 관계없이 걸었을 때 통증이 심해집니다."
-    },
-    {
-      "id": 2,
-      "q": "3. 시술 후 일상생활은 언제부터 가능한가요?",
-      "a": "시술 후 다음날 바로 일상생활이 가능합니다."
-    },
-    {
-      "id": 3,
-      "q": "4. 시술 후 약을 언제까지 복용해야 하나요?",
-      "a": "풍선 성형술 또는 스텐트 삽입술 후에 혈관의 개통을 유지하기 위해 항혈전제를 장기간 복용해야 합니다."
-    },
-  ];
-}
-
-if ( path === "04" ) {
+if ( path === "03" ) { // 골반정맥질환
   qNaData = [
     {
       "id": 0,
@@ -113,7 +88,57 @@ if ( path === "04" ) {
   ];
 }
 
-if ( path === "05" ) {
+if ( path === "04" ) { // 동맥 혈관
+  qNaData = [
+    {
+      "id": 0,
+      "q": "1. 흡연과 음주 중에 어떤 것이 더 위험한가요?",
+      "a": "흡연은 혈관과 직접적인 관계가 있습니다.\n질병이 있을 경우 무조건적인 금연을 권유합니다."
+    },
+    {
+      "id": 1,
+      "q": "2. 척추디스크 증상과 어떻게 구분할 수 있나요?",
+      "a": "걸을 때 지팡이나 카트에 기대어 걸었을 때 증상 호전이 있을 경우 척추 관련 증상일 수 있습니다.\n혈관성 파행은 자세와 관계없이 걸었을 때 통증이 심해집니다."
+    },
+    {
+      "id": 2,
+      "q": "3. 시술 후 일상생활은 언제부터 가능한가요?",
+      "a": "시술 후 다음날 바로 일상생활이 가능합니다."
+    },
+    {
+      "id": 3,
+      "q": "4. 시술 후 약을 언제까지 복용해야 하나요?",
+      "a": "풍선 성형술 또는 스텐트 삽입술 후에 혈관의 개통을 유지하기 위해 항혈전제를 장기간 복용해야 합니다."
+    },
+  ];
+}
+
+if ( path === "05" ) { // 투석혈관
+  qNaData = [
+    {
+      "id": 0,
+      "q": "1. 투석혈관은 왜 좁아지고 막히는 건가요?",
+      "a": "원인인 다양하지만 우선 반복된 천자에 의한 혈관 손상과 혈류 역학적 손상에 의하여 발생할 수 있습니다."
+    },
+    {
+      "id": 1,
+      "q": "2. 시술, 수술은 아픈가요?",
+      "a": "마취할 때 통증이 있고 풍선 성형 할 때 통증이 발생 합니다.\n혈관의 변성 정도에 따라 적절한 통증을 조절 하면서 치료 하기 때문에 약간 아픈 정도 입니다."
+    },
+    {
+      "id": 2,
+      "q": "3. 온찜질, 냉찜질이 도움이 되나요?",
+      "a": "과학적으로 입증된 것은 없습니다.\n하지만 지혈을 위해서는 냉찜질이 좋고요.\n혈관 확장을 위해서는 온찜질이 좋습니다.\n상황에 따라 찜질을 하시기 바랍니다."
+    },
+    {
+      "id": 3,
+      "q": "4. 운동은 어떻게 하면 좋은가요?",
+      "a": "손, 위팔, 아래팔을 전체 사용하는 운동을 권장합니다. 아래 유튜브를 참고하시면 좋을 것 같습니다.\n\nhttps://youtu.be/Lm37EFcg9Iw?feature=shared"
+    },
+  ];
+}
+
+if ( path === "06" ) { // 대사질환
   qNaData = [
     {
       "id": 0,
@@ -540,8 +565,7 @@ const messageBoxScrollDown = () => {
 
 /* Q&A message add event */
 const qMessageAdd = (index) => {
-  if ( messageArea ) {
-
+  if (messageArea) {
     // prevent duplicate mouse clicks
     if (isLoading) {
       return;
@@ -549,23 +573,20 @@ const qMessageAdd = (index) => {
     isLoading = true;
 
     // first question check
-    if ( isFirstAddition ) {
-      $(messageArea).append(
-        `
+    if (isFirstAddition) {
+      $(messageArea).append(`
         <div class="date">
             <div class="info">
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13.125 1.30973L9.62194 1.30974V0.437603C9.62194 0.195827 9.42616 0 9.18444 0C8.94272 0 8.74694 0.195827 8.74694 0.437603V1.30953H5.24694V0.437603C5.24694 0.195827 5.05116 0 4.80944 0C4.56772 0 4.37194 0.195827 4.37194 0.437603V1.30953H0.875C0.391781 1.30953 0 1.7014 0 2.18473V13.1248C0 13.6081 0.391781 14 0.875 14H13.125C13.6082 14 14 13.6081 14 13.1248V2.18473C14 1.7016 13.6082 1.30973 13.125 1.30973V1.30973ZM13.125 13.1248H0.875V2.18473H4.37194V2.62562C4.37194 2.86738 4.56772 3.06322 4.80944 3.06322C5.05116 3.06322 5.24694 2.86738 5.24694 2.62562V2.18495H8.74694V2.62583C8.74694 2.86761 8.94272 3.06344 9.18444 3.06344C9.42616 3.06344 9.62194 2.86761 9.62194 2.62583V2.18495H13.125V13.1248ZM10.0625 6.99856H10.9375C11.179 6.99856 11.375 6.80252 11.375 6.56096V5.68576C11.375 5.4442 11.179 5.24815 10.9375 5.24815H10.0625C9.821 5.24815 9.625 5.4442 9.625 5.68576V6.56096C9.625 6.80252 9.821 6.99856 10.0625 6.99856ZM10.0625 10.4992H10.9375C11.179 10.4992 11.375 10.3033 11.375 10.0616V9.18636C11.375 8.9448 11.179 8.74876 10.9375 8.74876H10.0625C9.821 8.74876 9.625 8.9448 9.625 9.18636V10.0616C9.625 10.3036 9.821 10.4992 10.0625 10.4992ZM7.4375 8.74876H6.5625C6.321 8.74876 6.125 8.9448 6.125 9.18636V10.0616C6.125 10.3033 6.321 10.4992 6.5625 10.4992H7.4375C7.679 10.4992 7.875 10.3033 7.875 10.0616V9.18636C7.875 8.94502 7.679 8.74876 7.4375 8.74876ZM7.4375 5.24815H6.5625C6.321 5.24815 6.125 5.4442 6.125 5.68576V6.56096C6.125 6.80252 6.321 6.99856 6.5625 6.99856H7.4375C7.679 6.99856 7.875 6.80252 7.875 6.56096V5.68576C7.875 5.44398 7.679 5.24815 7.4375 5.24815ZM3.9375 5.24815H3.0625C2.821 5.24815 2.625 5.4442 2.625 5.68576V6.56096C2.625 6.80252 2.821 6.99856 3.0625 6.99856H3.9375C4.179 6.99856 4.375 6.80252 4.375 6.56096V5.68576C4.375 5.44398 4.179 5.24815 3.9375 5.24815ZM3.9375 8.74876H3.0625C2.821 8.74876 2.625 8.9448 2.625 9.18636V10.0616C2.625 10.3033 2.821 10.4992 3.0625 10.4992H3.9375C4.179 10.4992 4.375 10.3033 4.375 10.0616V9.18636C4.375 8.94502 4.179 8.74876 3.9375 8.74876Z" fill="white"/></svg>
                 <span>${nowYear}년 ${nowMonth}월 ${nowDate}일 ${week[now.getDay()]}요일</span>
             </div>
         </div>
-        `
-      );
+      `);
     }
 
     try {
       // add question
-      $(messageArea).append(
-        `
+      $(messageArea).append(`
         <div class="message q">
             <div class="thumbnail"></div>
             <div class="item">
@@ -574,16 +595,14 @@ const qMessageAdd = (index) => {
                 </div>
             </div>
         </div>
-        `
-      );
+      `);
 
       // move to added question height
       messageBoxScrollDown();
 
       // add answer spinner
       setTimeout(() => {
-        $(messageArea).append(
-          `
+        $(messageArea).append(`
           <div class="message a">
               <div class="thumbnail"></div>
               <div class="item">
@@ -593,8 +612,7 @@ const qMessageAdd = (index) => {
                   </div>
               </div>
           </div>
-          `
-        );
+        `);
 
         // move to added question height
         messageBoxScrollDown();
@@ -603,13 +621,24 @@ const qMessageAdd = (index) => {
       // replace spinners with answers
       setTimeout(() => {
         $('.message .spinner').remove();
-        $('.message .lastItem').append(
-          `<div class="answer"><span>${qNaData[index].a}</span></div>`
-        );
+
+        const answerText = qNaData[index].a;
+        let answerHtml = `<div class="answer"><span>${answerText}</span></div>`;
+
+        // check if the answer contains a link
+        const urlRegex = /(https?:\/\/[^\s]+)/g;
+        const match = answerText.match(urlRegex);
+        if (match) {
+          const url = match[0];
+          answerHtml = answerText.replace(url, `<a href="${url}" target="_blank">${url}</a>`);
+          answerHtml = `<div class="answer"><span>${answerHtml}</span></div>`;
+        }
+
+        $('.message .lastItem').append(answerHtml);
       }, 2000);
 
       // .lastITem class remove & preparing for additional question events
-      setTimeout(()=> {
+      setTimeout(() => {
         const lastItem = document.querySelector('.lastItem');
         lastItem.classList.remove('lastItem');
 
@@ -626,17 +655,18 @@ const qMessageAdd = (index) => {
       console.error(e);
     }
   }
-
 }
 
+
 /* Q&A scroll event */
+const qNaInnerHeight = window.innerHeight;
 const qNa = document.querySelector('.qNa');
 if ( qNa ) {
   window.addEventListener('scroll', () => {
     const windowYValue = window.scrollY;
-    const qNaYValue = window.pageYOffset + qNa.getBoundingClientRect().top;
+    const qNaYValue = window.pageYOffset + qNa.getBoundingClientRect().top - qNaInnerHeight;
 
-    if ( windowYValue + 460 > qNaYValue ) {
+    if ( windowYValue > qNaYValue ) {
       setTimeout(() => {
         $('.initAnswer').addClass('view');
         $('.spinner.init').remove();

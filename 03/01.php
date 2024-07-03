@@ -10,26 +10,32 @@ include_once('../head.php');
         <ul>
             <li info_div="info_bg_1">
                 <a href="<?=URL_MENU_03?>/02.php">
-                    <p>Varicose vein</p>
+<!--                    <p>Varicose vein</p>-->
                     <h2><?=$MENU_NAME_3_2?></h2>
                 </a>
             </li>
             <li info_div="info_bg_2">
                 <a href="<?=URL_MENU_03?>/03.php">
-                    <p>Arteriopathy</p>
+<!--                    <p>Arteriopathy</p>-->
                     <h2><?=$MENU_NAME_3_3?></h2>
                 </a>
             </li>
             <li info_div="info_bg_3">
                 <a href="<?=URL_MENU_03?>/04.php">
-                    <p>Pelvic congestion obesity</p>
+<!--                    <p>Pelvic congestion obesity</p>-->
                     <h2><?=$MENU_NAME_3_4?></h2>
                 </a>
             </li>
             <li info_div="info_bg_4">
                 <a href="<?=URL_MENU_03?>/05.php">
-                    <p>Metabolic disease</p>
+<!--                    <p>Metabolic disease</p>-->
                     <h2><?=$MENU_NAME_3_5?></h2>
+                </a>
+            </li>
+            <li info_div="info_bg_5">
+                <a href="<?=URL_MENU_03?>/06.php">
+<!--                    <p>Metabolic disease</p>-->
+                    <h2><?=$MENU_NAME_3_6?></h2>
                 </a>
             </li>
             <br/>

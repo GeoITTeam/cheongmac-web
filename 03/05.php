@@ -8,30 +8,30 @@ include_once('../page_chk.php');
 
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/medical.css"/>
 
-<div class="medicalField">
-    <!-- about: 대사질환이란? -->
-    <?php include_once('./metabolic/about.php') ?>
+<div class="medicalField avf">
+    <!-- about: 청맥의 투석혈관 -->
+    <?php include_once('./avf/about.php') ?>
 
-    <!-- cause: 대사질환 원인 -->
-    <?php include_once('./metabolic/cause.php') ?>
+    <!-- compare: 투석혈관의 조성 -->
+    <?php include_once('./avf/compare.php') ?>
 
-    <!-- diagnosis: 대사질환 진단 -->
-    <?php include_once('./metabolic/diagnosis.php') ?>
+    <!-- revision: 투석혈관 교정술 및 축소술 -->
+    <?php include_once('./avf/revision.php') ?>
 
-    <!-- doctor: 원장님 소개 -->
-    <?php include_once('./metabolic/doctor.php') ?>
+    <!-- access: 혈관개통술 -->
+    <?php include_once('./avf/access.php') ?>
 
-    <!-- examination: 청맥병원의 검사법 -->
-    <?php include_once('./metabolic/examination.php') ?>
+    <!-- difference: 청맥만의 차별점 -->
+    <?php include_once('./avf/difference.php') ?>
 
-    <!-- examination: 청맥병원의 치료법 -->
-    <?php include_once('./metabolic/management.php') ?>
+    <!-- insertion: 펌카테터 삽입 & 제거술 -->
+    <?php include_once('./avf/insertion.php') ?>
 
-    <!-- faq: 자주 묻는 질문 -->
-    <?php include_once('./metabolic/faq.php') ?>
+    <!-- management: 투석혈관 관리 -->
+    <?php include_once('./avf/management.php') ?>
 
-    <!-- youtube: 유튜브 영상 -->
-    <?php include_once('./metabolic/youtube.php') ?>
+    <!-- faq: 자주하는 질문 TOP 4 -->
+    <?php include_once('./avf/faq.php') ?>
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
