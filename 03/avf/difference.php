@@ -20,7 +20,7 @@
                     <div id="lottie-mobile" class="mobileObject"></div>
                 </div>
 
-                <span class="message">시술(비수술)과 수술을 결합한 치료로 부위별로 복합적인 치료가 필요한 경우 동시에 시행하는 치료를 의미합니다.</span>
+                <span class="message">시술(비수술)과 수술을 결합한 방식.<br />부위별로 복합적인 치료가 필요한 경우<br />동시에 시행하는 치료방법입니다.</span>
 
                 <div class="notice">
                     <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_ico_check.png" alt="arteriopathy_01_ico_check" />
