@@ -33,7 +33,7 @@
                 <div class="addition">
                     <img src="https://cheongmac.blob.core.windows.net/medical/icon_checkCircle.png" alt="icon_checkCircle" />
                     <h1>정확한 진단만이 올바른 치료로 이어지고 재발 없는 치료의 결과로 나타납니다.</h1>
-                    <p>선전척으로 피부와 혈관이 가까이 위치하는 경우도 있어 혈관이 보인다고 하지정맥류라고 단정 지을 수 없습니다.</p>
+                    <p>선천적으로 피부와 혈관이 가까이 위치하는 경우도 있어 혈관이 보인다고 하지정맥류라고 단정 지을 수 없습니다.</p>
                 </div>
             </div>
         </div>

@@ -6,7 +6,7 @@
                     <h2>Surgery Comparison</h2>
                     <h1>치료 방법 비교</h1>
                 </div>
-                <p class="anime_maintitle">청맥은 치료법의 장,단점에 대해 전문의가 직접 설명 후 환자에게 적합한 치료방법을 시행합니다. </p>
+                <p class="anime_maintitle">청맥은 치료법의 장, 단점에 대해 전문의가 직접 설명 후 환자에게 적합한 치료방법을 시행합니다. </p>
             </div>
         </div>
         <div class="description">
