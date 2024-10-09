@@ -284,14 +284,22 @@ date_default_timezone_set('Asia/Seoul');
     // init
     $(document).ready(function() {
         // holiday check
-        var result = "";
+        let result = "";
+
+        // 오늘 날짜를 특정 포맷으로 변환
+        const today = new Date();
+        const formattedToday = today.getFullYear() + '.' + ('0' + (today.getMonth() + 1)).slice(-2) + '.' + ('0' + today.getDate()).slice(-2);
+
+        // 예외적인 휴진일 배열
+        const holidayExceptions = ["2024.10.09"];
 
         $.ajax({
-            type : "GET",
-            url : "<?=BACKEND_PAGE2?>/base/check/holiday",
-            dataType : "text",
-            success : function(data){
-                if ( data === 'true' ) {
+            type: "GET",
+            url: "<?=BACKEND_PAGE2?>/base/check/holiday",
+            dataType: "text",
+            success: function(data) {
+                // 예외적인 휴진일인지 확인
+                if (holidayExceptions.includes(formattedToday) || data === 'true') {
                     result = '휴진일';
                     $('.holiday_chk').css('color', '#F8642A');
                 } else {
