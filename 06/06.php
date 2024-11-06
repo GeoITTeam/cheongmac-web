@@ -413,7 +413,7 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td></td>
                                             <td>250,000</td>
-                                            <td>3,500,000</td>
+                                            <td>4,000,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
