@@ -22,7 +22,7 @@ $("#header").addClass("transparent");
  * **************************************** */
 $(window).load(function() {
     device_select();
-    slide1_video_open();
+    // slide1_video_open();
     slide4_episode_slide();
     slide4_episode_view();
     slide5_map_load();
@@ -224,6 +224,9 @@ function m_content_append() {
     }
 }
 
+/*
+2024.11.06 메인페이지 [영상보기] -> [원장님 진료 안내]로 변경
+
 function slide1_video_open() {
     $(".video_play_btn").click(function () {
         $(".video_obj").html('<iframe src="https://smartgeo.blob.core.windows.net/cheongmac/210607_CHEONGMAC_main1.mp4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
@@ -243,6 +246,7 @@ function slide1_video_open() {
         $('.video_content_bg').removeClass('show');
     });
 }
+*/
 
 function slide1_setCookie(cookie_name, value, days) {
     let cookie_time = new Date();
