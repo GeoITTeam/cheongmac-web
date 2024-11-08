@@ -225,7 +225,7 @@ function m_content_append() {
 }
 
 /*
-2024.11.06 메인페이지 [영상보기] -> [원장님 진료 안내]로 변경
+2024.11.06 메인페이지 [영상보기] -> [원장님 휴진안내]로 변경
 
 function slide1_video_open() {
     $(".video_play_btn").click(function () {

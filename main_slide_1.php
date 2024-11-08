@@ -48,7 +48,7 @@
                     혈관 전문 의료진과 함께
                     환자 중심의 진료를 제공합니다.</h1>
                 <div class="btn_list">
-                    <button id="doctorSchedule" class="video_play_btn">원장님 진료 안내<i class="xi-angle-right-min"></i></button>
+                    <button id="doctorSchedule" class="video_play_btn">원장님 휴진안내<i class="xi-angle-right-min"></i></button>
                     <button onclick="location.href='<?=URL_MENU_03?>/02.php'">진료분야<i class="xi-angle-right-min"></i>
                     </button>
                 </div>
@@ -115,7 +115,7 @@
     <!-- E -- 2023.06.26 메인페이지 이벤트 팝업 추가 -->
 
 
-    <!-- S -- 2024.11.06 메인페이지 원장님 진료 안내 팝업 추가 -->
+    <!-- S -- 2024.11.06 메인페이지 원장님 휴진안내 팝업 추가 -->
     <style>
         #mainPageDoctorSchedule { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; background: rgba(0, 0, 0, 0.8); z-index: 100; }
         #mainPageDoctorSchedule > div { position: relative; top: -40px; max-width: 1320px;  height: 66.6%; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
@@ -174,7 +174,7 @@
             mainDoctorScheduleButton.addEventListener('click', onDoctorSchedule);
         }
     </script>
-    <!-- E -- 2024.11.06 메인페이지 원장님 진료 안내 팝업 추가 -->
+    <!-- E -- 2024.11.06 메인페이지 원장님 휴진안내 팝업 추가 -->
 </div>
 <script>
     $(document).ready(function(){
