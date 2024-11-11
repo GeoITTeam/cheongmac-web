@@ -129,7 +129,7 @@
 #fullpage .sct1 .inner .m_slogan { display: none; }
 #fullpage .sct1 .inner { text-align: left; }
 #fullpage .sct1 .inner .btn_list { display: inline-block; }
-#fullpage .sct1 .inner .btn_list button { position: relative; font-size: 21px; font-family: inherit; font-weight: bold; border-radius: 80px; padding: 10px 24px; }
+#fullpage .sct1 .inner .btn_list button { position: relative; font-size: 23px; font-family: inherit; font-weight: bold; border-radius: 80px; padding: 10px 24px; }
 #fullpage .sct1 .inner .btn_list button:first-child { background-color: #ffffff; border: 2px solid #ffffff; color: #F8642A; margin-right: 16px; }
 #fullpage .sct1 .inner .btn_list button:last-child { background-color: transparent; border: 2px solid #ffffff; color: #ffffff;  }
 #fullpage .sct1 .inner .btn_list button i { position: relative; top: 3px; padding-left: 28px; }
@@ -724,8 +724,8 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list .desc { font-size: 12px; }
     #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list img { height: 72px; }
     #fullpage .sct1 .inner .m_slogan { padding: 0 1%; }
-    #fullpage .sct1 .inner .btn_list button { font-size: 14px; padding: 5px 12px; }
-    #fullpage .sct1 .inner .btn_list button i { top: 1px; padding-left: 12px; }
+    #fullpage .sct1 .inner .btn_list button { padding: 5px 12px; }
+    #fullpage .sct1 .inner .btn_list button i { top: 1px; padding-left: 10px; transform: scale(1.15); }
     #fullpage .sct1 .inner .main_title h1 { margin-bottom: 24px; }
 
     /* **************************************** *
