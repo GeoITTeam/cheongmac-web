@@ -117,39 +117,30 @@
 
     <!-- S -- 2024.11.06 메인페이지 원장님 휴진안내 팝업 추가 -->
     <style>
-        #mainPageDoctorSchedule { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; background: rgba(0, 0, 0, 0.8); opacity: 0; z-index: -10; }
-        #mainPageDoctorSchedule.visible { opacity: 1; z-index: 100; }
-        #mainPageDoctorSchedule .doctorScheduleSwiper { position: relative; top: 0; max-width: 50vw; width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
-        #mainPageDoctorSchedule .doctorScheduleSwiper img { border-radius: 8px; }
-        #mainPageDoctorSchedule .doctorScheduleSwiper > button { padding: 16px; font-weight: bold; font-size: 18px; border-radius: 8px; background: #FFFFFF; }
-        #mainPageDoctorSchedule .doctorScheduleSwiper > button:hover { color: #F26F3D; }
-
-        @media screen and (max-width: 1440px) {
-            #mainPageDoctorSchedule .doctorScheduleSwiper > button { padding: 14px; font-size: 16px;}
-        }
+        #mainPageDoctorSchedule { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; background: rgba(0, 0, 0, 0.8); z-index: 100; }
+        #mainPageDoctorSchedule > div { position: relative; top: -40px; max-width: 1320px; max-height: 66.6%; height: 100%; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
+        #mainPageDoctorSchedule > div > img { width: 100%; height: 100%; object-fit: contain; }
+        #mainPageDoctorSchedule > div > button { padding: 16px; font-weight: bold; font-size: 18px; background: #FFFFFF; }
+        #mainPageDoctorSchedule > div > button:hover { color: #F26F3D; }
 
         @media screen and (max-width: 1140px) {
-            #mainPageDoctorSchedule .doctorScheduleSwiper { top: 0; max-width: unset; height: auto; gap: 12px; }
+            #mainPageDoctorSchedule > div { top: 0; height: auto; }
+            #mainPageDoctorSchedule > div > button { padding: 14px; font-size: 16px;}
         }
     </style>
 
-    <div id="mainPageDoctorSchedule">
-        <div class="swiper doctorScheduleSwiper">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide"><img src="https://cheongmac.blob.core.windows.net/main/schedule_current.png" alt="schedule_current" /></div>
-                <div class="swiper-slide"><img src="https://cheongmac.blob.core.windows.net/main/schedule_next.png" alt="schedule_next" /></div>
-            </div>
-            <button onclick="offDoctorSchedule()">닫기</button>
-        </div>
-    </div>
-
     <script>
         const onDoctorSchedule = () => {
-            // 스케줄 모달 객체에 담기성
-            const scheduleModal = document.getElementById("mainPageDoctorSchedule")
-
-            // 모달 활성화
-            scheduleModal.classList.add("visible");
+            // 스케줄 모달 생성
+            const scheduleModal = document.createElement('div');
+            scheduleModal.id = 'mainPageDoctorSchedule';
+            scheduleModal.innerHTML = `
+        <div>
+            <img src="https://cheongmac.blob.core.windows.net/main/schedule.png" alt="schedule" />
+            <button id="closeScheduleButton">닫기</button>
+        </div>
+    `;
+            document.body.appendChild(scheduleModal);
 
             // 모달 배경 클릭 시 닫기 이벤트 추가
             scheduleModal.addEventListener('click', (event) => {
@@ -168,8 +159,10 @@
 
         const offDoctorSchedule = () => {
             // 모달 제거
-            const scheduleModal = document.getElementById("mainPageDoctorSchedule");
-            scheduleModal.classList.remove("visible");
+            const scheduleModal = document.querySelector('#mainPageDoctorSchedule');
+            if (scheduleModal) {
+                scheduleModal.remove();
+            }
 
             // 스크롤 방지 클래스 제거
             document.body.classList.remove("anti_scroll");
@@ -179,31 +172,6 @@
         const mainDoctorScheduleButton = document.querySelector('#doctorSchedule');
         if (mainDoctorScheduleButton) {
             mainDoctorScheduleButton.addEventListener('click', onDoctorSchedule);
-        }
-    </script>
-
-    <script>
-        window.onload = () => {
-            new Swiper(".doctorScheduleSwiper", {
-                slidesPerView: 1.05,
-                spaceBetween: 12,
-                autoplay: {
-                    delay: 5000,
-                },
-                loop: true,
-                breakpoints: {
-                    1140: {
-                        slidesPerView: 2,
-                        spaceBetween: 20,
-                        autoplay: false,
-                        loop: false,
-                    },
-                },
-            });
-
-            document.querySelector('.doctorScheduleSwiper')?.addEventListener('touchstart', (event) => {
-                event.stopPropagation();
-            });
         }
     </script>
     <!-- E -- 2024.11.06 메인페이지 원장님 휴진안내 팝업 추가 -->
