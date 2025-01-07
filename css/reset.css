@@ -129,6 +129,9 @@ blockquote:before, blockquote:after, q:before, q:after { content: ""; }
 .quick_bar_m ul a.gallery li span {
     background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_gallery.svg') no-repeat center center/cover;
 }
+.quick_bar_m ul a.talktalk li span {
+    background: url('https://cheongmac.blob.core.windows.net/common/ic_reset_quickbar_m_talktalk.svg') no-repeat center center/cover;
+}
 .quick_bar_m ul a li::before {
     content: "";
     position: absolute;
