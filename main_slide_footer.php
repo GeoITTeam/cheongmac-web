@@ -14,9 +14,10 @@ include_once('auto_footer.php');
                     </ul>
                 </div>
                 <div class="sns">
-                    <span class="instagram" onclick="sns_select(2)"></span>
-                    <span class="naver" onclick="sns_select(3)"></span>
-                    <span class="youtube" onclick="sns_select(1)"></span>
+                    <a target="_blank" href="https://talk.naver.com/W45L2X" class="talktalk"></a>
+                    <a target="_blank" href="https://www.instagram.com/yeshazi_cheongmac" class="instagram"></a>
+                    <a target="_blank" href="https://blog.naver.com/yeshazi" class="naver"></a>
+                    <a target="_blank" href="https://www.youtube.com/channel/UCGNtVzTi0VM4T_fOrXstv8w" class="youtube"></a>
                 </div>
             </div>
             <div class="item info">

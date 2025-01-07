@@ -28,10 +28,12 @@
 #footer .footer_inner .item.nav .menu li:after { content: ""; position: absolute; top: 2px; right: -25px; width: 1px; height: 18px; background-color: #D9D9D9; }
 #footer .footer_inner .item.nav .menu li:last-child:after { content: unset; }
 #footer .footer_inner .item.nav .menu li a { color: inherit; }
-#footer .footer_inner .item.nav .sns span { display: inline-block; width: 38px; height: 38px; margin-left: 20px; border-radius: 50%; cursor: pointer; }
-#footer .footer_inner .item.nav .sns span.instagram { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_instagram.svg") no-repeat center center/cover; margin-left: 0; }
-#footer .footer_inner .item.nav .sns span.naver { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_naver.svg") no-repeat center center/cover; }
-#footer .footer_inner .item.nav .sns span.youtube { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_youtube.svg") no-repeat center center/cover; }
+#footer .footer_inner .item.nav .sns { display: flex; align-items: center; gap: 20px; }
+#footer .footer_inner .item.nav .sns a { display: inline-block; width: 38px; height: 38px; border-radius: 50%; cursor: pointer; }
+#footer .footer_inner .item.nav .sns a.instagram { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_instagram.svg") no-repeat center center/cover; }
+#footer .footer_inner .item.nav .sns a.naver { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_naver.svg") no-repeat center center/cover; }
+#footer .footer_inner .item.nav .sns a.youtube { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_youtube.svg") no-repeat center center/cover; }
+#footer .footer_inner .item.nav .sns a.talktalk { background: url("https://cheongmac.blob.core.windows.net/common/ic_footer_talktalk.svg") no-repeat center center/cover; }
 #footer .footer_inner .item.info { display: flex; color: #868686; }
 #footer .footer_inner .item.info .name { margin-right: 32px; font-weight: 700; }
 #footer .footer_inner .item.info .content div { margin-bottom: 8px; }
@@ -111,18 +113,23 @@
     #footer .footer_inner .item.nav {
         flex-direction: column;
     }
-    #footer .footer_inner .item.nav .sns span.instagram {
+    #footer .footer_inner .item.nav .sns a.instagram {
         background:url('https://cheongmac.blob.core.windows.net/common/ic_footer_sns_img01_w.png') center center/cover no-repeat;
         width: 32px;
         height: 32px;
     }
-    #footer .footer_inner .item.nav .sns span.naver{
+    #footer .footer_inner .item.nav .sns a.naver{
         background:url('https://cheongmac.blob.core.windows.net/common/ic_footer_sns_img02_w.png') center center/cover no-repeat;
         width: 32px;
         height: 32px;
     }
-    #footer .footer_inner .item.nav .sns span.youtube{
+    #footer .footer_inner .item.nav .sns a.youtube{
         background:url('https://cheongmac.blob.core.windows.net/common/ic_footer_sns_img03_w.png') center center/cover no-repeat;
+        width: 32px;
+        height: 32px;
+    }
+    #footer .footer_inner .item.nav .sns a.talktalk{
+        background:url('https://cheongmac.blob.core.windows.net/common/ic_footer_sns_img04_w.png') center center/cover no-repeat;
         width: 32px;
         height: 32px;
     }
