@@ -46,6 +46,10 @@ function sns_select(e) {
         sns_url = 'https://blog.naver.com/yeshazi';
     }
 
+    if (e == 4) { // 네이버 톡톡
+      // sns_url = 'https://blog.naver.com/yeshazi';
+    }
+
     let blank_window = window.open("about:blank");
     blank_window.location.href = sns_url;
 }
