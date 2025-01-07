@@ -19,10 +19,10 @@ include_once('quick_icon.php');
 
 <div class="quick_bar_m">
     <ul>
-        <a class="about"><li><span onclick="location.href='/06/03.php'"></span></li></a>
-        <a class="doctors"><li><span onclick="doctors_modal_open('recommendation')"></span></li></a>
-        <a class="counseling"><li><span onclick="location.href='/10/09.php'"></span></li></a>
-        <a class="review"><li><span onclick="location.href='/05/06.php'"></span></li></a>
-        <a class="gallery"><li><span onclick="location.href='/gallery'"></span></li></a>
+        <a target="_blank" href="/06/03.php" class="about"><li><span></span></li></a>
+        <a onclick="doctors_modal_open('recommendation')" class="doctors"><li><span></span></li></a>
+        <a target="_blank" href="/10/09.php" class="counseling"><li><span></span></li></a>
+        <a target="_blank" href="/05/06.php" class="review"><li><span></span></li></a>
+        <a target="_blank" href="https://talk.naver.com/W45L2X" class="talktalk" ><li><span></span></li></a>
     </ul>
 </div>
