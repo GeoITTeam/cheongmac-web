@@ -21,7 +21,7 @@
                         </div>
                         <div class="row">
                             <li>#투석혈관</li>
-                            <li>#대사질환</li>
+<!--                            <li>#대사질환</li>-->
                         </div>
                     </div>
                     <div class="view_m">
@@ -30,7 +30,7 @@
                         <br>
                         <li class="mb_0">#동맥혈관</li>
                         <li class="mb_0">#투석혈관</li>
-                        <li class="mb_0">#대사질환</li>
+<!--                        <li class="mb_0">#대사질환</li>-->
                     </div>
                 </ul>
             </div>
@@ -116,6 +116,7 @@
                                 </div>
                             </div>
                         </a>
+                        <!--
                         <a href="<?= URL_MENU_03 ?>/06.php" class="treatment">
                             <div class="imgArea">
                                 <img class="view_pc" src="https://cheongmac.blob.core.windows.net/main/sct2_item_metabolicDisorders_pc.png" alt="sct2_item_metabolicDisorders_pc" />
@@ -135,6 +136,7 @@
                                 </div>
                             </div>
                         </a>
+                        -->
                     </div>
                 </div>
             </div>
