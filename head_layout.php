@@ -34,7 +34,7 @@
                             <li><a href="<?=URL_MENU_03?>/03.php"><span><?=$MENU_NAME_3_3?></span></a></li>
                             <li><a href="<?=URL_MENU_03?>/04.php"><span><?=$MENU_NAME_3_4?></span></a></li>
                             <li><a href="<?=URL_MENU_03?>/05.php"><span><?=$MENU_NAME_3_5?></span></a></li>
-                            <li><a href="<?=URL_MENU_03?>/06.php"><span><?=$MENU_NAME_3_6?></span></a></li>
+<!--                            <li><a href="--><?//=URL_MENU_03?><!--/06.php"><span>--><?//=$MENU_NAME_3_6?><!--</span></a></li>-->
                         </ul>
                     </li>
                     <li id="menu-item-4">

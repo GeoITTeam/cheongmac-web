@@ -32,12 +32,12 @@ include_once('../head.php');
                     <h2><?=$MENU_NAME_3_5?></h2>
                 </a>
             </li>
-            <li info_div="info_bg_5">
-                <a href="<?=URL_MENU_03?>/06.php">
+<!--            <li info_div="info_bg_5">-->
+<!--                <a href="--><?//=URL_MENU_03?><!--/06.php">-->
 <!--                    <p>Metabolic disease</p>-->
-                    <h2><?=$MENU_NAME_3_6?></h2>
-                </a>
-            </li>
+<!--                    <h2>--><?//=$MENU_NAME_3_6?><!--</h2>-->
+<!--                </a>-->
+<!--            </li>-->
             <br/>
             <br/>
             <br/>
