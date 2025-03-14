@@ -2,7 +2,7 @@
 include_once('../head.php');
 include_once('../page_chk.php');
 
-$careersData = array("2024", "2023", "2022", "2021", "2020", "2019", "2018", "2015", "2014", "2012", "2011", "2010");
+$careersData = array("2025", "2024", "2023", "2022", "2021", "2020", "2019", "2018", "2015", "2014", "2012", "2011", "2010");
 ?>
 <link rel="stylesheet" type="text/css" href="<?= CSS_URL ?>/sub.css"/>
 
