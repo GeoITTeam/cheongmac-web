@@ -24,19 +24,6 @@ include_once('../page_chk.php');
             <ul class="content">
                 <div class="subject">
                     <li>
-                        <div class="item theme_wh" data-cont=".item_1">
-                            <h1 class="title">나에게 맞는 의료진</h1>
-                            <p class="desc">나와 가장 잘 맞는 전문의를 찾아
-                                1:1 맞춤 진료를 받아보세요.
-                            </p>
-                            <ul class="hashtag">
-                                <li>#나의의료진</li>
-                                <li>#희망진료방식</li>
-                                <li>#환자맞춤</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <li>
                         <div class="item theme_wh" data-cont=".item_2">
                             <h1 class="title">의료진 소개</h1>
                             <p class="desc">환자의 삶을 재건하는 청맥병원의
@@ -49,33 +36,14 @@ include_once('../page_chk.php');
                             </ul>
                         </div>
                     </li>
-                    <li>
-                        <div class="item theme_bk" data-cont=".item_3">
-                            <h1 class="title">의료진 발표 이력</h1>
-                            <p class="desc">청맥병원 의료진의 연구와
-                                발표이력을 확인해 보세요.
-                            </p>
-                            <ul class="hashtag">
-                                <li>#대한혈관의과학회</li>
-                                <li>#대한정맥학회</li>
-                                <li>#하지정맥류</li>
-                            </ul>
-                            <div class="play_status">
-                                <div class="spinner"></div>
-                            </div>
+
+                    <div class="optionBox pointer">
+                        <div class="doctorMatchIcon" onclick="doctors_modal_open('recommendation')">
+                            <img src="https://cheongmac.blob.core.windows.net/page0201/doctorMatchIcon.png" alt="https://cheongmac.blob.core.windows.net/page0201/doctorMatchIcon.svg" />
                         </div>
-                    </li>
+                    </div>
                 </div>
                 <div class="introduce">
-                    <div class="introduce_item item_1" onclick="doctors_modal_open('recommendation')">
-                        <a>
-                            <div class="row">
-                                <img class="title" src="<?=ST_CONTENTS_URL?>/page_2_1_1_1.svg" />
-                                <img class="doctors" src="<?=ST_CONTENTS_URL?>/page_2_1_1_2.svg" />
-                                <p class="move_btn"><span>찾으러 가기 <i class="xi-angle-right-thin"></i></span></p>
-                            </div>
-                        </a>
-                    </div>
                     <div class="introduce_item item_2">
                         <div class="row">
                             <div class="swiper doctor_view">
@@ -225,169 +193,6 @@ include_once('../page_chk.php');
                             </div>
                         </div>
                     </div>
-                    <div class="introduce_item item_3">
-                        <div class="anti_drag"></div>
-                        <div class="swiper doctor_career_slide">
-                            <div class="swiper-wrapper">
-                                <!-- 2023 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2023_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2023</h1>
-                                        <p class="career_list">6월 대한혈관외과학회 춘계학술대회
-                                            : 하지정맥류 수술수가 청구방법
-                                            : 동정맥루 수술, 시술관련 행위별 수가 청구방법(hybrid case 중심)</p>
-                                        <p class="career_list">6월 한일 조인트 미팅
-                                            : 서혜부에서의 대복재정맥류 재발 방지를 위한 플러시 레이저 소작술</p>
-                                        <p class="career_list">6월 부산외과학회 춘계학술대회
-                                            : 하지정맥류 진단과 치료의 최신 지견
-                                            : 동정맥루의 생성과 합병증의 진단과 치료</p>
-                                        <p class="career_list">6월 충청호남제주 혈관연구회
-                                            : Clinical session : Tips from the Experts
-                                            : Optimal strategy for management of Varicose vein</p>
-                                        <p class="career_list">4월 대한정맥학회 춘계학술대회
-                                            : 정맥부전을 동반한 대복재정맥에서의 근치적 레이저 치료의 유용성 및 안정성
-                                            : 육안적 초기(C0, C1)하지정맥류 진단과 치료 요약</p>
-                                        <p class="career_list">2월 클라리베인 시술 1만례 기념 심포지엄 : 클라리베인 시술 경험과 안전성에 대하여</p>
-                                    </div>
-                                </div>
-                                <!-- 2022 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2022_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2022_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2022</h1>
-                                        <p class="career_list">11월 대한정맥학회 추계학술대회 '라이브 수술' : 하지정맥류 레이저 치료</p>
-                                        <p class="career_list">11월 대한정맥학회 추계학술대회 - 우수상 수상 : 새로운 만성정맥부전증 등급(Corona Phlebectatica)의 임상적 중요성</p>
-                                        <p class="career_list">10월 ASVS 아시아혈관외과학회(대만) : 새로운 만성정맥부전증 등급(Corona Phlebectatica)의 임상적 중요성</p>
-                                        <p class="career_list">9월 UIP 세계정맥학회 연합학술대회(튀르키예) : L.A.S.T 치료의 유용성</p>
-                                        <p class="career_list">9월 UIP 세계정맥학회 연합학술대회(튀르키예) : 베나실 부작용 사례</p>
-                                        <p class="career_list">5월 충호남혈관연구회 : 베나실 합병증</p>
-                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 - '라이브수술’ : 클라리베인 치료의 실체</p>
-                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 : 하지정맥류 베나실 수술 후 베나실 알레르기 반응</p>
-                                        <p class="career_list">4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</p>
-                                        <p class="career_list">4월 대한정맥학회 춘계학술대회 - '패널' 참여</p>
-                                    </div>
-                                </div>
-                                <!-- 2021 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2021_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2021_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2021</h1>
-                                        <p class="career_list">11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상
-                                            : 베나실 수술 후 부작용 사례</p>
-                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회 - 우수상 수상
-                                            : Laser Ablation Sclero Therapy - LAST(라스트)
-                                            New method of TOCA (ThermOchemical Ablation) for varicose vein</p>
-                                        <p class="career_list">4월 대한혈관외과학회 춘계학술대회
-                                            : 베나실 치료 후 호전되지 않는 지연성 과민반응 증례보고</p>
-                                        <p class="career_list">4월 대한정맥학회 춘계학술대회
-                                            : 하지정맥류 고위결찰술에 대한 고찰 (근본수술의 장단점)</p>
-                                    </div>
-                                </div>
-                                <!-- 2020 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2020_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2020_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2020</h1>
-                                        <p class="career_list">11월 대한정맥학회 추계학술대회
-                                            : case report of DVT after cyanoacrylate treatment</p>
-                                        <p class="career_list">10월 ASVS 아시아혈관외과학회(Korea) - LAST(라스트)
-                                            : laser assisted sclero therapy '열화학적 복재정맥폐쇄술' 발표. 은상 수상</p>
-                                    </div>
-                                </div>
-                                <!-- 2019 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2019_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2019_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2019</h1>
-                                        <p class="career_list">12월 부산외과학회 : 하지정맥류 치료의 최신지견</p>
-                                        <p class="career_list">11월 대한정맥학회 : 라이브 수술 – 베나실</p>
-                                        <p class="career_list">춘계 혈관학회 학술대회 : [Comparison Between New Using Method for
-                                            VenaSeal(Rendezvous method) and VeClose Trial]</p>
-                                        <p class="career_list">춘계 정맥학회 학술대회 :
-                                            [Comparison of 1940 nm Laser with Radial Fiber and VenaSeal
-                                            (Rendezvous method) Treatment of Incompetent Great Saphenous Vein]</p>
-                                        <p class="career_list">9월 혈관외과학회 : 연수강좌 라이브 수술
-                                            (동정맥루 - 풍선확장술 / 하지정맥류 - 베나실, 클라리베인)</p>
-                                        <p class="career_list">2019 ASVS (아시아혈관외과학회) 발표 3개, 라이브수술 1건</p>
-                                        <p class="career_list">아시아 (인도네시아 발리)</p>
-                                        <p class="career_list">5월 한일조인트미팅 (나고야)
-                                            advantages of combined method in the treatment of varicose vein</p>
-                                        <p class="career_list">4월 부산외과 학회 하지정맥류 레이저치료 최신지견</p>
-                                        <p class="career_list">2-3월 미국 아이오와병원 혈관센터 연수</p>
-                                    </div>
-                                </div>
-                                <!-- 2018 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2018_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2018_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2018</h1>
-                                        <p class="career_list">2월 호주 멜버른 세계정맥학회(UIP)
-                                            cryostripping for SSV incompetence : In special case</p>
-                                        <p class="career_list">대한혈관외과학회 춘계 학술대회 : Venaseal</p>
-                                        <p class="career_list">아시아혈관외과학회 발표 (싱가폴)</p>
-                                    </div>
-                                </div>
-                                <!-- 2017 -->
-                                <div class="swiper-slide" data-swiper-autoplay="6000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2017_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2017_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">2017</h1>
-                                        <p class="career_list">2017 ASVS(쿠알라룸푸르 아시아혈관외과학회)</p>
-                                        <p class="career_list">대한혈관외과학회 추계 학술대회 : 하지정맥류의 비열적 치료</p>
-                                        <p class="career_list">대한정맥학회 추계 학술대회 : 관통정맥류의 레이저치료</p>
-                                        <p class="career_list">대한정맥학회 춘계 학술대회 : 분지정맥류의 레이저치료</p>
-                                        <p class="career_list">부산대 혈관외과 연수강좌 : 개원가에서의 하지정맥류 치료 가이드라인</p>
-                                        <p class="career_list">국민건강보험공단 전국 지사장 학술대회 : 하지정맥류의 진단 및 치료방법</p>
-                                    </div>
-                                </div>
-                                <!-- ~ 2016 -->
-                                <div class="swiper-slide" data-swiper-autoplay="3000">
-                                    <div class="career_images">
-                                        <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2016_v.png" /></div>
-                                        <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2016_h.png" /></div>
-                                    </div>
-                                    <div class="row">
-                                        <h1 class="year">~2016</h1>
-                                        <p class="career_list">2016년 11월 저자 동일 / 제2판 하지정맥류 혈관내 소작술 (레이저 및 고주파 치료) 번역</p>
-                                        <p class="career_list">2016년 UIP(로마 세계정맥학회) : MISS with PP method</p>
-                                        <p class="career_list">2016년 대한정맥학회 춘계 학술대회 : 소복재정맥류의 미세침습수술</p>
-                                        <p class="career_list">2015년 외과학회 : 하지정맥류의 치료 최신지견</p>
-                                        <p class="career_list">2014년 제 1차 대한외과엑스포 : 하지정맥류 진단과 치료 길라잡이</p>
-                                        <p class="career_list">2013년 1월 발행 저자 Masayuki Hirokawa / 하지정맥류 진단.치료 그것이 알고싶다. 책 번역</p>
-                                        <p class="career_list">2012년 외과학회 : 하지정맥류 수술적 치료 1,600건 중례보고</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="additional_bar">
-                            <div class="count_box"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_prev.svg" class="prev_btn" onclick="slide_move('prev')"><span class="count_now anime">1</span><span class="count_all"> / 8</span><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_next.svg" class="next_btn" onclick="slide_move('next')"></div>
-                            <div class="more_btn" onclick="doctors_modal_open('career')">
-                                이력 전체보기 <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_career_btn_more.svg">
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </ul>
         </div>
@@ -400,77 +205,6 @@ include_once('../page_chk.php');
 </div>
 <!-- m_layout -->
 <div class="m_layout">
-    <div class="outer intro">
-        <div class="bg">
-            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_0.png" class="intro_bg active_0 active">
-            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_3.png" class="intro_bg active_1">
-            <img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_intro_bg_2.png" class="intro_bg active_2">
-        </div>
-        <div class="inner">
-            <div class="content">
-                <div class="explain_box">
-                    <div class="explain active_0 active" onclick="doctors_modal_open('recommendation')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_explain_1.svg"></div>
-                    <div class="explain active_1">
-                        <p>"<b>환자의 아픔</b>뿐 아니라,
-                            <b>행복한 삶</b>까지 생각합니다."</p>
-                    </div>
-                    <div class="explain active_2">
-                        <p>"세상이 궁금해하는
-                            청맥병원이 하는 <b>값진 일</b>"</p>
-                    </div>
-                </div>
-                <div class="menus">
-                    <div class="active_bg"></div>
-                    <div class="swiper-container menus_slide">
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide" onclick="doctors_modal_open('recommendation')">
-                                <div class="title">
-                                    <h2>Finding head doctor</h2>
-                                    <h1>나에게 맞는 의료진 찾기</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                            <div class="swiper-slide" onclick="m_menu_move('doctors');">
-                                <div class="title">
-                                    <h2>medical team</h2>
-                                    <h1>의료진 소개</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                            <div class="swiper-slide" onclick="m_menu_move('career');">
-                                <div class="title">
-                                    <h2>presentation of a thesis</h2>
-                                    <h1>의료진 발표 이력</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                            <div class="swiper-slide" onclick="doctors_modal_open('recommendation')">
-                                <div class="title">
-                                    <h2>Finding head doctor</h2>
-                                    <h1>나에게 맞는 의료진 찾기</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                            <div class="swiper-slide" onclick="m_menu_move('doctors');">
-                                <div class="title">
-                                    <h2>medical team</h2>
-                                    <h1>의료진 소개</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                            <div class="swiper-slide" onclick="m_menu_move('career');">
-                                <div class="title">
-                                    <h2>presentation of a thesis</h2>
-                                    <h1>의료진 발표 이력</h1>
-                                </div>
-                                <div class="icon"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
     <div class="outer doctors">
         <div class="inner">
             <div class="content">
@@ -528,69 +262,13 @@ include_once('../page_chk.php');
                         <div class="swiper-scrollbar"></div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-    <div class="outer career">
-        <div class="inner">
-            <div class="content">
-                <div class="title">
-                    <h3>presentation of a thesis</h3>
-                    <h1>의료진 발표이력</h1>
-                </div>
-                <div class="doctorsCareers_m">
-                    <img src="https://cheongmac.blob.core.windows.net/page0201/doctorsCareers_m.svg" alt="doctorsCareers_m" />
-                </div>
-                <!--
-                <div class="career_box">
-                    <div class="img_area"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_m_career_main.png"></div>
-                    <div class="introduction">
-                        <div class="desc">
-                            <div class="title">
-                                <h1>최근 학회 발표</h1>
-                                <p>2021. 04. 부산외과학회 학술대회
-                                    - 전진원 원장님</p>
-                            </div>
-                            <div class="icon"></div>
-                        </div>
-                        <div class="hashtag">
-                            <span>#2021</span>
-                            <span>#부산외과학회</span>
-                            <span>#하지정맥류</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="more_btn" onclick="doctors_modal_open('career')">발표이력 전체보기 <i class="xi-plus-circle-o"></i></div>
-                    <div class="title">
-                        <h1>2023<span>(최근 발표 이력)</span></h1>
-                    </div>
-                    <div class="career_list">
-                        <p><b>4월 대한혈관외과학회 춘계학술대회 '라이브수술'</b>
-                            : 클라리베인 치료의 실체</p>
-                        <p><b>4월 대한혈관외과학회 춘계학술대회</b>
-                            : 하지정맥류 베나실 수술 후 베나실 알레르기 반응</p>
-                        <p><b>4월 대한정맥학회 춘계학술대회 : LAST 치료의 유용성</b></p>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="title">
-                        <h1>2021<span>(주요 발표 이력)</span></h1>
-                    </div>
-                    <div class="career_list">
-                        <p><b>11월 41회 대한정맥학회 추계 학술대회 - 우수상 수상</b>
-                            : 베나실 수술 후 부작용 사례</p>
-                        <p><b>4월 대한혈관외과학회 춘계학술대회 - 우수상 수상</b>
-                            : Laser Ablation Sclero Therapy - LAST(라스트)
-                            New method of TOCA (ThermOchemical Ablation)
-                            for varicose vein</p>
-                        <p><b>4월 대한혈관외과학회 춘계학술대회</b>
-                            : 베나실 치료 후 호전되지 않는 지연성 과민반응 증례보고</p>
-                        <p><b>4월 대한정맥학회 춘계학술대회</b>
-                            : 하지정맥류 고위결찰술에 대한 고찰 (근본수술의 장단점)</p>
-                    </div>
-                </div>
-                -->
+
+                <button class="mobileDoctorMatchButton" onclick="doctors_modal_open('recommendation')">
+                    <p>
+                        <span>나에게 맞는 의료진 찾기</span>
+                        <span>></span>
+                    </p>
+                </button>
             </div>
         </div>
     </div>

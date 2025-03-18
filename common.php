@@ -8,6 +8,7 @@ $MENU_NAME_1_4 = "청맥 연혁";
 
 $MENU_NAME_2_1 = "청맥의료진";
 $MENU_NAME_2_2 = "의료진소개";
+$MENU_NAME_2_3 = "발표 이력";
 
 $MENU_NAME_3_1 = "진료 분야";
 $MENU_NAME_3_2 = "하지정맥류";
