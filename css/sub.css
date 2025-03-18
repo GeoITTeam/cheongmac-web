@@ -137,15 +137,15 @@
 .pc_layout { display: block; }
 .pc_layout .doctors_wrap { width: 100%; height: 100vh; letter-spacing: -0.05em; }
 .pc_layout .doctors_wrap img { -webkit-user-drag: none; }
-.pc_layout .doctors_wrap .content_bg { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+.pc_layout .doctors_wrap .content_bg { position: fixed; top: 0; right: 0; bottom: 0; left: 0; }
 .pc_layout .doctors_wrap .content_bg .bg_item { position: absolute; top: 0; right: 0; bottom: 0; left: 0; opacity: 0; transition: .3s; }
 .pc_layout .doctors_wrap .content_bg .bg_item.item_1 { background-color: #ffffff; }
 /*.pc_layout .doctors_wrap .content_bg .bg_item.item_2 { background-color: #F7F7F7; }*/
 .pc_layout .doctors_wrap .content_bg .bg_item.item_3 { background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_bg.png") no-repeat center center/cover; }
 .pc_layout .doctors_wrap .content_bg .bg_item.view { opacity: 1; }
-.pc_layout .doctors_wrap .doctors_container { position: absolute; max-width: 1600px; width: 100%; max-height: 75%; padding: 0 100px; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; }
-.pc_layout .doctors_wrap .doctors_container .content { position: relative; z-index: 1; display: flex; }
-.pc_layout .doctors_wrap .doctors_container .content .subject { margin-right: 40px; color: #363636; }
+.pc_layout .doctors_wrap .doctors_container { position: absolute; max-width: 1600px; width: 100%; max-height: 54vh; height: 100%; padding: 0 100px; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; }
+.pc_layout .doctors_wrap .doctors_container .content { position: relative; height: 100%; z-index: 1; display: flex; }
+.pc_layout .doctors_wrap .doctors_container .content .subject { margin-right: 40px; max-width: 460px; display: flex; flex-direction: column; justify-content: space-between; gap: 80px; color: #363636; }
 .pc_layout .doctors_wrap .doctors_container .content .subject li { position: relative; cursor: pointer; }
 .pc_layout .doctors_wrap .doctors_container .content .subject li div.item { position: relative; display: inline-block; padding: 1vw 20px 2.5vw 38px; opacity: .3; transition: .3s; }
 .pc_layout .doctors_wrap .doctors_container .content .subject li div.item:before { content: ""; position: absolute; top: 0; left: 1px; bottom: 0; width: 2px; background: rgba(185, 185, 185, .5); }
@@ -158,6 +158,15 @@
 .pc_layout .doctors_wrap .doctors_container .content .subject li:nth-child(3) div.current .play_status .spinner { width: 64px; height: 64px; background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_career_btn_progressbar.svg") no-repeat center center/cover; animation: spin 2s linear infinite; }
 .pc_layout .doctors_wrap .doctors_container .content .subject li:nth-child(3) div.current .play_status.stop { background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_career_btn_pause.svg") no-repeat center center/cover; }
 .pc_layout .doctors_wrap .doctors_container .content .subject li:nth-child(3) div.current .play_status.stop .spinner { animation-play-state: paused; }
+
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox { position: relative; height: 100%; display: flex; flex-direction: column; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox.pointer { cursor: pointer; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .doctorMatchIcon { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .doctorMatchIcon img { width: 100%; height: 100%; object-position: bottom; object-fit: contain; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .singleButton { flex: 1; display: flex; align-items: end; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .singleButton button { width: 100%; padding: 16px 20px; padding: 16px 20px; border-radius: 8px; background: linear-gradient(to bottom, #F57F25, #F47128); font-size: 16px; color: #FFFFFF; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .singleButton button p { position: relative; animation: move_motion 0.5s infinite alternate; }
+
 .pc_layout .doctors_wrap .doctors_container .content .subject .desc { margin-bottom: 24px; font-size: 20px; line-height: 1.7; white-space: pre-line; }
 .pc_layout .doctors_wrap .doctors_container .content .subject .hashtag { font-size: 17px; }
 .pc_layout .doctors_wrap .doctors_container .content .subject .hashtag li { display: inline-block; padding: 8px 12px; border: 1px solid #363636; margin-right: 2px; border-radius: 50px; }
@@ -169,6 +178,15 @@
 .pc_layout .doctors_wrap.bk .doctors_container .content .subject .title { color: #ffffff; }
 .pc_layout .doctors_wrap.bk .doctors_container .content .subject .hashtag li { border: 1px solid #ffffff; }
 .pc_layout .doctors_wrap.bk .doctors_container .content .introduce { color: #ffffff; }
+
+@keyframes scrollDownCircle { 0% { transform: translateY(-12px); } 100% { transform: translateY(12px); } }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { overflow-y: scroll; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .doctorLectures { display: flex; flex-direction: column; gap: 12px; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .doctorLectures li { padding-top: 100px; padding-bottom: 100px; position: relative; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .scrollDownWrapper { position: absolute; right: 0; top: 0; display: flex; align-items: center; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .scrollDownWrapper .scrollDownBox { width: 28px; height: 56px; background: transparent; border: 2px solid #FFFFFF; border-radius: 60px; position: relative; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .scrollDownWrapper .scrollDownBox .scrollDownCircle { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #FFFFFF; inset: 0; margin: auto; animation: scrollDownCircle 1.5s ease-in-out infinite alternate; }
+
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_1 { align-items: center; cursor: pointer; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_1 .row { align-items: center; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_1 .row .title { width: 70%; margin-top: -8px; margin-bottom: 52px; }
@@ -177,7 +195,7 @@
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_1 .row .move_btn span { position: relative; animation: move_motion 0.5s infinite alternate; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_1 .row .move_btn span i { position: relative; top: 2px; margin-left: 12px; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row { width: 100%; height: 100%; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .line { display: flex; height: 30%; margin-bottom: 20px; justify-content: center; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .line { flex: 1; display: flex; margin-bottom: 20px; justify-content: center; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .line:last-child { margin-bottom: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .line .doctor_item { position: relative; display: flex; align-items: flex-end; margin-right: 20px; width: 260px; border-radius: 10px; cursor: pointer; transition: background .3s ease-in-out; overflow: hidden; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .line .doctor_item:last-child { margin-right: 0; }
@@ -220,16 +238,14 @@
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p { font-size: 17px; color: #212121; margin: 8px 0 2px 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p strong { font-size: 19px; font-weight: bold; letter-spacing: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail span { font-size: 14px; color: #505050; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { flex-direction: column; align-items: flex-end; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .anti_drag { width: 100%; height: 96%; position: absolute; right: 0; top: 0; z-index: 10; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .swiper { overflow: visible; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images div { position: absolute; transition: height .8s; height: 0; overflow: hidden; opacity: 0; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .vertical_img { bottom: 48%; left: 32px; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .horizontal_img { bottom: 20px; right: 20px; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row { position: relative; width: 100%; height: 100%; justify-content: center; padding-left: 120px; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .year { font-size: 72px; line-height: 1; margin-bottom: 20px; opacity: 0; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list { position: relative; white-space: pre-line; font-size: 20px; font-weight: 100; line-height: 1.1; letter-spacing: 1px; margin-bottom: 12px; padding-left: 20px; opacity: 0; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images div { position: absolute; opacity: 0.65; filter: brightness(0.5); }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .vertical_img { left: 0; top: -2%; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .horizontal_img { right: 0; bottom: -3%; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row { position: relative; width: 100%; padding-left: 120px; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .year { font-size: 72px; line-height: 1; margin-bottom: 20px; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list { position: relative; white-space: pre-line; font-size: 20px; font-weight: 100; line-height: 1.1; letter-spacing: 1px; margin-bottom: 12px; padding-left: 20px; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list:before { content: ''; position: absolute; top: 9px; left: 2px; width: 4px; height: 4px; border-radius: 4px; background-color: #ffffff; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list:last-child { margin-bottom: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .career_list.lineHeightException { line-height: 1.35; }
@@ -485,6 +501,15 @@
 }
 
 @media screen and (max-width: 2000px) {
+
+    /* **************************************** *
+    * 02) 청맥의료진 (루트)
+    * **************************************** */
+
+    /* ROOT (PC) */
+    .pc_layout .doctors_wrap .doctors_container { max-height: 66.6vh; }
+
+
     /* **************************************** *
      * 03) 진료분야 (루트)
      * **************************************** */
@@ -567,7 +592,7 @@
      * **************************************** */
 
     /* ROOT (PC) */
-    .pc_layout .doctors_wrap .doctors_container { top: 54%; }
+    .pc_layout .doctors_wrap .doctors_container { top: 54%; padding: 0 180px; max-height: 70vh; }
     .pc_layout .doctors_wrap .doctors_container .content .subject li:nth-child(3) div.current .play_status { width: 52px; height: 52px; }
     .pc_layout .doctors_wrap .doctors_container .content .subject li:nth-child(3) div.current .play_status .spinner { width: 52px; height: 52px; }
     .pc_layout .doctors_wrap .doctors_container .content .subject .title { font-size: 28px; padding-bottom: 84px; margin-bottom: -68px; }
@@ -795,7 +820,7 @@
     /* ROOT (M) */
     .pc_layout { display: none; }
     .m_layout { display: block; letter-spacing: -0.02em; }
-    .m_layout .outer { position: relative; width: 100%; }
+    .m_layout .outer { margin-top: 84px; position: relative; width: 100%; }
     .m_layout .outer .inner { padding: 24px 24px; width: 100%; overflow: hidden; }
     .m_layout .outer .inner .content { width: 100%; display: flex; flex-direction: column; }
     .m_layout .outer .inner .content .title { position: relative; }
@@ -827,7 +852,7 @@
     .m_layout .outer.intro .inner .content .menus .swiper-slide-active .title h1, .m_layout .outer.intro .inner .content .menus .swiper-slide-active .title h2 { color: #ffffff; }
     .m_layout .outer.intro .inner .content .menus .swiper-slide-active .icon { background: url("https://cheongmac.blob.core.windows.net/contents/page_2_1_3_m_detail_btn_w.svg") no-repeat center center/cover; }
     .m_layout .outer.intro .inner .content .menus .swiper-slide-next { border-bottom: 1px solid rgba(0, 0, 0, .15); }
-    .m_layout .outer.doctors { margin-top: -60px; padding-top: 20px; background-color: #ffffff; }
+    .m_layout .outer.doctors { margin-top: 60px; padding-top: 20px; background-color: #ffffff; }
     .m_layout .outer.doctors .inner .doctors_box .for_u { position: absolute; top: 12px; left: 12px; padding: 2px 10px; background: linear-gradient(to bottom, #FF9D4E 0%, #FF7B10 100%); color: #ffffff; border-radius: 20px; font-size: 10px; display: none; }
     .m_layout .outer.doctors .inner .doctors_box .for_u img { width: 13px; margin-right: 4px; }
     .m_layout .outer.doctors .inner .doctors_box.intro { position: relative; width: 100%; border-radius: 10px; overflow: hidden; }
@@ -853,7 +878,7 @@
     .m_layout .outer.doctors .inner .doctors_box.detail .career .detail .desc { flex-grow: 1; }
     .m_layout .outer.doctors .inner .doctors_box.detail .career .detail .desc p { position: relative; padding-left: 12px; font-size: 16px; font-weight: normal; color: #888888; margin-bottom: 4px; }
     .m_layout .outer.doctors .inner .doctors_box.detail .career .detail .desc p:before { content: ''; position: absolute; left: 2px; top: 8px; width: 3px; height: 3px; border-radius: 3px; background-color: #888888; }
-    .m_layout .outer.doctors .inner .another { margin-bottom: 80px; }
+    .m_layout .outer.doctors .inner .another { margin-bottom: 52px; }
     .m_layout .outer.doctors .inner .another .swiper-container { overflow: visible; }
     .m_layout .outer.doctors .inner .another .swiper-slide { width: 130px; height: 130px; }
     .m_layout .outer.doctors .inner .another .swiper-scrollbar { bottom: -20px; height: 2px; background: #E2E2E2; z-index: 1; }
@@ -862,6 +887,8 @@
     .m_layout .outer.doctors .inner .another .doctors_list .flexible_img img { width: 100%; height: 100%; object-fit: cover; }
     .m_layout .outer.doctors .inner .another .doctors_list .flexible_img .name { position: absolute; padding: 4px 12px 2px; bottom: 0; left: 0; width: 100%; background-color: #5d5d5d; font-size: 11px; color: #ffffff; }
     .m_layout .outer.doctors .inner .another .doctors_list .flexible_img .name b { font-size: 14px; }
+    .m_layout .outer.doctors .inner .mobileDoctorMatchButton { margin-bottom: 120px; padding: 16px 20px; border-radius: 8px; background: linear-gradient(to bottom, #F57F25, #F47128); font-size: 16px; color: #FFFFFF; }
+    .m_layout .outer.doctors .inner .mobileDoctorMatchButton p { position: relative; display: flex; justify-content: center; align-items: center; gap: 12px; animation: move_motion 0.5s infinite alternate; }
     .m_layout .outer.career .inner .career_box { border-radius: 10px; overflow: hidden; margin-bottom: 52px; }
     .m_layout .outer.career .inner .career_box .img_area img { width: 100%; max-height: 180px; object-fit: cover; }
     .m_layout .outer.career .inner .career_box .introduction { position: relative; padding: 18px 20px; margin-top: -40px; background-color: #f5f5f5; }
@@ -882,7 +909,7 @@
     .m_layout .outer.career .inner .row .career_list p:last-child { margin-bottom: 0; }
     .m_layout .outer.career .inner .row .career_list p b { font-weight: bold; color: #212121; }
     .m_layout .outer.career .inner .row .career_list p:before { content: ''; position: absolute; top: 9px; left: 2px; width: 2px; height: 2px; border-radius: 2px; background-color: #5C5C5C; }
-    .m_layout .outer.career .doctorsCareers_m { margin-bottom: 80px; }
+    .m_layout .outer.career .doctorsCareers_m { margin-bottom: 120px; }
     .m_layout .outer.career .doctorsCareers_m img { width: 100%; }
 
     /* **************************************** *
