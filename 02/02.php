@@ -30,9 +30,12 @@ include_once('../page_chk.php');
                                 발표이력을 확인해 보세요.
                             </p>
                             <ul class="hashtag">
-                                <li>#대한혈관의과학회</li>
-                                <li>#대한정맥학회</li>
                                 <li>#하지정맥류</li>
+                                <li>#L.A.S.T치료법</li>
+                                <li>#골반울혈증후군</li>
+                                <li>#투석혈관</li>
+                                <li>#이산화탄소조영술</li>
+                                <li>#하이브리드치료</li>
                             </ul>
                         </div>
                     </li>

@@ -168,8 +168,8 @@
 .pc_layout .doctors_wrap .doctors_container .content .subject .optionBox .singleButton button p { position: relative; animation: move_motion 0.5s infinite alternate; }
 
 .pc_layout .doctors_wrap .doctors_container .content .subject .desc { margin-bottom: 24px; font-size: 20px; line-height: 1.7; white-space: pre-line; }
-.pc_layout .doctors_wrap .doctors_container .content .subject .hashtag { font-size: 17px; }
-.pc_layout .doctors_wrap .doctors_container .content .subject .hashtag li { display: inline-block; padding: 8px 12px; border: 1px solid #363636; margin-right: 2px; border-radius: 50px; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .hashtag { display: flex; flex-wrap: wrap; column-gap: 4px; row-gap: 6px; font-size: 17px; }
+.pc_layout .doctors_wrap .doctors_container .content .subject .hashtag li { display: inline-block; padding: 8px 12px; border: 1px solid #363636; border-radius: 50px; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce { position: relative; flex-grow: 1; color: #000000; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item { position: absolute; width: 100%; height: 100%; display: flex; justify-content: flex-end; opacity: 0; transition: .3s; user-select: none; overflow: hidden; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.view { opacity: 1; user-select: unset; z-index: 1; }
@@ -180,7 +180,6 @@
 .pc_layout .doctors_wrap.bk .doctors_container .content .introduce { color: #ffffff; }
 
 @keyframes scrollDownCircle { 0% { transform: translateY(-12px); } 100% { transform: translateY(12px); } }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { overflow-y: scroll; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .doctorLectures { display: flex; flex-direction: column; gap: 12px; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .doctorLectures li { padding-top: 100px; padding-bottom: 100px; position: relative; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item .scrollDownWrapper { position: absolute; right: 0; top: 0; display: flex; align-items: center; }
@@ -238,7 +237,8 @@
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p { font-size: 17px; color: #212121; margin: 8px 0 2px 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p strong { font-size: 19px; font-weight: bold; letter-spacing: 0; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail span { font-size: 14px; color: #505050; }
-.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 { overflow-y: scroll; }
+.pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3::-webkit-scrollbar { display: none; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images div { position: absolute; opacity: 0.65; filter: brightness(0.5); }
 .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .vertical_img { left: 0; top: -2%; }
