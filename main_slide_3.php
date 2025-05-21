@@ -1,3 +1,13 @@
+<?php
+$startDate = new DateTime('2010-04-05');
+$today = new DateTime();
+
+$interval = $startDate->diff($today);
+$yearsPassed = $interval->y; // 여기에 +1 하지 말 것!
+
+$hashtagYearText = ($yearsPassed) . '년째';
+?>
+
 <div class="slide sct3" data-anchor="얼마나">
     <div id="slide3_content_bg"></div>
     <div class="outer">
@@ -15,7 +25,7 @@
                     <li>#지내고보니</li>
                     <br>
                     <li class="mb_0">#어느새</li>
-                    <li class="mb_0">#14년째</li>
+                    <li class="mb_0">#<?= $hashtagYearText ?></li>
                 </div>
 
                 <div class="view_m">
@@ -23,7 +33,7 @@
                     <li>#하루하루</li>
                     <br>
                     <li class="mb_0">#지내고보니</li>
-                    <li class="mb_0">#어느새14년째</li>
+                    <li class="mb_0">#어느새<?= $hashtagYearText ?></li>
                 </div>
             </ul>
         </div>
