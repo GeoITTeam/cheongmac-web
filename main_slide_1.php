@@ -68,7 +68,7 @@
         const eventPopups = {
             0: {
                 name: "mainPageEventPopup_1",
-                link: "/05/02.php?open=218&cate=1"
+                link: "/05/02.php?open=183&cate=1"
             },
             1: {
                 name: "mainPageEventPopup_2",
