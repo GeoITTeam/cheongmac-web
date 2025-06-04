@@ -61,6 +61,21 @@ include_once('../page_chk.php');
                         </div>
 
                         <ul class="doctorLectures">
+                            <!-- DESKTOP: 2025 -->
+                            <li>
+                                <div class="career_images">
+                                    <div class="vertical_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2025_v.png" /></div>
+                                    <div class="horizontal_img"><img src="<?=ST_CONTENTS_URL?>/page_2_1_3_2025_h.png" /></div>
+                                </div>
+                                <div class="row">
+                                    <h1 class="year">2025</h1>
+                                    <p class="career_list">5월 대한외과학회 춘계학술대회 발표
+                                        : 작지만 까다로운 하지정맥류, 스마트한 천자 기술!</p>
+                                    <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
+                                        : 정맥류 케이스별 맞춤형 레이저 치료 방법
+                                        : 정맥 전용 스텐트를 이용한 만성 폐색된 장골정맥 스텐트의 재개통</p>
+                                </div>
+                            </li>
                             <!-- DESKTOP: 2024 -->
                             <li>
                                 <div class="career_images">
