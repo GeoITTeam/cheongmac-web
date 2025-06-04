@@ -612,7 +612,7 @@
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p { font-size: 15px; margin: 8px 0 0 0; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail p strong { font-size: 17px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .bottom .bottom_thumbnail span { font-size: 14px; }
-    .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images img { width: 80%; height: 80%; }
+    .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images img { width: 80%; object-fit: cover; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .vertical_img { bottom: 42%; left: 28px; width: 240px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .horizontal_img { bottom: -40px; right: -78px; width: 400px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .year { font-size: 65px; }
@@ -662,7 +662,7 @@
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .top .career { font-size: 16px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .top .career .name .main h1 strong { font-size: 28px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_2 .row .detail_layout .top .career .detail p { margin-bottom: 6px; }
-    .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images img { width: 70%; height: 70%; }
+    .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images img { width: 70%; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .vertical_img { bottom: 32%; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .career_images .horizontal_img { bottom: -80px; right: -116px; }
     .pc_layout .doctors_wrap .doctors_container .content .introduce .introduce_item.item_3 .row .year { font-size: 56px; }
