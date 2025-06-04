@@ -69,7 +69,7 @@ include_once('../page_chk.php');
                                 </div>
                                 <div class="row">
                                     <h1 class="year">2025</h1>
-                                    <p class="career_list">5월 대한외과학회 춘계학술대회 발표
+                                    <p class="career_list">5월 대한외과학회 춘계학술대회 외과술기연구회 발표
                                         : 작지만 까다로운 하지정맥류, 스마트한 천자 기술!</p>
                                     <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
                                         : 정맥류 케이스별 맞춤형 레이저 치료 방법
