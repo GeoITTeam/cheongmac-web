@@ -4,7 +4,7 @@
     .gb_alert_container .gb_alert_subject { display: flex; justify-content: space-between; align-items: center; padding: 20px; background: linear-gradient(to right, #E17C4D 0%, #F2AC75 100%); border-radius: 12px 0 0 0; font-size: 20px; font-weight: bold; color: #ffffff; }
     .gb_alert_container .gb_alert_subject i { cursor: pointer; }
     .gb_alert_container .gb_alert_content { padding: 24px 80px 16px; white-space: pre-line; text-align: center; font-size: 19px; line-height: 1.7; color: #000000; }
-    .gb_alert_container .gb_alert_btn_list { display: flex; padding: 0 80px 22px; justify-content: space-evenly; }
+    .gb_alert_container .gb_alert_btn_list { display: flex; justify-content: center; padding: 0 20px 20px; }
     .gb_alert_container .gb_alert_btn_list button { padding: 10px 60px; border-radius: 8px; font-size: 19px; }
     .gb_alert_container .gb_alert_btn_list button:first-child { margin-right: 12px; background: linear-gradient(to right, #E17C4D 0%, #F2AC75 100%); color: #ffffff; }
     .gb_alert_container .gb_alert_btn_list button:last-child { background: linear-gradient(to right, #efefef 0%, #ececec 100%); color: #414144; }
@@ -13,7 +13,7 @@
         .gb_alert_container { width: 90%; }
         .gb_alert_container .gb_alert_subject { font-size: 18px; }
         .gb_alert_container .gb_alert_content { font-size: 17px; }
-        .gb_alert_container .gb_alert_btn_list button { padding: 8px 60px; font-size: 17px; }
+        .gb_alert_container .gb_alert_btn_list button { font-size: 17px; }
     }
 </style>
 <div class="gb_alert_wrap">
