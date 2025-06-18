@@ -49,8 +49,8 @@
                     환자 중심의 진료를 제공합니다.</h1>
                 <div class="btn_list">
                     <button id="doctorSchedule" class="video_play_btn">원장님 휴진안내<i class="xi-angle-right-min"></i></button>
-                    <button onclick="location.href='<?=URL_MENU_03?>/02.php'">진료분야<i class="xi-angle-right-min"></i>
-                    </button>
+                    <button onclick="location.href='<?=URL_MENU_03?>/02.php'">진료분야<i class="xi-angle-right-min"></i></button>
+                    <button id="sameDaySchedule">당일 진료 안내<i class="xi-angle-right-min"></i></button>
                 </div>
             </div>
         </div>
@@ -261,4 +261,68 @@
                 console.log(err);
             });
     });
+</script>
+
+
+<style>
+    #mainPageSameDaySchedule {
+        position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+        display: flex; justify-content: center; align-items: center;
+        background: rgba(0, 0, 0, 0.8); z-index: 100;
+    }
+    #mainPageSameDaySchedule > div {
+        position: relative; top: -40px; max-width: 1320px; padding: 20px;
+        display: flex; flex-direction: column; gap: 20px;
+    }
+    #mainPageSameDaySchedule > div > img {
+        width: 100%; height: 100%; object-fit: contain;
+    }
+    #mainPageSameDaySchedule > div > button {
+        padding: 16px; font-weight: bold; font-size: 18px; background: #FFFFFF;
+    }
+    #mainPageSameDaySchedule > div > button:hover {
+        color: #F26F3D;
+    }
+
+    @media screen and (max-width: 1140px) {
+        #mainPageSameDaySchedule > div { top: 0; height: auto; }
+        #mainPageSameDaySchedule > div > button { padding: 14px; font-size: 16px; }
+    }
+</style>
+<script>
+    const onSameDaySchedule = () => {
+        const modal = document.createElement('div');
+        modal.id = 'mainPageSameDaySchedule';
+        modal.innerHTML = `
+            <div>
+                <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup_2.png" alt="mainPageEventPopup_2" />
+                <button id="closeSameDayButton">닫기</button>
+            </div>
+        `;
+        document.body.appendChild(modal);
+        document.body.classList.add("anti_scroll");
+
+        // 바깥 영역 클릭 시 모달 닫기
+        modal.addEventListener('click', (event) => {
+            if (event.target.id === 'mainPageSameDaySchedule') {
+                offSameDaySchedule();
+            }
+        });
+
+        // 닫기 버튼 클릭 시
+        const closeBtn = document.querySelector('#closeSameDayButton');
+        closeBtn.addEventListener('click', offSameDaySchedule);
+    };
+
+    const offSameDaySchedule = () => {
+        const modal = document.querySelector('#mainPageSameDaySchedule');
+        if (modal) modal.remove();
+        document.body.classList.remove("anti_scroll");
+    };
+
+    // 버튼 이벤트 바인딩
+    const sameDayBtn = document.querySelector('#sameDaySchedule');
+    if (sameDayBtn) {
+        sameDayBtn.addEventListener('click', onSameDaySchedule);
+    }
 </script>

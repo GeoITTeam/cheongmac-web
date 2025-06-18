@@ -94,6 +94,10 @@
 #fullpage strong { font-weight: bold; }
 #fullpage .swiper-pointer-events { position: relative; overflow: hidden; }
 
+
+#fullpage .sct1 .desktopVisibleObject { display: flex; }
+#fullpage .sct1 .mobileVisibleObject { display: none; }
+
 /* **************************************** *
  * 04) SLIDE 1 (청맥은)
  * **************************************** */
@@ -128,11 +132,12 @@
 #fullpage .sct1.active .inner .pc_slogan span { display: inline-block; opacity: 0; }
 #fullpage .sct1 .inner .m_slogan { display: none; }
 #fullpage .sct1 .inner { text-align: left; }
-#fullpage .sct1 .inner .btn_list { display: inline-block; }
-#fullpage .sct1 .inner .btn_list button { position: relative; font-size: 23px; font-family: inherit; font-weight: bold; border-radius: 80px; padding: 10px 24px; }
+#fullpage .sct1 .inner .btn_list { display: flex; align-items: center; gap: 12px; }
+#fullpage .sct1 .inner .btn_list button { position: relative; font-size: 23px; font-family: inherit; font-weight: bold; border-radius: 80px; padding: 0 24px; height: 54px; display: flex; justify-content: space-between; align-items: center; }
 #fullpage .sct1 .inner .btn_list button:first-child { background-color: #ffffff; border: 2px solid #ffffff; color: #F8642A; margin-right: 16px; }
-#fullpage .sct1 .inner .btn_list button:last-child { background-color: transparent; border: 2px solid #ffffff; color: #ffffff;  }
-#fullpage .sct1 .inner .btn_list button i { position: relative; top: 3px; padding-left: 28px; }
+#fullpage .sct1 .inner .btn_list button:nth-of-type(2) { background-color: transparent; border: 2px solid #ffffff; color: #ffffff;  }
+#fullpage .sct1 .inner .btn_list button:last-child { display: none; background-color: transparent; border: 2px solid #ffffff; color: #ffffff;  }
+#fullpage .sct1 .inner .btn_list button i { position: relative; padding-left: 28px; }
 #fullpage .sct1 .inner .btn_list button:hover { background: rgba(0, 0, 0, .4); border: 2px solid transparent; color: #ffffff; }
 #fullpage .sct1 .inner .main_title { text-align: left; }
 #fullpage .sct1 .inner .main_title h1 { white-space: pre-line; font-size: 60px; line-height: 1.25; letter-spacing: -0.02em; font-family: 'Noto Sans KR', sans-serif; color: #ffffff; margin-bottom: 80px; }
@@ -225,11 +230,20 @@
     #fullpage .sct1 #mainPageEventPopup a { width: 172px; }
 }
 @media screen and (max-width: 1140px) {
+    #fullpage .sct1 .desktopVisibleObject { display: none; }
+    #fullpage .sct1 .mobileVisibleObject { display: flex; }
+
     /* type 1. 크기 조절 */
-    #fullpage .sct1 #mainPageEventPopup { right: 12px; bottom: 132px; gap: 12px; }
-    #fullpage .sct1 #mainPageEventPopup a { width: 120px; }
+    #fullpage .sct1 #mainPageEventPopup { right: 12px; bottom: 132px; justify-content: flex-end; gap: 12px; }
+    #fullpage .sct1 #mainPageEventPopup a { width: 134px; }
+    #fullpage .sct1 #mainPageEventPopup a:last-child { display: none; }
     #fullpage .sct1 #mainPageEventPopup a.active { transform: unset; }
     #fullpage .sct1 #mainPageEventPopup a:hover { transform: unset; opacity: unset; }
+
+    #fullpage .sct1 .inner .btn_list button { width: 176px; }
+    #fullpage .sct1 .inner .btn_list button:first-child { display: flex; justify-content: space-between; background-color: #F8642A; border: 2px solid #F8642A; color: #FFFFFF; }
+    #fullpage .sct1 .inner .btn_list button:nth-of-type(2) { display: none; }
+    #fullpage .sct1 .inner .btn_list button:last-child { display: flex; justify-content: space-between; background-color: #FFFFFF; border: 2px solid #FFFFFF; color: #F8642A; }
 
     /* type 2. 겹쳐둘 때 */
     /*
@@ -240,10 +254,10 @@
      */
 }
 @media screen and (max-width: 380px) {
-    #fullpage .sct1 #mainPageEventPopup { width: 230px; }
+    /*#fullpage .sct1 #mainPageEventPopup { width: 230px; }*/
 }
 @media screen and (max-width: 280px) {
-    #fullpage .sct1 #mainPageEventPopup { width: 212px; }
+    /*#fullpage .sct1 #mainPageEventPopup { width: 212px; }*/
 }
 /* E -- 2023.06.26 Add */
 
@@ -487,7 +501,7 @@
     #fullpage .sct1 .inner .pc_slogan { margin: 28px 0 60px; font-size: 22px; }
     #fullpage .sct1 .inner .main_title h1 { font-size: 46px; }
     #fullpage .sct1 .inner .main_title h1 strong { font-size: 52px; }
-    #fullpage .sct1 .inner .btn_list button { font-size: 22px; }
+    #fullpage .sct1 .inner .btn_list button { height: 46px; font-size: 22px; }
 
     /* **************************************** *
      * 05) SLIDE 2 (무엇을)
@@ -534,7 +548,7 @@
     #fullpage .sct1 .main_popup_slide_wrap { padding: 0 24px; }
     #fullpage .sct1 .inner .pc_slogan { font-size: 20px; }
     #fullpage .sct1.active .inner .pc_slogan::before { top: 124%; }
-    #fullpage .sct1 .inner .btn_list button { font-size: 20px; padding: 6px 20px; }
+    #fullpage .sct1 .inner .btn_list button { height: 42px; font-size: 20px; padding: 0px 20px; }
     #fullpage .sct1 .inner .main_title h1 { font-size: 40px; margin-bottom: 56px; }
     #fullpage .sct1 .inner .main_title h1 strong { font-size: 44px; }
 
@@ -587,7 +601,8 @@
     #fullpage .sct1.active .inner .m_slogan span:nth-child(1) { animation-delay: 0.7s; }
     #fullpage .sct1.active .inner .m_slogan span:nth-child(2) { animation-delay: 1.4s; }
     #fullpage .sct1.active .inner .m_slogan span:nth-child(3) { animation-delay: 2.0s; }
-    #fullpage .sct1 .inner .btn_list button { font-size: 16px; padding: 6px 16px; }
+    #fullpage .sct1 .inner .btn_list { flex-direction: column; align-items: flex-start; }
+    #fullpage .sct1 .inner .btn_list button { padding: 0px 16px; height: 36px; font-size: 16px; }
     #fullpage .sct1 .inner .btn_list button i { padding-left: 20px; }
     #fullpage .sct1 .inner .main_title { margin-top: 60px; }
     #fullpage .sct1 .inner .main_title h1 { line-height: 145%; font-size: 6.5vw; margin-bottom: 36px; }
@@ -726,8 +741,7 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide .popup_list .desc { font-size: 12px; }
     #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list img { height: 72px; }
     #fullpage .sct1 .inner .m_slogan { padding: 0 1%; }
-    #fullpage .sct1 .inner .btn_list button { padding: 5px 12px; }
-    #fullpage .sct1 .inner .btn_list button i { top: 1px; padding-left: 10px; transform: scale(1.15); }
+    #fullpage .sct1 .inner .btn_list button i { padding-left: 10px; transform: scale(1.15); }
     #fullpage .sct1 .inner .main_title h1 { margin-bottom: 24px; }
 
     /* **************************************** *
