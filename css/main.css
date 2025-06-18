@@ -235,12 +235,12 @@
 
     /* type 1. 크기 조절 */
     #fullpage .sct1 #mainPageEventPopup { right: 12px; bottom: 132px; justify-content: flex-end; gap: 12px; }
-    #fullpage .sct1 #mainPageEventPopup a { width: 135px; }
+    #fullpage .sct1 #mainPageEventPopup a { width: 134px; }
     #fullpage .sct1 #mainPageEventPopup a:last-child { display: none; }
     #fullpage .sct1 #mainPageEventPopup a.active { transform: unset; }
     #fullpage .sct1 #mainPageEventPopup a:hover { transform: unset; opacity: unset; }
 
-    #fullpage .sct1 .inner .btn_list button { width: 172px; }
+    #fullpage .sct1 .inner .btn_list button { width: 176px; }
     #fullpage .sct1 .inner .btn_list button:first-child { display: flex; justify-content: space-between; background-color: #F8642A; border: 2px solid #F8642A; color: #FFFFFF; }
     #fullpage .sct1 .inner .btn_list button:nth-of-type(2) { display: none; }
     #fullpage .sct1 .inner .btn_list button:last-child { display: flex; justify-content: space-between; background-color: #FFFFFF; border: 2px solid #FFFFFF; color: #F8642A; }
