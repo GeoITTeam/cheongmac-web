@@ -295,7 +295,7 @@
         modal.id = 'mainPageSameDaySchedule';
         modal.innerHTML = `
             <div>
-                <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup_2.png" alt="mainPageEventPopup_2" />
+                <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup_2_m.png" alt="mainPageEventPopup_2_m" />
                 <button id="closeSameDayButton">닫기</button>
             </div>
         `;
