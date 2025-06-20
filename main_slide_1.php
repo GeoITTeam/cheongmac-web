@@ -270,17 +270,20 @@
         display: flex; justify-content: center; align-items: center;
         background: rgba(0, 0, 0, 0.8); z-index: 100;
     }
-    #mainPageSameDaySchedule > div {
+    #mainPageSameDaySchedule div {
         position: relative; top: -40px; max-width: 1320px; padding: 20px;
         display: flex; flex-direction: column; gap: 20px;
     }
-    #mainPageSameDaySchedule > div > img {
+    #mainPageSameDaySchedule div a {
+        display: inline-block;
+    }
+    #mainPageSameDaySchedule div a img {
         width: 100%; height: 100%; object-fit: contain;
     }
-    #mainPageSameDaySchedule > div > button {
+    #mainPageSameDaySchedule div button {
         padding: 16px; font-weight: bold; font-size: 18px; background: #FFFFFF;
     }
-    #mainPageSameDaySchedule > div > button:hover {
+    #mainPageSameDaySchedule div button:hover {
         color: #F26F3D;
     }
 
@@ -295,7 +298,9 @@
         modal.id = 'mainPageSameDaySchedule';
         modal.innerHTML = `
             <div>
-                <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup_2_m.png" alt="mainPageEventPopup_2_m" />
+                <a href="tel:0518041119">
+                    <img src="https://cheongmac.blob.core.windows.net/main/mainPageEventPopup_2_m.png" alt="mainPageEventPopup_2_m" />
+                </a>
                 <button id="closeSameDayButton">닫기</button>
             </div>
         `;
