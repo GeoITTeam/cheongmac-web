@@ -118,7 +118,7 @@
     <!-- S -- 2024.11.06 메인페이지 원장님 휴진안내 팝업 추가 -->
     <style>
         #mainPageDoctorSchedule { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; background: rgba(0, 0, 0, 0.8); z-index: 100; }
-        #mainPageDoctorSchedule > div { position: relative; top: -40px; max-width: 1320px; max-height: 66.6%; height: 100%; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
+        #mainPageDoctorSchedule > div { position: relative; top: -40px; max-width: 1320px; height: 100%; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
         #mainPageDoctorSchedule > div > img { width: 100%; height: 100%; object-fit: contain; }
         #mainPageDoctorSchedule > div > button { padding: 16px; font-weight: bold; font-size: 18px; background: #FFFFFF; }
         #mainPageDoctorSchedule > div > button:hover { color: #F26F3D; }
