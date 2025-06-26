@@ -271,7 +271,7 @@
         background: rgba(0, 0, 0, 0.8); z-index: 100;
     }
     #mainPageSameDaySchedule > div {
-        position: relative; top: -40px; max-height: 66.6vh; height: 100%; padding: 20px;
+        position: relative; top: -40px; max-width: 1320px; max-height: 66.6vh; height: 100%; padding: 20px;
         display: flex; flex-direction: column; gap: 20px;
     }
     #mainPageSameDaySchedule > div > img {
