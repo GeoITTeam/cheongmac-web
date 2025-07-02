@@ -69,6 +69,10 @@ include_once('../page_chk.php');
                                 </div>
                                 <div class="row">
                                     <h1 class="year">2025</h1>
+                                    <p class="career_list">7월 대한혈관외과학회 혈액투석 연구회 발표
+                                        : 투석혈관 치료의 과거, 현재 그리고 미래</p>
+                                    <p class="career_list">6월 대한혈관외과학회 영남지회 춘계학술대회 좌장
+                                        : 다양한 혈관 환자별 사례에 대한 발표와 토론</p>
                                     <p class="career_list">5월 대한외과학회 춘계학술대회 외과술기연구회 발표
                                         : 작지만 까다로운 하지정맥류, 스마트한 천자 기술!</p>
                                     <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
