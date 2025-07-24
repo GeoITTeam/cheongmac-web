@@ -181,9 +181,8 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
             effect: 'fade',
             on: {
                 init: function () {
-                    // swiper slide에서는 0이 아니라 1부터 시작함.
                     setTimeout(function () {
-                        var swiperRealNumber = parseInt(currentIndex) + 1;
+                        var swiperRealNumber = parseInt(currentIndex);
                         pcArtistClickSwiperChange(swiperRealNumber);
                     }, 0);
                 },
@@ -203,7 +202,7 @@ $IMG_URL = 'https://cheongmac.blob.core.windows.net/gallery';
         const swiper = document.querySelector('.pc_artist_slide').swiper;
         swiper.slideTo(selectedArtistIndex);
 
-        currentIndex = selectedArtistIndex - 1;
+        currentIndex = swiper.realIndex;
     }
 
     function mArtistDataChange() {
