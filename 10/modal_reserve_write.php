@@ -143,7 +143,7 @@
                         </div>
                     </div>
                     <div class="full">
-                        <button class="counselPC_save" onclick="goCounselPCSave(1)">
+                        <button type="button" class="counselPC_save" onclick="goCounselPCSave(1)">
                             상담하기
                         </button>
                         <button class="counselPC_clear" onclick="goCounselPCClear()">
