@@ -407,7 +407,7 @@ section.slogan { padding: 200px 0; }
  * 20) 진료분야-골반정맥류-01
  * **************************************** */
 .pelvic { margin-top: -80px; position: relative; overflow: visible !important; }
-.pelvic::before { content: ''; position: absolute; top: -400px; left: 0; width: 100vw; height: 400px; background: #FFFFFF;  }
+.pelvic::before { content: ''; position: absolute; top: -400px; left: 0; width: 100%; height: 400px; background: #FFFFFF;  }
 .pelvic .inner { display: flex; flex-direction: column; gap: 28px; }
 .pelvic .twoChild { display: flex; gap: 80px; }
 .pelvic .twoChild > div { flex: 1; }
