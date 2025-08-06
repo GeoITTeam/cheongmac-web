@@ -680,345 +680,148 @@
     }
 
     /*  s: 2021/08/17 lbj: 의료진 상담에 사용할 기능 추가(닫기 및 초기화 함수) */
-    function insertCounsel(){
-        let counsel_radio = $('#counseling input[name=post_id]:checked').val();
-        let counsel_passwd = $('#counseling input[name=post_passwd]').val();
-        let counsel_title = $('#counseling input[name=post_title]').val();
-        let counsel_username = $('#counseling input[name=post_username]').val();
-        let counsel_usertel = $('#counseling input[name=post_usertel]').val();
-        let counsel_content = $('#counseling textarea[name=post_content]').val();
-        counsel_content = counsel_content.replace(/\n/g, "<br>");
+    let isSubmitting = false;
+    async function insertCounsel() {
+        if (isSubmitting) return; // 중복 요청 방지
+        isSubmitting = true;
 
-        if(counsel_radio == 2){
-            counsel_radio = false;
-        }else{
-            counsel_radio = true;
+        try {
+            let counsel_radio = $('#counseling input[name=post_id]:checked').val();
+            let counsel_passwd = $('#counseling input[name=post_passwd]').val();
+            let counsel_title = $('#counseling input[name=post_title]').val();
+            let counsel_username = $('#counseling input[name=post_username]').val();
+            let counsel_usertel = $('#counseling input[name=post_usertel]').val();
+            let counsel_content = $('#counseling textarea[name=post_content]').val().replace(/\n/g, "<br>");
+
+            counsel_radio = counsel_radio == 2 ? false : true;
+
+            // 비밀번호 해시 요청
+            const passwdHash = await $.ajax({
+                url: "/ajax/ajax_chk.php",
+                type: "POST",
+                data: { content_passwd: counsel_passwd }
+            });
+
+            counsel_passwd = passwdHash === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : passwdHash;
+
+            // 파일 업로드 처리
+            const connsel_attachments = document.getElementById('m_process_input_file_multiple');
+            const attachments = [];
+
+            if (connsel_attachments.files.length > 0) {
+                const uploadPromises = Array.from(connsel_attachments.files).map(file => {
+                    const formData = new FormData();
+                    formData.append('file', file);
+                    return axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel', formData, {
+                        headers: { 'Content-Type': 'multipart/form-data' }
+                    });
+                });
+
+                const uploadResults = await Promise.all(uploadPromises);
+
+                uploadResults.forEach(res => {
+                    attachments.push({
+                        fileName: res.data.fileName,
+                        blobUrl: res.data.blobUrl,
+                        fileSizeBytes: res.data.fileSizeBytes
+                    });
+                });
+            }
+
+            // 최종 전송 데이터
+            const target = {
+                subject: counsel_title,
+                userName: counsel_username,
+                userHP: counsel_usertel,
+                contents: counsel_content,
+                isPublic: counsel_radio,
+                password: counsel_passwd,
+                ...(attachments.length > 0 && { attachments })
+            };
+
+            await m_reserveWriteSubmit(target);
+
+        } catch (err) {
+            console.error(err);
+            m_filelist_menu_alert("파일 업로드 또는 전송 중 오류가 발생했습니다.");
+        } finally {
+            isSubmitting = false; // 요청 종료 후 해제
         }
-
-        $.ajax({
-            url: "/ajax/ajax_chk.php",
-            type: "POST",
-            data: {
-                content_passwd: counsel_passwd
-            },
-            success: function (data) {
-                // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
-                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
-
-                let connsel_attachments = document.getElementById('m_process_input_file_multiple');
-                let target;
-
-                if(connsel_attachments.files.length > 0){
-
-                    let file = connsel_attachments.files[0];
-                    const formData = new FormData();
-                    formData.append('file', file);
-
-                    axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData,  {
-                        headers: {
-                            'Content-Type': 'multipart/form-data',
-                        }
-                    })
-                        .then((res) => {
-                            if(connsel_attachments.files.length > 1){
-                                let file1 = connsel_attachments.files[1];
-                                const formData1 = new FormData();
-                                formData1.append('file', file1);
-
-                                axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData1,  {
-                                    headers: {
-                                        'Content-Type': 'multipart/form-data',
-                                    }
-                                })
-                                .then((res1) => {
-                                    if(connsel_attachments.files.length > 2){
-                                        let file2 = connsel_attachments.files[2];
-                                        const formData2 = new FormData();
-                                        formData2.append('file', file2);
-
-                                        axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData2,  {
-                                            headers: {
-                                                'Content-Type': 'multipart/form-data',
-                                            }
-                                        })
-                                        .then((res2) => {
-
-                                            target = {
-                                                "subject": counsel_title,
-                                                "userName": counsel_username,
-                                                "userHP": counsel_usertel,
-                                                "contents": counsel_content,
-                                                "isPublic": counsel_radio,
-                                                "password": counsel_passwd,
-                                                "attachments": [
-                                                    {
-                                                        "fileName": res.data.fileName,
-                                                        "blobUrl": res.data.blobUrl,
-                                                        "fileSizeBytes": res.data.fileSizeBytes,
-                                                    },
-                                                    {
-                                                        "fileName": res1.data.fileName,
-                                                        "blobUrl": res1.data.blobUrl,
-                                                        "fileSizeBytes": res1.data.fileSizeBytes,
-                                                    },
-                                                    {
-                                                        "fileName": res2.data.fileName,
-                                                        "blobUrl": res2.data.blobUrl,
-                                                        "fileSizeBytes": res2.data.fileSizeBytes,
-                                                    },
-                                                ],
-                                            };
-                                            m_reserveWriteSubmit(target);
-                                        })
-                                        .catch((err) => {
-                                            console.log(err);
-                                            m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                                        });
-
-                                    }else{
-                                        target = {
-                                            "subject": counsel_title,
-                                            "userName": counsel_username,
-                                            "userHP": counsel_usertel,
-                                            "contents": counsel_content,
-                                            "isPublic": counsel_radio,
-                                            "password": counsel_passwd,
-                                            "attachments": [
-                                                {
-                                                    "fileName": res.data.fileName,
-                                                    "blobUrl": res.data.blobUrl,
-                                                    "fileSizeBytes": res.data.fileSizeBytes,
-                                                },
-                                                {
-                                                    "fileName": res1.data.fileName,
-                                                    "blobUrl": res1.data.blobUrl,
-                                                    "fileSizeBytes": res1.data.fileSizeBytes,
-                                                },
-                                            ],
-                                        };
-                                        m_reserveWriteSubmit(target);
-                                    }
-                                })
-                                .catch((err) => {
-                                    console.log(err);
-                                    m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                                });
-                            }else{
-                                target = {
-                                    "subject": counsel_title,
-                                    "userName": counsel_username,
-                                    "userHP": counsel_usertel,
-                                    "contents": counsel_content,
-                                    "isPublic": counsel_radio,
-                                    "password": counsel_passwd,
-                                    "attachments": [
-                                        {
-                                            "fileName": res.data.fileName,
-                                            "blobUrl": res.data.blobUrl,
-                                            "fileSizeBytes": res.data.fileSizeBytes,
-                                        },
-                                    ],
-                                };
-                                m_reserveWriteSubmit(target);
-                            }
-                        })
-                        .catch((err) => {
-                            console.log(err);
-                            m_filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                        });
-
-                }else{
-                    target = {
-                        "subject": counsel_title,
-                        "userName": counsel_username,
-                        "userHP": counsel_usertel,
-                        "contents": counsel_content,
-                        "isPublic": counsel_radio,
-                        "password": counsel_passwd
-                    };
-
-                    m_reserveWriteSubmit(target);
-                }
-
-            }, error: function (err) {
-                console.log(err);
-            }
-        });
     }
 
-    function insertPCCounsel(){
 
-        let counsel_radio = $('#reserve_write_modal_wrap .counselPC_radio:checked').val();
-        let counsel_passwd = $('#reserve_write_modal_wrap #counselPC_passwd').val();
-        let counsel_title = $('#reserve_write_modal_wrap #counselPC_text').val();
-        let counsel_username = $('#reserve_write_modal_wrap #counselPC_input1').val();
-        let counsel_usertel = $('#reserve_write_modal_wrap #counselPC_input2').val();
-        let counsel_content = $('#reserve_write_modal_wrap #counselPC_content').val();
-        counsel_content = counsel_content.replace(/\n/g, "<br>");
+    let isPCSubmitting = false;
+    async function insertPCCounsel() {
+        if (isPCSubmitting) return; // 중복 요청 방지
+        isPCSubmitting = true;
 
-        $.ajax({
-            url: "/ajax/ajax_chk.php",
-            type: "POST",
-            data: {
-                content_passwd: counsel_passwd
-            },
-            success: function (data) {
+        try {
+            let counsel_radio = $('#reserve_write_modal_wrap .counselPC_radio:checked').val();
+            let counsel_passwd = $('#reserve_write_modal_wrap #counselPC_passwd').val();
+            let counsel_title = $('#reserve_write_modal_wrap #counselPC_text').val();
+            let counsel_username = $('#reserve_write_modal_wrap #counselPC_input1').val();
+            let counsel_usertel = $('#reserve_write_modal_wrap #counselPC_input2').val();
+            let counsel_content = $('#reserve_write_modal_wrap #counselPC_content').val().replace(/\n/g, "<br>");
 
-                // NOTE: 비밀번호가 empty 로 입력됬을 경우, DTO 에 undefined를 적용
-                counsel_passwd = data === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : data;
+            // 공개 여부 변환
+            let isPublic = counsel_radio != 2;
 
-                // isPublic true
-                let isPublic = true;
-                if(counsel_radio == 2){
-                    isPublic = false;
-                }
+            // 비밀번호 해시 요청
+            const passwdHash = await $.ajax({
+                url: "/ajax/ajax_chk.php",
+                type: "POST",
+                data: { content_passwd: counsel_passwd }
+            });
 
-                let connsel_attachments = document.getElementById('process_input_file_multiple');
-                let target;
+            counsel_passwd = passwdHash === 'd41d8cd98f00b204e9800998ecf8427e' ? undefined : passwdHash;
 
+            // 파일 업로드 처리
+            const connsel_attachments = document.getElementById('process_input_file_multiple');
+            const attachments = [];
 
-                if(connsel_attachments.files.length > 0){
-
-                    let file = connsel_attachments.files[0];
+            if (connsel_attachments.files.length > 0) {
+                const uploadPromises = Array.from(connsel_attachments.files).map(file => {
                     const formData = new FormData();
                     formData.append('file', file);
+                    return axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel', formData, {
+                        headers: { 'Content-Type': 'multipart/form-data' }
+                    });
+                });
 
-                    axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData,  {
-                        headers: {
-                            'Content-Type': 'multipart/form-data',
-                        }
-                    })
-                        .then((res) => {
-                            if(connsel_attachments.files.length > 1){
-                                let file1 = connsel_attachments.files[1];
-                                const formData1 = new FormData();
-                                formData1.append('file', file1);
+                const uploadResults = await Promise.all(uploadPromises);
 
-                                axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData1,  {
-                                    headers: {
-                                        'Content-Type': 'multipart/form-data',
-                                    }
-                                })
-                                    .then((res1) => {
-                                        if(connsel_attachments.files.length > 2){
-                                            let file2 = connsel_attachments.files[2];
-                                            const formData2 = new FormData();
-                                            formData2.append('file', file2);
-
-                                            axios.post('<?=BACKEND_PAGE2?>/upload/attachment/counsel',  formData2,  {
-                                                headers: {
-                                                    'Content-Type': 'multipart/form-data',
-                                                }
-                                            })
-                                                .then((res2) => {
-
-                                                    target = {
-                                                        "subject": counsel_title,
-                                                        "userName": counsel_username,
-                                                        "userHP": counsel_usertel,
-                                                        "contents": counsel_content,
-                                                        "isPublic": counsel_radio,
-                                                        "password": counsel_passwd,
-                                                        "attachments": [
-                                                            {
-                                                                "fileName": res.data.fileName,
-                                                                "blobUrl": res.data.blobUrl,
-                                                                "fileSizeBytes": res.data.fileSizeBytes,
-                                                            },
-                                                            {
-                                                                "fileName": res1.data.fileName,
-                                                                "blobUrl": res1.data.blobUrl,
-                                                                "fileSizeBytes": res1.data.fileSizeBytes,
-                                                            },
-                                                            {
-                                                                "fileName": res2.data.fileName,
-                                                                "blobUrl": res2.data.blobUrl,
-                                                                "fileSizeBytes": res2.data.fileSizeBytes,
-                                                            },
-                                                        ],
-                                                    };
-                                                    reserveWriteSubmit(target);
-                                                })
-                                                .catch((err) => {
-                                                    console.log(err);
-                                                    filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                                                });
-
-                                        }else{
-                                            target = {
-                                                "subject": counsel_title,
-                                                "userName": counsel_username,
-                                                "userHP": counsel_usertel,
-                                                "contents": counsel_content,
-                                                "isPublic": counsel_radio,
-                                                "password": counsel_passwd,
-                                                "attachments": [
-                                                    {
-                                                        "fileName": res.data.fileName,
-                                                        "blobUrl": res.data.blobUrl,
-                                                        "fileSizeBytes": res.data.fileSizeBytes,
-                                                    },
-                                                    {
-                                                        "fileName": res1.data.fileName,
-                                                        "blobUrl": res1.data.blobUrl,
-                                                        "fileSizeBytes": res1.data.fileSizeBytes,
-                                                    },
-                                                ],
-                                            };
-                                            reserveWriteSubmit(target);
-                                        }
-                                    })
-                                    .catch((err) => {
-                                        console.log(err);
-                                        filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                                    });
-                            }else{
-                                target = {
-                                    "subject": counsel_title,
-                                    "userName": counsel_username,
-                                    "userHP": counsel_usertel,
-                                    "contents": counsel_content,
-                                    "isPublic": counsel_radio,
-                                    "password": counsel_passwd,
-                                    "attachments": [
-                                        {
-                                            "fileName": res.data.fileName,
-                                            "blobUrl": res.data.blobUrl,
-                                            "fileSizeBytes": res.data.fileSizeBytes,
-                                        },
-                                    ],
-                                };
-                                reserveWriteSubmit(target);
-                            }
-                        })
-                        .catch((err) => {
-                            console.log(err);
-                            filelist_menu_alert("파일 업로드가 제대로 되지 않았습니다.")
-                        });
-
-                }else{
-                    target = {
-                        "subject": counsel_title,
-                        "userName": counsel_username,
-                        "userHP": counsel_usertel,
-                        "contents": counsel_content,
-                        "isPublic": counsel_radio,
-                        "password": counsel_passwd
-                    };
-
-                    reserveWriteSubmit(target);
-                }
-
-
-            }, error: function (err) {
-                console.log(err);
+                uploadResults.forEach(res => {
+                    attachments.push({
+                        fileName: res.data.fileName,
+                        blobUrl: res.data.blobUrl,
+                        fileSizeBytes: res.data.fileSizeBytes
+                    });
+                });
             }
-        });
 
+            // 최종 전송 데이터
+            const target = {
+                subject: counsel_title,
+                userName: counsel_username,
+                userHP: counsel_usertel,
+                contents: counsel_content,
+                isPublic: isPublic,
+                password: counsel_passwd,
+                ...(attachments.length > 0 && { attachments })
+            };
+
+            await reserveWriteSubmit(target);
+
+        } catch (err) {
+            console.error(err);
+            filelist_menu_alert("파일 업로드 또는 전송 중 오류가 발생했습니다.");
+        } finally {
+            isPCSubmitting = false; // 요청 종료 후 해제
+        }
     }
+
 
     function board_delete(seq) {
-
         let target = {
             "seq": seq,
         };

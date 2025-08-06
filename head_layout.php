@@ -288,26 +288,32 @@
                 }, 50);
             }
 
-            function hasScrolled(){
+            let isHeaderVisible = true;
+            const pelvicTabs = document.querySelector("#pelvicTabs");
 
+            function hasScrolled(){
                 currentScroll = $(this).scrollTop();
 
-                // Make sure they scroll more than moveScroll
                 if(Math.abs(lastScroll - currentScroll) <= moveScroll) return;
 
                 if(currentScroll > lastScroll && $window.scrollTop() >= 1000){ // ScrollDown
+                    if (isHeaderVisible && pelvicTabs) {
+                        console.log("헤더 숨김 처리됨");
+                        isHeaderVisible = false;
+                    }
+
                     /*if(currentScroll > $(window).height()){*/
-                        TweenMax.to( $header, 0.4, { autoAlpha:0, y: -$header.outerHeight(), ease: Power3.easeOut });
-                    /*}*/
-                }
-                else { // ScrollUp
-                    TweenMax.to( $header, 0.4, { autoAlpha:1, y: 0, ease: Power3.easeOut });
+                    TweenMax.to($header, 0.4, { autoAlpha:0, y: -$header.outerHeight(), ease: Power3.easeOut });
+                } else { // ScrollUp
+                    if (!isHeaderVisible && pelvicTabs) {
+                        console.log("헤더 다시 보임");
+                        isHeaderVisible = true;
+                    }
+                    TweenMax.to($header, 0.4, { autoAlpha:1, y: 0, ease: Power3.easeOut });
                 }
 
                 lastScroll = currentScroll;
-
             }
-
         }
 
         // SMALL SCREEN NAV
