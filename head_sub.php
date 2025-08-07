@@ -1,7 +1,10 @@
 <?php
 include_once ('common.php');
 include_once ('config.php');
+$platform = isset($_SERVER['HTTP_USER_AGENT']) ? $_SERVER['HTTP_USER_AGENT'] : '';
+$requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
 ?>
+
 <meta charset="utf-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
@@ -23,16 +26,11 @@ include_once ('config.php');
 <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js"></script>
 <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=0a5bddc209655b3871860327e96c67b9&libraries=services,clusterer,drawing"></script>
-<!--<script type="text/javascript">
-    if (window.location.protocol != "https:"){
-        window.location.href = "https:" + window.location.href.substring(window.location.protocol.length);
-    }
-</script>-->
 
-<!-- s: 2021/04/20 네이버 분석 스크립트-->
+<!-- 네이버 & 구글 분석 스크립트 -->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
-<script type="text/javascript">
-    var _nasa={};
+<script>
+    var _nasa = {};
     if('<?=$_SERVER['PHP_SELF']?>' == '/10/09.php'){
         if (window.wcs) _nasa["cnv"] = wcs.cnv("5",1);
     }
@@ -44,161 +42,140 @@ include_once ('config.php');
         wcs_do(_nasa);
     }
 </script>
-<!-- e: 2021/04/20 네이버 분석 스크립트-->
-<!-- s: 2021/07/26 구글 분석 스크립트 추가-->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KP5E1HXFLT"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-KP5E1HXFLT');
 </script>
-<!-- e: 2021/07/26 구글 분석 스크립트 추가-->
-<!-- s: 2021/08/26 lbj: 무효클릭 메인 전용 함수 설정-->
-<?php
-$platform = $_SERVER['HTTP_USER_AGENT'];
-if(empty($platform)){
-    $platform = "";
-}
-?>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-347822477"></script>
 <script>
+    gtag('js', new Date());
+    gtag('config', 'AW-347822477');
+</script>
+<script>
+    document.addEventListener('load', function(event) {
+        if (window.location.href.includes('05/06.php')) {
+            gtag('event', 'conversion', {'send_to': 'AW-347822477/NhHOCKeYs-ICEI2z7aUB'});
+        }
+        if (window.location.href.includes('10/09.php')) {
+            gtag('event', 'conversion', {'send_to': 'AW-347822477/-qXtCJ7Ls-ICEI2z7aUB'});
+        }
+    });
+</script>
+
+<!-- 사이트 연관 채널 스키마 -->
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://yeshazi.com/",
+                "name": "청맥병원",
+                "url": "https://yeshazi.com/",
+                "address": "부산 부산진구 중앙대로 716-1 지하1층 ~ 지상6층 (부전동)",
+                "founder": "박용범",
+                "telephone": "051-804-1119",
+                "faxNumber": "051-337-1101",
+                "contactPoint": [{
+                    "@type": "ContactPoint",
+                    "telephone": "051-804-1119",
+                    "url": "https://yeshazi.com/06/03.php/",
+                    "contactType": "customer service"
+                }],
+                "sameAs": [
+                    "https://blog.naver.com/yeshazi",
+                    "https://www.instagram.com/yeshazi_cheongmac",
+                    "https://www.youtube.com/channel/UCGNtVzTi0VM4T_fOrXstv8w"
+                ],
+                "logo": {
+                    "@type": "ImageObject",
+                    "@id": "https://yeshazi.com/#logo",
+                    "url": "https://yeshazi.com/images/common/symbol.png",
+                    "caption": "청맥병원 로고"
+                },
+                "image": {
+                    "@id": "https://yeshazi.com/#logo"
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.yeshazi.com/#website",
+                "url": "https://www.yeshazi.com/",
+                "name": "청맥병원",
+                "publisher": {
+                    "@id": "https://www.yeshazi.com/#organization"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://www.yeshazi.com/#webpage",
+                "url": "https://www.yeshazi.com/",
+                "inLanguage": "ko-KR",
+                "name": "청맥병원",
+                "isPartOf": {
+                    "@id": "https://www.yeshazi.com/#website"
+                },
+                "about": {
+                    "@id": "https://www.yeshazi.com/#organization"
+                },
+                "description": "부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"
+            }
+        ]
+    }
+</script>
+
+<!-- ✅ GeoLocation + 분석 통합 스크립트 -->
+<script>
+    const blackList = ['1.252.60.66'];
+
     function getUrlVars() {
         const currentUrl = decodeURIComponent(window.location.href);
-        var vars = [], hash;
-        var hashes = currentUrl.slice(currentUrl.indexOf('?') + 1).split('&');
-        for(var i = 0; i < hashes.length; i++)
-        {
-            hash = hashes[i].split('=');
-            vars.push(hash[0]);
+        const vars = {};
+        const hashes = currentUrl.slice(currentUrl.indexOf('?') + 1).split('&');
+        for (let i = 0; i < hashes.length; i++) {
+            const hash = hashes[i].split('=');
             vars[hash[0]] = hash[1];
         }
-
         return vars;
     }
 
+    function sendGeoLocation() {
+        if (!window.performance || window.performance.navigation.type === performance.navigation.TYPE_RELOAD) return;
 
-    const keyword = getUrlVars()["n_query"];
-    <?php
-    if($_SERVER['REQUEST_URI'] != '/'
-    and $_SERVER['REQUEST_URI'] != '/index.php'
-    and $_SERVER['REQUEST_URI'] != ''){
-    ?>
-    const blackList = ['1.252.60.66'];
-
-    if (keyword && window.performance && window.performance.navigation.type !== performance.navigation.TYPE_RELOAD) {
         $.ajax({
             url: "https://geolocation-db.com/jsonp",
             jsonpCallback: "callback",
             dataType: "jsonp",
             success: function(location) {
                 const v4Ip = location.IPv4;
-                if (blackList.includes(v4Ip)) {
-                    return;
-                }
+                if (blackList.includes(v4Ip)) return;
 
                 const input = {
-                    keyword: keyword,
                     userIp: v4Ip,
-                    platform: '<?=$platform?>'
+                    platform: '<?=$platform?>',
+                    page: window.location.pathname,
+                    referrer: document.referrer
                 };
-                axios.post('<?=BACKEND_PAGE2?>/analytics/entrance/powerLink', input);
+
+                // 1. 모든 페이지 공통 방문 로그
+                axios.post('<?=BACKEND_PAGE2?>/analytics/entrance', input);
+
+                // 2. powerLink (keyword 있을 때, index 제외)
+                const keyword = getUrlVars()["n_query"];
+                const isIndex = ['/', '/index.php', ''].includes('<?=$requestUri?>');
+                if (keyword && !isIndex) {
+                    const powerLinkInput = {
+                        ...input,
+                        keyword: keyword
+                    };
+                    axios.post('<?=BACKEND_PAGE2?>/analytics/entrance/powerLink', powerLinkInput);
+                }
             }
         });
     }
-    <?php
-    }
-    ?>
+
+    window.addEventListener('DOMContentLoaded', sendGeoLocation);
 </script>
-<!-- e: 2021/07/26 lbj: 무효클릭 메인 전용 함수 설정-->
-<!-- s: 2021/08/02 user 확인 분석 스크립트-->
-<script>
-    (function(h,o,t,j,a,r){
-        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
-        h._hjSettings={hjid:2532936,hjsv:6};
-        a=o.getElementsByTagName('head')[0];
-        r=o.createElement('script');r.async=1;
-        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
-        a.appendChild(r);
-    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
-</script>
-<!-- e: 2021/08/02 user 확인 분석 스크립트-->
-<!-- s: 2021/08/05 구글 분석 스크립트 추가-->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-347822477"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-347822477');
-</script>
-<script>
-    document.addEventListener('load', function(event) {
-        <!-- Event snippet for 치료후기 리스팅 conversion page -->
-        if (window.location.href.includes('05/06.php')) {
-            gtag('event', 'conversion', {'send_to': 'AW-347822477/NhHOCKeYs-ICEI2z7aUB'});
-        }
-        <!-- Event snippet for 의료진상담 리스팅 conversion page -->
-        if (window.location.href.includes('10/09.php')) {
-            gtag('event', 'conversion', {'send_to': 'AW-347822477/-qXtCJ7Ls-ICEI2z7aUB'});
-        }
-    });
-</script>
-<!-- e: 2021/08/05 구글 분석 스크립트 추가-->
-<!-- s: 2021/08/10 사이트 연관채널 추가 -->
-<script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [{
-            "@type": "Organization",
-            "@id": "https://yeshazi.com/",
-            "name": "청맥병원",
-            "url": "https://yeshazi.com/",
-            "address": "부산 부산진구 중앙대로 716-1 지하1층 ~ 지상6층 (부전동)",
-            "founder": "박용범",
-            "telephone": "051-804-1119",
-            "faxNumber": "051-337-1101",
-            "contactPoint": [{
-                "@type": "ContactPoint",
-                "telephone": "051-804-1119",
-                "url": "https://yeshazi.com/06/03.php/",
-                "contactType": "customer service"
-            }],
-            "sameAs": [
-                "https://blog.naver.com/yeshazi",
-                "https://www.instagram.com/yeshazi_cheongmac",
-                "https://www.youtube.com/channel/UCGNtVzTi0VM4T_fOrXstv8w"
-            ],
-            "logo": {
-                "@type": "ImageObject",
-                "@id": "https://yeshazi.com/#logo",
-                "url": "https://yeshazi.com/images/common/symbol.png",
-                "caption": "청맥병원 로고"
-            },
-            "image": {
-                "@id": "https://yeshazi.com/#logo"
-            }
-        }, {
-            "@type": "WebSite",
-            "@id": "https://www.yeshazi.com/#website",
-            "url": "https://www.yeshazi.com/",
-            "name": "청맥병원",
-            "publisher": {
-                "@id": "https://www.yeshazi.com/#organization"
-            }
-        }, {
-            "@type": "WebPage",
-            "@id": "https://www.yeshazi.com/#webpage",
-            "url": "https://www.yeshazi.com/",
-            "inLanguage": "ko-KR",
-            "name": "청맥병원",
-            "isPartOf": {
-                "@id": "https://www.yeshazi.com/#website"
-            },
-            "about": {
-                "@id": "https://www.yeshazi.com/#organization"
-            },
-            "description": "부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"
-        }]
-    }
-</script>
-<!-- e: 2021/08/10 사이트 연관채널 추가 -->
