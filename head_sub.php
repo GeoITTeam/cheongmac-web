@@ -86,7 +86,6 @@ if(empty($platform)){
     ?>
     const blackList = ['1.252.60.66'];
 
-    /* 2024-06-26(수) 11:16 - geoLocation 사용 중단 결정.
     if (keyword && window.performance && window.performance.navigation.type !== performance.navigation.TYPE_RELOAD) {
         $.ajax({
             url: "https://geolocation-db.com/jsonp",
@@ -107,7 +106,6 @@ if(empty($platform)){
             }
         });
     }
-    */
     <?php
     }
     ?>
