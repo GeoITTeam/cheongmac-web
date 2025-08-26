@@ -107,7 +107,7 @@ include_once('../page_chk.php');
                             </div>
                             <div class="bg"></div>
                         </a>
-                        <a href="#">
+                        <a href="#varicocele">
                             <div class="title">
                                 <h3>정계정맥류</h3>
                                 <button>
@@ -117,7 +117,7 @@ include_once('../page_chk.php');
                             </div>
                             <div class="bg"></div>
                         </a>
-                        <a href="#">
+                        <a href="#nutcracker">
                             <div class="title">
                                 <h3>호두까기증후군</h3>
                                 <button>
@@ -127,7 +127,7 @@ include_once('../page_chk.php');
                             </div>
                             <div class="bg"></div>
                         </a>
-                        <a href="#">
+                        <a href="#mayThurner">
                             <div class="title">
                                 <h3>메이터너증후군</h3>
                                 <button>
