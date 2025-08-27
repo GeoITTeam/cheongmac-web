@@ -18,7 +18,6 @@ include_once('../page_chk.php');
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Pelvic Vein Incompetence</h2>
                         <h1>골반정맥질환이란?</h1>
                     </div>
                     <p>골반 부위 정맥의 혈액 순환 장애로 골반, 음부, 고환에 정맥류를 일으키는 질환</p>
@@ -481,7 +480,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Pelvic Congestion</h2>
                         <h1>골반울혈증후군이란?</h1>
                     </div>
                     <p>골반울혈증후군은 여성에게서 많이 나타나는 만성 골반통의 대표적인 원인</p>
@@ -509,7 +507,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Pelvic Congestion Symptom</h2>
                     <h1>골반울혈증후군 증상</h1>
                 </div>
                 <p class="anime_maintitle">골반 통증 같이 신체 하부에 증상이 생기지만, 허리·비뇨기·소화기·두통 등 다양한 부위 증상이 동반될 수 있습니다.</p>
@@ -597,7 +594,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Pelvic Congestion Diagnosis</h2>
                     <h1>골반울혈증후군 진단</h1>
                 </div>
                 <p class="anime_maintitle">진단은 초음파 검사 및 혈관 CT를 통해서 발병 부위를 면밀히 파악하고 관찰할 수 있습니다.</p>
@@ -642,7 +638,6 @@ include_once('../page_chk.php');
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title anime_maintitle">
-                        <h2>Pelvic Congestion Treatment</h2>
                         <h1>골반울혈증후군 치료법</h1>
                     </div>
                     <p class="anime_maintitle">울혈이 일어난 정맥의 혈류를 차단하여, 주변 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
@@ -782,7 +777,6 @@ include_once('../page_chk.php');
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title anime_maintitle">
-                        <h2>Vascular One Day Treatment</h2>
                         <h1>청맥의 원데이 치료</h1>
                     </div>
                     <p class="anime_maintitle">검사와 시술, 수술까지 해결하는 시스템으로 하루에 안전하고 편안한 치료가 가능합니다.</p>
@@ -864,7 +858,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox alignCenter anime_maintitle">
-                    <h2>Q & A</h2>
                     <h1>자주하는 질문 TOP 4</h1>
                 </div>
                 <p class="anime_maintitle">골반울혈증후군과 관련해 궁금하고 걱정되는 고민들</p>
@@ -1108,7 +1101,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Varicocele</h2>
                         <h1>정계정맥류란?</h1>
                     </div>
                     <p>정계정맥류는 고환 상부 정맥 혈관에서 역류가 생겨 정맥 혈관이 확장된 질환</p>
@@ -1136,7 +1128,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Varicocele Symptoms</h2>
                     <h1>정계정맥류 증상</h1>
                 </div>
                 <p class="anime_maintitle">초기에는 대부분 증상이 없지만, 진행되면 다음과 같은 증상이 나타날 수 있습니다.</p>
@@ -1248,7 +1239,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Why is Varicocele a Concern?</h2>
                         <h1>정계정맥류가 위험한 이유</h1>
                     </div>
                     <p>정계정맥류는 단순한 정맥 확장이 아닙니다. 두 가지 측면에서 주의가 필요합니다.</p>
@@ -1296,7 +1286,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Varicocele Diagnosis</h2>
                     <h1>정계정맥류 진단</h1>
                 </div>
                 <p class="anime_maintitle">진단은 전문의 진찰과 초음파 검사, 혈관 CT를 통해서 문제 혈관을 찾습니다.</p>
@@ -1341,7 +1330,6 @@ include_once('../page_chk.php');
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title anime_maintitle">
-                        <h2>Varicocele Treatment</h2>
                         <h1>정계정맥류 치료법</h1>
                     </div>
                     <p class="anime_maintitle">울혈이 일어난 정맥의 혈류를 차단하여, 주변 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
@@ -1481,7 +1469,6 @@ include_once('../page_chk.php');
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title anime_maintitle">
-                        <h2>Vascular One Day Treatment</h2>
                         <h1>청맥의 원데이 치료</h1>
                     </div>
                     <p class="anime_maintitle">검사와 시술, 수술까지 해결하는 시스템으로 하루에 안전하고 편안한 치료가 가능합니다.</p>
@@ -1563,7 +1550,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox alignCenter anime_maintitle">
-                    <h2>Q & A</h2>
                     <h1>자주하는 질문 TOP 4</h1>
                 </div>
                 <p class="anime_maintitle">정계정맥류와 관련해 궁금하고 걱정되는 고민들</p>
@@ -1807,7 +1793,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>May-Thurner Syndrome</h2>
                         <h1>메이터너증후군이란?</h1>
                     </div>
                     <p>젊은 여성과 중장년층에서 비교적 흔히 발견되는 혈관 압박 증후군 중 하나</p>
@@ -1835,7 +1820,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>May-Thurner Syndrome Symptoms</h2>
                     <h1>메이터너증후군 증상</h1>
                 </div>
                 <p class="anime_maintitle">초기 메이터너증후군은 증상이 경미해 알아차리기 어려운 경우도 많으나, 시간이 지나면서 다양한 증상이 나타납니다.</p>
@@ -1928,7 +1912,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Differences from Varicose Veins and Nutcracker Syndrome</h2>
                         <h1>메이터너증후군과 두 질병의 차이점</h1>
                     </div>
                 </div>
@@ -1981,7 +1964,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>May-Thurner Syndrome Diagnosis</h2>
                     <h1>메이터너증후군 진단</h1>
                 </div>
             </div>
@@ -2035,7 +2017,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>May-Thurner Syndrome Treatment</h2>
                     <h1>메이터너증후군 치료</h1>
                 </div>
                 <p class="anime_maintitle">혈관외과 전문의 진단을 바탕으로 환자에게 필요한 치료를 계획합니다.</p>
@@ -2074,11 +2055,10 @@ include_once('../page_chk.php');
 
     <!-- #23 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 자주하는 질문 TOP 4 -->
-    <section id="mayThurnerFAQ" class="qNa type_4" style="padding-bottom: 200px;">
+    <section id="mayThurnerFAQ" class="qNa type_4">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox alignCenter anime_maintitle">
-                    <h2>Q & A</h2>
                     <h1>자주하는 질문 TOP 4</h1>
                 </div>
                 <p class="anime_maintitle">메이터너증후군과 관련해 궁금하고 걱정되는 고민들</p>
@@ -2322,7 +2302,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Nutcracker Syndrome</h2>
                         <h1>호두까기증후군이란?</h1>
                     </div>
                     <p>좌측 신장 정맥이 대동맥과 상장간막동맥 사이에서 압박받음으로써 혈류가 방해받는 희귀 혈관 질환</p>
@@ -2350,7 +2329,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Symptoms</h2>
                     <h1>호두까기증후군 증상</h1>
                 </div>
                 <p class="anime_maintitle">호두까기증후군의 증상은 혈관이 받는 압박 정도나 환자 개개인의 상태에 따라 다르게 나타날 수 있습니다. 대표적인 증상은 다음과 같습니다.</p>
@@ -2450,7 +2428,6 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h2>Nutcracker Syndrome and Its Relationship with Other Pelvic Vein Incompetence</h2>
                         <h1>호두까기증후군과 골반정맥류의 차이점</h1>
                     </div>
                 </div>
@@ -2481,7 +2458,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Diagnosis</h2>
                     <h1>호두까기증후군 진단</h1>
                 </div>
             </div>
@@ -2535,7 +2511,6 @@ include_once('../page_chk.php');
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Treatment</h2>
                     <h1>호두까기증후군 치료</h1>
                 </div>
                 <p class="anime_maintitle">호두까기증후군의 치료는 증상 정도와 혈류 장애의 심각도에 따라 달라질 수 있습니다.</p>
@@ -2585,11 +2560,10 @@ include_once('../page_chk.php');
 
     <!-- #29 -->
     <!-- S -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
-    <section id="nutcrackerFAQ" class="qNa type_3">
+    <section id="nutcrackerFAQ" class="qNa type_3" style="padding-bottom: 200px;">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox alignCenter anime_maintitle">
-                    <h2>Q & A</h2>
                     <h1>자주하는 질문 TOP 4</h1>
                 </div>
                 <p class="anime_maintitle">호두까기증후군과 관련해 궁금하고 걱정되는 고민들</p>
