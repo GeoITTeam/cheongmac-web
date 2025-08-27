@@ -117,9 +117,9 @@ include_once('../page_chk.php');
                             </div>
                             <div class="bg"></div>
                         </a>
-                        <a href="#nutcracker">
+                        <a href="#mayThurner">
                             <div class="title">
-                                <h3>호두까기증후군</h3>
+                                <h3>메이터너증후군</h3>
                                 <button>
                                     <h4>자세히 보기</h4>
                                     <span></span>
@@ -127,9 +127,9 @@ include_once('../page_chk.php');
                             </div>
                             <div class="bg"></div>
                         </a>
-                        <a href="#mayThurner">
+                        <a href="#nutcracker">
                             <div class="title">
-                                <h3>메이터너증후군</h3>
+                                <h3>호두까기증후군</h3>
                                 <button>
                                     <h4>자세히 보기</h4>
                                     <span></span>
@@ -147,8 +147,8 @@ include_once('../page_chk.php');
         <nav class="pelvic-nav" aria-label="골반 정맥 질환 내비게이션">
             <a data-target="pelvicCongestion" href="#pelvicCongestion">골반울혈증후군</a>
             <a data-target="varicocele"       href="#varicocele">정계정맥류</a>
-            <a data-target="nutcracker"       href="#nutcracker">호두까기증후군</a>
             <a data-target="mayThurner"       href="#mayThurner">메이터너증후군</a>
+            <a data-target="nutcracker"       href="#nutcracker">호두까기증후군</a>
         </nav>
     </section>
     <script>
@@ -258,7 +258,7 @@ include_once('../page_chk.php');
             // ----------------------------
             var NAV_SELECTOR = '#pelvicStickyNavs .pelvic-nav a';
             var NAV_CONTAINER_SELECTOR = '#pelvicStickyNavs .pelvic-nav';
-            var SECTION_IDS = ['pelvicCongestion', 'varicocele', 'nutcracker', 'mayThurner'];
+            var SECTION_IDS = ['pelvicCongestion', 'varicocele', 'mayThurner', 'nutcracker'];
 
             // ----------------------------
             // 상태
@@ -777,7 +777,7 @@ include_once('../page_chk.php');
 
     <!-- #8 -->
     <!-- S -- 2025-08-25 수정: 청맥의 원데이 치료 -->
-    <section class="vascularOneDayTreatment vascularOneDayTreatment1">
+    <section style="display: none;" class="vascularOneDayTreatment vascularOneDayTreatment1">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox">
@@ -1476,7 +1476,7 @@ include_once('../page_chk.php');
 
     <!-- #16 -->
     <!-- S -- 2025-08-25 추가: 청맥의 원데이 치료 -->
-    <section class="vascularOneDayTreatment vascularOneDayTreatment2">
+    <section style="display: none;" class="vascularOneDayTreatment vascularOneDayTreatment2">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox">
@@ -1793,517 +1793,6 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-25 추가: 정계정맥류 자주하는 질문 TOP 4 -->
 
     <!-- #18 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군이란? -->
-    <style>
-        #nutcracker .twoChild { display: flex; gap: 80px; }
-        #nutcracker .twoChild > div { flex: 1; }
-
-        @media screen and (max-width: 1140px) {
-            #nutcracker .twoChild { flex-direction: column; gap: 36px; overflow: hidden; }
-        }
-    </style>
-    <section id="nutcracker">
-        <div class="content">
-            <div class="mainTitle anime_maintitle">
-                <div class="titleBox">
-                    <div class="title">
-                        <h2>Nutcracker Syndrome</h2>
-                        <h1>호두까기증후군이란?</h1>
-                    </div>
-                    <p>좌측 신장 정맥이 대동맥과 상장간막동맥 사이에서 압박받음으로써 혈류가 방해받는 희귀 혈관 질환</p>
-                </div>
-            </div>
-            <div class="description anime_maintitle">
-                <div class="inner">
-                    <div class="twoChild">
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_01.png" alt="nutcracker_01_01" />
-                        </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_02.png" alt="nutcracker_01_02" />
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군이란? -->
-
-    <!-- #19 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군 증상 -->
-    <section id="nutcrackerSymptoms" class="symptom">
-        <div class="content">
-            <div class="mainTitle">
-                <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Symptoms</h2>
-                    <h1>호두까기증후군 증상</h1>
-                </div>
-                <p class="anime_maintitle">호두까기증후군의 증상은 혈관이 받는 압박 정도나 환자 개개인의 상태에 따라 다르게 나타날 수 있습니다. 대표적인 증상은 다음과 같습니다.</p>
-            </div>
-            <div class="description">
-                <div class="inner">
-                    <div class="items"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <script>
-        const nutcrackerSymptomsData = [
-            {
-                id: 1,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_01.png",
-                title: "좌측 옆구리 통증",
-                desc: "신장 주변과 옆구리 부위에 지속적 혹은 간헐적인 통증"
-            },
-            {
-                id: 2,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_02.png",
-                title: "혈뇨",
-                desc: "신장 정맥 내 압력이 높아지면서 적혈구가 섞여 혈뇨가 나타날 수 있음"
-            },
-            {
-                id: 3,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_03.png",
-                title: "단백뇨",
-                desc: "소변에 단백질이 배출되는 것으로, 혈뇨와 함께 나타나는 경우가 많음"
-            },
-            {
-                id: 4,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_04.png",
-                title: "골반 통증",
-                desc: "장시간 앉거나 서 있을 때 심해지며, 여성의 경우 생리 기간에 악화"
-            },
-            {
-                id: 5,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_05.png",
-                title: "정계정맥류",
-                desc: "고환 주변 혈관 돌출과 묵직한 불편감"
-            },
-            {
-                id: 6,
-                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_06.png",
-                title: "피로감과 하복부 불편감",
-                desc: "골반과 복부 정맥 순환 장애로 발생"
-            },
-        ]
-
-        const nutcrackerSymptomsContainer = document.querySelector('#nutcrackerSymptoms .items');
-        if ( nutcrackerSymptomsContainer && nutcrackerSymptomsData.length > 0 ) {
-            nutcrackerSymptomsData.forEach(symptom => {
-                const itemDiv = document.createElement('div');
-                itemDiv.className = 'item anime_maintitle';
-
-                const imageDiv = document.createElement('div');
-                imageDiv.className = 'image';
-                imageDiv.style.background = `url(${symptom.imageUrl}) no-repeat center center/cover`;
-
-                const titleSpan = document.createElement('span');
-                titleSpan.className = 'itemTitle';
-                titleSpan.textContent = symptom.title;
-
-                const descSpan = document.createElement('span');
-                descSpan.className = 'itemDesc';
-                descSpan.textContent = symptom.desc;
-
-                itemDiv.appendChild(imageDiv);
-                itemDiv.appendChild(titleSpan);
-                itemDiv.appendChild(descSpan);
-
-                nutcrackerSymptomsContainer.appendChild(itemDiv);
-            });
-        }
-    </script>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군 증상 -->
-
-    <!-- #20 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
-    <style>
-        .differentNutcrackerAndPelvic .contentLayout { display: flex; align-items: center; gap: 24px; }
-        .differentNutcrackerAndPelvic .contentLayout .contentChild { flex: 1; display: flex; flex-direction: column; border: 1px solid #D3D3D3; }
-        .differentNutcrackerAndPelvic .contentLayout .contentChild h1 { padding: 18px; text-align: center; font-weight: bold; font-size: 29px; background: #EEEEEE; }
-        .differentNutcrackerAndPelvic .contentLayout .contentChild h1.point { background: #FF8153; color: #FFFFFF; }
-        .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 24px 20px; text-align: center; background: #F1F2F6; }
-
-        @media screen and (max-width: 1140px) {
-            .differentNutcrackerAndPelvic .contentLayout { flex-direction: column; }
-            .differentNutcrackerAndPelvic .contentLayout .contentChild h1 { padding: 14px; font-size: 18px; }
-            .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 16px 20px; }
-        }
-    </style>
-    <section class="differentNutcrackerAndPelvic">
-        <div class="content">
-            <div class="mainTitle anime_maintitle">
-                <div class="titleBox">
-                    <div class="title">
-                        <h2>Nutcracker Syndrome and Its Relationship with Other Pelvic Vein Incompetence</h2>
-                        <h1>호두까기증후군과 골반정맥류의 차이점</h1>
-                    </div>
-                </div>
-            </div>
-            <div class="description anime_maintitle">
-                <div class="inner">
-                    <div class="contentLayout">
-                        <div class="contentChild anime_maintitle">
-                            <h1 class="point">호두까기증후군</h1>
-                            <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_01.png" alt="nutcracker_03_01" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <h1>골반정맥류</h1>
-                            <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_02.png" alt="nutcracker_03_02" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
-
-    <!-- #21 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군 진단 -->
-    <section class="diagnosis">
-        <div class="content">
-            <div class="mainTitle">
-                <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Diagnosis</h2>
-                    <h1>호두까기증후군 진단</h1>
-                </div>
-            </div>
-            <div class="description">
-                <div class="inner">
-                    <div class="detail">
-                        <div class="swiper diagnosisSwiperSlide">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <div class="item anime_img">
-                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_01.png" alt="nutcracker_04_01" />
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div class="item anime_img">
-                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_02.png" alt="nutcracker_04_02" />
-                                    </div>
-                                </div>
-                                <div class="swiper-slide">
-                                    <div class="item anime_img">
-                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_03.png" alt="nutcracker_04_03" />
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군 진단 -->
-
-    <!-- #22 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군 치료 -->
-    <style></style>
-    <style>
-        .nutcrackerTreatment .contentLayout { display: flex; flex-direction: column; gap: 60px; }
-        .nutcrackerTreatment .contentLayout .contentChild { display: flex; border: 1px solid #DDDDDD; }
-        .nutcrackerTreatment .contentLayout .contentChild > div { flex: 1; background: #F1F2F6; }
-        .nutcrackerTreatment .contentLayout .contentChild > div .title { height: 100%; padding: 60px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
-        .nutcrackerTreatment .contentLayout .contentChild > div .title h4 { font-weight: bold; font-size: 34px; }
-
-        @media screen and (max-width: 1140px) {
-            .nutcrackerTreatment .contentLayout { gap: 32px; }
-            .nutcrackerTreatment .contentLayout .contentChild { flex-direction: column-reverse; }
-            .nutcrackerTreatment .contentLayout .contentChild > div .title { padding: 24px; gap: 16px; }
-            .nutcrackerTreatment .contentLayout .contentChild > div .title h4 { font-size: 20px; }
-        }
-    </style>
-    <section class="nutcrackerTreatment">
-        <div class="content">
-            <div class="mainTitle">
-                <div class="title anime_maintitle">
-                    <h2>Nutcracker Syndrome Treatment</h2>
-                    <h1>호두까기증후군 치료</h1>
-                </div>
-                <p class="anime_maintitle">호두까기증후군의 치료는 증상 정도와 혈류 장애의 심각도에 따라 달라질 수 있습니다.</p>
-            </div>
-            <div class="description">
-                <div class="inner">
-                    <div class="contentLayout">
-                        <div class="contentChild anime_maintitle">
-                            <div>
-                                <div class="title">
-                                    <h4>보존적 치료</h4>
-                                    <p>증상이 경미한 경우에는 체중 증량이나 생활습관 교정, 증상 관찰, 필요시 진통제 복용 등으로 관리 권장 </p>
-                                </div>
-                            </div>
-                            <div>
-                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_01.png" alt="nutcracker_05_01" />
-                            </div>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <div>
-                                <div class="title">
-                                    <h4>혈관 내 치료(스텐트 삽입)</h4>
-                                    <p>혈관 압박이 심하고 혈류 장애가 명확할 경우 좁아진 신장 정맥에 스텐트를 삽입해 혈류 정상화 시도</p>
-                                </div>
-                            </div>
-                            <div>
-                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_02.png" alt="nutcracker_05_02" />
-                            </div>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <div>
-                                <div class="title">
-                                    <h4>수술적 치료</h4>
-                                    <p>드문 케이스지만 환자가 느끼는 고통이 너무 심한 경우에는 혈관을 재배치하거나 혈액순환을 우회시키는 수술을 시행</p>
-                                </div>
-                            </div>
-                            <div>
-                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_03.png" alt="nutcracker_05_03" />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군 치료 -->
-
-    <!-- #23 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
-    <section id="nutcrackerFAQ" class="qNa type_3">
-        <div class="content">
-            <div class="mainTitle">
-                <div class="titleBox alignCenter anime_maintitle">
-                    <h2>Q & A</h2>
-                    <h1>자주하는 질문 TOP 4</h1>
-                </div>
-                <p class="anime_maintitle">호두까기증후군과 관련해 궁금하고 걱정되는 고민들</p>
-            </div>
-        </div>
-        <div class="detail anime_maintitle">
-            <div class="description">
-                <div class="content">
-                    <div class="column">
-                        <div class="mobileDevice withoutManDoctor">
-                            <div class="statusBar">
-                                <span class="time"></span>
-                                <div class="icons">
-                                    <svg width="18" height="14" viewBox="0 0 18 14">
-                                        <rect y="9" width="3" height="5" rx="0.8"/>
-                                        <rect x="4.7998" y="6" width="3" height="8" rx="0.8"/>
-                                        <rect x="9.6001" y="3" width="3" height="11" rx="0.8"/>
-                                        <rect x="14.3999" width="3" height="14" rx="0.8"/>
-                                    </svg>
-                                    <svg width="18" height="14" viewBox="0 0 18 14">
-                                        <path d="M11.1428 11.6998C11.1428 11.9644 11.0907 12.2263 10.9893 12.4707C10.8879 12.715 10.7393 12.9371 10.552 13.1241C10.3647 13.3112 10.1423 13.4595 9.89755 13.5608C9.65281 13.662 9.39051 13.7141 9.12561 13.7141C8.59163 13.7126 8.08006 13.4997 7.70302 13.1221C7.32599 12.7445 7.11426 12.233 7.11426 11.6998C7.11426 11.1666 7.32599 10.6551 7.70302 10.2776C8.08006 9.89998 8.59163 9.6871 9.12561 9.68555C9.66061 9.68555 10.1737 9.89777 10.552 10.2755C10.9303 10.6533 11.1428 11.1656 11.1428 11.6998V11.6998Z"/>
-                                        <path d="M12.5974 9.01441C12.2712 9.01225 11.9588 8.88294 11.7269 8.65409C11.3417 8.26832 10.884 7.96221 10.3799 7.75334C9.87587 7.54447 9.33541 7.43693 8.78959 7.43693C8.24376 7.43693 7.70331 7.54447 7.19924 7.75334C6.69518 7.96221 6.23742 8.26832 5.85227 8.65409C5.73841 8.76787 5.60318 8.85812 5.45431 8.9197C5.30544 8.98128 5.14588 9.01297 4.98472 9.01297C4.82355 9.01297 4.66395 8.98128 4.51508 8.9197C4.36622 8.85812 4.23099 8.76787 4.11713 8.65409C3.88641 8.42372 3.75684 8.11138 3.75684 7.78575C3.75684 7.46012 3.88641 7.14782 4.11713 6.91744C4.72989 6.30421 5.45814 5.81784 6.26002 5.48634C7.06189 5.15485 7.92157 4.98476 8.78959 4.98585C9.65855 4.98431 10.5193 5.15416 11.3222 5.48566C12.1251 5.81715 12.8543 6.30376 13.468 6.91744C13.6987 7.14782 13.8283 7.46012 13.8283 7.78575C13.8283 8.11138 13.6987 8.42372 13.468 8.65409C13.2361 8.88294 12.9236 9.01225 12.5974 9.01441Z"/>
-                                        <path d="M15.9366 5.657C15.7716 5.6572 15.6082 5.62528 15.4558 5.56306C15.3034 5.50085 15.165 5.40955 15.0486 5.29447C13.3884 3.66474 11.1387 2.74949 8.79331 2.74949C6.44789 2.74949 4.19827 3.66474 2.53802 5.29447C2.30242 5.526 1.98301 5.65606 1.64999 5.65606C1.31698 5.65606 0.997589 5.526 0.761989 5.29447C0.52993 5.0622 0.399902 4.74958 0.399902 4.4239C0.399902 4.09822 0.52993 3.78556 0.761989 3.55329C2.89241 1.46087 5.77983 0.285645 8.79029 0.285645C11.8007 0.285645 14.6882 1.46087 16.8186 3.55329C16.9349 3.66755 17.0273 3.80325 17.0902 3.95263C17.1532 4.10202 17.1856 4.26218 17.1856 4.4239C17.1856 4.58562 17.1532 4.74575 17.0902 4.89513C17.0273 5.04452 16.9349 5.18022 16.8186 5.29447C16.7044 5.41073 16.5673 5.50287 16.4156 5.5652C16.264 5.62753 16.101 5.65877 15.9366 5.657V5.657Z"/>
-                                    </svg>
-                                    <svg width="25" height="10" viewBox="0 0 25 10">
-                                        <path d="M21.2019 9.36431H1.32634C1.17653 9.36431 1.02821 9.33474 0.889804 9.27725C0.751396 9.21977 0.625624 9.1355 0.519691 9.02928C0.413758 8.92307 0.329709 8.79696 0.272378 8.65819C0.215048 8.51941 0.185547 8.3707 0.185547 8.22049V1.77957C0.185547 1.62936 0.215048 1.48061 0.272378 1.34183C0.329709 1.20306 0.413758 1.07699 0.519691 0.970773C0.625624 0.864559 0.751396 0.780287 0.889804 0.722804C1.02821 0.665321 1.17653 0.635742 1.32634 0.635742H21.2019C21.5045 0.635742 21.7946 0.756264 22.0085 0.970773C22.2225 1.18528 22.3427 1.4762 22.3427 1.77957V8.22049C22.3427 8.52385 22.2225 8.81477 22.0085 9.02928C21.7946 9.24379 21.5045 9.36431 21.2019 9.36431Z"/>
-                                        <path d="M23.116 2.6499H23.0142V7.3499H23.116C23.4451 7.3499 23.7608 7.17836 23.9935 6.87302C24.2263 6.56769 24.357 6.15357 24.357 5.72176V4.27168C24.3557 3.84097 24.2244 3.42849 23.9918 3.12453C23.7592 2.82057 23.4443 2.6499 23.116 2.6499V2.6499Z"/>
-                                    </svg>
-                                </div>
-                            </div>
-                            <div class="menuBar">
-                                <div class="chevronLeft">
-                                    <svg width="8" height="14" viewBox="0 0 8 14">
-                                        <path d="M6.96852 0.165954L0.1858 6.57785C0.0666717 6.69047 0 6.84152 0 6.99879C0 7.15607 0.0666717 7.30712 0.1858 7.41974L6.96852 13.834C7.02401 13.8866 7.09036 13.9283 7.16364 13.9568C7.23693 13.9853 7.31567 14 7.39522 14C7.47477 14 7.55351 13.9853 7.62679 13.9568C7.70008 13.9283 7.76643 13.8866 7.82192 13.834C7.93609 13.7263 8 13.5818 8 13.4312C8 13.2806 7.93609 13.136 7.82192 13.0283L1.44365 6.99879L7.82192 0.970456C7.93569 0.862805 7.99936 0.718474 7.99936 0.568205C7.99936 0.417937 7.93569 0.273606 7.82192 0.165954C7.76643 0.113434 7.70008 0.0716909 7.62679 0.0431879C7.55351 0.0146849 7.47477 0 7.39522 0C7.31567 0 7.23693 0.0146849 7.16364 0.0431879C7.09036 0.0716909 7.02401 0.113434 6.96852 0.165954Z" />
-                                    </svg>
-                                </div>
-                                <div class="interlocutor">
-                                    <a href='tel:051-804-1119'>
-                                        <h1>부산 청맥병원</h1>
-                                        <p>
-                                            <span>051-804-1119</span>
-                                            <svg width="6" height="6" viewBox="0 0 6 6">
-                                                <path d="M2.75297 5.12055C2.7805 5.16053 2.81733 5.19322 2.86029 5.2158C2.90325 5.23838 2.95106 5.25017 2.99959 5.25017C3.04813 5.25017 3.09594 5.23838 3.1389 5.2158C3.18186 5.19322 3.21869 5.16053 3.24621 5.12055L5.94642 1.22025C5.97768 1.17526 5.99601 1.12257 5.99942 1.0679C6.00283 1.01323 5.99119 0.958665 5.96577 0.910142C5.94035 0.86162 5.90212 0.820992 5.85523 0.792673C5.80834 0.764353 5.75458 0.749426 5.6998 0.749512H0.299382C0.244731 0.749738 0.191175 0.764857 0.144474 0.793244C0.0977731 0.821631 0.059694 0.862212 0.0343318 0.910623C0.00896956 0.959033 -0.00271616 1.01344 0.000531281 1.068C0.00377872 1.12255 0.0218365 1.17519 0.0527626 1.22025L2.75297 5.12055Z" fill="#555B62"/>
-                                            </svg>
-                                        </p>
-                                    </a>
-                                </div>
-                                <div class="menus">
-                                    <svg width="14" height="14" viewBox="0 0 14 14">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.1812 5.72678C10.1812 6.31174 10.0659 6.89097 9.84209 7.4314C9.61824 7.97183 9.29013 8.46288 8.8765 8.8765C8.46288 9.29013 7.97183 9.61824 7.4314 9.84209C6.89097 10.0659 6.31174 10.1812 5.72678 10.1812C5.14183 10.1812 4.5626 10.0659 4.02217 9.84209C3.48174 9.61824 2.99069 9.29013 2.57706 8.8765C2.16344 8.46288 1.83533 7.97183 1.61147 7.4314C1.38762 6.89097 1.27241 6.31174 1.27241 5.72678C1.27241 4.54541 1.74171 3.41242 2.57706 2.57706C3.41242 1.74171 4.54541 1.27241 5.72678 1.27241C6.90816 1.27241 8.04115 1.74171 8.8765 2.57706C9.71186 3.41242 10.1812 4.54541 10.1812 5.72678ZM9.30174 10.2015C8.15813 11.1152 6.7081 11.5562 5.24944 11.4342C3.79079 11.3121 2.43424 10.6361 1.45839 9.54513C0.48255 8.45412 -0.0385124 7.03088 0.00222008 5.56769C0.0429526 4.1045 0.642388 2.71245 1.67742 1.67742C2.71245 0.642388 4.1045 0.0429526 5.56769 0.00222008C7.03088 -0.0385124 8.45412 0.48255 9.54513 1.45839C10.6361 2.43424 11.3121 3.79079 11.4342 5.24944C11.5562 6.7081 11.1152 8.15813 10.2015 9.30174L13.8134 12.9123C13.8726 12.9715 13.9195 13.0417 13.9515 13.119C13.9835 13.1963 14 13.2792 14 13.3629C14 13.4465 13.9835 13.5294 13.9515 13.6067C13.9195 13.684 13.8726 13.7542 13.8134 13.8134C13.7542 13.8726 13.684 13.9195 13.6067 13.9515C13.5294 13.9835 13.4465 14 13.3629 14C13.2792 14 13.1963 13.9835 13.119 13.9515C13.0417 13.9195 12.9715 13.8726 12.9123 13.8134L9.30301 10.2015H9.30174Z" />
-                                    </svg>
-                                    <svg width="14" height="13" viewBox="0 0 14 13">
-                                        <path d="M0 0H14V1.27556H0V0ZM0 5.74H14V7.01556H0V5.74ZM0 11.48H14V12.7556H0V11.48Z" />
-                                    </svg>
-                                </div>
-                            </div>
-                            <div id="nutcrackerMessageArea" class="messageArea">
-                                <div class="message a">
-                                    <div class="thumbnail"></div>
-                                    <div class="item">
-                                        <span class="name">청맥병원</span>
-                                        <div class="txt">
-                                            <div class="spinner init"><span></span><span></span><span></span></div>
-                                            <div class="initAnswer">
-                                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_06_01.png" alt="nutcracker_06_01" />
-                                                <p>안녕하세요 청맥병원입니다.
-                                                    그동안 호두까기증후군에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
-
-                                                    아래에 자주 묻는 질문들을 클릭하셔서 호두까기증후군에 대한 오해와 진실을 알아보세요.</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <ul class="qNaList nutcrackerFAQList m"></ul>
-                        </div>
-                    </div>
-                    <div class="column">
-                        <ul class="qNaList nutcrackerFAQList pc woman"></ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <script>
-        const nutcrackerFAQData = [
-            {
-                "id": 0,
-                "q": "1. 호두까기 증후군은 보존적 치료만 해도 되나요?",
-                "a": "호두까기 증후군은 증상의 정도와 혈관이 눌린 정도에 따라 치료 접근 방법이 달라집니다.\n증상이 경미하고 혈뇨, 통증, 정계정맥류 같은 합병증이 뚜렷하지 않은 경우에는 보존적 치료만으로도 관리가 가능합니다.\n이때는 체중 증가(특히 마른 체형일 경우) 유도, 자세 교정, 증상 관찰과 정기적인 경과 관찰 등이 권장됩니다.\n하지만 혈류 정체로 인한 증상이 심하거나 혈뇨가 지속되고, 일상에 지장을 주는 골반통이나 정계정맥류가 동반된다면 보존적 치료만으로는 충분하지 않을 수 있습니다.\n이런 경우에는 혈관 내 스텐트 삽입술 등 보다 적극적인 치료가 필요할 수 있으므로 전문의의 정확한 진단과 치료 계획 수립이 중요합니다."
-            },
-            {
-                "id": 1,
-                "q": "2. 마른 사람에게 잘 생긴다는데, 살이 찌면 호두까기 증후군이 나아지나요?",
-                "a": "호두까기 증후군은 좌측 신장 정맥이 대동맥과 상장간막동맥 사이에 눌리면서 발생하는 질환입니다.\n마른 체형의 경우 두 혈관 사이의 공간을 채워주는 지방층이 부족해 신장 정맥이 더 쉽게 눌릴 수 있습니다.\n따라서 체중을 늘려 복부 주변에 일정량의 지방층이 생기면 혈관 압박이 줄어들어 일부 환자에서는 증상이 완화되기도 합니다.\n하지만 살을 찌우는 것만으로 모든 환자에서 증상이 해결되는 것은 아니며, 혈류 정체나 혈뇨, 통증 같은 문제가 지속될 수 있습니다.\n체중 증가를 시도하더라도 증상이 이어지거나 악화된다면 반드시 혈관외과 전문의의 평가와 적절한 치료 계획이 필요합니다."
-            },
-            {
-                "id": 2,
-                "q": "3. 호두까기 증후군은 시간이 지나면 저절로 좋아질 수 있나요?",
-                "a": "경미한 호두까기 증후군의 경우 일부 환자에서는 체중 증가나 성장, 생활 습관 변화로 증상이 호전되는 경우도 있습니다.\n하지만 대부분의 경우 좌측 신장 정맥 압박은 저절로 완전히 해결되기 어렵고, 혈류 정체에 따른 증상이나 합병증이 지속되거나 악화될 수 있습니다.\n따라서 단순히 시간이 지나기만을 기다리기보다는 증상의 변화나 악화 여부를 전문의의 진료를 통해 주기적으로 확인하는 것이 중요합니다."
-            },
-            {
-                "id": 3,
-                "q": "4. 그럼 어떤 경우에 수술까지 생각해야 하나요?",
-                "a": "호두까기 증후군은 대부분 보존적 치료로 관리하는 것을 권장합니다.\n하지만 혈뇨, 골반통, 정계정맥류 등 증상이 심하거나 일상생활을 방해할 정도로 지속되는 경우라면 스텐트 삽입 후에도 증상이 호전되기를 지켜보거나, 수술적 치료(혈관 재건술 등)를 고려하기도 합니다.\n치료 방법은 환자의 상태와 혈관 압박의 정도에 따라 달라지므로, 반드시 혈관외과 전문의와 상담해 최선의 치료법을 결정해야 합니다."
-            },
-        ];
-
-        const nutcrackerFAQ = document.querySelector('#nutcrackerFAQ');
-        const nutcrackerFAQList = document.querySelectorAll('.nutcrackerFAQList');
-        if ( nutcrackerFAQList && nutcrackerFAQData ) {
-            nutcrackerFAQList.forEach((faqList) => {
-                nutcrackerFAQData.forEach((e) => {
-                    const newLi = document.createElement('li');
-                    const newLip = document.createElement('p');
-                    newLi.setAttribute("onclick", `nutcrackerMessageAdd(${e.id})`);
-                    newLip.innerText =  e.q;
-                    newLi.appendChild(newLip);
-                    faqList.appendChild(newLi);
-                });
-            });
-        }
-
-        const nutcrackerMessageArea = document.querySelector('#nutcrackerMessageArea');
-
-        const nutcrackerMessageAdd = (index) => {
-            if (nutcrackerMessageArea) {
-                // prevent duplicate mouse clicks
-                if (isLoading) {
-                    return;
-                }
-                isLoading = true;
-
-                // first question check
-                if (isFirstAddition) {
-                    $(nutcrackerMessageArea).append(`
-        <div class="date">
-            <div class="info">
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13.125 1.30973L9.62194 1.30974V0.437603C9.62194 0.195827 9.42616 0 9.18444 0C8.94272 0 8.74694 0.195827 8.74694 0.437603V1.30953H5.24694V0.437603C5.24694 0.195827 5.05116 0 4.80944 0C4.56772 0 4.37194 0.195827 4.37194 0.437603V1.30953H0.875C0.391781 1.30953 0 1.7014 0 2.18473V13.1248C0 13.6081 0.391781 14 0.875 14H13.125C13.6082 14 14 13.6081 14 13.1248V2.18473C14 1.7016 13.6082 1.30973 13.125 1.30973V1.30973ZM13.125 13.1248H0.875V2.18473H4.37194V2.62562C4.37194 2.86738 4.56772 3.06322 4.80944 3.06322C5.05116 3.06322 5.24694 2.86738 5.24694 2.62562V2.18495H8.74694V2.62583C8.74694 2.86761 8.94272 3.06344 9.18444 3.06344C9.42616 3.06344 9.62194 2.86761 9.62194 2.62583V2.18495H13.125V13.1248ZM10.0625 6.99856H10.9375C11.179 6.99856 11.375 6.80252 11.375 6.56096V5.68576C11.375 5.4442 11.179 5.24815 10.9375 5.24815H10.0625C9.821 5.24815 9.625 5.4442 9.625 5.68576V6.56096C9.625 6.80252 9.821 6.99856 10.0625 6.99856ZM10.0625 10.4992H10.9375C11.179 10.4992 11.375 10.3033 11.375 10.0616V9.18636C11.375 8.9448 11.179 8.74876 10.9375 8.74876H10.0625C9.821 8.74876 9.625 8.9448 9.625 9.18636V10.0616C9.625 10.3036 9.821 10.4992 10.0625 10.4992ZM7.4375 8.74876H6.5625C6.321 8.74876 6.125 8.9448 6.125 9.18636V10.0616C6.125 10.3033 6.321 10.4992 6.5625 10.4992H7.4375C7.679 10.4992 7.875 10.3033 7.875 10.0616V9.18636C7.875 8.94502 7.679 8.74876 7.4375 8.74876ZM7.4375 5.24815H6.5625C6.321 5.24815 6.125 5.4442 6.125 5.68576V6.56096C6.125 6.80252 6.321 6.99856 6.5625 6.99856H7.4375C7.679 6.99856 7.875 6.80252 7.875 6.56096V5.68576C7.875 5.44398 7.679 5.24815 7.4375 5.24815ZM3.9375 5.24815H3.0625C2.821 5.24815 2.625 5.4442 2.625 5.68576V6.56096C2.625 6.80252 2.821 6.99856 3.0625 6.99856H3.9375C4.179 6.99856 4.375 6.80252 4.375 6.56096V5.68576C4.375 5.44398 4.179 5.24815 3.9375 5.24815ZM3.9375 8.74876H3.0625C2.821 8.74876 2.625 8.9448 2.625 9.18636V10.0616C2.625 10.3033 2.821 10.4992 3.0625 10.4992H3.9375C4.179 10.4992 4.375 10.3033 4.375 10.0616V9.18636C4.375 8.94502 4.179 8.74876 3.9375 8.74876Z" fill="white"/></svg>
-                <span>${nowYear}년 ${nowMonth}월 ${nowDate}일 ${week[now.getDay()]}요일</span>
-            </div>
-        </div>
-      `);
-                }
-
-                try {
-                    // add question
-                    $(nutcrackerMessageArea).append(`
-        <div class="message q">
-            <div class="thumbnail"></div>
-            <div class="item">
-                <div class="txt">
-                    <div class="answer"><span>${nutcrackerFAQData[index].q}</span></div>
-                </div>
-            </div>
-        </div>
-      `);
-
-                    // move to added question height
-                    nutcrackerMessageBoxScrollDown();
-
-                    // add answer spinner
-                    setTimeout(() => {
-                        $(nutcrackerMessageArea).append(`
-          <div class="message a">
-              <div class="thumbnail"></div>
-              <div class="item">
-                  <span class="name">청맥병원</span>
-                  <div class="txt lastItem">
-                      <div class="spinner"><span></span><span></span><span></span></div>
-                  </div>
-              </div>
-          </div>
-        `);
-
-                        // move to added question height
-                        nutcrackerMessageBoxScrollDown();
-                    }, 600);
-
-                    // replace spinners with answers
-                    setTimeout(() => {
-                        $('.message .spinner').remove();
-
-                        const answerText = nutcrackerFAQData[index].a;
-                        let answerHtml = `<div class="answer"><span>${answerText}</span></div>`;
-
-                        // check if the answer contains a link
-                        const urlRegex = /(https?:\/\/[^\s]+)/g;
-                        const match = answerText.match(urlRegex);
-                        if (match) {
-                            const url = match[0];
-                            answerHtml = answerText.replace(url, `<a href="${url}" target="_blank">${url}</a>`);
-                            answerHtml = `<div class="answer"><span>${answerHtml}</span></div>`;
-                        }
-
-                        $('.message .lastItem').append(answerHtml);
-                    }, 2000);
-
-                    // .lastITem class remove & preparing for additional question events
-                    setTimeout(() => {
-                        const lastItem = document.querySelector('.lastItem');
-                        lastItem.classList.remove('lastItem');
-
-                        nutcrackerMessageBoxScrollDown();
-
-                        isFirstAddition = false;
-                        isLoading = false;
-                    }, 2010);
-
-                    // question disabled
-                    const selectedButtonRealIndex = index + 1;
-                    $(`#nutcrackerFAQ .qNaList li:nth-child(${selectedButtonRealIndex})`).attr('onclick', '').attr("disabled", true);
-                } catch (e) {
-                    console.error(e);
-                }
-            }
-        }
-
-        const nutcrackerMessageBoxScrollDown = () => {
-            if ( nutcrackerMessageArea ) {
-                setTimeout(() => {
-                    nutcrackerMessageArea.scrollTop = document.body.scrollHeight + 4;
-                }, 100);
-            }
-        }
-    </script>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
-
-    <!-- #24 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군이란? -->
     <style>
         #mayThurner .twoChild { display: flex; gap: 80px; }
@@ -2340,7 +1829,7 @@ include_once('../page_chk.php');
     </section>
     <!-- E -- 2025-08-26 추가: 메이터너증후군이란? -->
 
-    <!-- #25 -->
+    <!-- #19 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 증상 -->
     <section id="mayThurnerSymptoms" class="symptom">
         <div class="content">
@@ -2414,7 +1903,7 @@ include_once('../page_chk.php');
     </script>
     <!-- E -- 2025-08-26 추가: 메이터너증후군 증상 -->
 
-    <!-- #26 -->
+    <!-- #20 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군과 두 질병의 차이점 증상 -->
     <style>
         .differentNutcrackerAndVaricoseVeins .desktopLayout { display: flex; align-items: center; gap: 24px; }
@@ -2486,7 +1975,7 @@ include_once('../page_chk.php');
     </section>
     <!-- E -- 2025-08-26 추가: 메이터너증후군과 두 질병의 차이점 증상 -->
 
-    <!-- #27 -->
+    <!-- #21 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 진단 -->
     <section class="diagnosis">
         <div class="content">
@@ -2525,7 +2014,7 @@ include_once('../page_chk.php');
     </section>
     <!-- E -- 2025-08-26 추가: 메이터너증후군 진단 -->
 
-    <!-- #28 -->
+    <!-- #22 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 치료 -->
     <style></style>
     <style>
@@ -2583,7 +2072,7 @@ include_once('../page_chk.php');
     </section>
     <!-- E -- 2025-08-26 추가: 메이터너증후군 치료 -->
 
-    <!-- #29 -->
+    <!-- #23 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 자주하는 질문 TOP 4 -->
     <section id="mayThurnerFAQ" class="qNa type_4" style="padding-bottom: 200px;">
         <div class="content">
@@ -2817,6 +2306,517 @@ include_once('../page_chk.php');
         }
     </script>
     <!-- E -- 2025-08-26 추가: 메이터너증후군 자주하는 질문 TOP 4 -->
+
+    <!-- #24 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군이란? -->
+    <style>
+        #nutcracker .twoChild { display: flex; gap: 80px; }
+        #nutcracker .twoChild > div { flex: 1; }
+
+        @media screen and (max-width: 1140px) {
+            #nutcracker .twoChild { flex-direction: column; gap: 36px; overflow: hidden; }
+        }
+    </style>
+    <section id="nutcracker">
+        <div class="content">
+            <div class="mainTitle anime_maintitle">
+                <div class="titleBox">
+                    <div class="title">
+                        <h2>Nutcracker Syndrome</h2>
+                        <h1>호두까기증후군이란?</h1>
+                    </div>
+                    <p>좌측 신장 정맥이 대동맥과 상장간막동맥 사이에서 압박받음으로써 혈류가 방해받는 희귀 혈관 질환</p>
+                </div>
+            </div>
+            <div class="description anime_maintitle">
+                <div class="inner">
+                    <div class="twoChild">
+                        <div class="image">
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_01.png" alt="nutcracker_01_01" />
+                        </div>
+                        <div class="image">
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_02.png" alt="nutcracker_01_02" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군이란? -->
+
+    <!-- #25 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 증상 -->
+    <section id="nutcrackerSymptoms" class="symptom">
+        <div class="content">
+            <div class="mainTitle">
+                <div class="title anime_maintitle">
+                    <h2>Nutcracker Syndrome Symptoms</h2>
+                    <h1>호두까기증후군 증상</h1>
+                </div>
+                <p class="anime_maintitle">호두까기증후군의 증상은 혈관이 받는 압박 정도나 환자 개개인의 상태에 따라 다르게 나타날 수 있습니다. 대표적인 증상은 다음과 같습니다.</p>
+            </div>
+            <div class="description">
+                <div class="inner">
+                    <div class="items"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        const nutcrackerSymptomsData = [
+            {
+                id: 1,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_01.png",
+                title: "좌측 옆구리 통증",
+                desc: "신장 주변과 옆구리 부위에 지속적 혹은 간헐적인 통증"
+            },
+            {
+                id: 2,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_02.png",
+                title: "혈뇨",
+                desc: "신장 정맥 내 압력이 높아지면서 적혈구가 섞여 혈뇨가 나타날 수 있음"
+            },
+            {
+                id: 3,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_03.png",
+                title: "단백뇨",
+                desc: "소변에 단백질이 배출되는 것으로, 혈뇨와 함께 나타나는 경우가 많음"
+            },
+            {
+                id: 4,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_04.png",
+                title: "골반 통증",
+                desc: "장시간 앉거나 서 있을 때 심해지며, 여성의 경우 생리 기간에 악화"
+            },
+            {
+                id: 5,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_05.png",
+                title: "정계정맥류",
+                desc: "고환 주변 혈관 돌출과 묵직한 불편감"
+            },
+            {
+                id: 6,
+                imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_06.png",
+                title: "피로감과 하복부 불편감",
+                desc: "골반과 복부 정맥 순환 장애로 발생"
+            },
+        ]
+
+        const nutcrackerSymptomsContainer = document.querySelector('#nutcrackerSymptoms .items');
+        if ( nutcrackerSymptomsContainer && nutcrackerSymptomsData.length > 0 ) {
+            nutcrackerSymptomsData.forEach(symptom => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'item anime_maintitle';
+
+                const imageDiv = document.createElement('div');
+                imageDiv.className = 'image';
+                imageDiv.style.background = `url(${symptom.imageUrl}) no-repeat center center/cover`;
+
+                const titleSpan = document.createElement('span');
+                titleSpan.className = 'itemTitle';
+                titleSpan.textContent = symptom.title;
+
+                const descSpan = document.createElement('span');
+                descSpan.className = 'itemDesc';
+                descSpan.textContent = symptom.desc;
+
+                itemDiv.appendChild(imageDiv);
+                itemDiv.appendChild(titleSpan);
+                itemDiv.appendChild(descSpan);
+
+                nutcrackerSymptomsContainer.appendChild(itemDiv);
+            });
+        }
+    </script>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 증상 -->
+
+    <!-- #26 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
+    <style>
+        .differentNutcrackerAndPelvic .contentLayout { display: flex; align-items: center; gap: 24px; }
+        .differentNutcrackerAndPelvic .contentLayout .contentChild { flex: 1; display: flex; flex-direction: column; border: 1px solid #D3D3D3; }
+        .differentNutcrackerAndPelvic .contentLayout .contentChild h1 { padding: 18px; text-align: center; font-weight: bold; font-size: 29px; background: #EEEEEE; }
+        .differentNutcrackerAndPelvic .contentLayout .contentChild h1.point { background: #FF8153; color: #FFFFFF; }
+        .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 24px 20px; text-align: center; background: #F1F2F6; }
+
+        @media screen and (max-width: 1140px) {
+            .differentNutcrackerAndPelvic .contentLayout { flex-direction: column; }
+            .differentNutcrackerAndPelvic .contentLayout .contentChild h1 { padding: 14px; font-size: 18px; }
+            .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 16px 20px; }
+        }
+    </style>
+    <section class="differentNutcrackerAndPelvic">
+        <div class="content">
+            <div class="mainTitle anime_maintitle">
+                <div class="titleBox">
+                    <div class="title">
+                        <h2>Nutcracker Syndrome and Its Relationship with Other Pelvic Vein Incompetence</h2>
+                        <h1>호두까기증후군과 골반정맥류의 차이점</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="description anime_maintitle">
+                <div class="inner">
+                    <div class="contentLayout">
+                        <div class="contentChild anime_maintitle">
+                            <h1 class="point">호두까기증후군</h1>
+                            <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_01.png" alt="nutcracker_03_01" />
+                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
+                        </div>
+                        <div class="contentChild anime_maintitle">
+                            <h1>골반정맥류</h1>
+                            <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_02.png" alt="nutcracker_03_02" />
+                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
+
+    <!-- #27 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 진단 -->
+    <section class="diagnosis">
+        <div class="content">
+            <div class="mainTitle">
+                <div class="title anime_maintitle">
+                    <h2>Nutcracker Syndrome Diagnosis</h2>
+                    <h1>호두까기증후군 진단</h1>
+                </div>
+            </div>
+            <div class="description">
+                <div class="inner">
+                    <div class="detail">
+                        <div class="swiper diagnosisSwiperSlide">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="item anime_img">
+                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_01.png" alt="nutcracker_04_01" />
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="item anime_img">
+                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_02.png" alt="nutcracker_04_02" />
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="item anime_img">
+                                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_04_03.png" alt="nutcracker_04_03" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 진단 -->
+
+    <!-- #28 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 치료 -->
+    <style></style>
+    <style>
+        .nutcrackerTreatment .contentLayout { display: flex; flex-direction: column; gap: 60px; }
+        .nutcrackerTreatment .contentLayout .contentChild { display: flex; border: 1px solid #DDDDDD; }
+        .nutcrackerTreatment .contentLayout .contentChild > div { flex: 1; background: #F1F2F6; }
+        .nutcrackerTreatment .contentLayout .contentChild > div .title { height: 100%; padding: 60px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+        .nutcrackerTreatment .contentLayout .contentChild > div .title h4 { font-weight: bold; font-size: 34px; }
+
+        @media screen and (max-width: 1140px) {
+            .nutcrackerTreatment .contentLayout { gap: 32px; }
+            .nutcrackerTreatment .contentLayout .contentChild { flex-direction: column-reverse; }
+            .nutcrackerTreatment .contentLayout .contentChild > div .title { padding: 24px; gap: 16px; }
+            .nutcrackerTreatment .contentLayout .contentChild > div .title h4 { font-size: 20px; }
+        }
+    </style>
+    <section class="nutcrackerTreatment">
+        <div class="content">
+            <div class="mainTitle">
+                <div class="title anime_maintitle">
+                    <h2>Nutcracker Syndrome Treatment</h2>
+                    <h1>호두까기증후군 치료</h1>
+                </div>
+                <p class="anime_maintitle">호두까기증후군의 치료는 증상 정도와 혈류 장애의 심각도에 따라 달라질 수 있습니다.</p>
+            </div>
+            <div class="description">
+                <div class="inner">
+                    <div class="contentLayout">
+                        <div class="contentChild anime_maintitle">
+                            <div>
+                                <div class="title">
+                                    <h4>보존적 치료</h4>
+                                    <p>증상이 경미한 경우에는 체중 증량이나 생활습관 교정, 증상 관찰, 필요시 진통제 복용 등으로 관리 권장 </p>
+                                </div>
+                            </div>
+                            <div>
+                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_01.png" alt="nutcracker_05_01" />
+                            </div>
+                        </div>
+                        <div class="contentChild anime_maintitle">
+                            <div>
+                                <div class="title">
+                                    <h4>혈관 내 치료(스텐트 삽입)</h4>
+                                    <p>혈관 압박이 심하고 혈류 장애가 명확할 경우 좁아진 신장 정맥에 스텐트를 삽입해 혈류 정상화 시도</p>
+                                </div>
+                            </div>
+                            <div>
+                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_02.png" alt="nutcracker_05_02" />
+                            </div>
+                        </div>
+                        <div class="contentChild anime_maintitle">
+                            <div>
+                                <div class="title">
+                                    <h4>수술적 치료</h4>
+                                    <p>드문 케이스지만 환자가 느끼는 고통이 너무 심한 경우에는 혈관을 재배치하거나 혈액순환을 우회시키는 수술을 시행</p>
+                                </div>
+                            </div>
+                            <div>
+                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_05_03.png" alt="nutcracker_05_03" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 치료 -->
+
+    <!-- #29 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
+    <section id="nutcrackerFAQ" class="qNa type_3">
+        <div class="content">
+            <div class="mainTitle">
+                <div class="titleBox alignCenter anime_maintitle">
+                    <h2>Q & A</h2>
+                    <h1>자주하는 질문 TOP 4</h1>
+                </div>
+                <p class="anime_maintitle">호두까기증후군과 관련해 궁금하고 걱정되는 고민들</p>
+            </div>
+        </div>
+        <div class="detail anime_maintitle">
+            <div class="description">
+                <div class="content">
+                    <div class="column">
+                        <div class="mobileDevice withoutManDoctor">
+                            <div class="statusBar">
+                                <span class="time"></span>
+                                <div class="icons">
+                                    <svg width="18" height="14" viewBox="0 0 18 14">
+                                        <rect y="9" width="3" height="5" rx="0.8"/>
+                                        <rect x="4.7998" y="6" width="3" height="8" rx="0.8"/>
+                                        <rect x="9.6001" y="3" width="3" height="11" rx="0.8"/>
+                                        <rect x="14.3999" width="3" height="14" rx="0.8"/>
+                                    </svg>
+                                    <svg width="18" height="14" viewBox="0 0 18 14">
+                                        <path d="M11.1428 11.6998C11.1428 11.9644 11.0907 12.2263 10.9893 12.4707C10.8879 12.715 10.7393 12.9371 10.552 13.1241C10.3647 13.3112 10.1423 13.4595 9.89755 13.5608C9.65281 13.662 9.39051 13.7141 9.12561 13.7141C8.59163 13.7126 8.08006 13.4997 7.70302 13.1221C7.32599 12.7445 7.11426 12.233 7.11426 11.6998C7.11426 11.1666 7.32599 10.6551 7.70302 10.2776C8.08006 9.89998 8.59163 9.6871 9.12561 9.68555C9.66061 9.68555 10.1737 9.89777 10.552 10.2755C10.9303 10.6533 11.1428 11.1656 11.1428 11.6998V11.6998Z"/>
+                                        <path d="M12.5974 9.01441C12.2712 9.01225 11.9588 8.88294 11.7269 8.65409C11.3417 8.26832 10.884 7.96221 10.3799 7.75334C9.87587 7.54447 9.33541 7.43693 8.78959 7.43693C8.24376 7.43693 7.70331 7.54447 7.19924 7.75334C6.69518 7.96221 6.23742 8.26832 5.85227 8.65409C5.73841 8.76787 5.60318 8.85812 5.45431 8.9197C5.30544 8.98128 5.14588 9.01297 4.98472 9.01297C4.82355 9.01297 4.66395 8.98128 4.51508 8.9197C4.36622 8.85812 4.23099 8.76787 4.11713 8.65409C3.88641 8.42372 3.75684 8.11138 3.75684 7.78575C3.75684 7.46012 3.88641 7.14782 4.11713 6.91744C4.72989 6.30421 5.45814 5.81784 6.26002 5.48634C7.06189 5.15485 7.92157 4.98476 8.78959 4.98585C9.65855 4.98431 10.5193 5.15416 11.3222 5.48566C12.1251 5.81715 12.8543 6.30376 13.468 6.91744C13.6987 7.14782 13.8283 7.46012 13.8283 7.78575C13.8283 8.11138 13.6987 8.42372 13.468 8.65409C13.2361 8.88294 12.9236 9.01225 12.5974 9.01441Z"/>
+                                        <path d="M15.9366 5.657C15.7716 5.6572 15.6082 5.62528 15.4558 5.56306C15.3034 5.50085 15.165 5.40955 15.0486 5.29447C13.3884 3.66474 11.1387 2.74949 8.79331 2.74949C6.44789 2.74949 4.19827 3.66474 2.53802 5.29447C2.30242 5.526 1.98301 5.65606 1.64999 5.65606C1.31698 5.65606 0.997589 5.526 0.761989 5.29447C0.52993 5.0622 0.399902 4.74958 0.399902 4.4239C0.399902 4.09822 0.52993 3.78556 0.761989 3.55329C2.89241 1.46087 5.77983 0.285645 8.79029 0.285645C11.8007 0.285645 14.6882 1.46087 16.8186 3.55329C16.9349 3.66755 17.0273 3.80325 17.0902 3.95263C17.1532 4.10202 17.1856 4.26218 17.1856 4.4239C17.1856 4.58562 17.1532 4.74575 17.0902 4.89513C17.0273 5.04452 16.9349 5.18022 16.8186 5.29447C16.7044 5.41073 16.5673 5.50287 16.4156 5.5652C16.264 5.62753 16.101 5.65877 15.9366 5.657V5.657Z"/>
+                                    </svg>
+                                    <svg width="25" height="10" viewBox="0 0 25 10">
+                                        <path d="M21.2019 9.36431H1.32634C1.17653 9.36431 1.02821 9.33474 0.889804 9.27725C0.751396 9.21977 0.625624 9.1355 0.519691 9.02928C0.413758 8.92307 0.329709 8.79696 0.272378 8.65819C0.215048 8.51941 0.185547 8.3707 0.185547 8.22049V1.77957C0.185547 1.62936 0.215048 1.48061 0.272378 1.34183C0.329709 1.20306 0.413758 1.07699 0.519691 0.970773C0.625624 0.864559 0.751396 0.780287 0.889804 0.722804C1.02821 0.665321 1.17653 0.635742 1.32634 0.635742H21.2019C21.5045 0.635742 21.7946 0.756264 22.0085 0.970773C22.2225 1.18528 22.3427 1.4762 22.3427 1.77957V8.22049C22.3427 8.52385 22.2225 8.81477 22.0085 9.02928C21.7946 9.24379 21.5045 9.36431 21.2019 9.36431Z"/>
+                                        <path d="M23.116 2.6499H23.0142V7.3499H23.116C23.4451 7.3499 23.7608 7.17836 23.9935 6.87302C24.2263 6.56769 24.357 6.15357 24.357 5.72176V4.27168C24.3557 3.84097 24.2244 3.42849 23.9918 3.12453C23.7592 2.82057 23.4443 2.6499 23.116 2.6499V2.6499Z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="menuBar">
+                                <div class="chevronLeft">
+                                    <svg width="8" height="14" viewBox="0 0 8 14">
+                                        <path d="M6.96852 0.165954L0.1858 6.57785C0.0666717 6.69047 0 6.84152 0 6.99879C0 7.15607 0.0666717 7.30712 0.1858 7.41974L6.96852 13.834C7.02401 13.8866 7.09036 13.9283 7.16364 13.9568C7.23693 13.9853 7.31567 14 7.39522 14C7.47477 14 7.55351 13.9853 7.62679 13.9568C7.70008 13.9283 7.76643 13.8866 7.82192 13.834C7.93609 13.7263 8 13.5818 8 13.4312C8 13.2806 7.93609 13.136 7.82192 13.0283L1.44365 6.99879L7.82192 0.970456C7.93569 0.862805 7.99936 0.718474 7.99936 0.568205C7.99936 0.417937 7.93569 0.273606 7.82192 0.165954C7.76643 0.113434 7.70008 0.0716909 7.62679 0.0431879C7.55351 0.0146849 7.47477 0 7.39522 0C7.31567 0 7.23693 0.0146849 7.16364 0.0431879C7.09036 0.0716909 7.02401 0.113434 6.96852 0.165954Z" />
+                                    </svg>
+                                </div>
+                                <div class="interlocutor">
+                                    <a href='tel:051-804-1119'>
+                                        <h1>부산 청맥병원</h1>
+                                        <p>
+                                            <span>051-804-1119</span>
+                                            <svg width="6" height="6" viewBox="0 0 6 6">
+                                                <path d="M2.75297 5.12055C2.7805 5.16053 2.81733 5.19322 2.86029 5.2158C2.90325 5.23838 2.95106 5.25017 2.99959 5.25017C3.04813 5.25017 3.09594 5.23838 3.1389 5.2158C3.18186 5.19322 3.21869 5.16053 3.24621 5.12055L5.94642 1.22025C5.97768 1.17526 5.99601 1.12257 5.99942 1.0679C6.00283 1.01323 5.99119 0.958665 5.96577 0.910142C5.94035 0.86162 5.90212 0.820992 5.85523 0.792673C5.80834 0.764353 5.75458 0.749426 5.6998 0.749512H0.299382C0.244731 0.749738 0.191175 0.764857 0.144474 0.793244C0.0977731 0.821631 0.059694 0.862212 0.0343318 0.910623C0.00896956 0.959033 -0.00271616 1.01344 0.000531281 1.068C0.00377872 1.12255 0.0218365 1.17519 0.0527626 1.22025L2.75297 5.12055Z" fill="#555B62"/>
+                                            </svg>
+                                        </p>
+                                    </a>
+                                </div>
+                                <div class="menus">
+                                    <svg width="14" height="14" viewBox="0 0 14 14">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.1812 5.72678C10.1812 6.31174 10.0659 6.89097 9.84209 7.4314C9.61824 7.97183 9.29013 8.46288 8.8765 8.8765C8.46288 9.29013 7.97183 9.61824 7.4314 9.84209C6.89097 10.0659 6.31174 10.1812 5.72678 10.1812C5.14183 10.1812 4.5626 10.0659 4.02217 9.84209C3.48174 9.61824 2.99069 9.29013 2.57706 8.8765C2.16344 8.46288 1.83533 7.97183 1.61147 7.4314C1.38762 6.89097 1.27241 6.31174 1.27241 5.72678C1.27241 4.54541 1.74171 3.41242 2.57706 2.57706C3.41242 1.74171 4.54541 1.27241 5.72678 1.27241C6.90816 1.27241 8.04115 1.74171 8.8765 2.57706C9.71186 3.41242 10.1812 4.54541 10.1812 5.72678ZM9.30174 10.2015C8.15813 11.1152 6.7081 11.5562 5.24944 11.4342C3.79079 11.3121 2.43424 10.6361 1.45839 9.54513C0.48255 8.45412 -0.0385124 7.03088 0.00222008 5.56769C0.0429526 4.1045 0.642388 2.71245 1.67742 1.67742C2.71245 0.642388 4.1045 0.0429526 5.56769 0.00222008C7.03088 -0.0385124 8.45412 0.48255 9.54513 1.45839C10.6361 2.43424 11.3121 3.79079 11.4342 5.24944C11.5562 6.7081 11.1152 8.15813 10.2015 9.30174L13.8134 12.9123C13.8726 12.9715 13.9195 13.0417 13.9515 13.119C13.9835 13.1963 14 13.2792 14 13.3629C14 13.4465 13.9835 13.5294 13.9515 13.6067C13.9195 13.684 13.8726 13.7542 13.8134 13.8134C13.7542 13.8726 13.684 13.9195 13.6067 13.9515C13.5294 13.9835 13.4465 14 13.3629 14C13.2792 14 13.1963 13.9835 13.119 13.9515C13.0417 13.9195 12.9715 13.8726 12.9123 13.8134L9.30301 10.2015H9.30174Z" />
+                                    </svg>
+                                    <svg width="14" height="13" viewBox="0 0 14 13">
+                                        <path d="M0 0H14V1.27556H0V0ZM0 5.74H14V7.01556H0V5.74ZM0 11.48H14V12.7556H0V11.48Z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div id="nutcrackerMessageArea" class="messageArea">
+                                <div class="message a">
+                                    <div class="thumbnail"></div>
+                                    <div class="item">
+                                        <span class="name">청맥병원</span>
+                                        <div class="txt">
+                                            <div class="spinner init"><span></span><span></span><span></span></div>
+                                            <div class="initAnswer">
+                                                <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_06_01.png" alt="nutcracker_06_01" />
+                                                <p>안녕하세요 청맥병원입니다.
+                                                    그동안 호두까기증후군에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
+
+                                                    아래에 자주 묻는 질문들을 클릭하셔서 호두까기증후군에 대한 오해와 진실을 알아보세요.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="qNaList nutcrackerFAQList m"></ul>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <ul class="qNaList nutcrackerFAQList pc woman"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        const nutcrackerFAQData = [
+            {
+                "id": 0,
+                "q": "1. 호두까기 증후군은 보존적 치료만 해도 되나요?",
+                "a": "호두까기 증후군은 증상의 정도와 혈관이 눌린 정도에 따라 치료 접근 방법이 달라집니다.\n증상이 경미하고 혈뇨, 통증, 정계정맥류 같은 합병증이 뚜렷하지 않은 경우에는 보존적 치료만으로도 관리가 가능합니다.\n이때는 체중 증가(특히 마른 체형일 경우) 유도, 자세 교정, 증상 관찰과 정기적인 경과 관찰 등이 권장됩니다.\n하지만 혈류 정체로 인한 증상이 심하거나 혈뇨가 지속되고, 일상에 지장을 주는 골반통이나 정계정맥류가 동반된다면 보존적 치료만으로는 충분하지 않을 수 있습니다.\n이런 경우에는 혈관 내 스텐트 삽입술 등 보다 적극적인 치료가 필요할 수 있으므로 전문의의 정확한 진단과 치료 계획 수립이 중요합니다."
+            },
+            {
+                "id": 1,
+                "q": "2. 마른 사람에게 잘 생긴다는데, 살이 찌면 호두까기 증후군이 나아지나요?",
+                "a": "호두까기 증후군은 좌측 신장 정맥이 대동맥과 상장간막동맥 사이에 눌리면서 발생하는 질환입니다.\n마른 체형의 경우 두 혈관 사이의 공간을 채워주는 지방층이 부족해 신장 정맥이 더 쉽게 눌릴 수 있습니다.\n따라서 체중을 늘려 복부 주변에 일정량의 지방층이 생기면 혈관 압박이 줄어들어 일부 환자에서는 증상이 완화되기도 합니다.\n하지만 살을 찌우는 것만으로 모든 환자에서 증상이 해결되는 것은 아니며, 혈류 정체나 혈뇨, 통증 같은 문제가 지속될 수 있습니다.\n체중 증가를 시도하더라도 증상이 이어지거나 악화된다면 반드시 혈관외과 전문의의 평가와 적절한 치료 계획이 필요합니다."
+            },
+            {
+                "id": 2,
+                "q": "3. 호두까기 증후군은 시간이 지나면 저절로 좋아질 수 있나요?",
+                "a": "경미한 호두까기 증후군의 경우 일부 환자에서는 체중 증가나 성장, 생활 습관 변화로 증상이 호전되는 경우도 있습니다.\n하지만 대부분의 경우 좌측 신장 정맥 압박은 저절로 완전히 해결되기 어렵고, 혈류 정체에 따른 증상이나 합병증이 지속되거나 악화될 수 있습니다.\n따라서 단순히 시간이 지나기만을 기다리기보다는 증상의 변화나 악화 여부를 전문의의 진료를 통해 주기적으로 확인하는 것이 중요합니다."
+            },
+            {
+                "id": 3,
+                "q": "4. 그럼 어떤 경우에 수술까지 생각해야 하나요?",
+                "a": "호두까기 증후군은 대부분 보존적 치료로 관리하는 것을 권장합니다.\n하지만 혈뇨, 골반통, 정계정맥류 등 증상이 심하거나 일상생활을 방해할 정도로 지속되는 경우라면 스텐트 삽입 후에도 증상이 호전되기를 지켜보거나, 수술적 치료(혈관 재건술 등)를 고려하기도 합니다.\n치료 방법은 환자의 상태와 혈관 압박의 정도에 따라 달라지므로, 반드시 혈관외과 전문의와 상담해 최선의 치료법을 결정해야 합니다."
+            },
+        ];
+
+        const nutcrackerFAQ = document.querySelector('#nutcrackerFAQ');
+        const nutcrackerFAQList = document.querySelectorAll('.nutcrackerFAQList');
+        if ( nutcrackerFAQList && nutcrackerFAQData ) {
+            nutcrackerFAQList.forEach((faqList) => {
+                nutcrackerFAQData.forEach((e) => {
+                    const newLi = document.createElement('li');
+                    const newLip = document.createElement('p');
+                    newLi.setAttribute("onclick", `nutcrackerMessageAdd(${e.id})`);
+                    newLip.innerText =  e.q;
+                    newLi.appendChild(newLip);
+                    faqList.appendChild(newLi);
+                });
+            });
+        }
+
+        const nutcrackerMessageArea = document.querySelector('#nutcrackerMessageArea');
+
+        const nutcrackerMessageAdd = (index) => {
+            if (nutcrackerMessageArea) {
+                // prevent duplicate mouse clicks
+                if (isLoading) {
+                    return;
+                }
+                isLoading = true;
+
+                // first question check
+                if (isFirstAddition) {
+                    $(nutcrackerMessageArea).append(`
+        <div class="date">
+            <div class="info">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13.125 1.30973L9.62194 1.30974V0.437603C9.62194 0.195827 9.42616 0 9.18444 0C8.94272 0 8.74694 0.195827 8.74694 0.437603V1.30953H5.24694V0.437603C5.24694 0.195827 5.05116 0 4.80944 0C4.56772 0 4.37194 0.195827 4.37194 0.437603V1.30953H0.875C0.391781 1.30953 0 1.7014 0 2.18473V13.1248C0 13.6081 0.391781 14 0.875 14H13.125C13.6082 14 14 13.6081 14 13.1248V2.18473C14 1.7016 13.6082 1.30973 13.125 1.30973V1.30973ZM13.125 13.1248H0.875V2.18473H4.37194V2.62562C4.37194 2.86738 4.56772 3.06322 4.80944 3.06322C5.05116 3.06322 5.24694 2.86738 5.24694 2.62562V2.18495H8.74694V2.62583C8.74694 2.86761 8.94272 3.06344 9.18444 3.06344C9.42616 3.06344 9.62194 2.86761 9.62194 2.62583V2.18495H13.125V13.1248ZM10.0625 6.99856H10.9375C11.179 6.99856 11.375 6.80252 11.375 6.56096V5.68576C11.375 5.4442 11.179 5.24815 10.9375 5.24815H10.0625C9.821 5.24815 9.625 5.4442 9.625 5.68576V6.56096C9.625 6.80252 9.821 6.99856 10.0625 6.99856ZM10.0625 10.4992H10.9375C11.179 10.4992 11.375 10.3033 11.375 10.0616V9.18636C11.375 8.9448 11.179 8.74876 10.9375 8.74876H10.0625C9.821 8.74876 9.625 8.9448 9.625 9.18636V10.0616C9.625 10.3036 9.821 10.4992 10.0625 10.4992ZM7.4375 8.74876H6.5625C6.321 8.74876 6.125 8.9448 6.125 9.18636V10.0616C6.125 10.3033 6.321 10.4992 6.5625 10.4992H7.4375C7.679 10.4992 7.875 10.3033 7.875 10.0616V9.18636C7.875 8.94502 7.679 8.74876 7.4375 8.74876ZM7.4375 5.24815H6.5625C6.321 5.24815 6.125 5.4442 6.125 5.68576V6.56096C6.125 6.80252 6.321 6.99856 6.5625 6.99856H7.4375C7.679 6.99856 7.875 6.80252 7.875 6.56096V5.68576C7.875 5.44398 7.679 5.24815 7.4375 5.24815ZM3.9375 5.24815H3.0625C2.821 5.24815 2.625 5.4442 2.625 5.68576V6.56096C2.625 6.80252 2.821 6.99856 3.0625 6.99856H3.9375C4.179 6.99856 4.375 6.80252 4.375 6.56096V5.68576C4.375 5.44398 4.179 5.24815 3.9375 5.24815ZM3.9375 8.74876H3.0625C2.821 8.74876 2.625 8.9448 2.625 9.18636V10.0616C2.625 10.3033 2.821 10.4992 3.0625 10.4992H3.9375C4.179 10.4992 4.375 10.3033 4.375 10.0616V9.18636C4.375 8.94502 4.179 8.74876 3.9375 8.74876Z" fill="white"/></svg>
+                <span>${nowYear}년 ${nowMonth}월 ${nowDate}일 ${week[now.getDay()]}요일</span>
+            </div>
+        </div>
+      `);
+                }
+
+                try {
+                    // add question
+                    $(nutcrackerMessageArea).append(`
+        <div class="message q">
+            <div class="thumbnail"></div>
+            <div class="item">
+                <div class="txt">
+                    <div class="answer"><span>${nutcrackerFAQData[index].q}</span></div>
+                </div>
+            </div>
+        </div>
+      `);
+
+                    // move to added question height
+                    nutcrackerMessageBoxScrollDown();
+
+                    // add answer spinner
+                    setTimeout(() => {
+                        $(nutcrackerMessageArea).append(`
+          <div class="message a">
+              <div class="thumbnail"></div>
+              <div class="item">
+                  <span class="name">청맥병원</span>
+                  <div class="txt lastItem">
+                      <div class="spinner"><span></span><span></span><span></span></div>
+                  </div>
+              </div>
+          </div>
+        `);
+
+                        // move to added question height
+                        nutcrackerMessageBoxScrollDown();
+                    }, 600);
+
+                    // replace spinners with answers
+                    setTimeout(() => {
+                        $('.message .spinner').remove();
+
+                        const answerText = nutcrackerFAQData[index].a;
+                        let answerHtml = `<div class="answer"><span>${answerText}</span></div>`;
+
+                        // check if the answer contains a link
+                        const urlRegex = /(https?:\/\/[^\s]+)/g;
+                        const match = answerText.match(urlRegex);
+                        if (match) {
+                            const url = match[0];
+                            answerHtml = answerText.replace(url, `<a href="${url}" target="_blank">${url}</a>`);
+                            answerHtml = `<div class="answer"><span>${answerHtml}</span></div>`;
+                        }
+
+                        $('.message .lastItem').append(answerHtml);
+                    }, 2000);
+
+                    // .lastITem class remove & preparing for additional question events
+                    setTimeout(() => {
+                        const lastItem = document.querySelector('.lastItem');
+                        lastItem.classList.remove('lastItem');
+
+                        nutcrackerMessageBoxScrollDown();
+
+                        isFirstAddition = false;
+                        isLoading = false;
+                    }, 2010);
+
+                    // question disabled
+                    const selectedButtonRealIndex = index + 1;
+                    $(`#nutcrackerFAQ .qNaList li:nth-child(${selectedButtonRealIndex})`).attr('onclick', '').attr("disabled", true);
+                } catch (e) {
+                    console.error(e);
+                }
+            }
+        }
+
+        const nutcrackerMessageBoxScrollDown = () => {
+            if ( nutcrackerMessageArea ) {
+                setTimeout(() => {
+                    nutcrackerMessageArea.scrollTop = document.body.scrollHeight + 4;
+                }, 100);
+            }
+        }
+    </script>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
 </div>
 
 <script type='text/javascript' src='<?=JS_URL?>/jquery.waypoints.min.js'></script>
