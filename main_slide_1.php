@@ -68,7 +68,7 @@
         const eventPopups = {
             0: {
                 name: "mainPageEventPopup_1",
-                link: "/05/02.php?open=183&cate=1"
+                link: "tel:051-804-1119"
             },
             1: {
                 name: "mainPageEventPopup_2",

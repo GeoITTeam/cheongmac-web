@@ -197,7 +197,7 @@ section.slogan { padding: 200px 0; }
 .slogan { width: 100%; overflow: hidden; }
 .slogan .messageBox { position: relative; padding: 60px 0; color: #FFFFFF; text-align: center; z-index: 2; }
 .slogan .messageBox h1 { font-size: 48px; white-space: pre-line; line-height: 130%; }
-.slogan .messageBox p { margin-top: 48px; font-size: 24px; line-height: 160%; }
+.slogan .messageBox p { margin-top: 48px; padding: 0 20px; font-size: 24px; line-height: 160%; }
 .slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); z-index: 1; }
 .slogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/02_sloganBg.png") no-repeat 83% 100%/cover fixed; position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
 

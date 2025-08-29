@@ -46,6 +46,7 @@ include_once('../page_chk.php');
     <!-- #2 -->
     <!-- S -- 2025-08-22 추가: 골반정맥질환 상단 네비게이션 -->
     <style>
+        .medicalField .mainTitle h1 { line-height: 1.4; }
         .pelvicNavs { padding-top: 0 !important; margin-top: -60px; background: url("https://cheongmac.blob.core.windows.net/medical/pelvicNavs_bg.png") no-repeat center center/cover; }
         .pelvicNavs .navs { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
         .pelvicNavs .navs a { position: relative; width: 100%; aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 32px; overflow: hidden; }
@@ -98,7 +99,7 @@ include_once('../page_chk.php');
                     <div class="navs">
                         <a href="#pelvicCongestion">
                             <div class="title">
-                                <h3>골반울혈증후군</h3>
+                                <h3>골반정맥류</h3>
                                 <button>
                                     <h4>자세히 보기</h4>
                                     <span></span>
@@ -144,7 +145,7 @@ include_once('../page_chk.php');
     <script></script>
     <section id="pelvicStickyNavs">
         <nav class="pelvic-nav" aria-label="골반 정맥 질환 내비게이션">
-            <a data-target="pelvicCongestion" href="#pelvicCongestion">골반울혈증후군</a>
+            <a data-target="pelvicCongestion" href="#pelvicCongestion">골반정맥류</a>
             <a data-target="varicocele"       href="#varicocele">정계정맥류</a>
             <a data-target="mayThurner"       href="#mayThurner">메이터너증후군</a>
             <a data-target="nutcracker"       href="#nutcracker">호두까기증후군</a>
@@ -465,7 +466,7 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-22 추가: 골반정맥질환 상단 네비게이션 -->
 
     <!-- #3 -->
-    <!-- S -- 2025-08-22 추가: 골반울혈증후군이란? -->
+    <!-- S -- 2025-08-22 추가: 골반정맥류란? -->
     <style></style>
     <style>
         #pelvicCongestion .twoChild { display: flex; gap: 80px; }
@@ -480,9 +481,9 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h1>골반울혈증후군이란?</h1>
+                        <h1>골반정맥류란?</h1>
                     </div>
-                    <p>골반울혈증후군은 여성에게서 많이 나타나는 만성 골반통의 대표적인 원인</p>
+                    <p>여성에게서 흔히 나타나는 만성 골반통의 원인으로 난소 정맥의 기능 손상으로 발생하는 질환</p>
                 </div>
             </div>
             <div class="description anime_maintitle">
@@ -499,17 +500,17 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-22 추가: 골반울혈증후군이란? -->
+    <!-- E -- 2025-08-22 추가: 골반정맥류란? -->
 
     <!-- #4 -->
-    <!-- S -- 2025-08-22 수정: 골반울혈증후군 증상 -->
+    <!-- S -- 2025-08-22 수정: 골반정맥류 증상 -->
     <section class="symptom">
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h1>골반울혈증후군 증상</h1>
+                    <h1>골반정맥류 증상</h1>
                 </div>
-                <p class="anime_maintitle">골반 통증 같이 신체 하부에 증상이 생기지만, 허리·비뇨기·소화기·두통 등 다양한 부위 증상이 동반될 수 있습니다.</p>
+                <p class="anime_maintitle">골반 통증같이 신체 하부에 증상이 생기지만, 허리·비뇨기·소화기·두통 등 다양한 부위 증상이 동반될 수 있습니다.</p>
             </div>
             <div class="description">
                 <div class="inner">
@@ -523,7 +524,7 @@ include_once('../page_chk.php');
             {
                 id: 1,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_02_01.png",
-                title: "만성통증",
+                title: "만성 통증",
                 desc: "하복부, 골반, 옆구리 등 지속적 통증"
             },
             {
@@ -586,15 +587,15 @@ include_once('../page_chk.php');
             });
         }
     </script>
-    <!-- E -- 2025-08-22 수정: 골반울혈증후군 증상 -->
+    <!-- E -- 2025-08-22 수정: 골반정맥류 증상 -->
 
     <!-- #5 -->
-    <!-- S -- 2025-08-22 수정: 골반울혈증후군 진단 -->
+    <!-- S -- 2025-08-22 수정: 골반정맥류 진단  -->
     <section class="diagnosis">
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
-                    <h1>골반울혈증후군 진단</h1>
+                    <h1>골반정맥류 진단</h1>
                 </div>
                 <p class="anime_maintitle">진단은 초음파 검사 및 혈관 CT를 통해서 발병 부위를 면밀히 파악하고 관찰할 수 있습니다.</p>
             </div>
@@ -629,18 +630,18 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-22 수정: 골반울혈증후군 진단 -->
+    <!-- E -- 2025-08-22 수정: 골반정맥류 진단  -->
 
     <!-- #6 -->
-    <!-- S -- 2025-08-22 수정: 골반울혈증후군 치료법 -->
+    <!-- S -- 2025-08-22 수정: 골반정맥류 치료법 -->
     <section class="treatment colorInvert">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox">
                     <div class="title anime_maintitle">
-                        <h1>골반울혈증후군 치료법</h1>
+                        <h1>골반정맥류 치료법</h1>
                     </div>
-                    <p class="anime_maintitle">울혈이 일어난 정맥의 혈류를 차단하여, 주변 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
+                    <p class="anime_maintitle">울혈이 일어난 난소정맥의 혈류를 차단하여, 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
                 </div>
             </div>
             <div class="description">
@@ -658,7 +659,7 @@ include_once('../page_chk.php');
                             </div>
                         </div>
 
-                        <div class="descBox"><span>오른쪽 팔을 통해 카테터를 삽입하여 역류 정맥에 코일과 경화요법을 통해 혈류를 차단하는 시술</span></div>
+                        <div class="descBox"><span>오른쪽 팔을 통해 카테터를 삽입하여 역류하는 정맥에 백금코일을 이용해 혈류를 차단하는 시술</span></div>
 
                         <div class="imageBox">
                             <div class="imageBoxLayout">
@@ -680,7 +681,7 @@ include_once('../page_chk.php');
                                     </li>
                                     <li>
                                         <span>4</span>
-                                        <span>역류 정맥에 코일 삽입과 경화요법으로 역류 차단</span>
+                                        <span>역류 정맥에 코일 삽입하여 역류 차단</span>
                                     </li>
                                 </ul>
                             </div>
@@ -707,7 +708,7 @@ include_once('../page_chk.php');
                                 </li>
                                 <li>
                                     <span>4</span>
-                                    <span>역류 정맥에 코일 삽입과 경화요법으로 역류 차단</span>
+                                    <span>역류 정맥에 코일 삽입하여 역류 차단</span>
                                 </li>
                             </ul>
                         </div>
@@ -716,14 +717,14 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-22 수정: 골반울혈증후군 치료법 -->
+    <!-- E -- 2025-08-22 수정: 골반정맥류 치료법 -->
 
     <!-- #7 -->
     <!-- S -- 2025-08-22 수정: 청맥의 색전술 치료 -->
     <section class="slogan pelvicSlogan">
         <div class="messageBox">
             <h1 class="anime_maintitle">청맥의 색전술 치료</h1>
-            <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로 안전한 치료를 시행합니다.</p>
+            <p class="anime_maintitle">자궁 적출이나 개복 수술 없이도 효과와 안전성이 입증된 치료법입니다.</p>
         </div>
 
         <div class="items">
@@ -771,7 +772,7 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-22 수정: 청맥의 색전술 치료 -->
 
     <!-- #8 -->
-    <!-- S -- 2025-08-25 수정: 청맥의 원데이 치료 -->
+    <!-- S -- 2025-08-25 수정: 청맥의 원데이 치료 (제거 결정으로 display: hidden 처리) -->
     <section style="display: none;" class="vascularOneDayTreatment vascularOneDayTreatment1">
         <div class="content">
             <div class="mainTitle">
@@ -850,17 +851,17 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-25 수정: 청맥의 원데이 치료 -->
+    <!-- E -- 2025-08-25 수정: 청맥의 원데이 치료 (제거 결정으로 display: hidden 처리) -->
 
     <!-- #9 -->
-    <!-- S -- 2025-08-25 수정: 골반울혈증후군 자주하는 질문 TOP 4 -->
+    <!-- S -- 2025-08-25 수정: 골반정맥류 자주하는 질문 TOP 4 -->
     <section id="pelvicCongestionFAQ" class="qNa type_1">
         <div class="content">
             <div class="mainTitle">
                 <div class="titleBox alignCenter anime_maintitle">
                     <h1>자주하는 질문 TOP 4</h1>
                 </div>
-                <p class="anime_maintitle">골반울혈증후군과 관련해 궁금하고 걱정되는 고민들</p>
+                <p class="anime_maintitle">골반정맥류와 관련해 궁금하고 걱정되는 고민들</p>
             </div>
         </div>
         <div class="detail anime_maintitle">
@@ -924,9 +925,9 @@ include_once('../page_chk.php');
                                             <div class="initAnswer">
                                                 <img src="https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_07_01.png" alt="pelvicCongestion_07_01" />
                                                 <p>안녕하세요 청맥병원입니다.
-                                                    그동안 골반울혈증후군에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
+                                                    그동안 골반정맥류에 대해 궁금하셨던 부분들을 시원하게 풀어드릴께요!
 
-                                                    아래에 자주 묻는 질문들을 클릭하셔서 골반울혈증후군에 대한 오해와 진실을 알아보세요.</p>
+                                                    아래에 자주 묻는 질문들을 클릭하셔서 골반정맥류에 대한 오해와 진실을 알아보세요.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -1103,7 +1104,7 @@ include_once('../page_chk.php');
                     <div class="title">
                         <h1>정계정맥류란?</h1>
                     </div>
-                    <p>정계정맥류는 고환 상부 정맥 혈관에서 역류가 생겨 정맥 혈관이 확장된 질환</p>
+                    <p>고환 상부 정맥의 판막이 망가져 혈액이 역류하여 혈관이 비정상적으로 늘어나 발생하는 질환</p>
                 </div>
             </div>
             <div class="description anime_maintitle">
@@ -1163,7 +1164,7 @@ include_once('../page_chk.php');
                 id: 4,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/varicocele_02_04.png",
                 title: "음낭 혈관 돌출",
-                desc: "음낭 피부 아래로 혈관이 만져지거나 보임"
+                desc: "음낭 피부로 혈관이 만져지거나 보임"
             },
             {
                 id: 5,
@@ -1256,8 +1257,9 @@ include_once('../page_chk.php');
                                     <img src="https://cheongmac.blob.core.windows.net/medical/varicocele_03_03.png" alt="varicocele_03_03" />
                                     <h1>남성 누구에게나 생길 수 있는 질환</h1>
                                 </div>
-                                <p>정계정맥류는 청소년기부터 성인까지 특별한 위험 요인이 없어도 생길 수 있습니다.
-                                    특히 신체적 구조 특징으로 좌측 음낭 정맥에서 주로 발생합니다.</p>
+                                <p>정계정맥류는 청소년기부터 성인까지 특별한 위험 요인이 없어도 누구에게나 발생할 수 있습니다.
+                                    청소년기에 발생하여 성인이 되어서 발견하는 경우가 대부분이고 신체적 구조 특징으로 좌측 음낭에서 주로 발생합니다.
+                                    양쪽에서 발생하는 경우도 있습니다.</p>
                             </div>
                         </div>
                         <div class="contentChild">
@@ -1269,8 +1271,8 @@ include_once('../page_chk.php');
                                     <img src="https://cheongmac.blob.core.windows.net/medical/varicocele_03_04.png" alt="varicocele_03_04" />
                                     <h1>남성 난임의 주요 원인</h1>
                                 </div>
-                                <p>정계정맥류는 고환의 온도를 상승시켜 정자 생성 능력을 떨어뜨리고 운동성을 저하합니다.
-                                    실제 남성 난임 환자의 약 30~40%에서 정계정맥류가 발견되기도 하며, 임신 시도 전 정계정맥류를 치료하면 정액 검사 수치가 호전되어 임신율이 개선될 수 있습니다.</p>
+                                <p>혈액이 고여 고환 온도를 상승시켜 정자 수를 감소시키고 정자 운동성을 저하합니다.
+                                    실제 남성 난임 환자의 약 30~40%에서 정계정맥류가 발견되기도 하며, 정계정맥류를 치료 후 정액 수치가 호전되어 임신율이 개선될 수 있습니다.</p>
                             </div>
                         </div>
                     </div>
@@ -1332,7 +1334,7 @@ include_once('../page_chk.php');
                     <div class="title anime_maintitle">
                         <h1>정계정맥류 치료법</h1>
                     </div>
-                    <p class="anime_maintitle">울혈이 일어난 정맥의 혈류를 차단하여, 주변 정상 정맥의 원활한 혈액 순환으로 통증과 증상을 개선합니다.</p>
+                    <p class="anime_maintitle">울혈이 일어난 고환정맥의 혈류를 차단하여, 정상 정맥 경로를 통한 배출로 혈류를 회복시킵니다.   </p>
                 </div>
             </div>
             <div class="description">
@@ -1350,7 +1352,7 @@ include_once('../page_chk.php');
                             </div>
                         </div>
 
-                        <div class="descBox"><span>오른쪽 팔을 통해 카테터를 삽입하여 역류 정맥에 코일과 경화요법을 통해 혈류를 차단하는 시술</span></div>
+                        <div class="descBox"><span>오른쪽 팔을 통해 카테터를 삽입하여 역류하는 정맥에 백금 코일을 이용해 혈류를 차단하는 시술</span></div>
 
                         <div class="imageBox">
                             <div class="imageBoxLayout">
@@ -1372,7 +1374,7 @@ include_once('../page_chk.php');
                                     </li>
                                     <li>
                                         <span>4</span>
-                                        <span>역류 정맥에 코일 삽입과 경화요법으로 역류 차단</span>
+                                        <span>역류하는 정맥에 코일 삽입하여 비정상 혈류를 차단</span>
                                     </li>
                                 </ul>
                             </div>
@@ -1399,7 +1401,7 @@ include_once('../page_chk.php');
                                 </li>
                                 <li>
                                     <span>4</span>
-                                    <span>역류 정맥에 코일 삽입과 경화요법으로 역류 차단</span>
+                                    <span>역류하는 정맥에 코일 삽입하여 비정상 혈류를 차단</span>
                                 </li>
                             </ul>
                         </div>
@@ -1415,7 +1417,7 @@ include_once('../page_chk.php');
     <section class="slogan pelvicSlogan">
         <div class="messageBox">
             <h1 class="anime_maintitle">청맥의 색전술 치료</h1>
-            <p class="anime_maintitle">혈관 전문의의 기술력과 협진 시스템으로 안전한 치료를 시행합니다.</p>
+            <p class="anime_maintitle">절개를 통한 직접 수술 없이 혈관 내로 접근하는 최소침습적 치료입니다.</p>
         </div>
 
         <div class="items">
@@ -1463,7 +1465,7 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-25 추가: 청맥의 색전술 치료 -->
 
     <!-- #16 -->
-    <!-- S -- 2025-08-25 추가: 청맥의 원데이 치료 -->
+    <!-- S -- 2025-08-25 추가: 청맥의 원데이 치료 (제거 결정으로 display: hidden 처리) -->
     <section style="display: none;" class="vascularOneDayTreatment vascularOneDayTreatment2">
         <div class="content">
             <div class="mainTitle">
@@ -1542,7 +1544,7 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-25 추가: 청맥의 원데이 치료 -->
+    <!-- E -- 2025-08-25 추가: 청맥의 원데이 치료 (제거 결정으로 display: hidden 처리) -->
 
     <!-- #17 -->
     <!-- S -- 2025-08-25 추가: 정계정맥류 자주하는 질문 TOP 4 -->
@@ -1653,7 +1655,7 @@ include_once('../page_chk.php');
             },
             {
                 "id": 3,
-                "q": "4. 정계정맥류 색전술 이후 주의해야 하는 사항은 무엇인가요?",
+                "q": "4. 색전술 이후 주의해야 하는 사항은 무엇인가요?",
                 "a": "정계정맥류 색전술은 절개가 필요 없는 비수술적 치료로 회복이 빠른 편이지만, 시술 후 몇 가지 주의 사항을 지키는 것이 중요합니다.\n✅ 시술 당일에는 과격한 활동을 피하고 충분히 휴식\n시술 부위(사타구니, 팔꿈치 등 혈관 삽입 부위)를 24시간 정도 무리하지 않도록 합니다.\n✅ 48시간 정도는 심한 운동, 무거운 물건 들기, 성생활은 피하기\n혈관 내 색전재가 안정적으로 자리 잡을 수 있도록 도와줍니다.\n✅ 삽입 부위에 멍이나 약간의 불편감은 자연스러운 현상\n통증이 심하거나 부종, 열감, 출혈이 나타나면 병원에 바로 연락해야 합니다.\n✅ 정기 추적 검사 (초음파 등) 필수\n색전술 후 정계정맥류가 잘 차단되었는지, 재발 여부를 확인하기 위해 전문의의 진료를 받으셔야 합니다.\n⚠ 금연, 체중 관리, 무리한 복압 상승(심한 기침, 변비) 방지도 도움이 됩니다."
             },
         ];
@@ -1795,7 +1797,7 @@ include_once('../page_chk.php');
                     <div class="title">
                         <h1>메이터너증후군이란?</h1>
                     </div>
-                    <p>젊은 여성과 중장년층에서 비교적 흔히 발견되는 혈관 압박 증후군 중 하나</p>
+                    <p>출산 경험이 있는 여성과 중장년층에서 비교적 흔히 발견되는 혈관 압박 증후군 중 하나</p>
                 </div>
             </div>
             <div class="description anime_maintitle">
@@ -1843,7 +1845,7 @@ include_once('../page_chk.php');
                 id: 2,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/mayThurner_02_02.png",
                 title: "하지정맥류 유사 증상",
-                desc: "다리 무거움, 불편함, 통증, 혈관 돌출"
+                desc: "다리 저림, 통증, 혈관 돌출"
             },
             {
                 id: 3,
@@ -1855,7 +1857,7 @@ include_once('../page_chk.php');
                 id: 4,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/mayThurner_02_04.png",
                 title: "열감, 미열 동반",
-                desc: "심부정맥혈전증 발생 시 나타남"
+                desc: "혈전 발생 시 나타남"
             },
         ]
 
@@ -1888,23 +1890,14 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-26 추가: 메이터너증후군 증상 -->
 
     <!-- #20 -->
-    <!-- S -- 2025-08-26 추가: 메이터너증후군과 두 질병의 차이점 증상 -->
+    <!-- S -- 2025-08-26 추가: 메이터너증후군과 하지정맥류의 차이점 -->
     <style>
-        .differentNutcrackerAndVaricoseVeins .desktopLayout { display: flex; align-items: center; gap: 24px; }
-        .differentNutcrackerAndVaricoseVeins .desktopLayout .contentChild { flex: 1; display: flex; flex-direction: column; border: 1px solid #D3D3D3; }
-        .differentNutcrackerAndVaricoseVeins .desktopLayout .contentChild h1 { padding: 18px; text-align: center; font-weight: bold; font-size: 29px; background: #EEEEEE; }
-        .differentNutcrackerAndVaricoseVeins .desktopLayout .contentChild h1.point { background: #FF8153; color: #FFFFFF; }
-        .differentNutcrackerAndVaricoseVeins .desktopLayout .contentChild p { padding: 24px 20px; text-align: center; background: #F1F2F6; }
+        .differentNutcrackerAndVaricoseVeins .desktopLayout { display: block; }
         .differentNutcrackerAndVaricoseVeins .mobileLayout { display: none; }
 
         @media screen and (max-width: 1140px) {
             .differentNutcrackerAndVaricoseVeins .desktopLayout { display: none; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout { display: flex; flex-direction: column; gap: 52px; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout .contentChild { border: 1px solid #DDDDDD; background: #F1F2F6; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout .contentChild > div { padding: 20px 24px 24px 24px; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout .contentChild > div h1 { font-weight: bold; font-size: 18px; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout .contentChild > div h1 .point { color: #EF6134; }
-            .differentNutcrackerAndVaricoseVeins .mobileLayout .contentChild > div p { margin-top: 16px; }
+            .differentNutcrackerAndVaricoseVeins .mobileLayout { display: block; }
         }
     </style>
     <section class="differentNutcrackerAndVaricoseVeins">
@@ -1912,51 +1905,25 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h1>메이터너증후군과 두 질병의 차이점</h1>
+                        <h1>메이터너증후군과 하지정맥류의 차이점</h1>
                     </div>
+                    <p class="anime_maintitle">메이터너증후군과 하지정맥류, 증상은 비슷해 보여도 원인과 치료 방법은 달라 충분한 이해가 필요합니다.</p>
                 </div>
             </div>
-            <div class="description anime_maintitle">
+            <div class="description">
                 <div class="inner">
-                    <div class="desktopLayout">
-                        <div class="contentChild anime_maintitle">
-                            <h1>호두까기증후군</h1>
-                            <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_01.png" alt="mayThurner_03_01" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. 느껴지는 증상이 하지정맥류와 유사할 수 있지만, 그 원인과 위험성에서 큰 차이를 보입니다. (*임시 텍스트)</p>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <h1 class="point">메이터너증후군</h1>
-                            <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_02.png" alt="mayThurner_03_02" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. 느껴지는 증상이 하지정맥류와 유사할 수 있지만, 그 원인과 위험성에서 큰 차이를 보입니다. (*임시 텍스트)</p>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <h1>하지정맥류</h1>
-                            <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_03.png" alt="mayThurner_03_03" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. 느껴지는 증상이 하지정맥류와 유사할 수 있지만, 그 원인과 위험성에서 큰 차이를 보입니다. (*임시 텍스트)</p>
-                        </div>
+                    <div class="desktopLayout anime_maintitle">
+                        <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_01.png" alt="mayThurner_03_01" />
                     </div>
 
-                    <div class="mobileLayout">
-                        <div class="contentChild anime_maintitle">
-                            <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_04.png" alt="mayThurner_03_04" />
-                            <div>
-                                <h1>메이터너증후군 VS <span class="point">하지정맥류</span></h1>
-                                <p>피부와 가까운 표재정맥의 판막이 약해지면서 혈액이 역류하여 발생하는 혈관 질환입니다. 다리가 무겁고 피로한 느낌, 통증, 저림 등이 나타나며 진행되면서 울퉁불퉁하게 혈관이 튀어나오기도 합니다.</p>
-                            </div>
-                        </div>
-                        <div class="contentChild anime_maintitle">
-                            <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_05.png" alt="mayThurner_03_05" />
-                            <div>
-                                <h1>메이터너증후군 VS <span class="point">호두까기증후군</span></h1>
-                                <p>좌측 신장정맥이 대동맥과 장간막동맥 사이에 눌리며 생기는 질환입니다. 주로 혈뇨, 골반통, 정계정맥류 같은 증상이 나타나며, 다리보다는 골반과 비뇨기계 증상에 초점이 맞춰집니다.</p>
-                            </div>
-                        </div>
+                    <div class="mobileLayout anime_maintitle">
+                        <img src="https://cheongmac.blob.core.windows.net/medical/mayThurner_03_02.png" alt="mayThurner_03_02" />
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-26 추가: 메이터너증후군과 두 질병의 차이점 증상 -->
+    <!-- E -- 2025-08-26 추가: 메이터너증후군과 하지정맥류의 차이점 -->
 
     <!-- #21 -->
     <!-- S -- 2025-08-26 추가: 메이터너증후군 진단 -->
@@ -1966,6 +1933,7 @@ include_once('../page_chk.php');
                 <div class="title anime_maintitle">
                     <h1>메이터너증후군 진단</h1>
                 </div>
+                <p class="anime_maintitle">메이터너증후군은 환자의 증상과 검사 결과를 종합하여 전문의가 진단합니다.</p>
             </div>
             <div class="description">
                 <div class="inner">
@@ -2019,7 +1987,7 @@ include_once('../page_chk.php');
                 <div class="title anime_maintitle">
                     <h1>메이터너증후군 치료</h1>
                 </div>
-                <p class="anime_maintitle">혈관외과 전문의 진단을 바탕으로 환자에게 필요한 치료를 계획합니다.</p>
+                <p class="anime_maintitle">혈관외과 전문의 진단을 바탕으로 눌린 정맥의 혈류를 정상으로 만드는 치료입니다.</p>
             </div>
             <div class="description">
                 <div class="inner">
@@ -2028,7 +1996,7 @@ include_once('../page_chk.php');
                             <div>
                                 <div class="title">
                                     <h4>보존적 치료</h4>
-                                    <p>증상이 경미하거나 혈전이 없는 경우 의료용 압박스타킹 착용, 체중 관리 등 생활습관 개선 및 증상 관찰 권장</p>
+                                    <p>증상이 경미하거나 혈전이 없는 경우 의료용 압박스타킹 착용, 체중 관리 등 생활 습관 개선 및 증상 관찰 권장</p>
                                 </div>
                             </div>
                             <div>
@@ -2147,22 +2115,22 @@ include_once('../page_chk.php');
         const mayThurnerFAQData = [
             {
                 "id": 0,
-                "q": "1. 메이터너 증후군은 왜 생기나요?",
+                "q": "1. 메이터너증후군은 왜 생기나요?",
                 "a": "메이터너 증후군은 해부학적인 구조적 특징 때문에 발생합니다.\n선천적으로 왼쪽 장골정맥이 우측 장골동맥과 골반뼈 사이에 교차되는 위치에 있기 때문에 지속적으로 혈관이 압박을 받게 됩니다. 이러한 압박은 혈류 흐름을 방해하고, 시간이 지나면서 여러 증상을 유발합니다.\n또한 임신, 체중 증가, 장시간 앉아 있는 생활습관 같은 후천적인 요인들이 증상을 악화시킬 수 있습니다."
             },
             {
                 "id": 1,
-                "q": "2. 메이터너 증후군은 유전되나요?",
+                "q": "2. 메이터너증후군은 유전되나요?",
                 "a": "메이터너 증후군은 선천적인 혈관 구조 이상에서 비롯되는 경우가 많지만, 직접적인 유전 질환으로 분류되지는 않습니다.\n즉, 부모에게 메이터너 증후군이 있다고 해서 반드시 자녀에게 나타나는 것은 아닙니다.\n다만, 가족 중에 심부정맥혈전증(DVT)이나 혈관 관련 질환 병력이 있다면 정기적인 혈관 검진과 전문의 상담을 통해 조기 발견과 예방에 신경 쓰는 것이 좋습니다."
             },
             {
                 "id": 2,
-                "q": "3. 임신 중에도 메이터너 증후군 증상이 심해질 수 있나요?",
+                "q": "3. 임신 중에도 메이터너증후군 증상이 심해질 수 있나요?",
                 "a": "임신 시 체내 혈액량 증가와 호르몬 변화, 자궁의 압박 등으로 인해 혈관 압박이 더욱 심해지고, 그 결과 좌측 다리 부종이나 불편감이 평소보다 더 두드러질 수 있습니다.\n특히 다리의 한쪽만 붓거나 통증, 열감이 동반된다면 심부정맥혈전증의 위험 신호일 수 있으므로 즉시 병원을 방문해야 합니다.\n임산부는 증상 발생 시 스스로 판단하기보다는 혈관외과 전문의 상담을 받는 것이 안전합니다."
             },
             {
                 "id": 3,
-                "q": "4. 메이터너 증후군은 치료하지 않으면 어떻게 되나요?",
+                "q": "4. 메이터너증후군은 치료하지 않으면 어떻게 되나요?",
                 "a": "메이터너 증후군을 치료하지 않고 방치하면, 좌측 다리의 혈류 정체가 지속되며 부종과 통증이 점점 심해질 수 있습니다.\n특히 혈류가 느려진 부위에 혈전이 생기면 심부정맥혈전증(DVT)으로 진행될 위험이 높아집니다.\n심한 경우 이 혈전이 떨어져 나가 폐로 이동하면 폐색전증(PE) 이 발생해 생명을 위협할 수 있습니다.\n따라서 증상이 의심된다면 조기에 전문 진료를 받아 합병증을 예방하는 것이 매우 중요합니다."
             },
         ];
@@ -2331,7 +2299,7 @@ include_once('../page_chk.php');
                 <div class="title anime_maintitle">
                     <h1>호두까기증후군 증상</h1>
                 </div>
-                <p class="anime_maintitle">호두까기증후군의 증상은 혈관이 받는 압박 정도나 환자 개개인의 상태에 따라 다르게 나타날 수 있습니다. 대표적인 증상은 다음과 같습니다.</p>
+                <p class="anime_maintitle">혈관이 받는 압박 정도나 환자 개개인의 상태에 따라 다르게 나타날 수 있지만 대표적인 증상은 다음과 같습니다.</p>
             </div>
             <div class="description">
                 <div class="inner">
@@ -2346,36 +2314,36 @@ include_once('../page_chk.php');
                 id: 1,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_01.png",
                 title: "좌측 옆구리 통증",
-                desc: "신장 주변과 옆구리 부위에 지속적 혹은 간헐적인 통증"
+                desc: "옆구리 부위의 묵직한 통증"
             },
             {
                 id: 2,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_02.png",
                 title: "혈뇨",
-                desc: "신장 정맥 내 압력이 높아지면서 적혈구가 섞여 혈뇨가 나타날 수 있음"
+                desc: "신장 압력이 높아져 미세혈관 손상"
             },
             {
                 id: 3,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_03.png",
                 title: "단백뇨",
-                desc: "소변에 단백질이 배출되는 것으로, 혈뇨와 함께 나타나는 경우가 많음"
+                desc: "신장 압력 증가로 소변에 단백질이 배출"
             },
             {
                 id: 4,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_04.png",
-                title: "골반 통증",
-                desc: "장시간 앉거나 서 있을 때 심해지며, 여성의 경우 생리 기간에 악화"
+                title: "골반정맥류",
+                desc: "여성의 경우 골반내 울혈 발생"
             },
             {
                 id: 5,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_05.png",
                 title: "정계정맥류",
-                desc: "고환 주변 혈관 돌출과 묵직한 불편감"
+                desc: "남성의 경우 고환 정맥류 발생"
             },
             {
                 id: 6,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_06.png",
-                title: "피로감과 하복부 불편감",
+                title: "피로감과 복부 부종",
                 desc: "골반과 복부 정맥 순환 장애로 발생"
             },
         ]
@@ -2409,7 +2377,7 @@ include_once('../page_chk.php');
     <!-- E -- 2025-08-26 추가: 호두까기증후군 증상 -->
 
     <!-- #26 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 관계 -->
     <style>
         .differentNutcrackerAndPelvic .contentLayout { display: flex; align-items: center; gap: 24px; }
         .differentNutcrackerAndPelvic .contentLayout .contentChild { flex: 1; display: flex; flex-direction: column; border: 1px solid #D3D3D3; }
@@ -2417,10 +2385,19 @@ include_once('../page_chk.php');
         .differentNutcrackerAndPelvic .contentLayout .contentChild h1.point { background: #FF8153; color: #FFFFFF; }
         .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 24px 20px; text-align: center; background: #F1F2F6; }
 
+        .differentNutcrackerAndPelvicAddition { margin-left: auto; margin-right: auto; margin-top: 80px; padding: 24px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 24px; width: 80%; border-radius: 20px; text-align: center; background-color: #F9FAFD; color: #EF6134; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); opacity: 0; }
+        .differentNutcrackerAndPelvicAddition img { width: 60px; aspect-ratio: 1 / 1; }
+        .differentNutcrackerAndPelvicAddition.active { animation: backInUp 1.2s forwards; }
+
         @media screen and (max-width: 1140px) {
             .differentNutcrackerAndPelvic .contentLayout { flex-direction: column; }
             .differentNutcrackerAndPelvic .contentLayout .contentChild h1 { padding: 14px; font-size: 18px; }
             .differentNutcrackerAndPelvic .contentLayout .contentChild p { padding: 16px 20px; }
+
+            .differentNutcrackerAndPelvicAddition { margin-top: 52px; padding: 24px; width: 100%; }
+            .differentNutcrackerAndPelvicAddition h1 { font-size: 18px; line-height: 140%; }
+            .differentNutcrackerAndPelvicAddition p { line-height: 140%; }
+            .differentNutcrackerAndPelvicAddition img { width: 36px; }
         }
     </style>
     <section class="differentNutcrackerAndPelvic">
@@ -2428,8 +2405,9 @@ include_once('../page_chk.php');
             <div class="mainTitle anime_maintitle">
                 <div class="titleBox">
                     <div class="title">
-                        <h1>호두까기증후군과 골반정맥류의 차이점</h1>
+                        <h1>호두까기증후군과 골반정맥류의 관계</h1>
                     </div>
+                    <p class="anime_maintitle">생존을 위해 만들어 낸 보상 혈관으로 골반 정맥으로 역류하여 혈류의 새로운 통로를 만들어 냄</p>
                 </div>
             </div>
             <div class="description anime_maintitle">
@@ -2438,21 +2416,103 @@ include_once('../page_chk.php');
                         <div class="contentChild anime_maintitle">
                             <h1 class="point">호두까기증후군</h1>
                             <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_01.png" alt="nutcracker_03_01" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
+                            <p>호두까는 기계처럼 정맥을 양쪽에서 압박하여 혈류를 방해</p>
                         </div>
                         <div class="contentChild anime_maintitle">
                             <h1>골반정맥류</h1>
                             <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_03_02.png" alt="nutcracker_03_02" />
-                            <p>다리 깊은 곳의 심부정맥이 눌러져 혈류 자체가 느려지거나 막히는 문제입니다. (*임시 텍스트)</p>
+                            <p>신장에서 내려오는 정맥 기능 부전으로 혈류가 역류해 발생</p>
                         </div>
+                    </div>
+
+                    <div class="differentNutcrackerAndPelvicAddition">
+                        <img src="https://cheongmac.blob.core.windows.net/medical/icon_checkCircle.png" alt="icon_checkCircle" />
+                        <h1>압력이 높아진 신장 정맥이 우회로를 찾으면서, 골반 정맥으로 역류하게 됩니다.<br /><br />
+                            과한 혈류량으로 골반 내 정맥이 늘어나고 정맥류가 발생합니다.<br /><br />
+                            골반정맥류, 하지정맥류, 정계정맥류 모두 같은 원리입니다.</h1>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 차이점 -->
+    <script>
+        const differentNutcrackerAndPelvic = document.querySelector('.differentNutcrackerAndPelvicAddition');
+        if ( differentNutcrackerAndPelvic ) {
+            window.addEventListener('scroll', () => {
+                const windowYValue = window.scrollY;
+                const targetYValue = window.pageYOffset + differentNutcrackerAndPelvic.getBoundingClientRect().top - window.innerHeight;
+                if ( windowYValue > targetYValue ) {
+                    $('.differentNutcrackerAndPelvic .differentNutcrackerAndPelvicAddition').addClass('active');
+                }
+            });
+        }
+    </script>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군과 골반정맥류의 관계 -->
 
     <!-- #27 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 환자 정맥류 치료 접근 -->
+    <style>
+        #nutcrackerAccess .twoChild { display: flex; gap: 80px; }
+        #nutcrackerAccess .twoChild > div { flex: 1; }
+
+        .nutcrackerAccessAddition { margin-left: auto; margin-right: auto; margin-top: 80px; padding: 24px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 24px; width: 80%; border-radius: 20px; text-align: center; background-color: #F9FAFD; color: #EF6134; box-shadow: 5px 5px 10px rgba(11, 6, 74, .1); opacity: 0; }
+        .nutcrackerAccessAddition img { width: 60px; aspect-ratio: 1 / 1; }
+        .nutcrackerAccessAddition.active { animation: backInUp 1.2s forwards; }
+
+        @media screen and (max-width: 1140px) {
+            #nutcrackerAccess .twoChild { flex-direction: column; gap: 36px; overflow: hidden; }
+
+            .nutcrackerAccessAddition { margin-top: 52px; padding: 24px; width: 100%; }
+            .nutcrackerAccessAddition h1 { font-size: 18px; line-height: 140%; }
+            .nutcrackerAccessAddition p { line-height: 140%; }
+            .nutcrackerAccessAddition img { width: 36px; }
+        }
+    </style>
+    <section id="nutcrackerAccess">
+        <div class="content">
+            <div class="mainTitle anime_maintitle">
+                <div class="titleBox">
+                    <div class="title">
+                        <h1>호두까기증후군 환자 정맥류 치료 접근</h1>
+                    </div>
+                    <p>정맥류를 없애면 신장에서 빠져나가는 길이 막히게 되어 신장 기능이 급격히 나빠지게 됩니다.</p>
+                </div>
+            </div>
+            <div class="description anime_maintitle">
+                <div class="inner">
+                    <div class="twoChild">
+                        <div class="image">
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_01.png" alt="nutcracker_07_01" />
+                        </div>
+                        <div class="image">
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_02.png" alt="nutcracker_07_02" />
+                        </div>
+                    </div>
+
+                    <div class="nutcrackerAccessAddition">
+                        <img src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_03.png" alt="nutcracker_07_03" />
+                        <h1>호두까기증후군 환자는 정맥류 치료를 하지 않습니다.</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        const nutcrackerAccess = document.querySelector('#nutcrackerAccess');
+        if ( nutcrackerAccess ) {
+            window.addEventListener('scroll', () => {
+                const windowYValue = window.scrollY;
+                const targetYValue = window.pageYOffset + nutcrackerAccess.getBoundingClientRect().top - (window.innerHeight / 2);
+                if ( windowYValue > targetYValue ) {
+                    $('#nutcrackerAccess .nutcrackerAccessAddition').addClass('active');
+                }
+            });
+        }
+    </script>
+    <script></script>
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 환자 정맥류 치료 접근 -->
+
+    <!-- #28 -->
     <!-- S -- 2025-08-26 추가: 호두까기증후군 진단 -->
     <section class="diagnosis">
         <div class="content">
@@ -2460,6 +2520,7 @@ include_once('../page_chk.php');
                 <div class="title anime_maintitle">
                     <h1>호두까기증후군 진단</h1>
                 </div>
+                <p class="anime_maintitle">호두까기증후군은 환자의 증상과 영상검사 결과를 바탕으로 전문의가 진단합니다.</p>
             </div>
             <div class="description">
                 <div class="inner">
@@ -2490,9 +2551,8 @@ include_once('../page_chk.php');
     </section>
     <!-- E -- 2025-08-26 추가: 호두까기증후군 진단 -->
 
-    <!-- #28 -->
-    <!-- S -- 2025-08-26 추가: 호두까기증후군 치료 -->
-    <style></style>
+    <!-- #29 -->
+    <!-- S -- 2025-08-26 추가: 호두까기증후군 치료 (제거 결정으로 display: hidden 처리) -->
     <style>
         .nutcrackerTreatment .contentLayout { display: flex; flex-direction: column; gap: 60px; }
         .nutcrackerTreatment .contentLayout .contentChild { display: flex; border: 1px solid #DDDDDD; }
@@ -2507,7 +2567,7 @@ include_once('../page_chk.php');
             .nutcrackerTreatment .contentLayout .contentChild > div .title h4 { font-size: 20px; }
         }
     </style>
-    <section class="nutcrackerTreatment">
+    <section style="display: none;" class="nutcrackerTreatment">
         <div class="content">
             <div class="mainTitle">
                 <div class="title anime_maintitle">
@@ -2556,9 +2616,9 @@ include_once('../page_chk.php');
             </div>
         </div>
     </section>
-    <!-- E -- 2025-08-26 추가: 호두까기증후군 치료 -->
+    <!-- E -- 2025-08-26 추가: 호두까기증후군 치료 (제거 결정으로 display: hidden 처리) -->
 
-    <!-- #29 -->
+    <!-- #30 -->
     <!-- S -- 2025-08-26 추가: 호두까기증후군 자주하는 질문 TOP 4 -->
     <section id="nutcrackerFAQ" class="qNa type_3" style="padding-bottom: 200px;">
         <div class="content">
@@ -2652,17 +2712,17 @@ include_once('../page_chk.php');
         const nutcrackerFAQData = [
             {
                 "id": 0,
-                "q": "1. 호두까기 증후군은 보존적 치료만 해도 되나요?",
+                "q": "1. 호두까기증후군은 보존적 치료만 해도 되나요?",
                 "a": "호두까기 증후군은 증상의 정도와 혈관이 눌린 정도에 따라 치료 접근 방법이 달라집니다.\n증상이 경미하고 혈뇨, 통증, 정계정맥류 같은 합병증이 뚜렷하지 않은 경우에는 보존적 치료만으로도 관리가 가능합니다.\n이때는 체중 증가(특히 마른 체형일 경우) 유도, 자세 교정, 증상 관찰과 정기적인 경과 관찰 등이 권장됩니다.\n하지만 혈류 정체로 인한 증상이 심하거나 혈뇨가 지속되고, 일상에 지장을 주는 골반통이나 정계정맥류가 동반된다면 보존적 치료만으로는 충분하지 않을 수 있습니다.\n이런 경우에는 혈관 내 스텐트 삽입술 등 보다 적극적인 치료가 필요할 수 있으므로 전문의의 정확한 진단과 치료 계획 수립이 중요합니다."
             },
             {
                 "id": 1,
-                "q": "2. 마른 사람에게 잘 생긴다는데, 살이 찌면 호두까기 증후군이 나아지나요?",
+                "q": "2. 마른 사람에게 잘 생긴다는데, 살이 찌면 호두까기증후군이 나아지나요?",
                 "a": "호두까기 증후군은 좌측 신장 정맥이 대동맥과 상장간막동맥 사이에 눌리면서 발생하는 질환입니다.\n마른 체형의 경우 두 혈관 사이의 공간을 채워주는 지방층이 부족해 신장 정맥이 더 쉽게 눌릴 수 있습니다.\n따라서 체중을 늘려 복부 주변에 일정량의 지방층이 생기면 혈관 압박이 줄어들어 일부 환자에서는 증상이 완화되기도 합니다.\n하지만 살을 찌우는 것만으로 모든 환자에서 증상이 해결되는 것은 아니며, 혈류 정체나 혈뇨, 통증 같은 문제가 지속될 수 있습니다.\n체중 증가를 시도하더라도 증상이 이어지거나 악화된다면 반드시 혈관외과 전문의의 평가와 적절한 치료 계획이 필요합니다."
             },
             {
                 "id": 2,
-                "q": "3. 호두까기 증후군은 시간이 지나면 저절로 좋아질 수 있나요?",
+                "q": "3. 호두까기증후군은 시간이 지나면 저절로 좋아질 수 있나요?",
                 "a": "경미한 호두까기 증후군의 경우 일부 환자에서는 체중 증가나 성장, 생활 습관 변화로 증상이 호전되는 경우도 있습니다.\n하지만 대부분의 경우 좌측 신장 정맥 압박은 저절로 완전히 해결되기 어렵고, 혈류 정체에 따른 증상이나 합병증이 지속되거나 악화될 수 있습니다.\n따라서 단순히 시간이 지나기만을 기다리기보다는 증상의 변화나 악화 여부를 전문의의 진료를 통해 주기적으로 확인하는 것이 중요합니다."
             },
             {
