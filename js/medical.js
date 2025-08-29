@@ -63,31 +63,6 @@ if ( path === "02" ) { // 하지정맥류
   ];
 }
 
-if ( path === "03" ) { // 골반정맥질환
-  qNaData = [
-    {
-      "id": 0,
-      "q": "1. 발병률은 어떻게 되나요?",
-      "a": "전체 인구의 1/3 정도에서 골반 정맥 또는 생식기계 정맥의 이상이 발생할 수 있으며,\n이로 인해 증상을 야기하는 정도는 10~15%가 해당됩니다."
-    },
-    {
-      "id": 1,
-      "q": "2. 여성 발병률이 더 높은 편인가요?",
-      "a": "골반정맥류는 여성 10명 중 3~4명에게서 나타날 정도로 발병률이 높은 질환입니다.\n특히 출산 경험이 있는 여성이 겪는 만성골반통의 대표적인 원인이기도 합니다."
-    },
-    {
-      "id": 2,
-      "q": "3. 당장 치료하지 않으면 위험한가요?",
-      "a": "당장 치료하지 않는다고 해서 생명에 위협이 되는 질환은 아니지만 삶의 질을 저하하는 큰 요인이 될 수 있습니다.\n따라서 원인 모를 하복부, 골반, 회음부, 허리 등의 통증이 있다면 전문 혈관 외과를 방문하는 것을 권장드립니다."
-    },
-    {
-      "id": 3,
-      "q": "4. 치료 후 당일 퇴원이 가능한가요?",
-      "a": "치료 후 당일 퇴원도 가능하며 시술 시간도 길지 않아 일생생활에 지장이 없습니다."
-    },
-  ];
-}
-
 if ( path === "04" ) { // 동맥 혈관
   qNaData = [
     {
@@ -681,7 +656,7 @@ if ( qNa ) {
  * **************************************** */
 const CYCLE_TIME = 5000;
 const isStop = false;
-const vascularOneDayTreatmentItemLength = document.querySelectorAll('.vascularOneDayTreatment .method .item').length;
+const vascularOneDayTreatmentItemLength = document.querySelectorAll('.vascularOneDayTreatment1 .method .item').length;
 let currentIndex = 1;
 let vascularOneDayTreatmentInterval = '';
 
@@ -738,6 +713,68 @@ $('.vascularOneDayTreatment .steps .item, .vascularOneDayTreatment .vascularOneD
 });
 
 
+
+/* **************************************** *
+ * 08-2) "혈관질환 - 청맥 원데이 치료 2" setInterval + item hover 이벤트
+ * **************************************** */
+const CYCLE_TIME_2 = 5000;
+const isStop2 = false;
+const vascularOneDayTreatmentItemLength2 = document.querySelectorAll('.vascularOneDayTreatment2 .method .item').length;
+let currentIndex2 = 1;
+let vascularOneDayTreatmentInterval2 = '';
+
+function vascularOneDayTreatmentIntervalStart2(status, currentSlideIndex) {
+  if (status === 'restart') {
+    currentIndex2 = 1;
+  }
+  if (status === 'mobile') {
+    currentIndex2 = currentSlideIndex;
+  }
+
+  vascularOneDayTreatmentInterval2 = setInterval(() => {
+    if (currentIndex2 > vascularOneDayTreatmentItemLength2 - 1) {
+      currentIndex2 = 1;
+    } else {
+      currentIndex2++;
+    }
+
+    $(`.vascularOneDayTreatment2 .item`).removeClass('active');
+    $(`.vascularOneDayTreatment2 .item._${currentIndex2}`).addClass('active');
+
+    const swiperInstance2 = document.querySelector('.vascularOneDayTreatmentSlide2')?.swiper;
+    swiperInstance2?.slideTo(currentIndex2 - 1);
+  }, CYCLE_TIME_2);
+}
+
+const vascularOneDayTreatment2 = document.querySelector('.vascularOneDayTreatment2');
+if (vascularOneDayTreatment2) {
+  vascularOneDayTreatmentIntervalStart2();
+}
+
+$('.vascularOneDayTreatment2 .steps .item, .vascularOneDayTreatment2 .vascularOneDayTreatmentSlide2 .item').mouseenter(function () {
+  clearInterval(vascularOneDayTreatmentInterval2);
+
+  const currentIndex = this.dataset.index;
+  $(`.vascularOneDayTreatment2 .item`).removeClass('active');
+  $(`.vascularOneDayTreatment2 .item._${currentIndex}`).addClass('active');
+
+  const swiperInstance2 = document.querySelector('.vascularOneDayTreatmentSlide2')?.swiper;
+  swiperInstance2?.slideTo(currentIndex - 1);
+
+  if (deviceWidth < 1140) {
+    vascularOneDayTreatmentIntervalStart2('mobile', currentIndex);
+  }
+});
+
+$('.vascularOneDayTreatment2 .steps .item, .vascularOneDayTreatment2 .vascularOneDayTreatmentSlide2 .item').mouseleave(function () {
+  $(`.vascularOneDayTreatment2 .item`).removeClass('active');
+  $(`.vascularOneDayTreatment2 .item._1`).addClass('active');
+
+  clearInterval(vascularOneDayTreatmentInterval2);
+  vascularOneDayTreatmentIntervalStart2('restart');
+});
+
+
 /* **************************************** *
  * 10) "골반정맥류 - 03" step 부분 순차 로딩
  * **************************************** */
@@ -761,6 +798,7 @@ const medicalTreatmentSlide = document.querySelector('.medicalTreatmentSlide');
 const equipmentSlide = document.querySelector('.equipment');
 const vascularOneTopExaminationSlide = document.querySelector('.vascularOneTopExaminationSlide');
 const vascularOneDayTreatmentSlide = document.querySelector('.vascularOneDayTreatmentSlide');
+const vascularOneDayTreatmentSlide2 = document.querySelector('.vascularOneDayTreatmentSlide2');
 
 
 /* 하지정맥류 - 하지정맥류 진단 */
@@ -848,6 +886,23 @@ if ( vascularOneTopExaminationSlide ) {
 /* 혈관질환 - 원데이 치료 */
 if ( vascularOneDayTreatmentSlide ) {
   const vascularOneDayTreatmentSwiper = new Swiper(vascularOneDayTreatmentSlide, {
+    slidesPerView: 1.35,
+    spaceBetween: 22,
+    grabCursor: true,
+    allowTouchMove: false,
+    touchRatio: 0,
+    breakpoints: {
+      1140: {
+        slidesPerView: 4,
+        spaceBetween: 10,
+      }
+    },
+  });
+}
+
+/* 혈관질환 - 원데이 치료2 */
+if (vascularOneDayTreatmentSlide2) {
+  const vascularOneDayTreatmentSwiper2 = new Swiper(vascularOneDayTreatmentSlide2, {
     slidesPerView: 1.35,
     spaceBetween: 22,
     grabCursor: true,

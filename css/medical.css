@@ -197,7 +197,7 @@ section.slogan { padding: 200px 0; }
 .slogan { width: 100%; overflow: hidden; }
 .slogan .messageBox { position: relative; padding: 60px 0; color: #FFFFFF; text-align: center; z-index: 2; }
 .slogan .messageBox h1 { font-size: 48px; white-space: pre-line; line-height: 130%; }
-.slogan .messageBox p { margin-top: 48px; font-size: 24px; line-height: 160%; }
+.slogan .messageBox p { margin-top: 48px; padding: 0 20px; font-size: 24px; line-height: 160%; }
 .slogan .blend { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.35); z-index: 1; }
 .slogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/02_sloganBg.png") no-repeat 83% 100%/cover fixed; position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
 
@@ -261,6 +261,10 @@ section.slogan { padding: 200px 0; }
 @keyframes flash { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
 .qNa { position: relative; }
 .qNa::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaBgCircle.png") no-repeat center center/cover; mix-blend-mode: multiply; }
+.qNa.type_1::after { background: url("https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_07_bg.png") no-repeat center center/cover; }
+.qNa.type_2::after { background: url("https://cheongmac.blob.core.windows.net/medical/varicocele_08_bg.png") no-repeat center center/cover; }
+.qNa.type_3::after { background: url("https://cheongmac.blob.core.windows.net/medical/nutcracker_06_bg.png") no-repeat center center/cover; }
+.qNa.type_4::after { background: url("https://cheongmac.blob.core.windows.net/medical/mayThurner_06_bg.png") no-repeat center center/cover; }
 .qNa .detail { z-index: 1 !important; }
 .qNa .mainTitle { text-align: center; }
 .qNa .description { position: relative; display: flex; justify-content: center; }
@@ -269,7 +273,7 @@ section.slogan { padding: 200px 0; }
 .qNa .description .column:first-child { position: relative; justify-content: center; }
 .qNa .description .column:last-child { justify-content: flex-start; }
 .qNa .description .mobileDevice { /* padding: 26px 20px; */ position: relative; max-width: 375px; width: 100%; aspect-ratio: 1 / 2.1; display: flex; flex-direction: column; border: 15px solid #FFFFFF; background-color: #AFC0CF; filter: drop-shadow( 10px 10px 40px rgba(0, 0, 0, 0.15) ); border-radius: 20px; }
-.qNa .description .mobileDevice::before { content: ''; position: absolute ; bottom: 68px; left: -84px; width: 92px; aspect-ratio: 1 / 2.2076923077; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaDoctor.png") no-repeat center center/cover;  }
+.qNa .description .mobileDevice:not(.withoutManDoctor)::before { content: ''; position: absolute ; bottom: 68px; left: -84px; width: 92px; aspect-ratio: 1 / 2.2076923077; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaDoctor.png") no-repeat center center/cover;  }
 .qNa .description .mobileDevice::-webkit-scrollbar { display: none; }
 .qNa .description .mobileDevice svg { cursor: not-allowed; }
 .qNa .description .mobileDevice rect { fill: #333333; }
@@ -311,9 +315,11 @@ section.slogan { padding: 200px 0; }
 .qNa .description .messageArea .message.a .item .txt::before { left: -4px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_messageLabelLeft.svg") no-repeat center center/cover; }
 .qNa .description .messageArea .initAnswer { display: none; }
 .qNa .description .messageArea .initAnswer.view { display: flex; flex-direction: column; }
-.qNa .description .qNaList.pc { display: flex; flex-direction: column; gap: 16px; }
+.qNa .description .qNaList.pc { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .qNa .description .qNaList.pc li { position: relative; padding: 16px 60px 16px 40px; display: flex; align-items: center; gap: 12px; font-size: 20px; background-color: #FFFFFF; border-radius: 100px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); cursor: pointer; }
-.qNa .description .qNaList.pc li:first-child::before { content: ''; position: absolute; bottom: 100%; right: 22%; width: 108px; aspect-ratio: 1 / 1.6315789474; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaSearchingWoman.png") no-repeat center center/cover; }
+.qNa .description .qNaList.woman li:first-child::before { content: ''; position: absolute; bottom: 100%; right: 22%; width: 108px; aspect-ratio: 1 / 1.6315789474; background: url("https://cheongmac.blob.core.windows.net/medical/02_qNaSearchingWoman.png") no-repeat center center/cover; }
+.qNa .description .qNaList.man li:first-child::before { content: ''; position: absolute; bottom: 100%; right: 22%; width: 108px; aspect-ratio: 1 / 1.6315789474; background: url("https://cheongmac.blob.core.windows.net/medical/varicocele_08_02.png") no-repeat center center/cover; }
+.qNa .description .qNaList.girl li:first-child::before { content: ''; position: absolute; bottom: 100%; right: 22%; width: 108px; aspect-ratio: 1 / 1.6315789474; background: url("https://cheongmac.blob.core.windows.net/medical/mayThurner_06_02.png") no-repeat center center/cover; }
 .qNa .description .qNaList.pc li:not([disabled]):hover { background-color: #FF7549; color: #FFFFFF; }
 .qNa .description .qNaList.pc li:not([disabled])::after { position: absolute; top: -8px; right: 8px; width: 34px; height: 30px; background: url("https://cheongmac.blob.core.windows.net/medical/icon_tailCheckOff.svg") no-repeat center center/cover; }
 .qNa .description .qNaList.pc li:not([disabled]):hover::after { content: ''; }
@@ -367,6 +373,8 @@ section.slogan { padding: 200px 0; }
  * **************************************** */
 .vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item { filter: brightness(0.4); cursor: pointer; }
 .vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide .item.active { filter: unset; }
+.vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide2 .item { filter: brightness(0.4); cursor: pointer; }
+.vascularOneDayTreatment .description .inner .vascularOneDayTreatmentSlide2 .item.active { filter: unset; }
 .vascularOneDayTreatment .description .inner .method { margin-top: 24px; }
 .vascularOneDayTreatment .description .inner .method .item { position: relative; padding: 28px 52px; width: 100%; font-size: 22px; background-color: #EAEBF1; border-radius: 10px; display: none; }
 .vascularOneDayTreatment .description .inner .method .item::before { content: ''; position: absolute; top: -20px; width: 40px; height: 40px; background: url("https://cheongmac.blob.core.windows.net/medical/03_vascularOneDayTreatmentTriangle.svg") no-repeat center center/cover; transform: rotate(180deg); }
@@ -414,11 +422,12 @@ section.slogan { padding: 200px 0; }
 .pelvic .twoChild .mainP { margin-top: 28px; font-weight: bold; font-size: 32px; }
 .pelvic .twoChild .subP { margin-top: 20px; padding-top: 20px; border-top: 1px solid #AAAAAA; font-size: 24px; line-height: 160%; }
 .pelvic .imageBox .mobileImage { display: none; }
-.pelvic .notice { padding: 32px 24px; display: flex; justify-content: center; }
+.pelvic .notice { margin-top: 48px; padding: 32px 24px; display: flex; justify-content: center; }
 .pelvic .notice span { position: relative; font-family: "SUITE" !important; font-size: 25px; font-weight: 600; z-index: 1; }
 .pelvic .notice span b { font-family: "SUITE" !important; color: #FF8153; }
 .pelvic .notice span .firstLetter::before { content: ''; position: absolute; top: -18px; left: -22px; width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
 .pelvic .notice span .lastLetter::before { content: ''; position: absolute; bottom: -18px; right: -22px; transform: rotate(180deg); width: 34px; aspect-ratio: 1 / 0.8235294118; background:url("https://cheongmac.blob.core.windows.net/medical/04_01_quotes.svg") no-repeat center center/cover; z-index: -1; }
+.pelvic .navs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
 
 
 /* **************************************** *
@@ -428,6 +437,7 @@ section.slogan { padding: 200px 0; }
 .symptom .description .inner h1 { font-size: 24px; color: #EF6134; }
 .symptom .description .inner p { font-size: 18px; }
 .symptom .description .inner .items { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 60px; row-gap: 80px; }
+.symptom .description .inner .items.fourColumns { grid-template-columns: repeat(4, 1fr); }
 .symptom .description .inner .items .item { display: flex; flex-direction: column; align-items: center; line-height: 1; }
 .symptom .description .inner .items .item .image { width: 100%; aspect-ratio: 1 / 1; }
 .symptom .description .inner .items .item .itemTitle { margin-top: 20px; font-weight: bold; font-size: 26px; }
@@ -453,13 +463,18 @@ section.slogan { padding: 200px 0; }
 .treatment .infoBox .imageBox .imageBoxLayout > ul li span:first-child { width: 32px; aspect-ratio: 1 / 1; display: flex; justify-content: center; align-items: center; border-radius: 32px; background: #FF8153; color: #FFFFFF; }
 .treatment .infoBox .descBox { padding-top: 40px; white-space: pre-line; line-height: 150%; text-align: center; font-size: 28px; background: #FFFFFF; }
 .treatment .mobileImageBox { display: none; }
-
+.treatment.colorInvert .infoBox { background: #F1F2F6; }
+.treatment.colorInvert .infoBox .imageBox { background: transparent; }
+.treatment.colorInvert .infoBox .descBox { background: transparent; }
+.treatment.colorInvert .infoBox .imageBox .imageBoxLayout { background: #FFFFFF; }
+.treatment.colorInvert .infoBox .imageBox .imageBoxLayout > ul li { background: #F1F2F6; }
 
 /* **************************************** *
  * 23) 진료분야-골반정맥류-05
  * **************************************** */
 .pelvicSlogan .messageBox { padding: 0 !important; }
-.pelvicSlogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/04_05_01.png") no-repeat 83% 100%/cover fixed; }
+.pelvicSlogan .bg { background: url("https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_05_bg.png") no-repeat 83% 100%/cover fixed; }
+.pelvicSlogan .bg.jeon { background: url("https://cheongmac.blob.core.windows.net/medical/varicocele_06_bg.png") no-repeat 0% center/cover fixed; }
 .pelvicSlogan .items { margin-top: 80px; position: relative; max-width: 1550px; width: 100%; padding: 0 80px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 100px; z-index: 2; }
 .pelvicSlogan .items .item { width: 100%; aspect-ratio: 1 / 1; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; background: rgba(255, 255, 255, 0.22); }
 .pelvicSlogan .items .item > div { margin-top: -14px; }
@@ -1396,7 +1411,7 @@ section.metabolicCause { padding: 150px 0; }
     .qNa .description .column:first-child { flex-direction: column; width: 100%; }
     .qNa .description .column:last-child { display: none; }
     .qNa .description .mobileDevice { aspect-ratio: 1 / 2; overflow-y: scroll; }
-    .qNa .description .mobileDevice::before { content: unset; }
+    .qNa .description .mobileDevice::before { content: unset !important; }
     .qNa .description .statusBar { padding: 16px 20px 0; }
     .qNa .description .qNaList.pc li:first-child::before { content: unset; }
     .qNa .description .qNaList.m { position: relative; padding: 34px 14px 22px; display: flex; flex-direction: column; gap: 18px; border-radius: 4px; background-color: #F5F5F5; }
@@ -1466,7 +1481,7 @@ section.metabolicCause { padding: 150px 0; }
     .pelvic .twoChild .subP { margin-top: 12px; padding-top: 12px; font-size: 16px; }
     .pelvic .imageBox .desktopImage { display: none; }
     .pelvic .imageBox .mobileImage { display: block; }
-    .pelvic .notice { padding: 24px; text-align: center; }
+    .pelvic .notice { margin-top: 24px; padding: 24px; text-align: center; }
     .pelvic .notice div { font-size: 18px; line-height: 140%; }
     .pelvic .notice span { font-size: 18px; }
     .pelvic .notice span .firstLetter::before { top: -12px; left: -13px; width: 22px; }
@@ -1477,6 +1492,7 @@ section.metabolicCause { padding: 150px 0; }
      * 21) 진료분야-골반정맥류-02 *1140
      * **************************************** */
     .symptom .description .inner .items { grid-template-columns: repeat(2, 1fr); column-gap: 32px; row-gap: 40px; }
+    .symptom .description .inner .items.fourColumns { grid-template-columns: repeat(2, 1fr); }
     .symptom .description .inner .items .item .itemTitle { margin-top: 12px; padding: 0 2px; font-size: 16px; }
     .symptom .description .inner .items .item .itemDesc { margin-top: 4px; font-size: 13px; }
 
@@ -1498,7 +1514,7 @@ section.metabolicCause { padding: 150px 0; }
     .treatment .mobileImageBox .mobileImageBoxLayout > ul { display: flex; flex-direction: column; gap: 12px; }
     .treatment .mobileImageBox .mobileImageBoxLayout > ul li { padding: 16px 14px; display: flex; align-items: flex-start; gap: 12px; border-radius: 4px; overflow: hidden; background: #FFFFFF; font-size: 16px; box-shadow: 0 2px 2px rgba(11, 6, 74, 0.1); }
     .treatment .mobileImageBox .mobileImageBoxLayout > ul li span:first-child { position: relative; top: 3px; min-width: 24px; max-width: 24px; aspect-ratio: 1 / 1; border-radius: 24px; display: flex; justify-content: center; align-items: center; background: #FF8153; color: #FFFFFF; }
-
+    .treatment.colorInvert .mobileImageBox .mobileImageBoxLayout > ul li { background: #F1F2F6; }
 
     /* **************************************** *
      * 23) 진료분야-골반정맥류-05 *1140

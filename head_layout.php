@@ -289,7 +289,7 @@
             }
 
             let isHeaderVisible = true;
-            const pelvicTabs = document.querySelector("#pelvicTabs");
+            const pelvicStickyNavs = document.querySelector("#pelvicStickyNavs");
 
             function hasScrolled(){
                 currentScroll = $(this).scrollTop();
@@ -297,19 +297,33 @@
                 if(Math.abs(lastScroll - currentScroll) <= moveScroll) return;
 
                 if(currentScroll > lastScroll && $window.scrollTop() >= 1000){ // ScrollDown
-                    if (isHeaderVisible && pelvicTabs) {
-                        console.log("헤더 숨김 처리됨");
+                    if (isHeaderVisible && pelvicStickyNavs) {
+                        // 헤더 숨김 처리됨
+                        switch (true) {
+                            case !!pelvicStickyNavs:
+                                TweenMax.to(pelvicStickyNavs, 0.4, { y: 0, ease: Power3.easeOut });
+                                break;
+                            default:
+                            // no-op
+                        }
                         isHeaderVisible = false;
                     }
 
                     /*if(currentScroll > $(window).height()){*/
-                    TweenMax.to($header, 0.4, { autoAlpha:0, y: -$header.outerHeight(), ease: Power3.easeOut });
+                    TweenMax.to($header, 0.4, { y: -$header.outerHeight() - 1, ease: Power3.easeOut });
                 } else { // ScrollUp
-                    if (!isHeaderVisible && pelvicTabs) {
-                        console.log("헤더 다시 보임");
+                    if (!isHeaderVisible && pelvicStickyNavs) {
+                        // 헤더 다시 보임
+                        switch (true) {
+                            case !!pelvicStickyNavs:
+                                TweenMax.to(pelvicStickyNavs, 0.4, { y: $header.outerHeight(), ease: Power3.easeOut });
+                                break;
+                            default:
+                            // no-op
+                        }
                         isHeaderVisible = true;
                     }
-                    TweenMax.to($header, 0.4, { autoAlpha:1, y: 0, ease: Power3.easeOut });
+                    TweenMax.to($header, 0.4, { y: 0, ease: Power3.easeOut });
                 }
 
                 lastScroll = currentScroll;
