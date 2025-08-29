@@ -2332,7 +2332,7 @@ include_once('../page_chk.php');
                 id: 4,
                 imageUrl: "https://cheongmac.blob.core.windows.net/medical/nutcracker_02_04.png",
                 title: "골반정맥류",
-                desc: "여성의 경우 골반내 울혈 발생"
+                desc: "여성의 경우 골반 내 울혈 발생"
             },
             {
                 id: 5,
