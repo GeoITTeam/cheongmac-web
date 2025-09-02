@@ -132,11 +132,6 @@
 
     <script>
         const onDoctorSchedule = () => {
-
-            alert("업데이트 예정입니다.");
-            return;
-
-
             // 스케줄 모달 생성
             const scheduleModal = document.createElement('div');
             scheduleModal.id = 'mainPageDoctorSchedule';
