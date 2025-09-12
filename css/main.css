@@ -120,8 +120,8 @@
 #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list .desc { opacity: 1; }
 #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list img { opacity: 1; }
 #fullpage .sct1 .main_popup_slide_container .swiper-button-prev, #fullpage .sct1 .swiper-button-next { right: unset; left: 7px; transform: rotate(90deg); }
-#fullpage .sct1 .main_popup_slide_container .swiper-button-prev { top: 40px; }
-#fullpage .sct1 .main_popup_slide_container .swiper-button-next { top: unset; bottom: -2px; }
+#fullpage .sct1 .main_popup_slide_container .swiper-button-prev { top: 40px; display: none !important; }
+#fullpage .sct1 .main_popup_slide_container .swiper-button-next { top: unset; bottom: -2px; display: none !important; }
 #fullpage .sct1 .main_popup_slide_container .swiper-button-next:after, #fullpage .sct1 .swiper-button-prev:after { font-size: 22px; color: #b6b6b6; }
 #fullpage .sct1 .main_popup_slide_container .swiper-button-next:hover:after, #fullpage .sct1 .swiper-button-prev:hover:after { color: #414144; }
 #fullpage .sct1 .main_popup_slide_container .swiper-pagination-fraction { width: auto; bottom: 33px; font-size: 20px; color: #232120; }
