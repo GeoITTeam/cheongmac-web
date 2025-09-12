@@ -163,10 +163,9 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
                 // 1. 모든 페이지 공통 방문 로그
                 axios.post('<?=BACKEND_PAGE2?>/analytics/entrance', input);
 
-                // 2. powerLink (keyword 있을 때, index 제외)
+                // 2. powerLink (keyword 있을 때)
                 const keyword = getUrlVars()["n_query"];
-                const isIndex = ['/', '/index.php', ''].includes('<?=$requestUri?>');
-                if (keyword && !isIndex) {
+                if (keyword) {
                     const powerLinkInput = {
                         ...input,
                         keyword: keyword
