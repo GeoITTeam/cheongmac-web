@@ -669,6 +669,52 @@ $para_val = $_GET['category'];
                                 </div>
                             </li>
                             <li class="fade_in_up">
+                                <h5 class="sub_tit02">피부보호제</h5>
+                                <div class="list_table">
+                                    <table>
+                                        <colgroup>
+                                            <col style="width:17%">
+                                            <col style="width:*">
+                                            <col style="width:23%">
+                                            <col style="width:6%">
+                                            <col style="width:8%">
+                                            <col style="width:9%">
+                                            <col style="width:9%">
+                                            <col style="width:11%">
+                                            <col style="width:8%">
+                                        </colgroup>
+                                        <tbody>
+                                        <tr>
+                                            <th rowspan="2">중분류</th>
+                                            <th colspan="2">항목</th>
+                                            <th colspan="4">진료비용 등<br>(단위:원)</th>
+                                            <th rowspan="2">특이사항</th>
+                                            <th rowspan="2">최종변경일</th>
+                                        </tr>
+                                        <tr>
+                                            <th>코드</th>
+                                            <th>명칭</th>
+                                            <th>구분</th>
+                                            <th>비용</th>
+                                            <th>최저비용</th>
+                                            <th>최고비용</th>
+                                        </tr>
+                                        <tr>
+                                            <td>피부보호제</td>
+                                            <td>BM5000TH</td>
+                                            <td>F-EGF HEALER</td>
+                                            <td></td>
+                                            <td>200,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>2025.09.20</td>
+                                        </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </li>
+                            <li class="fade_in_up">
                                 <h5 class="sub_tit02">압박고정용(탄력반창고)</h5>
                                 <div class="list_table">
                                     <table>
