@@ -27,11 +27,10 @@ include_once('../page_chk.php');
                         <div class="item theme_wh" data-cont=".item_2">
                             <h1 class="title">의료진 소개</h1>
                             <p class="desc">환자의 삶을 재건하는 청맥병원의
-                                전문의 6인을 소개합니다.
+                                전문의 5인을 소개합니다.
                             </p>
                             <ul class="hashtag">
                                 <li onclick="doctor_direct('random')">#외과전문의</li>
-                                <li onclick="doctor_direct('lee')">#마취과전문의</li>
                                 <li onclick="doctor_direct('bae')">#영상의학과전문의</li>
                             </ul>
                         </div>
@@ -96,14 +95,6 @@ include_once('../page_chk.php');
                                             </div>
                                         </div>
                                         <div class="line">
-                                            <div class="doctor_item lee" onclick="doctor_detail('pc', 'lee')">
-                                                <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee.png" />
-                                                <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png" />
-                                                <div class="profile">
-                                                    <p>이희경<span>원장 /마취통증의학과</span></p>
-                                                    <button><i class="xi-plus-thin"></i></button>
-                                                </div>
-                                            </div>
                                             <div class="doctor_item bae" onclick="doctor_detail('pc', 'bae')">
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png" />
@@ -173,12 +164,6 @@ include_once('../page_chk.php');
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png" />
                                                     <p>원장 <strong>변승재</strong></p>
                                                     <span>혈관외과 전문의</span>
-                                                </div>
-                                                <div class="bottom_thumbnail lee" onclick="doctor_detail('pc', 'lee')">
-                                                    <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee.png">
-                                                    <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png" />
-                                                    <p>원장 <strong>이희경</strong></p>
-                                                    <span>마취통증의학과</span>
                                                 </div>
                                                 <div class="bottom_thumbnail bae" onclick="doctor_detail('pc', 'bae')">
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae.png">
@@ -256,7 +241,6 @@ include_once('../page_chk.php');
                             <!-- <div class="swiper-slide flexible_img k_im" onclick="doctor_detail('m', 'k_im')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im_c.png"><div class="name"><b>김_대중</b> 원장</div></div> -->
                             <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'jeon')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png"><div class="name"><b>전진원</b> 원장</div></div>
                             <div class="swiper-slide flexible_img byun" onclick="doctor_detail('m', 'byun')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png"><div class="name"><b>변승재</b> 원장</div></div>
-                            <div class="swiper-slide flexible_img lee" onclick="doctor_detail('m', 'lee')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_lee_c.png"><div class="name"><b>이희경</b> 원장</div></div>
                             <div class="swiper-slide flexible_img bae" onclick="doctor_detail('m', 'bae')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png"><div class="name"><b>배병호</b> 원장</div></div>
                         </div>
                         <div class="swiper-scrollbar"></div>
@@ -287,7 +271,7 @@ include_once('../page_chk.php');
                     doctor_detail('m', patId);
                 }, 300);
             } else {
-                const doctors = ["park", "jeon", "jang", "byun", "bae", "lee"];
+                const doctors = ["park", "jeon", "jang", "byun", "bae"];
                 let randomDoctorSelecter = Math.floor(Math.random()*doctors.length);
                 doctor_detail('m', doctors[randomDoctorSelecter], 'no');
             }
@@ -460,17 +444,6 @@ include_once('../page_chk.php');
             hashtag.push('#혈관외과전문의');
             hashtag.push('#동맥질환의대가');
             hashtag.push('#하이브리드치료');
-        }
-        if ( doctor == 'lee' ) {
-            name = '이희경';
-            career.push('부산대학교 의과대학 졸업');
-            career.push('왈레스기념 침례병원 전공의 수료');
-            career.push('근골격계초음파과정 수료');
-            career.push('비너스병원, 하나이비인후과 근무');
-            say = '"최소의 통증, 최대의 안정을 위한 맞춤형 마취를 제안합니다."';
-            hashtag.push('#마취전문의');
-            hashtag.push('#환자맞춤');
-            hashtag.push('#안전한숙면유도');
         }
         if ( doctor == 'bae' ) {
             name = '배병호';
