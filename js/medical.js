@@ -158,7 +158,7 @@ const DifferenceOfCheongmacData = [
   },
   {
     "id": 3,
-    "title": "마취과, 영상의학과 전문의 상주",
+    "title": "영상의학과 전문의 상주",
     "desc": "각 분야별 전문의 체제로 환자에게 안전한 치료를 책임집니다."
   },
   {
