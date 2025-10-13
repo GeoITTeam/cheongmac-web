@@ -425,7 +425,7 @@ $para_val = $_GET['category'];
                                             <td>EZ994</td>
                                             <td>혈관 내 초음파</td>
                                             <td></td>
-                                            <td>270,000</td>
+                                            <td>300,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
