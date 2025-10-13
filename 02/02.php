@@ -69,6 +69,8 @@ include_once('../page_chk.php');
                                 </div>
                                 <div class="row">
                                     <h1 class="year">2025</h1>
+                                    <p class="career_list">9월 AVEC 심포지엄 발표
+                                        : 자가 혈관을 활용한 전완 루프형 동정맥루 수술</p>
                                     <p class="career_list">7월 대한혈관외과학회 혈액투석 연구회 발표
                                         : 투석혈관 치료의 과거, 현재 그리고 미래</p>
                                     <p class="career_list">6월 대한혈관외과학회 영남지회 춘계학술대회 좌장
