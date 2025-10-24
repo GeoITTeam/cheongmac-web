@@ -861,6 +861,7 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2021.07.01</td>
                                         </tr>
+                                        <!--
                                         <tr>
                                             <td>배액관고정용판</td>
                                             <td>BK7104JP</td>
@@ -872,6 +873,7 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2021.03.25</td>
                                         </tr>
+                                        -->
                                         </tbody>
                                     </table>
                                 </div>
@@ -1197,6 +1199,22 @@ $para_val = $_GET['category'];
                                             <td>20,000</td>
                                             <td></td>
                                             <td>2023.05.01</td>
+                                        </tr>
+                                        <tr>
+                                            <td>PDZ140001</td>
+                                            <td>향후진료비추정서(천만원 미만)</td>
+                                            <td></td>
+                                            <td>50,000</td>
+                                            <td></td>
+                                            <td>2025.09.04</td>
+                                        </tr>
+                                        <tr>
+                                            <td>PDZ140002</td>
+                                            <td>향후진료비추정서(천만원 이상)</td>
+                                            <td></td>
+                                            <td>100,000</td>
+                                            <td></td>
+                                            <td>2025.09.04</td>
                                         </tr>
                                         </tbody>
                                     </table>
