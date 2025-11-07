@@ -26,16 +26,6 @@
                     </div>
                 </div>
 
-                <div class="images">
-                    <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/avf_management_01.png" alt="avf_management_01" />
-                    </div>
-                    <div class="image">
-                        <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_management_02.png" alt="avf_management_02" />
-                        <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_management_02_m.png" alt="avf_management_02_m" />
-                    </div>
-                </div>
-
                 <div class="accordion">
                     <div class="title">
                         <span>다음과 같은 증상이 있다면 <br /><b>투</b><b>석</b><b>혈</b><b>관</b> <b>검</b><b>진</b>을 받아야 합니다.</span>
