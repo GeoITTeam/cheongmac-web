@@ -25,17 +25,23 @@ include_once('../page_chk.php');
             </div>
             <div class="description">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvic_01_01.png" alt="pelvic_01_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvic_01_01.png" alt="pelvic_01_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvic_01_02.png" alt="pelvic_01_02" />
+                        <div class="content">
+                            <h2>골반에 정맥류가? 당신이 몰랐던 혈관 문제</h2>
+                            <div class="division"></div>
+                            <p>골반 부위 정맥의 판막이 약해지거나 특정 정맥이 장내 구조물에 눌리면서 혈류가 원활하게 흐르지 못해 발생합니다.
+                                이로 인해 골반 내부에 혈액이 정체되어 골반 내에 있는 모든 장기에 다양한 증상이 나타날 수 있습니다.
+                                남성과 여성 모두에서 발생할 수 있으며, 혈관이 눌리거나 발병 부위에 따라 질환이 다음과 같이 분류됩니다.</p>
                         </div>
                     </div>
 
                     <div class="notice">
-                    <span><span class="firstLetter">골반<span> 속 다양한 정맥질환은 <b>발생된 부위</b>와 <b>원인이 되는 정맥</b>에 따라 분류됩니<span class="lastLetter">다.</span></span>
+                        <span><span class="firstLetter">골반<span> 속 다양한 정맥질환은 <b>발생된 부위</b>와 <b>원인이 되는 정맥</b>에 따라 분류됩니<span class="lastLetter">다.</span></span>
                     </div>
                 </div>
             </div>
@@ -488,12 +494,17 @@ include_once('../page_chk.php');
             </div>
             <div class="description anime_maintitle">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_01_01.png" alt="pelvicCongestion_01_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_01_01.png" alt="pelvicCongestion_01_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/pelvicCongestion_01_02.png" alt="pelvicCongestion_01_02" />
+                        <div class="content">
+                            <h2>골반 주변의 알 수 없는 통증, 혈관 질환?</h2>
+                            <div class="division"></div>
+                            <p>주로 신체 하부인 골반 아래로 혈류가 정체되어 나타나는 증상으로 의학적인 명칭으로는 ‘골반울혈증후군’이라고 합니다.
+                                골반, 아랫배, 사타구니, 허리, 외음부 등에 다양한 증상을 일으키며 통증의 범위가 넓고 다양하기 때문에 여성 질환, 신경 질환 또는 근골격계 질환, 소화기 또는 비뇨기과 질환들과 혼동되기 쉬워 발견하기 어려운 질병입니다.</p>
                         </div>
                     </div>
                 </div>
@@ -1109,12 +1120,18 @@ include_once('../page_chk.php');
             </div>
             <div class="description anime_maintitle">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/varicocele_01_01.png" alt="varicocele_01_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/varicocele_01_01.png" alt="varicocele_01_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/varicocele_01_02.png" alt="varicocele_01_02" />
+                        <div class="content">
+                            <h2>남성 인구 전체의 10~15%에게 나타나는 흔한 질병</h2>
+                            <div class="division"></div>
+                            <p>음낭 속 정맥에 피가 고이면서 혈관이 구불구불 늘어난 상태입니다.
+                                주로 왼쪽 고환에 발생하고, 음낭의 묵직함, 불쾌감 통증 등의 증상이 나타나기도 하지만 대부분의 경우 특별한 자각 증상이 없는 경우가 많습니다.
+                                시간이 지날수록 고환의 온도가 상승하고 정자 수 저하로 남성 불임의 원인이 될 수 있고, 혈류 장애로 인해 남성 호르몬 분비 및 성기능 저하에도 영향을 줄 수 있습니다.</p>
                         </div>
                     </div>
                 </div>
@@ -1802,12 +1819,20 @@ include_once('../page_chk.php');
             </div>
             <div class="description anime_maintitle">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/mayThurner_01_01.png" alt="mayThurner_01_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/mayThurner_01_01.png" alt="mayThurner_01_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/mayThurner_01_02.png" alt="mayThurner_01_02" />
+                        <div class="content">
+                            <h2>배꼽 아래 하복부의 해부학적 문제로 발생하는 질환</h2>
+                            <div class="division"></div>
+                            <p>하지정맥류의 다리 부종, 통증, 튀어나온 혈관 등의 증상과 유사해 하지정맥류로 혼동되는 질환입니다.
+                                왼쪽 다리의 “좌측 장골정맥”이  “우측 장골동맥”에 눌리면서 심장으로 돌아가는 혈류가 방해받는 질환입니다.
+                                왼쪽 다리의 혈액순환이 원활하지 않게 되고, 다리 부종, 통증, 경련 등을 일으킬 수 있습니다.
+                                심한 경우 혈액 순환이 저하되어 혈전(피떡)이 발생해 심부정맥혈전증(DVT) 원인이 되기도 합니다.
+                                하지정맥류와 치료법이 전혀 다르므로 반드시 정확한 진단이 필요합니다.</p>
                         </div>
                     </div>
                 </div>
@@ -2277,12 +2302,18 @@ include_once('../page_chk.php');
             </div>
             <div class="description anime_maintitle">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_01.png" alt="nutcracker_01_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_01.png" alt="nutcracker_01_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_01_02.png" alt="nutcracker_01_02" />
+                        <div class="content">
+                            <h2>마른 사람, 젊은 여성에게서 많이 발생</h2>
+                            <div class="division"></div>
+                            <p>좌측 신장 정맥이 대동맥과 상장간막동맥 사이에서 눌리면서 혈액이 원활하게 흐르지 못함으로써 발생하는 질환입니다.
+                                이 혈류 장애는 신장과 골반 부위, 고환 주변으로 혈액이 정체되기 때문에 통증을 비롯해 다양한 문제를 유발할 수 있습니다.
+                                조기에 진단하지 않으면 신장 기능 저하나 만성 통증으로 진행될 위험이 커 주의가 필요합니다.</p>
                         </div>
                     </div>
                 </div>
@@ -2480,12 +2511,19 @@ include_once('../page_chk.php');
             </div>
             <div class="description anime_maintitle">
                 <div class="inner">
-                    <div class="twoChild">
+                    <div id="new-overview">
                         <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_01.png" alt="nutcracker_07_01" />
+                            <div>
+                                <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_01.png" alt="nutcracker_07_01" />
+                            </div>
                         </div>
-                        <div class="image">
-                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/nutcracker_07_02.png" alt="nutcracker_07_02" />
+                        <div class="content">
+                            <h2>살기 위한 보상 기전, 비포장 국도</h2>
+                            <div class="division"></div>
+                            <p>좌측의 신장 정맥이 눌리면, 정맥의 주된 통로인 하대정맥으로 가야 할 혈류의 길이 막힙니다.
+                                이때 난소정맥(또는 정계정맥), 척추 주위 정맥, 부신정맥 등을 통해 혈류가 빠져나갑니다.
+                                초기에는 신장 압력을 완화하기 위한 “생존 기전”이지만, 장기적 과정에서 골반정맥류, 정계정맥류, 하지정맥류가 발생합니다.
+                                이런 이유로 호두까기증후군 환자에게서는 정맥류 자체를 제거하거나 차단하지 않습니다.</p>
                         </div>
                     </div>
 

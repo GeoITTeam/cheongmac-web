@@ -96,7 +96,7 @@
 .medicalField .mainTitle { margin-bottom: 72px; width: 100%; display: flex; flex-direction: column; text-align: left; }
 .medicalField .mainTitle .title { display: flex; align-items: flex-end; gap: 12px; }
 .medicalField .mainTitle h2 { font-size: 16px; order: 2; }
-.medicalField .mainTitle h1 { font-size: 40px; font-weight: 600; order: 1; }
+.medicalField .mainTitle h1 { font-size: 40px; font-weight: 700; order: 1; }
 .medicalField .mainTitle p { margin-top: 24px; word-break: keep-all; font-size: 24px; }
 .medicalField .mainTitle .alignCenter h1 { margin-top: 8px; }
 .medicalField .description { width: 100%; }
@@ -111,6 +111,25 @@
 .medicalField .detail p { margin-top: 24px; font-size: 20px; }
 .medicalField .swiper { width: 100%; }
 .medicalField .desktopWidth80 { padding: 0 10%; }
+
+/* S -- Add -- 2025.11.07 */
+#new-overview { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 80px; }
+#new-overview .image { position: relative; overflow: hidden; }
+#new-overview .image > div { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; }
+#new-overview .image > div img { width: 100%; height: 100%; object-fit: cover; }
+#new-overview .content { display: flex; flex-direction: column; align-items: start; gap: 20px; }
+#new-overview .content h2 { font-weight: 600; font-size: 30px; }
+#new-overview .content .division { width: 100%; height: 1px; background: #333333; }
+#new-overview .content p { line-height: 160%; }
+
+@media screen and (max-width: 1140px) {
+    #new-overview {grid-template-columns: 1fr; gap: 20px; }
+    #new-overview .image { aspect-ratio: 16 / 9; }
+    #new-overview .content { gap: 12px; }
+    #new-overview .content h2 { font-size: 16px; }
+    #new-overview .content p { font-size: 16px; }
+}
+/* E -- Add -- 2025.11.07 */
 
 
 /* **************************************** *
