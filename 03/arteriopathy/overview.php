@@ -12,13 +12,18 @@
 
         <div class="description">
             <div class="inner">
-                <div class="images">
+                <div id="new-overview">
                     <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/arteriopathy_01_01.png" alt="arteriopathy_01_01" />
+                        <div>
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/arteriopathy_01_01.png" alt="arteriopathy_01_01" />
+                        </div>
                     </div>
-                    <div class="image">
-                        <img class="desktopObject" src="<?=$IMG_BASE_URL?>/arteriopathy_01_02.png" alt="arteriopathy_01_02" />
-                        <img class="mobileObject" src="<?=$IMG_BASE_URL?>/arteriopathy_01_02_m.png" alt="arteriopathy_01_02_m" />
+                    <div class="content">
+                        <h2>전문성, 기술력이 생명을 좌우합니다.</h2>
+                        <div class="division"></div>
+                        <p>동맥경화에 의해 혈관이 좁아지거나 막혀서 나타나는 질환과 혈관벽이 부풀어서 생기는 질환이 있습니다.
+                            동맥폐색증은 주로 팔, 다리 신체 말단 부위의 말초의 혈관에 발병률이 높고, 치료 시기를 놓치게 되면 사지를 절단하거나 사망할 수 있습니다.
+                            대동맥류는 특별한 자각 증상이 없어서 터지면 사망하는 ‘뱃속의 시한폭탄’ 이라고 불립니다.</p>
                     </div>
                 </div>
 
