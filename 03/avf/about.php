@@ -14,13 +14,18 @@
 
         <div class="description">
             <div class="inner">
-                <div class="images">
+                <div id="new-overview">
                     <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/avf_about_01.png" alt="avf_about_01" />
+                        <div>
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/avf_about_01.png" alt="avf_about_01" />
+                        </div>
                     </div>
-                    <div class="image">
-                        <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_about_02.png" alt="avf_about_02" />
-                        <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_about_02_m.png" alt="avf_about_02_m" />
+                    <div class="content">
+                        <h2>투석혈관, 왜 청맥병원인가?</h2>
+                        <div class="division"></div>
+                        <p>환자 개개인의 혈관 상태에 맞는 맞춤형 투석혈관으로 혈관 전문의가 직접 진료, 조성, 관리까지 해드립니다.
+                            <b>청맥은, 하이브리드 방식의</b> 수준 높은 의료 기술을 통해 오랫동안 사용해도 찌르기 쉽고 튼튼한 혈관을 만들고, 정기 검진 관리를 통해 부작용 없는 치료를 제공합니다.
+                            건강을 되찾고 행복한 삶을 위해 최선을 다하겠습니다.</p>
                     </div>
                 </div>
             </div>

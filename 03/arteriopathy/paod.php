@@ -8,7 +8,14 @@
 
         <div class="description">
             <div class="inner">
-                <div class="images">
+                <div style="position: absolute;">
+                    <p>말초 동맥 질환은 일반적으로 말초 동맥 안에 노폐물이나 혈전 또는 혈관의 수축으로 동맥이 막히거나 좁아지는 질환으로,
+                        혈류가 감소하여 혈액 공급이 줄어들어 통증을 유발합니다.
+                        여성보다 남성에게 2-3배 높게 발생하고 90%가 다리 혈관에서 발생합니다.
+                        제때 적절한 치료를 받지 못하면 사지를 절단하거나 사망에 이를 수 있습니다.</p>
+                </div>
+
+                <div class="images" style="position: relative; z-index: 1;">
                     <div class="image">
                         <img class="desktopObject" src="<?= $IMG_BASE_URL ?>/arteriopathy_paod_02.png"
                              alt="arteriopathy_paod_02"/>

@@ -8,15 +8,17 @@
 
         <div class="description">
             <div class="inner">
-                <div class="images">
+                <div id="new-overview">
                     <div class="image">
-                        <img src="<?= $IMG_BASE_URL ?>/arteriopathy_paod_08.png" alt="arteriopathy_paod_08"/>
+                        <div>
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/arteriopathy_paod_08.png" alt="arteriopathy_paod_08" />
+                        </div>
                     </div>
-                    <div class="image">
-                        <img class="desktopObject" src="<?= $IMG_BASE_URL ?>/arteriopathy_paod_09.png"
-                             alt="arteriopathy_paod_09"/>
-                        <img class="mobileObject" src="<?= $IMG_BASE_URL ?>/arteriopathy_paod_09_m.png"
-                             alt="arteriopathy_paod_09_m"/>
+                    <div class="content">
+                        <p>복부 내에 가장 큰 혈관인 대동맥 벽이 여러 원인에 의해 약해져 직경이 5cm 이상 늘어나는 질병입니다.
+                            대동맥류는 천천히 여러 해에 걸쳐 진행되기 때문에 자각증상을 느끼지 못하는 경우가 대부분입니다.
+                            통상적으로 여성보다 중장년층의 남성에게 발병율이 높습니다.
+                            혈관이 풍선처럼 부풀면서 찢어져서 갑자기 증상이 나타나고, 터질 경우 대출혈과 쇼크에 의한 급사로 이어질 수 있습니다.</p>
                     </div>
                 </div>
 

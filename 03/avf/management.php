@@ -11,13 +11,18 @@
 
         <div class="description">
             <div class="inner">
-                <div class="images">
+                <div id="new-overview">
                     <div class="image">
-                        <img src="<?=$IMG_BASE_URL?>/avf_management_01.png" alt="avf_management_01" />
+                        <div>
+                            <img class="left" src="https://cheongmac.blob.core.windows.net/medical/avf_management_01.png" alt="avf_management_01" />
+                        </div>
                     </div>
-                    <div class="image">
-                        <img class="desktopObject" src="<?=$IMG_BASE_URL?>/avf_management_02.png" alt="avf_management_02" />
-                        <img class="mobileObject" src="<?=$IMG_BASE_URL?>/avf_management_02_m.png" alt="avf_management_02_m" />
+                    <div class="content">
+                        <h2>투석혈관은 관리가 필수 입니다.</h2>
+                        <div class="division"></div>
+                        <p>투석을 하시는 환자분들은 공통적인 걱정을 가지고 있습니다.
+                            혈관이 막히지 않을까 파열되거나 감염이 생기지 않을까 하는 걱정입니다.
+                            ‘혈관을 잘 관리한다’는 것은 어렵지만 정기적인 검사와 관리를 잘해주면 ‘건강하고 튼튼하게’ 더 오래 사용할 수 있습니다. </p>
                     </div>
                 </div>
 
