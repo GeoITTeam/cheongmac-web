@@ -3,7 +3,7 @@ include_once('../head.php');
 ?>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/sub.css"/>
 <div class="info_wrap">
-    <div class="info_container">
+    <div class="info_container" style="z-index: 49; ">
         <div class="info_title">
             <p>무엇을 진료하나요?</p>
         </div>
