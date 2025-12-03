@@ -111,7 +111,7 @@ include_once('../page_chk.php');
                                                 <div class="img_slide">
                                                     <div class="swiper-container doctor_img_slide">
                                                         <div class="swiper-wrapper">
-                                                            <div class="swiper-slide flexible_video"></div>
+<!--                                                            <div class="swiper-slide flexible_video"></div>-->
                                                             <div class="swiper-slide flexible_photo"></div>
                                                         </div>
                                                         <div class="swiper-button-next"></div>
@@ -460,10 +460,14 @@ include_once('../page_chk.php');
 
         $('.flexible_video video').remove();
         $('.flexible_photo img').remove();
+        $('.flexible_video_obj').remove();
 
         // 원장님 인터뷰 영상
         $('.flexible_video').removeClass('pause');
-        $('.flexible_video').append("<video class='flexible_video_obj' src='<?=ST_UPLOAD_URL?>/" + doctor + ".mp4' poster='<?=ST_UPLOAD_URL?>/" + doctor + ".png' controls></video>");
+        //$('.flexible_video').append("<video class='flexible_video_obj' src='<?//=ST_UPLOAD_URL?>///" + doctor + ".mp4' poster='<?//=ST_UPLOAD_URL?>///" + doctor + ".png' controls></video>");
+
+        // 원장님 이미지 추가
+        $('.flexible_video').append("<img class='flexible_video_obj' src='<?=ST_UPLOAD_URL?>/" + doctor + ".png' />");
 
         // 성함
         $('.flexible_name').text(name);
