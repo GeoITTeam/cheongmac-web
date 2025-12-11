@@ -6,12 +6,12 @@ include_once ('config.php');
 <meta charset="utf-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
-<meta name="description" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
-<meta name="keywords" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta name="description" content="[혈관외과병원] 전문의가 직접 '진료-치료'하는 부산 혈관전문병원 [혈관치료 특화 시스템] 대학병원 장비 진단과 안전한 수술&시술 제공 [전문질환] 하지정맥류, 골반정맥류(골반울혈증후군), 정계정맥류, 혈전증, 말초동맥질환, 협착&폐색, 당뇨발, 투석혈관 [건강한 혈관 최고의 인생은 청맥병원]"/>
+<meta name="keywords" content="[혈관외과병원] 전문의가 직접 '진료-치료'하는 부산 혈관전문병원 [혈관치료 특화 시스템] 대학병원 장비 진단과 안전한 수술&시술 제공 [전문질환] 하지정맥류, 골반정맥류(골반울혈증후군), 정계정맥류, 혈전증, 말초동맥질환, 협착&폐색, 당뇨발, 투석혈관 [건강한 혈관 최고의 인생은 청맥병원]"/>
 <meta property="og:title" content="청맥병원"/>
 <meta property="og:type" content="website"/>
 <meta property="og:image" content="https://cheongmac.blob.core.windows.net/common/img_sns_og_img.png"/>
-<meta property="og:description" content="부산하지정맥류 하지정맥 중점 진료, 서면역2번출구, 1:1전문의진료, 비수술적치료, 의료보험수술, 마취과 전문의 상주"/>
+<meta property="og:description" content="[혈관외과병원] 전문의가 직접 '진료-치료'하는 부산 혈관전문병원 [혈관치료 특화 시스템] 대학병원 장비 진단과 안전한 수술&시술 제공 [전문질환] 하지정맥류, 골반정맥류(골반울혈증후군), 정계정맥류, 혈전증, 말초동맥질환, 협착&폐색, 당뇨발, 투석혈관 [건강한 혈관 최고의 인생은 청맥병원]"/>
 <title>청맥병원 | 청맥 SNS</title>
 
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
