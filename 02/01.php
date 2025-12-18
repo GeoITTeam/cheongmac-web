@@ -120,11 +120,7 @@ include_once('../page_chk.php');
                                                 </div>
                                                 <div class="career">
                                                     <div class="name">
-                                                        <p>부산청맥병원</p>
-                                                        <div class="main">
-                                                            <h1><strong class="flexible_name"></strong>원장</h1>
-                                                            <span onclick="modal_open('modal_telephone')">예약하기</span>
-                                                        </div>
+                                                        <h5>의료진 학력·활동</h5>
                                                     </div>
 
                                                     <div class="detail">
@@ -218,9 +214,8 @@ include_once('../page_chk.php');
                     </div>
                     <div class="career">
                         <div class="name">
-                            <p>부산청맥병원</p>
+                            <h5>의료진 학력·활동</h5>
                             <div class="main">
-                                <h1><strong class="flexible_name"></strong>원장</h1>
                                 <span onclick="modal_open('modal_telephone')">예약하기</span>
                             </div>
                         </div>
