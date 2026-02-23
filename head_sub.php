@@ -66,6 +66,7 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
 </script>
 
 <!-- 사이트 연관 채널 스키마 -->
+<!-- 2026.02.23 주석 처리
 <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -126,6 +127,271 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
         ]
     }
 </script>
+-->
+
+<!-- 2026.02.23 구조화 데이터 리뉴얼 -->
+<script type="application/ld+json">
+    {
+        "@context": "https:\/\/schema.org",
+        "@graph": [
+            {
+                "@type": "Website",
+                "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                "url": "https:\/\/yeshazi.com\/",
+                "sameAs": [
+                    "https:\/\/blog.naver.com\/choengmac",
+                    "https:\/\/www.instagram.com\/yeshazi_cheongmac\/"
+                ]
+            },
+            {
+                "@type": "Hospital",
+                "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                "url": "https:\/\/yeshazi.com\/",
+                "sameAs": [
+                    "https:\/\/blog.naver.com\/choengmac",
+                    "https:\/\/www.instagram.com\/yeshazi_cheongmac\/"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "postalCode": "47291",
+                    "addressRegion": "부산",
+                    "addressLocality": "부산진구",
+                    "streetAddress": "부산 부산진구 중앙대로 716-1"
+                }
+            },
+            {
+                "@type": "Organization",
+                "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                "url": "https:\/\/yeshazi.com\/",
+                "sameAs": [
+                    "https:\/\/blog.naver.com\/choengmac",
+                    "https:\/\/www.instagram.com\/yeshazi_cheongmac\/"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "postalCode": "47291",
+                    "addressRegion": "부산",
+                    "addressLocality": "부산진구",
+                    "streetAddress": "부산 부산진구 중앙대로 716-1"
+                }
+            },
+            {
+                "@type": "Person",
+                "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                "url": "https:\/\/yeshazi.com\/",
+                "sameAs": [
+                    "https:\/\/blog.naver.com\/choengmac",
+                    "https:\/\/www.instagram.com\/yeshazi_cheongmac\/"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "postalCode": "47291",
+                    "addressRegion": "부산",
+                    "addressLocality": "부산진구",
+                    "streetAddress": "부산 부산진구 중앙대로 716-1"
+                }
+            },
+            {
+                "@type": "HowTo",
+                "name": "",
+                "step": [
+                    {
+                        "url": "https:\/\/yeshazi.com\/02\/01.php",
+                        "image": {
+                            "@type": "ImageObject",
+                            "url": "https:\/\/cheongmac.blob.core.windows.net\/schema\/01.png",
+                            "width": 900,
+                            "height": 900
+                        },
+                        "text": "청맥은 오직 환자분들의 <혈관 건강>만을 생각하고, <함께, 더 멀리> 환자의 삶까지 고려하며 <가족의 마음>으로 치료합니다."
+                    },
+                    {
+                        "url": "https:\/\/yeshazi.com\/03\/02.php",
+                        "image": {
+                            "@type": "ImageObject",
+                            "url": "https:\/\/cheongmac.blob.core.windows.net\/schema\/02.png",
+                            "width": 900,
+                            "height": 900
+                        },
+                        "text": "하지정맥류란?\n\n정맥 내 판막의 손상으로 심장으로 가야 하는 혈액이 올라가지 못하고 다리에 정체되거나 역류해 생기는 질환입니다."
+                    },
+                    {
+                        "url": "https:\/\/yeshazi.com\/03\/03.php",
+                        "image": {
+                            "@type": "ImageObject",
+                            "url": "https:\/\/cheongmac.blob.core.windows.net\/schema\/03.png",
+                            "width": 900,
+                            "height": 900
+                        },
+                        "text": "골반정맥류란?\n\n여성에게서 흔히 나타나는 만성 골반통의 원인으로 난소 정맥의 기능 손상으로 발생하는 질환입니다."
+                    },
+                    {
+                        "url": "https:\/\/yeshazi.com\/03\/04.php",
+                        "image": {
+                            "@type": "ImageObject",
+                            "url": "https:\/\/cheongmac.blob.core.windows.net\/schema\/04.png",
+                            "width": 900,
+                            "height": 900
+                        },
+                        "text": "동맥혈관질환이란?\n\n동맥경화에 의한 협착 또는 폐색증과 동맥의 확장으로 발생하는 대동맥류 등이 있습니다."
+                    },
+                    {
+                        "url": "https:\/\/yeshazi.com\/03\/05.php",
+                        "image": {
+                            "@type": "ImageObject",
+                            "url": "https:\/\/cheongmac.blob.core.windows.net\/schema\/05.png",
+                            "width": 900,
+                            "height": 900
+                        },
+                        "text": "청맥의 투석혈관은?\n\n환자 개개인의 혈관 상태에 맞는 맞춤형 투석혈관으로 혈관 전문의가 직접 진료, 조성, 관리까지 하여 혈관 전문의의 최소침습적 치료로 환자의 부담을 최소화합니다."
+                    }
+                ]
+            },
+            {
+                "@type": "ItemList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                        "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/01.png",
+                        "url": "https:\/\/yeshazi.com\/02\/01.php",
+                        "position": 1
+                    },
+                    {
+                        "@type": "ListItem",
+                        "name": "청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률 최소화",
+                        "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/02.png",
+                        "url": "https:\/\/yeshazi.com\/03\/02.php",
+                        "position": 2
+                    },
+                    {
+                        "@type": "ListItem",
+                        "name": "청맥병원 골반정맥류 중점 진료 | 골반, 음부, 고환 등 골반 부위 혈액 순환 장애",
+                        "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/03.png",
+                        "url": "https:\/\/yeshazi.com\/03\/03.php",
+                        "position": 3
+                    },
+                    {
+                        "@type": "ListItem",
+                        "name": "청맥병원 동맥혈관 중점 진료 | 좁아지거나 막히는 경화, 폐색 및 확장된 대동맥류",
+                        "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/04.png",
+                        "url": "https:\/\/yeshazi.com\/03\/04.php",
+                        "position": 4
+                    },
+                    {
+                        "@type": "ListItem",
+                        "name": "청맥병원 투석혈관 중점 진료 | 하이브리드 기술로 건강하고 튼튼한 투석 혈관",
+                        "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/05.png",
+                        "url": "https:\/\/yeshazi.com\/03\/05.php",
+                        "position": 5
+                    }
+                ]
+            }
+        ]
+    }
+</script>
+<div class="hd_social_link" itemscope itemtype="http://schema.org/Organization">
+    <link itemprop="url" href="https://yeshazi.com/" />
+    <ul class="hd_social">
+        <a href="https://blog.naver.com/choengmac" itemprop="sameAs"></a>
+        <a href="https://www.instagram.com/yeshazi_cheongmac/" itemprop="sameAs">
+        </a>
+    </ul>
+</div>
+<div class="hd_scope_group">
+    <ul class="hd_scope" itemscope itemtype="https://schema.org/ItemList">
+        <li
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+        >
+            <a href="https://yeshazi.com/02/01.php" itemprop="url">
+                <img
+                        itemprop="image"
+                        src="https://cheongmac.blob.core.windows.net/schema/01.png"
+                        alt="청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률 최소화"
+                />
+                <div itemprop="name">
+                    청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률
+                    최소화
+                </div>
+            </a>
+            <meta itemprop="position" content="1" />
+        </li>
+        <li
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+        >
+            <a href="https://yeshazi.com/03/02.php" itemprop="url">
+                <img
+                        itemprop="image"
+                        src="https://cheongmac.blob.core.windows.net/schema/02.png"
+                        alt="청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률 최소화"
+                />
+                <div itemprop="name">
+                    청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률
+                    최소화
+                </div>
+            </a>
+            <meta itemprop="position" content="2" />
+        </li>
+        <li
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+        >
+            <a href="https://yeshazi.com/03/03.php" itemprop="url">
+                <img
+                        itemprop="image"
+                        src="https://cheongmac.blob.core.windows.net/schema/03.png"
+                        alt="청맥병원 골반정맥류 중점 진료 | 골반, 음부, 고환 등 골반 부위 혈액 순환 장애"
+                />
+                <div itemprop="name">
+                    청맥병원 골반정맥류 중점 진료 | 골반, 음부, 고환 등 골반 부위 혈액
+                    순환 장애
+                </div>
+            </a>
+            <meta itemprop="position" content="3" />
+        </li>
+        <li
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+        >
+            <a href="https://yeshazi.com/03/04.php" itemprop="url">
+                <img
+                        itemprop="image"
+                        src="https://cheongmac.blob.core.windows.net/schema/04.png"
+                        alt="청맥병원 동맥혈관 중점 진료 | 좁아지거나 막히는 경화, 폐색 및 확장된 대동맥류"
+                />
+                <div itemprop="name">
+                    청맥병원 동맥혈관 중점 진료 | 좁아지거나 막히는 경화, 폐색 및 확장된
+                    대동맥류
+                </div>
+            </a>
+            <meta itemprop="position" content="4" />
+        </li>
+        <li
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+        >
+            <a href="https://yeshazi.com/03/05.php" itemprop="url">
+                <img
+                        itemprop="image"
+                        src="https://cheongmac.blob.core.windows.net/schema/05.png"
+                        alt="청맥병원 투석혈관 중점 진료 | 하이브리드 기술로 건강하고 튼튼한 투석 혈관"
+                />
+                <div itemprop="name">
+                    청맥병원 투석혈관 중점 진료 | 하이브리드 기술로 건강하고 튼튼한 투석
+                    혈관
+                </div>
+            </a>
+            <meta itemprop="position" content="5" />
+        </li>
+    </ul>
+</div>
 
 <!-- ✅ GeoLocation + 분석 통합 스크립트 -->
 <script>
