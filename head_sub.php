@@ -135,7 +135,7 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
         "@context": "https:\/\/schema.org",
         "@graph": [
             {
-                "@type": "Website",
+                "@type": "WebSite",
                 "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
                 "url": "https:\/\/yeshazi.com\/",
                 "sameAs": [
@@ -252,35 +252,35 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
                 "itemListElement": [
                     {
                         "@type": "ListItem",
-                        "name": "청맥병원 | 전문의가 직접 '진료-치료'하는 부산 혈관 전문 병원",
+                        "name": "부산 혈관 전문 병원",
                         "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/01.png",
                         "url": "https:\/\/yeshazi.com\/02\/01.php",
                         "position": 1
                     },
                     {
                         "@type": "ListItem",
-                        "name": "청맥병원 하지정맥류 중점 진료 | 환자 맞춤형 복합 드림 치료로 재발률 최소화",
+                        "name": "재발없는 치료 지향",
                         "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/02.png",
                         "url": "https:\/\/yeshazi.com\/03\/02.php",
                         "position": 2
                     },
                     {
                         "@type": "ListItem",
-                        "name": "청맥병원 골반정맥류 중점 진료 | 골반, 음부, 고환 등 골반 부위 혈액 순환 장애",
+                        "name": "만성골반통증비수술",
                         "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/03.png",
                         "url": "https:\/\/yeshazi.com\/03\/03.php",
                         "position": 3
                     },
                     {
                         "@type": "ListItem",
-                        "name": "청맥병원 동맥혈관 중점 진료 | 좁아지거나 막히는 경화, 폐색 및 확장된 대동맥류",
+                        "name": "걷기 힘든 다리통증",
                         "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/04.png",
                         "url": "https:\/\/yeshazi.com\/03\/04.php",
                         "position": 4
                     },
                     {
                         "@type": "ListItem",
-                        "name": "청맥병원 투석혈관 중점 진료 | 하이브리드 기술로 건강하고 튼튼한 투석 혈관",
+                        "name": "튼튼하고 오래쓰는 혈관",
                         "image": "https:\/\/cheongmac.blob.core.windows.net\/schema\/05.png",
                         "url": "https:\/\/yeshazi.com\/03\/05.php",
                         "position": 5
