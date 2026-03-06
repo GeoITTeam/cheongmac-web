@@ -552,11 +552,11 @@ $para_val = $_GET['category'];
                                             <td>BJ4504BM</td>
                                             <td>OPTICROSS 18 PERIPHERAL IMAGING CATHETER</td>
                                             <td></td>
-                                            <td>1,400,000</td>
+                                            <td>1,500,000</td>
                                             <td></td>
                                             <td></td>
                                             <td></td>
-                                            <td>2023.12.22</td>
+                                            <td>2026.03.05</td>
                                         </tr>
                                         </tbody>
                                     </table>
