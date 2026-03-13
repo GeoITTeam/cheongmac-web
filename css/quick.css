@@ -515,7 +515,7 @@
  * **************************************** */
 
 @keyframes anime_textup { 0% { top: 0; } 20% { top: -0.25rem; } 40% { top: 0 } 60% { top: 0 } 80% { top: 0 } 100% { top: 0 } }
-.quick_wrap { position: fixed; top: 11rem; right: 0; z-index: 1000; padding-left: 100px; padding-right: 3rem; width: 265px; height: 8.5rem; text-align: right; }
+.quick_wrap { position: fixed; top: 11rem; right: 0; z-index: 1000; padding-left: 100px; padding-right: 2.4rem; width: 265px; height: 8.5rem; text-align: right; }
 .quick_wrap .quick_container { position: relative; }
 .quick_wrap .quick_container .counseling_box { position: absolute; right: 0; width: 96px; height: 96px; border-radius: 50%; background: rgba(255, 255, 255, 0.9); cursor: pointer; display: none; z-index: 1001 }
 .quick_wrap .quick_container .counseling_box p { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -48%); font-size: 17px; font-weight: bold; color: #111111; text-align: center }
