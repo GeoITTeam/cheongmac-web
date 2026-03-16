@@ -91,13 +91,13 @@ $para_val = $_GET['category'];
                                             <td>AB902</td>
                                             <td>1인실</td>
                                             <td></td>
-                                            <td>150,000</td>
+                                            <td>200,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td></td>
-                                            <td>2019.07.01</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         </tbody>
                                     </table>
@@ -146,13 +146,13 @@ $para_val = $_GET['category'];
                                             <td>EZ868</td>
                                             <td>동맥경화도검사(맥파전달속도측정)</td>
                                             <td></td>
-                                            <td>50,000</td>
+                                            <td>70,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td></td>
-                                            <td>2018.04.03</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         </tbody>
                                     </table>
@@ -285,13 +285,13 @@ $para_val = $_GET['category'];
                                             <td>EB455</td>
                                             <td>복부-여성생식기</td>
                                             <td></td>
-                                            <td>50,000</td>
+                                            <td>70,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2021.12.20</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 8 -->
                                             <td>초음파 검사료</td>
@@ -341,13 +341,13 @@ $para_val = $_GET['category'];
                                             <td>EB441</td>
                                             <td>복부-간‧담낭‧담도‧비장‧췌장</td>
                                             <td></td>
-                                            <td>80,000</td>
+                                            <td>100,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2021.12.20</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 12 -->
                                             <td>초음파 검사료</td>
@@ -355,13 +355,13 @@ $para_val = $_GET['category'];
                                             <td>EB482</td>
                                             <td>혈관도플러-경동맥</td>
                                             <td></td>
-                                            <td>50,000</td>
+                                            <td>70,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2021.12.20</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 13 -->
                                             <td>초음파 검사료</td>
@@ -369,13 +369,13 @@ $para_val = $_GET['category'];
                                             <td>EB561</td>
                                             <td>유도초음파(Ⅰ)</td>
                                             <td></td>
-                                            <td>30,000</td>
+                                            <td>50,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2021.12.20</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 14 -->
                                             <td>초음파 검사료</td>
@@ -383,13 +383,13 @@ $para_val = $_GET['category'];
                                             <td>EB401</td>
                                             <td>단순초음파(Ⅰ)</td>
                                             <td></td>
-                                            <td>20,000</td>
+                                            <td>30,000</td>
                                             <td></td>
                                             <td></td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2023.06.01</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 15 -->
                                             <td>초음파 검사료</td>
@@ -397,29 +397,15 @@ $para_val = $_GET['category'];
                                             <td>EB402</td>
                                             <td>단순초음파(Ⅱ)</td>
                                             <td></td>
-                                            <td>30,000</td>
-                                            <td></td>
-                                            <td></td>
+                                            <td>50,000</td>
+                                            <td>50,000</td>
+                                            <td>200,000</td>
                                             <td>X</td>
                                             <td>X</td>
                                             <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2025.10.13</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr> <!-- 16 -->
-                                            <td>초음파 검사료</td>
-                                            <td>초음파 검사료</td>
-                                            <td>EZ985</td>
-                                            <td>수술 중 초음파</td>
-                                            <td></td>
-                                            <td></td>
-                                            <td>250,000</td>
-                                            <td>4,000,000</td>
-                                            <td>X</td>
-                                            <td>X</td>
-                                            <td>급여 인정기준 외 실시한 경우 비급여</td>
-                                            <td>2024.11.04</td>
-                                        </tr>
-                                        <tr> <!-- 17 -->
                                             <td>초음파 검사료</td>
                                             <td>초음파 검사료</td>
                                             <td>EZ994</td>
@@ -432,6 +418,20 @@ $para_val = $_GET['category'];
                                             <td>X</td>
                                             <td></td>
                                             <td>2025.10.13</td>
+                                        </tr>
+                                        <tr> <!-- 17 -->
+                                            <td>초음파 검사료</td>
+                                            <td>초음파 검사료</td>
+                                            <td>EZ985</td>
+                                            <td>수술 중 초음파</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>300,000</td>
+                                            <td>4,000,000</td>
+                                            <td>X</td>
+                                            <td>X</td>
+                                            <td></td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         </tbody>
                                     </table>
@@ -1066,6 +1066,13 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2026.01.09</td>
                                         </tr>
+                                        <tr> <!-- 15 -->
+                                            <td>684900021</td>
+                                            <td>파이브로베인주</td>
+                                            <td>300,000</td>
+                                            <td></td>
+                                            <td>2026.03.12</td>
+                                        </tr>
                                         <!--
                                         <tr>
                                             <td>674800031</td>
@@ -1155,12 +1162,20 @@ $para_val = $_GET['category'];
                                             <td>2018.04.03</td>
                                         </tr>
                                         <tr>
-                                            <td>PDZ090002-1</td>
+                                            <td>PDZ090002</td>
                                             <td>수술확인서</td>
                                             <td></td>
                                             <td>3,000</td>
                                             <td></td>
-                                            <td>2019.07.01</td>
+                                            <td>2026.03.12</td>
+                                        </tr>
+                                        <tr>
+                                            <td>PDZ020002-1</td>
+                                            <td>수술확인서(세부내용기재)</td>
+                                            <td></td>
+                                            <td>10,000</td>
+                                            <td></td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr>
                                             <td>PDZ160000</td>
@@ -1174,9 +1189,9 @@ $para_val = $_GET['category'];
                                             <td>PDZ120000</td>
                                             <td>소견서(보험회사제출용 등)</td>
                                             <td></td>
-                                            <td>10,000</td>
+                                            <td>20,000</td>
                                             <td></td>
-                                            <td>2018.04.03</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr>
                                             <td>PDE010001</td>
@@ -1302,17 +1317,17 @@ $para_val = $_GET['category'];
                                             <td>식  대</td>
                                             <td>-</td>
                                             <td>보호자식</td>
-                                            <td>7,000</td>
+                                            <td>8,000</td>
                                             <td>-</td>
-                                            <td>2024.01.15</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         <tr>
                                             <td>식  대</td>
                                             <td>-</td>
                                             <td>공 기 밥</td>
-                                            <td>1,000</td>
+                                            <td>1,500</td>
                                             <td>-</td>
-                                            <td>2018.04.03</td>
+                                            <td>2026.03.12</td>
                                         </tr>
                                         </tbody>
                                     </table>
