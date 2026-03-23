@@ -502,6 +502,20 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2023.06.29</td>
                                         </tr>
+                                        <tr> <!-- 3 -->
+                                            <td>처치 및 수술료 등</td>
+                                            <td>순환기</td>
+                                            <td>OZ305</td>
+                                            <td>초음파 유도하 혈관 경화요법</td>
+                                            <td></td>
+                                            <td>250,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>O</td>
+                                            <td>O</td>
+                                            <td></td>
+                                            <td>2023.05.08</td>
+                                        </tr>
                                         </tbody>
                                     </table>
                                 </div>
