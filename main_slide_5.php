@@ -8,12 +8,12 @@
             </div>
             <ul class="hashtag">
                 <div class="view_pc">
-                    <li class="point">#하지정맥류</li>
+                    <li class="point letter_spacing">#오시는길</li>
                     <p>부산 부산진구 중앙대로 716-1, 지하 1층 ~ 지상 6층 (부전동)
                         * 주차는 건물 지하주차장에 하실 수 있습니다.</p>
                 </div>
                 <div class="view_pc">
-                    <li class="letter_spacing">#오시는길</li>
+                    <li class="letter_spacing">#대중교통</li>
                     <p><span class="subway"></span>지하철 1, 2호선 서면역 하차 > 1호선 2번 출구 좌측에 위치.
                         <span class="car"></span>서면 중앙대로 부전역방향으로 직진 > 서면 교차로 진입 전 우측에 위치.</p>
                 </div>
