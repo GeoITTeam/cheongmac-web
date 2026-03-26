@@ -309,6 +309,11 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
     function sendGeoLocation() {
         if (!window.performance || window.performance.navigation.type === performance.navigation.TYPE_RELOAD) return;
 
+        /* S -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 */
+        const keyword = getUrlVars()["n_query"];
+        if (!keyword) return;
+        /* E -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 */
+
         $.ajax({
             url: "https://geolocation-db.com/jsonp",
             jsonpCallback: "callback",
@@ -325,17 +330,14 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
                 };
 
                 // 1. 모든 페이지 공통 방문 로그
-                axios.post('<?=BACKEND_PAGE2?>/analytics/entrance', input);
+                // axios.post('<?=BACKEND_PAGE2?>/analytics/entrance', input);
 
-                // 2. powerLink (keyword 있을 때)
-                const keyword = getUrlVars()["n_query"];
-                if (keyword) {
-                    const powerLinkInput = {
-                        ...input,
-                        keyword: keyword
-                    };
-                    axios.post('<?=BACKEND_PAGE2?>/analytics/entrance/powerLink', powerLinkInput);
-                }
+                // 2. powerLink만 추적
+                const powerLinkInput = {
+                    ...input,
+                    keyword: keyword
+                };
+                axios.post('<?=BACKEND_PAGE2?>/analytics/entrance/powerLink', powerLinkInput);
             }
         });
     }
