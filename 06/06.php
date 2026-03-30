@@ -828,6 +828,17 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2025.10.13</td>
                                         </tr>
+                                        <tr>
+                                            <td>자착성(탄력)붕대</td>
+                                            <td>BK7101IK</td>
+                                            <td>CEB IDEAL COHESIVE</td>
+                                            <td></td>
+                                            <td>20,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>2026.03.30</td>
+                                        </tr>
                                         </tbody>
                                     </table>
 
