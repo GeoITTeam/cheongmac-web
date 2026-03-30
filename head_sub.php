@@ -309,10 +309,10 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
     function sendGeoLocation() {
         if (!window.performance || window.performance.navigation.type === performance.navigation.TYPE_RELOAD) return;
 
-        /* S -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 */
+        /* S -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 / 기존 코드는 아래 백업 */
         const keyword = getUrlVars()["n_query"];
         if (!keyword) return;
-        /* E -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 */
+        /* E -- 2026.03.26 임시로 일반 로그 추적은 제외하고, 파워링크 추적만 하도록 변경 / 기존 코드는 아래 백업 */
 
         $.ajax({
             url: "https://geolocation-db.com/jsonp",
@@ -341,6 +341,42 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
             }
         });
     }
+
+    /* 기존 코드 -- 2026.03.26
+    function sendGeoLocation() {
+        if (!window.performance || window.performance.navigation.type === performance.navigation.TYPE_RELOAD) return;
+
+        $.ajax({
+            url: "https://geolocation-db.com/jsonp",
+            jsonpCallback: "callback",
+            dataType: "jsonp",
+            success: function(location) {
+                const v4Ip = location.IPv4;
+                if (blackList.includes(v4Ip)) return;
+
+                const input = {
+                    userIp: v4Ip,
+                    platform: '<?=$platform?>',
+                    page: window.location.pathname,
+                    referrer: document.referrer
+                };
+
+                // 1. 모든 페이지 공통 방문 로그
+                axios.post('<?=BACKEND_PAGE2?>/analytics/entrance', input);
+
+                // 2. powerLink (keyword 있을 때)
+                const keyword = getUrlVars()["n_query"];
+                if (keyword) {
+                    const powerLinkInput = {
+                        ...input,
+                        keyword: keyword
+                    };
+                    axios.post('<?=BACKEND_PAGE2?>/analytics/entrance/powerLink', powerLinkInput);
+                }
+            }
+        });
+    }
+    */
 
     window.addEventListener('DOMContentLoaded', sendGeoLocation);
 </script>
