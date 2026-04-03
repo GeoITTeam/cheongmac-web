@@ -4,7 +4,7 @@ $mAgent = array("iPhone","iPod","Android","Blackberry",
     "Opera Mini", "Windows ce", "Nokia", "sony" );
 $chkMobile = false;
 for($i=0; $i<sizeof($mAgent); $i++){
-    if(stripos( $_SERVER['HTTP_USER_AGENT'], $mAgent[$i] )){
+    if(stripos($_SERVER['HTTP_USER_AGENT'], $mAgent[$i])){
         $chkMobile = true;
         break;
     }
@@ -20,17 +20,15 @@ if($chkMobile){
 }
 
 // 로그인 유무 확인
-$ss_id = $_SESSION['ss_id'];
-$session_check = false;
-if(empty($ss_id)){
-    $session_check = true;
-}
+$ss_id = isset($_SESSION['ss_id']) ? $_SESSION['ss_id'] : '';
+$session_check = empty($ss_id);
 
 //추가 셋팅
 include_once('modal_story.php');
 include_once('modal_story_root.php');
 include_once('module_story.php');
 ?>
+
 <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
@@ -87,14 +85,11 @@ include_once('module_story.php');
 
     });
 </script>
-<?php
-// GET에서 특정 정보 발견시 값 오픈하기
-$ss_open = $_GET['open'];
-$ss_cate = $_GET['cate'];
 
-if(empty($ss_cate)){
-    $ss_cate = 0;
-}
+<?php
+$ss_open = isset($_GET['open']) ? $_GET['open'] : '';
+$ss_cate = isset($_GET['cate']) ? $_GET['cate'] : 0;
+
 if(!empty($ss_open)){
     echo "
         <script>
@@ -105,4 +100,3 @@ if(!empty($ss_open)){
     ";
 }
 ?>
-
