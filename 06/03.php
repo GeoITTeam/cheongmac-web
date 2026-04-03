@@ -3,6 +3,8 @@ include_once('../head.php');
 include_once('../page_chk.php');
 
 date_default_timezone_set('Asia/Seoul');
+
+$user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
 ?>
 <style>
     body { background-color: #F7F7F7; }
@@ -21,7 +23,7 @@ date_default_timezone_set('Asia/Seoul');
                     <div class="exterior"><img src="<?=ST_CONTENTS_URL?>/page_6_3_hospital.png"></div>
                     <div class="content">
                         <div class="greet">
-                            <h1 class="notice">안녕하세요<?php if ( $_SESSION['user_name'] ) { echo ' '.$_SESSION['user_name'].'님'; } echo '.'; ?></h1>
+                            <h1 class="notice">안녕하세요<?php if (!empty($user_name)) { echo ' '.$user_name.'님'; } echo '.'; ?></h1>
                             <h1>오늘은 청맥병원 <span id="pc_holiday_chk" class="holiday_chk"></span>입니다.</h1>
                             <h3><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg"> 정확한 진료 여부는 방문하시기 전, 병원에 확인 후 방문해 주세요.</h3>
                         </div>
@@ -120,7 +122,7 @@ date_default_timezone_set('Asia/Seoul');
                 <div class="inner">
                     <div class="content">
                         <div class="greet">
-                            <h1 class="notice">안녕하세요<?php if ( $_SESSION['user_name'] ) { echo ' '.$_SESSION['user_name'].'님'; } echo '.'; ?></h1>
+                            <h1 class="notice">안녕하세요<?php if (!empty($user_name)) { echo ' '.$user_name.'님'; } echo '.'; ?></h1>
                             <h1>오늘은 청맥병원 <span id="m_holiday_chk" class="holiday_chk"></span>입니다.</h1>
                             <h3><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg"> 정확한 진료 여부는 병원에 확인 후 방문해 주세요.</h3>
                         </div>
