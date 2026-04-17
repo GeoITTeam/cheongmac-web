@@ -1,6 +1,10 @@
+<?php
+$showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'close';
+?>
+
 <div class="slide sct1" data-anchor="청맥은">
     <?php
-    if ( $_COOKIE['main_popup'] != 'close' ) {
+    if ($showMainPopup) {
         ?>
         <div class="main_popup_slide_wrap">
             <div class="main_popup_slide_container">
@@ -18,7 +22,7 @@
     }
     ?>
     <?php
-    if ( $_COOKIE['main_popup'] != 'close' ) {
+    if ($showMainPopup) {
     ?>
         <div class="sub_popup_wrap" id="sub_popup_wrap" >
             <span class="sub_popup_close" onclick="document.getElementById('sub_popup_wrap').style.display = 'none';"></span>
