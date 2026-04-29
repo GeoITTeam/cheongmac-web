@@ -1254,14 +1254,6 @@ $para_val = $_GET['category'];
                                             <td>2018.04.03</td>
                                         </tr>
                                         <tr>
-                                            <td>PDZ090002</td>
-                                            <td>수술확인서</td>
-                                            <td></td>
-                                            <td>3,000</td>
-                                            <td></td>
-                                            <td>2026.03.12</td>
-                                        </tr>
-                                        <tr>
                                             <td>PDZ020002-1</td>
                                             <td>수술확인서(세부내용기재)</td>
                                             <td></td>
@@ -1417,9 +1409,9 @@ $para_val = $_GET['category'];
                                             <td>식  대</td>
                                             <td>-</td>
                                             <td>공 기 밥</td>
-                                            <td>1,500</td>
+                                            <td>2,000</td>
                                             <td>-</td>
-                                            <td>2026.03.12</td>
+                                            <td>2026.05.01</td>
                                         </tr>
                                         </tbody>
                                     </table>
