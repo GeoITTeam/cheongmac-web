@@ -8,8 +8,6 @@ $user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
 ?>
 <style>
     body { background-color: #F7F7F7; }
-    .information_wrap .information_container .pc_layout .outer.information .inner .content .greet h1.notice { background: url("<?=ST_CONTENTS_URL?>/page_6_3_calendar_<?php echo date('j')?>.svg") no-repeat left center/contain; }
-    .information_wrap .information_container .m_layout .outer.greeting .inner .content .greet h1.notice:before {content:''; width: 44px; height: 44px; display: inline-block; margin-right: 6px; position:relative; top: 12px; background: url("<?=ST_CONTENTS_URL?>/page_6_3_calendar_<?php echo date('j')?>.svg") no-repeat left center/contain; }
 </style>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/sub.css"/>
 <div class="information_wrap">
@@ -22,11 +20,6 @@ $user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
                 <div class="inner">
                     <div class="exterior"><img src="<?=ST_CONTENTS_URL?>/page_6_3_hospital.png"></div>
                     <div class="content">
-                        <div class="greet">
-                            <h1 class="notice">안녕하세요<?php if (!empty($user_name)) { echo ' '.$user_name.'님'; } echo '.'; ?></h1>
-                            <h1>오늘은 청맥병원 <span id="pc_holiday_chk" class="holiday_chk"></span>입니다.</h1>
-                            <h3><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg"> 정확한 진료 여부는 방문하시기 전, 병원에 확인 후 방문해 주세요.</h3>
-                        </div>
                         <div class="info time">
                             <h1><img src="<?=ST_CONTENTS_URL?>/page_6_3_icon_time.svg">진료 시간 안내</h1>
                             <div class="schedule">
@@ -118,17 +111,6 @@ $user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
             </div>
         </div>
         <div class="m_layout">
-            <div class="outer greeting">
-                <div class="inner">
-                    <div class="content">
-                        <div class="greet">
-                            <h1 class="notice">안녕하세요<?php if (!empty($user_name)) { echo ' '.$user_name.'님'; } echo '.'; ?></h1>
-                            <h1>오늘은 청맥병원 <span id="m_holiday_chk" class="holiday_chk"></span>입니다.</h1>
-                            <h3><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg"> 정확한 진료 여부는 병원에 확인 후 방문해 주세요.</h3>
-                        </div>
-                    </div>
-                </div>
-            </div>
             <div class="outer process view">
                 <div class="inner">
                     <div class="content">
@@ -246,7 +228,7 @@ $user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
                                 </svg>
                             </div>
                             <div class="desc">
-                                <p><span class="item telephone">TEL</span>051 - 804 - 1119</p>
+                                <p><a href="tel:0518041119"><span class="item telephone">TEL</span>051 - 804 - 1119</a></p>
                                 <p><span class="item fax">FAX</span>051 - 337 - 1101</p>
                                 <p class="caution"><img class="icon_asterisk" src="<?=ST_CONTENTS_URL?>/page_6_3_icon_asterisk.svg" > 주차는 건물 지하주차장에 가능합니다.</p>
                             </div>
@@ -309,74 +291,8 @@ $user_name = isset($_SESSION['user_name']) ? $_SESSION['user_name'] : '';
                     $('.holiday_chk').css('color', '#5577CE');
                 }
                 $('.holiday_chk').addClass('active');
-                typing_start();
             }
         });
-
-        function typing_start() {
-            String.prototype.toKorChars = function () {
-                var cCho = ['ㄱ', 'ㄲ', 'ㄴ', 'ㄷ', 'ㄸ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅃ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅉ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'],
-                    cJung = ['ㅏ', 'ㅐ', 'ㅑ', 'ㅒ', 'ㅓ', 'ㅔ', 'ㅕ', 'ㅖ', 'ㅗ', 'ㅘ', 'ㅙ', 'ㅚ', 'ㅛ', 'ㅜ', 'ㅝ', 'ㅞ', 'ㅟ', 'ㅠ', 'ㅡ', 'ㅢ', 'ㅣ'],
-                    cJong = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'],
-                    cho, jung, jong;
-                var str = this,
-                    cnt = str.length,
-                    chars = [],
-                    cCode;
-                for (var i = 0; i < cnt; i++) {
-                    cCode = str.charCodeAt(i);
-                    if (cCode == 32) {
-                        chars.push(" ");
-                        continue;
-                    }
-                    if (cCode < 0xAC00 || cCode > 0xD7A3) {
-                        chars.push(str.charAt(i));
-                        continue;
-                    }
-                    cCode = str.charCodeAt(i) - 0xAC00;
-                    jong = cCode % 28;
-                    jung = ((cCode - jong) / 28) % 21;
-                    cho = (((cCode - jong) / 28) - jung) / 21;
-
-                    chars.push(cCho[cho]);
-                    chars.push(String.fromCharCode(44032 + (cho * 588) + (jung * 28)));
-                    if (cJong[jong] !== '') {
-                        chars.push(String.fromCharCode(44032 + (cho * 588) + (jung * 28) + jong));
-                    }
-                }
-                return chars;
-            };
-
-            var typeing1 = [];
-            result = result.split('');
-            for (var i = 0; i < result.length; i++) {
-                typeing1[i] = result[i].toKorChars();
-            }
-
-            var pc_obj = document.getElementById("pc_holiday_chk");
-            var m_obj = document.getElementById("m_holiday_chk");
-            var i = 0;
-            var j = 0;
-            var text = '';
-            var imax = typeing1.length;
-            var inter = setInterval(typi, 150);
-
-            function typi() {
-                if (i <= imax - 1) {
-                    var jmax = typeing1[i].length;
-                    pc_obj.innerHTML = text + typeing1[i][j];
-                    m_obj.innerHTML = text + typeing1[i][j];
-                    j++;
-                    if (j == jmax) {
-                        text += typeing1[i][j - 1];
-                        i++;
-                        j = 0;
-                    }
-                } else {
-                    clearInterval(inter);
-                }
-            }
-        }
 
         // mobile init
         var divece_width = window.innerWidth;
