@@ -73,7 +73,7 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
         const eventPopups = {
             0: {
                 name: "mainPageEventPopup_1",
-                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/02.php?open=271&cate=1"
+                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/02.php?open=234&cate=1"
             },
             1: {
                 name: "mainPageEventPopup_2",
