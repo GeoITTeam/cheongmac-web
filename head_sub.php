@@ -15,6 +15,7 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
 <meta property="og:image" content="<?=ST_COMMON_URL?>/img_root_og_img.png"/>
 <meta property="og:description" content="[혈관외과병원] 전문의가 직접 '진료-치료'하는 부산 혈관전문병원 [혈관치료 특화 시스템] 대학병원 장비 진단과 안전한 수술&시술 제공 [전문질환] 하지정맥류, 골반정맥류(골반울혈증후군), 정계정맥류, 혈전증, 말초동맥질환, 협착&폐색, 당뇨발, 투석혈관 [건강한 혈관 최고의 인생은 청맥병원]"/>
 <title>청맥병원</title>
+<meta name="naver-site-verification" content="439b50b08e315a284d0ad6280ae4a254073357c3" />
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/reset.css"/>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/font.css"/>
