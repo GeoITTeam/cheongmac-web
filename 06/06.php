@@ -154,6 +154,20 @@ $para_val = $_GET['category'];
                                             <td></td>
                                             <td>2026.03.12</td>
                                         </tr>
+                                        <tr> <!-- 2 -->
+                                            <td>검사료</td>
+                                            <td>심뇌혈관질환검사</td>
+                                            <td>CZ251</td>
+                                            <td>혈액점도검사-콘플레이트회전법</td>
+                                            <td></td>
+                                            <td>50,000</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td>X</td>
+                                            <td>X</td>
+                                            <td></td>
+                                            <td>2026.05.14</td>
+                                        </tr>
                                         </tbody>
                                     </table>
                                 </div>
