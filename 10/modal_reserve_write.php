@@ -61,10 +61,10 @@
                                     하지정맥류
                                 </button>
                                 <button class="mini_button">
-                                    동정맥루
+                                    동맥경화
                                 </button>
                                 <button class="mini_button">
-                                    중심정맥관
+                                    투석혈관
                                 </button>
                                 <button class="mini_button">
                                     기타
@@ -301,10 +301,18 @@
         let checkNum = 1;
         $('.mini_button').on('click',function(){
 
-            // 클랙스 추가
+            // 클래스 추가
             if(!$(this).hasClass('selection')){
                 $('.mini_button').removeClass('selection');
                 $(this).addClass('selection');
+
+                // 상담 대분류를 바꾸면 기존 선택값 초기화
+                $('#counselPC_text').val('');
+                $('#counselPC_text').removeClass('clear error');
+                $('#counselPC_text').siblings('span').removeClass('clear error');
+                $('#counselPC_select').removeClass('clear error');
+                $('#counselCheck4').children('label').removeClass('motion');
+
             }else{
                 $(this).removeClass('selection');
             }
@@ -317,10 +325,10 @@
                 case '하지정맥류':
                     checkNum = 2;
                     break;
-                case '근종색전술':
+                case '동맥경화':
                     checkNum = 3;
                     break;
-                case '동맥질환':
+                case '투석혈관':
                     checkNum = 4;
                     break;
                 case '기타':
@@ -344,14 +352,14 @@
                 $(".select_ul li > div").eq(0).children('p').text('예약 문의');
                 $(".select_ul li > div").eq(1).children('p').text('수술 문의');
                 $(".select_ul li > div").eq(2).children('p').text('비용 문의');
-                $(".select_ul li > div").eq(3).children('p').text('진료 문의');
 
             }else{
 
-                $(".select_ul li > div").eq(0).children('p').text($('.mini_button.selection').text().trim() + ' 진료 문의');
-                $(".select_ul li > div").eq(1).children('p').text($('.mini_button.selection').text().trim() + ' 수술 문의');
-                $(".select_ul li > div").eq(2).children('p').text($('.mini_button.selection').text().trim() + ' 증상 문의');
-                $(".select_ul li > div").eq(3).children('p').text($('.mini_button.selection').text().trim() + ' 기타 문의');
+                let selectedText = $('.mini_button.selection').text().trim();
+
+                $(".select_ul li > div").eq(0).children('p').text(selectedText + ' 진료 문의');
+                $(".select_ul li > div").eq(1).children('p').text(selectedText + ' 수술 문의');
+                $(".select_ul li > div").eq(2).children('p').text(selectedText + ' 증상 문의');
 
             }
 
@@ -398,20 +406,43 @@
         $('#counselPC_text').on('blur',function(){
             if(checkNum !== 5) {
                 checkOpenlevel();
+
+                if($('#counselPC_text').val().trim() !== ''){
+                    $('#counselCheck4').children('label').addClass('motion');
+                    $('#counselPC_text').addClass('clear');
+                    $('#counselPC_text').siblings('span').addClass('clear');
+                    $('#counselPC_select').addClass('clear');
+                }else{
+                    $('#counselCheck4').children('label').removeClass('motion');
+                    $('#counselPC_text').removeClass('clear');
+                    $('#counselPC_text').siblings('span').removeClass('clear');
+                    $('#counselPC_select').removeClass('clear');
+                }
+
                 $('#counselPC_select').removeClass('on');
             }
         });
 
         // 4. customSelect script
-        $(".select_ul li").click(function(){
+        $(".select_ul li").on('mousedown', function(e){
+            e.preventDefault();
+
             let currentele = $(this).children('div').children('p').text();
+            let currentText = currentele.trim();
 
-            $("#counselPC_text").val(currentele.trim());
+            $("#counselPC_text").val(currentText);
 
-            checkOpenlevel();
-
+            // 선택 후 label이 다시 내려오지 않도록 상태 고정
+            $('#counselCheck4').children('label').addClass('motion');
+            $('#counselPC_text').addClass('clear');
+            $('#counselPC_text').removeClass('error');
+            $('#counselPC_text').siblings('span').addClass('clear');
+            $('#counselPC_text').siblings('span').removeClass('error');
+            $('#counselPC_select').addClass('clear');
+            $('#counselPC_select').removeClass('error');
             $('#counselPC_select').removeClass('on');
 
+            checkOpenlevel();
         });
 
         $('.select_arrow').on('click',function(e){
