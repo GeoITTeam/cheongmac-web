@@ -411,7 +411,7 @@ include_once('../page_chk.php');
         */
         if ( doctor == 'jeon' ) {
             name = '전진원';
-            career.push('부산대학교 외과');
+            career.push('부산대학교 의과대학 졸업');
             career.push('국군 부산병원 외과');
             career.push('화명 일신기독병원 외과 과장');
             career.push('대한외과학회 평생회원');
