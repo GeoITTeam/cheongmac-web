@@ -61,7 +61,7 @@
                                     하지정맥류
                                 </button>
                                 <button class="mini_button">
-                                    동맥경화
+                                    동맥질환
                                 </button>
                                 <button class="mini_button">
                                     투석혈관
@@ -325,7 +325,7 @@
                 case '하지정맥류':
                     checkNum = 2;
                     break;
-                case '동맥경화':
+                case '동맥질환':
                     checkNum = 3;
                     break;
                 case '투석혈관':
