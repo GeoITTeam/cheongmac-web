@@ -17,6 +17,7 @@ $requestUri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '';
 <title>청맥병원</title>
 <meta name="naver-site-verification" content="439b50b08e315a284d0ad6280ae4a254073357c3" /> <!-- yeshazi.com -->
 <meta name="naver-site-verification" content="e7d12c73947eac7d8f87f702d74140b48793db4f" /> <!-- 혈관.com -->
+<meta name="google-site-verification" content="SJ7eK4Bp6aWGb6qXh4lKTctVKvr4epGJd6et0o4eLjQ" /> <!-- 혈관.com -->
 <link href="<?=ST_MAIN_URL?>/ic_main_favicon.ico" rel="icon">
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/reset.css"/>
 <link rel="stylesheet" type="text/css" href="<?=CSS_URL?>/font.css"/>
