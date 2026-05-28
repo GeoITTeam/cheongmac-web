@@ -11,6 +11,7 @@ include_once('auto_footer.php');
                         <li><a href="<?=URL_MENU_01?>/02.php"><?=$MENU_NAME_1_1?></a></li>
                         <li><a href="<?=URL_MENU_10?>/10.php"><?=$MENU_NAME_10_10?></a></li>
                         <li><a href="<?=URL_MENU_10?>/11.php"><?=$MENU_NAME_10_11?></a></li>
+                        <li><a href="<?=URL_MENU_06?>/06.php"><?=$MENU_NAME_6_6?></a></li>
                     </ul>
                 </div>
                 <div class="sns">

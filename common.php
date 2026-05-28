@@ -21,9 +21,8 @@ $MENU_NAME_3_5 = "투석 혈관";
 $MENU_NAME_4_1 = "시설및장비";
 $MENU_NAME_4_2 = "특수장비";
 $MENU_NAME_4_3 = "진단장비";
-$MENU_NAME_4_4 = "기타장비";
-$MENU_NAME_4_5 = "수술장비";
-$MENU_NAME_4_6 = "입 원 실";
+$MENU_NAME_4_4 = "수술장비";
+$MENU_NAME_4_5 = "입 원 실";
 
 $MENU_NAME_5_1 = "청맥이야기";
 $MENU_NAME_5_2 = "공지 사항";
