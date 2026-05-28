@@ -6,7 +6,7 @@
                 <div class="reserve_tel_view_contents_title">
                     <div class="reserve_tel_view_contents_title_main"><div><img class="ic_color8_1" src="https://cheongmac.blob.core.windows.net/common/ic_reserve_top8_1.png">전화 상담 문의</div></div>
                     <span class="reserve_tel_view_contents_title_sub">
-                        청맥 의료진 5인이 직접 답변을 드립니다.<br>
+                        청맥 의료진 6인이 직접 답변을 드립니다.<br>
                     </span>
                 </div>
                 <div class="reserve_tel_view_contents_detail">

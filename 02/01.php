@@ -27,11 +27,12 @@ include_once('../page_chk.php');
                         <div class="item theme_wh" data-cont=".item_2">
                             <h1 class="title">의료진 소개</h1>
                             <p class="desc">환자의 삶을 재건하는 청맥병원의
-                                전문의 5인을 소개합니다.
+                                전문의 6인을 소개합니다.
                             </p>
                             <ul class="hashtag">
                                 <li onclick="doctor_direct('random')">#외과전문의</li>
                                 <li onclick="doctor_direct('bae')">#영상의학과전문의</li>
+                                <li onclick="doctor_direct('kim')">#마취과전문의</li>
                             </ul>
                         </div>
                     </li>
@@ -53,7 +54,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park_c.png" />
                                                 <div class="profile">
-                                                    <p>박용범<span>원장 /혈관외과</span></p>
+                                                    <p>박용범<span>원장 / 혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -61,27 +62,17 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png" />
                                                 <div class="profile">
-                                                    <p>장지란<span>원장 /혈관외과</span></p>
+                                                    <p>장지란<span>원장 / 혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line">
-                                            <!--
-                                            <div class="doctor_item k_im" onclick="doctor_detail('pc', 'k_im')">
-                                                <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im.png" />
-                                                <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im_c.png" />
-                                                <div class="profile">
-                                                    <p>김_대중<span>원장 /혈관외과</span></p>
-                                                    <button><i class="xi-plus-thin"></i></button>
-                                                </div>
-                                            </div>
-                                            -->
                                             <div class="doctor_item jeon" onclick="doctor_detail('pc', 'jeon')">
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png" />
                                                 <div class="profile">
-                                                    <p>전진원<span>원장 /혈관외과</span></p>
+                                                    <p>전진원<span>원장 / 혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -89,7 +80,7 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png" />
                                                 <div class="profile">
-                                                    <p>변승재<span>원장 /혈관외과</span></p>
+                                                    <p>변승재<span>원장 / 혈관외과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -99,7 +90,15 @@ include_once('../page_chk.php');
                                                 <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae.png" />
                                                 <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png" />
                                                 <div class="profile">
-                                                    <p>배병호<span>원장 /영상의학과</span></p>
+                                                    <p>배병호<span>원장 / 영상의학과</span></p>
+                                                    <button><i class="xi-plus-thin"></i></button>
+                                                </div>
+                                            </div>
+                                            <div class="doctor_item kim" onclick="doctor_detail('pc', 'kim')">
+                                                <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim.png" />
+                                                <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png" />
+                                                <div class="profile">
+                                                    <p>김병주<span>원장 / 마취통증의학과</span></p>
                                                     <button><i class="xi-plus-thin"></i></button>
                                                 </div>
                                             </div>
@@ -133,27 +132,19 @@ include_once('../page_chk.php');
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_park_c.png" />
                                                     <p>원장 <strong>박용범</strong></p>
-                                                    <span>외과 전문의</span>
+                                                    <span>혈관외과 전문의</span>
                                                 </div>
                                                 <div class="bottom_thumbnail jang" onclick="doctor_detail('pc', 'jang')">
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png" />
                                                     <p>원장 <strong>장지란</strong></p>
-                                                    <span>외과 전문의</span>
+                                                    <span>혈관외과 전문의</span>
                                                 </div>
-                                                <!--
-                                                <div class="bottom_thumbnail k_im" onclick="doctor_detail('pc', 'k_im')">
-                                                    <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im.png">
-                                                    <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im_c.png" />
-                                                    <p>원장 <strong>김_대중</strong></p>
-                                                    <span>외과 전문의</span>
-                                                </div>
-                                                -->
                                                 <div class="bottom_thumbnail jeon" onclick="doctor_detail('pc', 'jeon')">
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png" />
                                                     <p>원장 <strong>전진원</strong></p>
-                                                    <span>외과 전문의</span>
+                                                    <span>혈관외과 전문의</span>
                                                 </div>
                                                 <div class="bottom_thumbnail byun" onclick="doctor_detail('pc', 'byun')">
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun.png">
@@ -165,7 +156,13 @@ include_once('../page_chk.php');
                                                     <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae.png">
                                                     <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png" />
                                                     <p>원장 <strong>배병호</strong></p>
-                                                    <span>영상의학과원장</span>
+                                                    <span>영상의학과 전문의</span>
+                                                </div>
+                                                <div class="bottom_thumbnail kim" onclick="doctor_detail('pc', 'kim')">
+                                                    <img class="person" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim.png">
+                                                    <img class="character" src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png" />
+                                                    <p>원장 <strong>김병주</strong></p>
+                                                    <span>마취통증의학과 전문의</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -233,10 +230,10 @@ include_once('../page_chk.php');
                         <div class="swiper-wrapper">
                             <div class="swiper-slide flexible_img park" onclick="doctor_detail('m', 'park')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_park_c.png"><div class="name"><b>박용범</b> 원장</div></div>
                             <div class="swiper-slide flexible_img jang" onclick="doctor_detail('m', 'jang')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jang_c.png"><div class="name"><b>장지란</b> 원장</div></div>
-                            <!-- <div class="swiper-slide flexible_img k_im" onclick="doctor_detail('m', 'k_im')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_k_im_c.png"><div class="name"><b>김_대중</b> 원장</div></div> -->
                             <div class="swiper-slide flexible_img jeon" onclick="doctor_detail('m', 'jeon')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_jeon_c.png"><div class="name"><b>전진원</b> 원장</div></div>
                             <div class="swiper-slide flexible_img byun" onclick="doctor_detail('m', 'byun')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_byun_c.png"><div class="name"><b>변승재</b> 원장</div></div>
                             <div class="swiper-slide flexible_img bae" onclick="doctor_detail('m', 'bae')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_bae_c.png"><div class="name"><b>배병호</b> 원장</div></div>
+                            <div class="swiper-slide flexible_img kim" onclick="doctor_detail('m', 'kim')"><img src="<?=ST_CONTENTS_URL?>/page_2_1_2_kim_c.png"><div class="name"><b>김병주</b> 원장</div></div>
                         </div>
                         <div class="swiper-scrollbar"></div>
                     </div>
@@ -266,7 +263,7 @@ include_once('../page_chk.php');
                     doctor_detail('m', patId);
                 }, 300);
             } else {
-                const doctors = ["park", "jeon", "jang", "byun", "bae"];
+                const doctors = ["park", "jeon", "jang", "byun", "bae", "kim"];
                 let randomDoctorSelecter = Math.floor(Math.random()*doctors.length);
                 doctor_detail('m', doctors[randomDoctorSelecter], 'no');
             }
@@ -369,15 +366,14 @@ include_once('../page_chk.php');
         if ( doctor == 'park' ) {
             name = '박용범';
             career.push('부산대학교 의과대학 졸업');
-            career.push('양산부산대학교병원 혈관외과');
-            career.push('부산 메리놀병원 외과 및 혈관외과');
+            career.push('양산부산대학병원 혈관외과');
+            career.push('메리놀병원 외과 및 혈관외과');
             career.push('국군 수도병원 혈관외과');
-            career.push('미국정맥학회 회원');
-            career.push('대한혈관외과학회 학술위원');
-            career.push('대한혈관외과학회 기획위원');
-            career.push('대한혈관외과학회 정회원');
-            career.push('대한정맥학회 정회원/이사');
-            career.push('대한외과학회 평생회원');
+            career.push('대한혈관외과학회 상임이사');
+            career.push('대한혈관외과학회 학술위원/기획위원');
+            career.push('대한정맥학회 상임이사');
+            career.push('대한외과학회 상임이사/평생회원');
+            career.push('미국정맥학회 정회원');
             say = '"끊임없는 연구와 실현, 혈관 치료의 지표를 제시합니다."';
             hashtag.push('#하지정맥류');
             hashtag.push('#디테일한설명');
@@ -387,38 +383,24 @@ include_once('../page_chk.php');
             name = '장지란';
             career.push('부산대학교 의과대학 졸업');
             career.push('메리놀병원 혈관외과(신장이식센터)');
-            career.push('대한외과학회 평생회원');
-            career.push('대한정맥학회 정회원');
             career.push('대한혈관외과학회 회원');
+            career.push('대한정맥학회 정회원');
+            career.push('대한외과학회 평생회원');
             career.push('대한임상초음파학회 정회원');
             say = '"환자의 상태를 잘 아는 것이 가장 중요합니다."';
             hashtag.push('#하지정맥류');
             hashtag.push('#눈높이비유설명');
             hashtag.push('#정교한진단');
         }
-        /*
-        if ( doctor == 'k_im' ) {
-            name = '김_대중';
-            career.push('전남대학교 의과대학 졸업');
-            career.push('전남대학교 혈관외과 전임의');
-            career.push('대한외과학회 평생회원');
-            career.push('대한혈관외과학회 정회원');
-            say = '"하루하루 달라진 건강을 느끼실 겁니다."';
-            hashtag.push('#혈관외과전문의');
-            hashtag.push('#핵심콕콕설명');
-            hashtag.push('#운동매니아');
-        }
-        */
         if ( doctor == 'jeon' ) {
             name = '전진원';
             career.push('부산대학교 의과대학 졸업');
             career.push('국군 부산병원 외과');
-            career.push('화명 일신기독병원 외과 과장');
-            career.push('대한외과학회 평생회원');
-            career.push('대한정맥학회 정회원');
             career.push('대한혈관외과학회 회원');
-            career.push('대한 외과 초음파학회 정회원');
-            career.push('미국 정맥학회 회원');
+            career.push('대한정맥학회 정회원');
+            career.push('대한외과학회 평생회원');
+            career.push('대한외과초음파학회 정회원');
+            career.push('미국정맥학회 회원');
             say = '"환자의 입장에서 한번 더, 다시 한번 더 생각하겠습니다."';
             hashtag.push('#하지정맥류');
             hashtag.push('#명료한설명');
@@ -426,15 +408,13 @@ include_once('../page_chk.php');
         }
         if ( doctor == 'byun' ) {
             name = '변승재';
-            career.push('원광대학교 의과대학 학, 석사 졸업');
-            career.push('전북대학교 의학 박사');
-            career.push('전 원광대학병원 이식, 혈관외과 정교수');
-            career.push('전 미국 펜실베니아 대학, 일본 UOEH 교환 교수');
-            career.push('전 심사평가원 비상근 위원');
-            career.push('전 유창현-변승재 외과 의원 원장');
-            career.push('현 의료 분쟁 위원회 비상근 위원');
-            career.push('현 대한혈관외과학회 상임이사');
-            career.push('현 대한정맥학회 상임이사');
+            career.push('원광대학교 의과대학 학, 석사졸업');
+            career.push('전북대학교 의학박사');
+            career.push('원광대학병원 이식혈관외과 정교수');
+            career.push('미국 펜실베니아 대학, 일본UOEH 교환 교수');
+            career.push('의료분쟁위원회 비상근 위원');
+            career.push('대한혈관외과학회 상임이사');
+            career.push('대한정맥학회 상임이사');
             say = '"환자들의 건강에 도움이 되는 사람이 되고 싶습니다."';
             hashtag.push('#혈관외과전문의');
             hashtag.push('#동맥질환의대가');
@@ -443,14 +423,29 @@ include_once('../page_chk.php');
         if ( doctor == 'bae' ) {
             name = '배병호';
             career.push('부산대학교 의과대학 졸업');
-            career.push('전 동의의료원 과장 / 새우리병원 과장');
-            career.push('전 세흥병원 과장 / 오성병원 과장');
-            career.push('전 센텀영상의학과의원 원장');
+            career.push('동의의료원 과장');
+            career.push('새우리병원 과장');
+            career.push('세흥병원 과장');
+            career.push('오성병원 과장');
+            career.push('센텀영상의학과 원장');
             career.push('대한영상의학회 정회원');
             say = '"작은 질병도 끝까지 추적합니다."';
             hashtag.push('#영상의학과');
             hashtag.push('#정밀한판독');
             hashtag.push('#풍부한경험');
+        }
+        if ( doctor == 'kim' ) {
+            name = '김병주';
+            career.push('인제대학교 의과대학교 졸업');
+            career.push('서울대한병원 마취과 과장');
+            career.push('부산센텀병원 마취과 과장');
+            career.push('박원욱병원 마취과 원장');
+            career.push('한양류마디병원 마취과 의료원장');
+            career.push('부산백병원 마취과 초빙교수');
+            say = '"최소의 통증, 최대의 안정을 위한 맞춤형 마취를 제안합니다."';
+            hashtag.push('#마취전문의');
+            hashtag.push('#환자맞춤');
+            hashtag.push('#안전한숙면유도');
         }
 
         $('.flexible_video video').remove();
