@@ -43,9 +43,8 @@
                         <ul class="sub-menu">
                             <li><a href="<?=URL_MENU_04?>/02.php"><span><?=$MENU_NAME_4_2?></span></a></li>
                             <li><a href="<?=URL_MENU_04?>/03.php"><span><?=$MENU_NAME_4_3?></span></a></li>
-                            <li><a href="<?=URL_MENU_04?>/04.php"><span><?=$MENU_NAME_4_4?></span></a></li>
-                            <li><a href="<?=URL_MENU_04?>/05.php"><span><?=$MENU_NAME_4_5?></span></a></li>
-                            <li style="letter-spacing: 1.6px"><a href="<?=URL_MENU_04?>/06.php"><span><?=$MENU_NAME_4_6?></span></a></li>
+                            <li><a href="<?=URL_MENU_04?>/05.php"><span><?=$MENU_NAME_4_4?></span></a></li>
+                            <li style="letter-spacing: 1.6px"><a href="<?=URL_MENU_04?>/06.php"><span><?=$MENU_NAME_4_5?></span></a></li>
                         </ul>
                     </li>
                     <li class="menu-item-5" id="menu-item-5">
@@ -64,7 +63,6 @@
                             <li><a href="<?=URL_MENU_06?>/03.php"><span><?=$MENU_NAME_6_3?></span></a></li>
                             <li><a href="<?=URL_MENU_06?>/04.php"><span><?=$MENU_NAME_6_4?></span></a></li>
                             <li><a href="<?=URL_MENU_06?>/05.php"><span><?=$MENU_NAME_6_5?></span></a></li>
-                            <li><a href="<?=URL_MENU_06?>/06.php?category=01"><span><?=$MENU_NAME_6_6?></span></a></li>
                         </ul>
                     </li>
                 </ul>

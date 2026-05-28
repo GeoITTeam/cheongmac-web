@@ -6,7 +6,7 @@
                 <div class="modal_new_title_wrap">
                     <div class="modal_new_title"><div class="ic_color6_1">의료진 상담 문의</div></div>
                     <span class="modal_new_content">
-                    청맥 의료진 5인이 직접 답변을 드립니다.<br>
+                    청맥 의료진 6인이 직접 답변을 드립니다.<br>
                 </span>
                 </div>
                 <div class="modal_content_wrap counselprocess">
