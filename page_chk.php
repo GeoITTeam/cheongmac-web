@@ -29,7 +29,7 @@ switch ($page) {
         $page_cnt = 4;
         break;
     case 6 :
-        $page_cnt = 5;
+        $page_cnt = 4;
         break;
     default :
         $page_cnt = 0;

@@ -1268,6 +1268,32 @@
 /* **************************************** *
  * 04) 비급여항목 스타일
  * **************************************** */
+div.gb_title .new_info {
+    margin-top: -72px;
+    margin-bottom: 40px;
+    line-height: 1.65;
+    font-size: 18px;
+}
+.new_w_wrap .new_table {
+    margin-bottom: 80px;
+}
+
+@media screen and (max-width: 1140px){
+    div.gb_title .new_info {
+        margin: -36px auto 20px;
+        width: 90%;
+        word-break: keep-all;
+        font-size: 14px;
+    }
+    .new_w_wrap {
+        overflow-x: scroll;
+    }
+    .new_w_wrap .new_table {
+        width: 300vw;
+    }
+}
+
+
 div.gb_title h2 {
     margin-bottom: 35px;
 }
