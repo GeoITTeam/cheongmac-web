@@ -1278,6 +1278,17 @@ div.gb_title .new_info {
     margin-bottom: 80px;
 }
 
+.new_w_wrap .new_table .mobile_img_link {
+    pointer-events: none;
+    cursor: default;
+    display: block;
+}
+
+.new_w_wrap .new_table .mobile_img_link img {
+    width: 100%;
+    display: block;
+}
+
 @media screen and (max-width: 1140px){
     div.gb_title .new_info {
         margin: -36px auto 20px;
@@ -1290,6 +1301,10 @@ div.gb_title .new_info {
     }
     .new_w_wrap .new_table {
         width: 300vw;
+    }
+    .new_w_wrap .new_table .mobile_img_link {
+        pointer-events: auto;
+        cursor: zoom-in;
     }
 }
 

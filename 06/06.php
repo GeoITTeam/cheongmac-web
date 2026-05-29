@@ -19,7 +19,13 @@ include_once('../page_chk.php');
         <section class="on">
             <div class="w_wrap new_w_wrap">
                 <div class="new_table">
-                    <img src="https://cheongmac.blob.core.windows.net/page0606/items.png" alt="비급여항목" />
+                    <a class="mobile_img_link"
+                       href="https://cheongmac.blob.core.windows.net/page0606/items.png"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                    >
+                        <img src="https://cheongmac.blob.core.windows.net/page0606/items.png" alt="비급여항목" />
+                    </a>
                 </div>
             </div>
         </section>
