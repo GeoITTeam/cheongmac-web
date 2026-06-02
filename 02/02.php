@@ -72,17 +72,17 @@ include_once('../page_chk.php');
                                     <p class="career_list">5월 AVEC 심포지엄 발표
                                         : 장골대퇴 협착·폐쇄성 정맥 병변에서 총대퇴정맥까지 연장한 정맥 스텐트 삽입술의 유효성 및 개통성</p>
                                     <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
-                                        : 새로운 비열치료 등장 : 누베나와 베나실 간 초기 임상 경험 비교</p>
+                                        : 새로운 비열치료 등장 - 누베나와 베나실 간 초기 임상 경험 비교</p>
                                     <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
                                         : 정계정맥류 색전술의 치료 성과 - 후향적 분석</p>
-                                    <p class="career_list">4월 대한혈관학회 춘계학술대회_한일조인트 미팅 발표
+                                    <p class="career_list">4월 대한혈관학회 춘계학술대회 한일조인트 미팅 발표
                                         : 하지정맥류와 골반울혈증후군의 병합치료 유효성</p>
                                     <p class="career_list">4월 대한혈관학회 춘계학술대회 발표
                                         : 동정맥루에서 DCB에 대한 문헌고찰</p>
                                     <p class="career_list">대한혈관외과학회 혈액투석길 연구회 우수 구연상 수상
                                         : Rescue with hybrid method of Arm edema d/t central stent malposition</p>
                                     <p class="career_list">4월 정맥질환 지침서 공동 번역 집필 참여
-                                        : 『정맥 및 림프장애 매뉴얼북』- 하지정맥류에 대한 수술적 치료</p>
+                                        : 『정맥 및 림프장애 매뉴얼북』 - 하지정맥류에 대한 수술적 치료</p>
                                 </div>
                             </li>
                             <!-- DESKTOP: 2025 -->
