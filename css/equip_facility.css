@@ -103,7 +103,7 @@ span.quotation_marks.end::before{
 
 #equipment_view .w_wrap{
     width: 100%;
-    height: 760px;
+    min-height: 760px;
     margin: 0 auto;
     position: relative;
 }
@@ -237,20 +237,20 @@ span.quotation_marks.end::before{
 #equipment_view #bx-pager button img {
     opacity: 1;
     left: 50%;
-    top: 60px;
+    top: 56px;
     transform: translateX(-50%);
     z-index: 3;
-    width: 40%;
-    height: 40%;
+    width: 35%;
+    height: 35%;
     position: absolute;
     filter: drop-shadow(2px 2px 5px rgba(0,0,0,0.5));
 }
 #equipment_view #bx-pager button .active {
     opacity: 1;
     border: 0;
-    transform: scale(1.25)translate(-42%,-5%);
+    top:48px;
+    transform: scale(1.15) translateX(-47%);
     transition: all 1s;
-
 }
 #equipment_view #bx-pager button .active > img{
     opacity: 1;
@@ -285,13 +285,13 @@ span.quotation_marks.end::before{
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    top: 160px;
+    top: 152px;
     z-index: 4;
     width: 100%;
     font-family: "Noto Sans KR";
     font-style: normal;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 15px;
     text-align: center;
     width: 50%;
     color: #797979;
@@ -309,14 +309,11 @@ span.quotation_marks.end::before{
     display: none;
     font-family: "Noto Sans KR";
 }
-#equipment_view .cView{
+#equipment_view .cView {
+    margin: 0 auto;
     width: 1200px;
     height: 550px;
-    position: absolute;
     background: transparent;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
     z-index:3;
 }
 #equipment_view .txt {
@@ -416,7 +413,7 @@ span.quotation_marks.end::before{
     display: none;
 }
 #equipment_view .txt_frame > p{
-    padding: 20px 20px 20px 0;
+    padding: 20px 20px 0 0;
     color: #3D3D3D;
     position: relative;
     text-indent: -15px;
@@ -551,6 +548,7 @@ span.quotation_marks.end::before{
 #equipment_view #txt-6 div,
 #equipment_view #txt-7 div{
     color:#3D3D3D;
+    word-break: keep-all;
 }
 #equipment_view #txt-5 .txt_type,
 #equipment_view #txt-6 .txt_type,
@@ -670,7 +668,9 @@ span.quotation_marks.end::before{
     display: block;
 }
 #equipment_view .font_white{
-    transform: scale(1.25)translate(-42%,40%);
+    top: 152px;
+    transform: scale(1.15) translate(-45%,40%);
+    transform-origin: center center;
     color: #4A4A4A;
     transition: all 1s;
 }
@@ -682,7 +682,7 @@ span.quotation_marks.end::before{
 
 @media screen and (max-width: 1320px){
     #equipment_view #bx-pager button .active{
-        transform:translateX(-50%);
+        transform:translate(-42%,-44%);
         transition: none;
     }
     #equipment_view #bx-pager {
@@ -714,7 +714,7 @@ span.quotation_marks.end::before{
     #equipment_view .bx-prev{
         width: 15px;
         height: 35px;
-        transform: translate(-180px,-7px);
+        transform: translate(-160px,-7px);
         position: absolute;
         left: 50%;
         top: 145px;
@@ -731,7 +731,7 @@ span.quotation_marks.end::before{
     #equipment_view .bx-next{
         width: 15px;
         height: 35px;
-        transform: translate(180px,-7px);
+        transform: translate(160px,-7px);
         position: absolute;
         right: 50%;
         top: 145px;
@@ -794,10 +794,9 @@ span.quotation_marks.end::before{
         color: #4A4A4A;
     }
     #equipment_view .cView{
+        margin-top: 40px;
         width: calc( 100% - 100px);
         height: auto;
-        position: absolute;
-        top: 430px;
     }
     #equipment_view .cView > .bx-prev{
         display: none;
@@ -807,7 +806,6 @@ span.quotation_marks.end::before{
     }
     #equipment_view .txt{
         width: 100%;
-        height: 380px;
         position: relative;
         z-index: 3;
         left: 50%;

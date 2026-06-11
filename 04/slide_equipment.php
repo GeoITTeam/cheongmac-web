@@ -93,7 +93,7 @@ include_once('modal_video.php');
                                         <button data-slide-index="5" onclick="" >
                                             <div class="thum_base"></div>
                                             <div class="thum_type"> 진단장비 </div>
-                                            <div class="thum_title">동맥경화 진단장치</div>
+                                            <div class="thum_title">동맥경화 검사장비<br/>(ABI 검사)</div>
                                             <img class="block1" src="<?=ST_COMMON_URL?>/img_root04_9.png" alt="">
                                             <div class="thum_link">VP-1000 PLUS</div>
                                         </button>
@@ -241,17 +241,19 @@ include_once('modal_video.php');
                                     <div id="txt-5" class="txt1">
                                         <div class="txt_type"> 진단장비 </div>
                                         <div class="txt_link">Omron VP-1000 PLUS</div>
-                                        <div class="txt_title">동맥경화 진단장치</div>
+                                        <div class="txt_title">동맥경화 검사장비 (ABI 검사)</div>
                                         <div class="txt_info ">
                                             제조사: Omron HealthCare |
                                             제조국: 일본
                                         </div>
                                         <div class="txt_frame">
                                             <p>
-                                                동맥경화도와 동맥협착도 등을 측정하여 혈관의 탄력성과 혈관 내막의 협착 정도 파악을 통해 심혈관 질환의 진단, 예방 및 치료에 도움을 준다.
+                                                ABI 검사 (발목상완지수 검사)를 통해 동맥경화, 죽상동맥경화로 인한 혈관 협착 및 말초혈관질환 여부를 평가하는 장비로,
+                                                혈관의 혈류와 파장을 확인하여 뇌경색, 심근경색 등 심뇌혈관질환 위험도를 조기에 파악할 수 있고 선재적 예방 관리에 도움을 준다.
                                             </p>
+                                            <p>발·다리 저림, 파행 등의 동맥경화증상이 있거나 위험인자를 보유한 경우 적극적인 동맥경화검사를 권장한다.</p>
                                             <p>
-                                                특허받은 듀얼 챔버 구조의 발목커브로 사지를 동시에 측정할 수 있으며, 10년 이내 뇌, 심혈관 질환 발병률 그래프와 추적검사용 그래프 및 혈관나이 측정 결과와 같은 상세 정보를 제공한다.
+                                                특허받은 듀얼 챔버 구조의 발목 커프를 사용해 양팔과 양다리를 동시에 측정 가능하며, 혈관나이, 동맥경화도, 향후 10년 내 뇌·심혈관 질환 발병 위험도 같은 상세 정보를 제공한다.
                                             </p>
                                         </div>
                                     </div>
@@ -555,7 +557,7 @@ include_once('modal_video.php');
                     $("#txt-5").addClass('block');
                     $("#bx-5").addClass('block');
                     $(".bxView").animate({scrollLeft:5 * scrollMove},500);
-                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #6C5A4C 93%)');
+                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #a28a78 93%)');
                     check = 5;
                     $('.subSection').addClass('button03');
                     // 문구 변경
@@ -570,7 +572,7 @@ include_once('modal_video.php');
                     $("#txt-6").addClass('block');
                     $("#bx-6").addClass('block');
                     $(".bxView").animate({scrollLeft:6 * scrollMove},500);
-                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #6C5A4C 93%)');
+                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #a28a78 93%)');
                     check = 6;
                     $('.subSection').addClass('button03');
                     // 문구 변경
@@ -585,7 +587,7 @@ include_once('modal_video.php');
                     $("#txt-7").addClass('block');
                     $("#bx-7").addClass('block');
                     $(".bxView").animate({scrollLeft:7 * scrollMove},500);
-                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #6C5A4C 93%)');
+                    $("#contents").css('background','linear-gradient(189.25deg, #C6B499 5.66%, #a28a78 93%)');
                     check = 7;
                     $('.subSection').addClass('button03');
                     // 문구 변경
