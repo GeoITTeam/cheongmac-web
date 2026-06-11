@@ -682,7 +682,7 @@ span.quotation_marks.end::before{
 
 @media screen and (max-width: 1320px){
     #equipment_view #bx-pager button .active{
-        transform:translate(-42%,-44%);
+        transform:translateX(-50%);
         transition: none;
     }
     #equipment_view #bx-pager {
