@@ -651,7 +651,7 @@ em{
     margin-bottom: 20px;
 }
 #care_list .notiBox .cont .s_data {
-    padding: 0 20px 27px;
+    padding: 0 20px 27px 12px;
     font-family: 'Noto Sans KR';
     font-weight: 500;
     font-size: 14px;
@@ -691,7 +691,7 @@ em{
         line-height: unset;
     }
     #care_list .notiBox .cont h2 {
-        padding: 24px 30px 0 20px;
+        padding: 24px 36px 0 12px;
     }
     #care_list .notiBox .cont:hover h2 {
         display: block;
@@ -715,7 +715,7 @@ em{
         right: 6px;
     }
     #care_list .textnail {
-        padding-left: 120px;
+        padding-left: 116px;
         width: 100%;
         background: transparent;
     }
@@ -743,7 +743,7 @@ em{
         color: black;
         font-weight: 500;
         font-size: 12px;
-        padding: 0 20px 10px;
+        padding: 2px 20px 10px 12px;
     }
     #care_list .notiBox .cont:hover .name {
         display: block;
@@ -1400,7 +1400,6 @@ em{
     letter-spacing: 1px;
 }
 #care_modal_wrap .text_data .data_date { display: none; }
-#care_modal_wrap .text_data span:nth-child(2) { display: none; }
 #care_modal_wrap .data_bar{
     padding-left: 10px;
     margin-left: 9px;
