@@ -1,4 +1,18 @@
+<?php
+$care_ss_id = isset($_SESSION['ss_id'])
+    ? $_SESSION['ss_id']
+    : '';
+
+$care_ss_seq = isset($_SESSION['ss_seq'])
+    ? (int) $_SESSION['ss_seq']
+    : 0;
+
+$care_is_logged_in = ($care_ss_id !== '');
+?>
+
 <script>
+    var careIsLoggedIn = <?php echo $care_is_logged_in ? 'true' : 'false'; ?>;
+    var careMemberSeq = <?php echo $care_ss_seq; ?>;
     let checkCareScroll = $(document).scrollTop();
 
     // 뒤로가기 커스텀 이벤트 기능 저장용
@@ -33,7 +47,7 @@
             if($('#img_contents1_m').hasClass('hide')){
                 document.getElementById("video_contents1_m").pause();
             }
-            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            let loginCheck = careIsLoggedIn;
             if(!loginCheck){
                 clearInterval(checkCurrentTime);
             }
@@ -42,7 +56,7 @@
             if($('#img_contents1_pc').hasClass('hide')){
                 document.getElementById("video_contents1_pc").pause();
             }
-            let loginCheck = '<?=$_SESSION['ss_id']?>';
+            let loginCheck = careIsLoggedIn;
             if(!loginCheck){
                 clearInterval(checkCurrentTime);
             }
@@ -296,7 +310,7 @@
                     // 비디오 모달기능 처리
                     maskWidth = window.document.body.clientWidth;
 
-                    let loginCheck = '<?=$_SESSION['ss_id']?>';
+                    let loginCheck = careIsLoggedIn;
                     insertHeroData += "" +
                         "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
                     if( heroDataActive[i].detailVideoUrl !== '' && maskWidth <= 1140){
@@ -333,9 +347,7 @@
                     }
                     insertHeroData += "" +
                         "       <p class=\"data_notice\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
-                        "           <span class=\"notice_date\"> " + heroDataActive[i].createdAt.substr(0, 10) + "</span>" +
-                        "           <span class=\"notice_bar\">|</span>"+
-                        "           <span class=\"notice_hit\">조회수 "+ heroDataActive[i].ref +"</span>" +
+                        "<span class=\"notice_hit\">조회수 " + Number(heroDataActive[i].ref).toLocaleString('ko-KR') + "</span>" +
                         "       </p>" +
                         "   </div>" +
                         "</div>";
@@ -809,7 +821,7 @@
                 }
 
                 // 프리뷰 구분 확인
-                let loginCheck = '<?=$_SESSION['ss_id']?>';
+                let loginCheck = careIsLoggedIn;
                 let contentsSelect = dataActive.contents;
 
                 if (!loginCheck) {
@@ -1051,7 +1063,7 @@
                 console.log(err);
             }).finally(() => {
             // youtube 일부 공개 영상을 비회원이 접근할 경우 영상 재생이 안 되게끔 제어.
-            const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
+            const isGuest = !careIsLoggedIn;
             const careVideo = document.querySelector('#careVideo');
 
             if ( isGuest && careVideo ) {
@@ -1071,7 +1083,7 @@
         let dataURL = '<?=BACKEND_PAGE2?>/reviews/likes';
         const data = {
             type: 'increase',
-            memberSeq: '<?=$_SESSION['ss_seq']?>',
+            memberSeq: careMemberSeq,
             boardSeq: seq
         };
 
@@ -1196,7 +1208,7 @@
         let dataActive = "";
         let dataListID = $('#care_list');
         let dataTotalCountID = $('#row_num');
-        let dataURL = '<?=BACKEND_PAGE2?>/reviews/likes/member/<?=$_SESSION['ss_seq']?>';
+        let dataURL = '<?=BACKEND_PAGE2?>/reviews/likes/member/' + careMemberSeq;
 
         // 페이징용
         let pagingListID = $('#paging_list');
@@ -1429,7 +1441,7 @@
 
     function video_open(url,limitTime) {
 
-        let loginCheck = '<?=$_SESSION['ss_id']?>';
+        let loginCheck = careIsLoggedIn;
         if(!checkVideo){
 
             checkVideo = true;
@@ -1496,7 +1508,7 @@
     }
     function video_open_super(limitTime) {
 
-        let loginCheck = '<?=$_SESSION['ss_id']?>';
+        let loginCheck = careIsLoggedIn;
         let maskWidth = window.document.body.clientWidth;
 
         $('.contents_video').addClass('hide');
@@ -1623,7 +1635,7 @@
 
 
 <script>
-    const isGuest = '<?=$_SESSION['ss_id']?>' ? false : true;
+    const isGuest = !careIsLoggedIn;
     const youtubeVideo = document.querySelector('#youtubeVideo');
     const videoContent = document.querySelector('#youtubeVideo .content');
     const videoContainer = document.querySelector("#youtubeVideo .videoContainer");
