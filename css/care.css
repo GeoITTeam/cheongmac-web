@@ -1074,29 +1074,55 @@ em{
 }
 #care_hero .hero_data .s_data_btn{
     position: relative;
-
-    /*
-     * 실제 클릭 영역은 처음부터 전체 너비로 유지합니다.
-     * 따라서 "글 보기", "영상 보기" 문구를 클릭해도
-     * 버튼의 onclick 이벤트가 실행됩니다.
-     */
+    display: flex;
+    align-items: center;
     width: 176px;
     height: 46px;
-
+    margin-top: 20px;
+    padding: 0;
+    border: 0;
+    border-radius: 50px;
+    background: transparent;
+    font-family: inherit;
     font-weight: 500;
     font-size: 18px;
-    text-align: center;
-
-    /* 실제 버튼 배경은 투명하게 처리 */
-    background: transparent;
-    border-radius: 50px;
-
-    margin-top: 20px;
-    display: block;
-
+    text-align: left;
     cursor: pointer;
     overflow: visible;
-    transition: none;
+    isolation: isolate;
+}
+#care_hero .hero_data .s_data_btn::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 50px;
+    background: white;
+    pointer-events: none;
+    transition: width 0.8s ease-out;
+}
+#care_hero .hero_data .s_data_btn:hover::after,
+#care_hero .hero_data .s_data_btn:focus-visible::after{
+    width: 176px;
+}
+#care_hero .hero_data .s_data_btn_text{
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 110px;
+    margin-left: 64px;
+    color: white;
+    line-height: 46px;
+    white-space: nowrap;
+    pointer-events: none;
+    transition: color 0.8s linear;
+}
+#care_hero .hero_data .s_data_btn:hover .s_data_btn_text,
+#care_hero .hero_data .s_data_btn:focus-visible .s_data_btn_text{
+    color: #A49A91;
 }
 #care_list .notiBox .cont.s_data_btn:hover {
     display: block;
@@ -1111,53 +1137,13 @@ em{
     margin-left: 20px;
     animation: s_data_btn_width 0.8s ease-out;
 }
-#care_hero .hero_data .s_data_btn:hover{
-    display: block;
+#care_hero .hero_data .s_data_btn:hover,
+#care_hero .hero_data .s_data_btn:focus-visible{
     width: 176px;
     height: 46px;
-
-    /*
-     * 실제 버튼 너비는 이미 176px이므로
-     * 버튼 자체의 너비 애니메이션은 제거합니다.
-     */
-    animation: none;
+    outline: none;
 }
-#care_hero .hero_data .s_data_btn:before{
-    content: '글 보기';
-    position: absolute;
-    top: 14px;
-    left: 54px;
-    width: 100px;
-
-    color: white;
-    opacity: 1;
-    text-align: left;
-    margin-left: 10px;
-
-    /* 배경 ::after보다 위에 표시 */
-    z-index: 2;
-
-    /*
-     * 문구가 이벤트를 독립적으로 가로채지 않고
-     * 버튼 클릭으로 전달되도록 처리합니다.
-     */
-    pointer-events: none;
-}
-#care_hero .hero_data .video.s_data_btn:before{
-    content: '영상 보기';
-    position: absolute;
-    top: 14px;
-    left: 54px;
-    width: 110px;
-
-    color: white;
-    opacity: 1;
-    text-align: left;
-    margin-left: 10px;
-
-    z-index: 2;
-    pointer-events: none;
-}
+/* 히어로 버튼 문구는 ::before가 아니라 실제 .s_data_btn_text 요소로 출력합니다. */
 #care_list .notiBox .cont .s_data_btn:hover:before{
     content: '글 보기';
     position: absolute;
@@ -1176,36 +1162,7 @@ em{
     color: white;
     animation: s_data_delay1 0.8s linear;
 }
-#care_hero .hero_data .s_data_btn:hover:before{
-    color: #A49A91;
-    animation: s_data_delay2 0.8s linear;
-}
-#care_hero .hero_data .s_data_btn::after{
-    content: '';
 
-    position: absolute;
-    top: 0;
-    left: 0;
-
-    /* 평상시에는 기존과 동일한 원형 버튼 */
-    width: 46px;
-    height: 46px;
-
-    background: white;
-    border-radius: 50px;
-
-    transition: width 0.8s ease-out;
-
-    /* 글자와 화살표보다 뒤에 위치 */
-    z-index: 0;
-
-    /* 가상 배경이 클릭을 가로채지 않도록 처리 */
-    pointer-events: none;
-}
-
-#care_hero .hero_data .s_data_btn:hover::after{
-    width: 176px;
-}
 #care_list .notiBox .cont:hover .s_data{
     display: none;
 }
@@ -1223,17 +1180,12 @@ em{
     position: absolute;
     top: 2px;
     bottom: 0;
-    margin: auto;
     left: 6px;
-
+    z-index: 2;
     width: 20px;
     height: 2px;
+    margin: auto;
     background: none;
-
-    /* 흰색 배경 ::after보다 위에 표시 */
-    z-index: 2;
-
-    /* 클릭은 부모 버튼이 처리 */
     pointer-events: none;
 }
 #care_list .notiBox .cont .s_data_btn:hover .icon_arrow{
@@ -1243,7 +1195,8 @@ em{
     left: 8px;
     animation: icon_arrow_move 0.65s cubic-bezier(0.65, 0, 0.076, 1);
 }
-#care_hero .hero_data .s_data_btn:hover .icon_arrow{
+#care_hero .hero_data .s_data_btn:hover .icon_arrow,
+#care_hero .hero_data .s_data_btn:focus-visible .icon_arrow{
     display: block;
     transform: translate(1rem, 0);
     position: absolute;
