@@ -209,69 +209,887 @@ $care_is_logged_in = ($care_ss_id !== '');
         return heartSvg;
     }
 
-    let care_hero_content;
+    /**
+     * YouTube 영상 ID 또는 URL에서 11자리 영상 ID를 추출합니다.
+     */
+    function extractYoutubeVideoId(source) {
+        const value = String(source || '').trim();
 
-    function care_hero_slide() {
-        if(care_hero_content){
-            care_hero_content = undefined;
+        if (!value) {
+            return '';
         }
 
-        care_hero_content = new Swiper(".care_hero_content", {
-            initialSlide: 0,
-            slidesPerView: 1.2,
-            centeredSlides: true,
+        if (/^[a-zA-Z0-9_-]{11}$/.test(value)) {
+            return value;
+        }
+
+        try {
+            const parsedUrl = new URL(
+                value,
+                window.location.origin
+            );
+
+            const hostname = parsedUrl.hostname
+                .replace(/^www\./, '')
+                .toLowerCase();
+
+            if (hostname === 'youtu.be') {
+                const shortId = parsedUrl.pathname
+                    .split('/')
+                    .filter(Boolean)[0] || '';
+
+                return /^[a-zA-Z0-9_-]{11}$/.test(shortId)
+                    ? shortId
+                    : '';
+            }
+
+            if (
+                hostname === 'youtube.com' ||
+                hostname === 'm.youtube.com' ||
+                hostname === 'music.youtube.com' ||
+                hostname === 'youtube-nocookie.com'
+            ) {
+                const watchId = parsedUrl.searchParams.get('v');
+
+                if (/^[a-zA-Z0-9_-]{11}$/.test(watchId || '')) {
+                    return watchId;
+                }
+
+                const pathParts = parsedUrl.pathname
+                    .split('/')
+                    .filter(Boolean);
+
+                const targetIndex = pathParts.findIndex(
+                    function(part) {
+                        return (
+                            part === 'embed' ||
+                            part === 'shorts' ||
+                            part === 'live'
+                        );
+                    }
+                );
+
+                if (
+                    targetIndex >= 0 &&
+                    /^[a-zA-Z0-9_-]{11}$/.test(
+                        pathParts[targetIndex + 1] || ''
+                    )
+                ) {
+                    return pathParts[targetIndex + 1];
+                }
+            }
+        } catch (error) {
+            return '';
+        }
+
+        return '';
+    }
+
+    /**
+     * DB contents HTML 문자열의 #careVideo iframe에서 YouTube ID를 추출합니다.
+     */
+    function getCareVideoYoutubeId(contents) {
+        const html = String(contents || '').trim();
+
+        if (!html) {
+            return '';
+        }
+
+        try {
+            const parser = new DOMParser();
+            const documentObject = parser.parseFromString(
+                html,
+                'text/html'
+            );
+
+            const iframe = documentObject.querySelector(
+                '#careVideo iframe[src]'
+            );
+
+            if (!iframe) {
+                return '';
+            }
+
+            return extractYoutubeVideoId(
+                iframe.getAttribute('src') || ''
+            );
+        } catch (error) {
+            console.error(
+                'careVideo YouTube 정보를 읽지 못했습니다.',
+                error
+            );
+
+            return '';
+        }
+    }
+
+    /**
+     * 히어로 API에 contents가 없으면 영상 표시 대상에 한해 상세 API에서 보완합니다.
+     */
+    async function enrichCareHeroYoutubeData(heroItems) {
+        return Promise.all(
+            heroItems.map(async function(item) {
+                const enrichedItem = Object.assign({}, item);
+                let contents = String(enrichedItem.contents || '');
+                let youtubeVideoId = getCareVideoYoutubeId(contents);
+
+                // 히어로 응답에 contents가 빠져 있으면 상세 API에서 DB contents를 보완합니다.
+                // detailVideoUrl 값과 무관하게 관리자 본문에 YouTube iframe만 있는 데이터도 지원합니다.
+                if (
+                    !youtubeVideoId &&
+                    enrichedItem.seq
+                ) {
+                    try {
+                        const detailResponse = await axios.get(
+                            '<?=BACKEND_PAGE2?>/reviews/prev/next/seq/' +
+                            encodeURIComponent(enrichedItem.seq),
+                            {
+                                headers: {
+                                    accept: 'application/json'
+                                }
+                            }
+                        );
+
+                        const currentData =
+                            detailResponse &&
+                            detailResponse.data &&
+                            detailResponse.data.current
+                                ? detailResponse.data.current
+                                : {};
+
+                        contents = String(currentData.contents || '');
+                        youtubeVideoId = getCareVideoYoutubeId(contents);
+
+                        if (contents) {
+                            enrichedItem.contents = contents;
+                        }
+                    } catch (error) {
+                        console.warn(
+                            '히어로 영상 contents 조회 실패:',
+                            enrichedItem.seq,
+                            error
+                        );
+                    }
+                }
+
+                // detailVideoUrl 자체가 YouTube URL이나 ID인 이전 데이터도 지원합니다.
+                if (!youtubeVideoId) {
+                    youtubeVideoId = extractYoutubeVideoId(
+                        enrichedItem.detailVideoUrl
+                    );
+                }
+
+                enrichedItem.careYoutubeVideoId = youtubeVideoId;
+
+                return enrichedItem;
+            })
+        );
+    }
+
+    let care_hero_content = null;
+    let careHeroRequest = null;
+    let careHeroRendered = false;
+    let careHeroData = [];
+    let careHeroMode = null;
+    let careHeroShouldDisplay = true;
+    let careHeroResizeTimer = null;
+
+    // 드래그가 끝난 직후 발생하는 click으로 모달이 열리지 않도록 차단합니다.
+    let careHeroPointerStartX = 0;
+    let careHeroPointerStartY = 0;
+    let careHeroPointerMoved = false;
+    let careHeroSuppressClickUntil = 0;
+
+    function getCareHeroMode() {
+        return window.innerWidth >= 1140
+            ? 'desktop'
+            : 'mobile';
+    }
+
+    function getCareHeroPointerPosition(event) {
+        const originalEvent = event && event.originalEvent
+            ? event.originalEvent
+            : event;
+
+        if (
+            originalEvent &&
+            originalEvent.touches &&
+            originalEvent.touches.length > 0
+        ) {
+            return {
+                x: originalEvent.touches[0].clientX,
+                y: originalEvent.touches[0].clientY,
+            };
+        }
+
+        if (
+            originalEvent &&
+            originalEvent.changedTouches &&
+            originalEvent.changedTouches.length > 0
+        ) {
+            return {
+                x: originalEvent.changedTouches[0].clientX,
+                y: originalEvent.changedTouches[0].clientY,
+            };
+        }
+
+        return {
+            x: originalEvent && typeof originalEvent.clientX === 'number'
+                ? originalEvent.clientX
+                : 0,
+            y: originalEvent && typeof originalEvent.clientY === 'number'
+                ? originalEvent.clientY
+                : 0,
+        };
+    }
+
+    function suppressCareHeroClick(duration = 500) {
+        careHeroSuppressClickUntil = Math.max(
+            careHeroSuppressClickUntil,
+            Date.now() + duration
+        );
+    }
+
+    function careHeroOpen(event, seq) {
+        const swiperBlockedClick = Boolean(
+            care_hero_content &&
+            care_hero_content.allowClick === false
+        );
+
+        if (
+            careHeroPointerMoved ||
+            swiperBlockedClick ||
+            Date.now() < careHeroSuppressClickUntil
+        ) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            return false;
+        }
+
+        if (event) {
+            event.preventDefault();
+            event.stopPropagation();
+        }
+
+        care_modal_open('care_view', seq);
+
+        return false;
+    }
+
+    function careHeroVideoOpen(event, videoId, seq) {
+        const swiperBlockedClick = Boolean(
+            care_hero_content &&
+            care_hero_content.allowClick === false
+        );
+
+        if (
+            careHeroPointerMoved ||
+            swiperBlockedClick ||
+            Date.now() < careHeroSuppressClickUntil
+        ) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            return false;
+        }
+
+        if (event) {
+            event.preventDefault();
+            event.stopPropagation();
+        }
+
+        if (!youtubeVideoOpen(videoId)) {
+            return false;
+        }
+
+        if (seq) {
+            addUrlParameter('open', String(seq));
+        }
+
+        return false;
+    }
+
+    function bindCareHeroDragGuard(container) {
+        const $container = $(container);
+
+        $container
+            .off('.careHeroDragGuard')
+            .on(
+                'mousedown.careHeroDragGuard touchstart.careHeroDragGuard',
+                function(event) {
+                    const position = getCareHeroPointerPosition(event);
+
+                    careHeroPointerStartX = position.x;
+                    careHeroPointerStartY = position.y;
+                    careHeroPointerMoved = false;
+                }
+            )
+            .on(
+                'mousemove.careHeroDragGuard touchmove.careHeroDragGuard',
+                function(event) {
+                    const position = getCareHeroPointerPosition(event);
+                    const distanceX = Math.abs(
+                        position.x - careHeroPointerStartX
+                    );
+                    const distanceY = Math.abs(
+                        position.y - careHeroPointerStartY
+                    );
+
+                    // 세로 스크롤과 구분하기 위해 가로 이동이 6px을 넘은 경우만
+                    // 슬라이드 드래그로 판정합니다.
+                    if (distanceX > 6 && distanceX > distanceY) {
+                        careHeroPointerMoved = true;
+                        suppressCareHeroClick();
+                    }
+                }
+            )
+            .on(
+                'mouseup.careHeroDragGuard touchend.careHeroDragGuard touchcancel.careHeroDragGuard',
+                function() {
+                    if (careHeroPointerMoved) {
+                        suppressCareHeroClick();
+                    }
+
+                    window.setTimeout(function() {
+                        careHeroPointerMoved = false;
+                    }, 0);
+                }
+            )
+            .on(
+                'dragstart.careHeroDragGuard',
+                'img',
+                function(event) {
+                    event.preventDefault();
+                    return false;
+                }
+            );
+    }
+
+    function getCareHeroCreatedAtRaw(item) {
+        if (!item || typeof item !== 'object') {
+            return null;
+        }
+
+        return item.createdAt ??
+            item.created_at ??
+            item.createdDate ??
+            item.created_date ??
+            item.regDate ??
+            item.reg_date ??
+            null;
+    }
+
+    function getCareHeroCreatedAtTime(item) {
+        const rawValue = getCareHeroCreatedAtRaw(item);
+
+        if (rawValue === null || rawValue === undefined || rawValue === '') {
+            return 0;
+        }
+
+        if (typeof rawValue === 'number' && Number.isFinite(rawValue)) {
+            // 초 단위 Unix timestamp도 밀리초로 변환합니다.
+            return rawValue < 100000000000
+                ? rawValue * 1000
+                : rawValue;
+        }
+
+        if (Array.isArray(rawValue) && rawValue.length >= 3) {
+            const year = Number(rawValue[0]);
+            const month = Number(rawValue[1]);
+            const day = Number(rawValue[2]);
+            const hour = Number(rawValue[3] || 0);
+            const minute = Number(rawValue[4] || 0);
+            const second = Number(rawValue[5] || 0);
+            const millisecond = Number(rawValue[6] || 0);
+
+            const arrayTimestamp = new Date(
+                year,
+                month - 1,
+                day,
+                hour,
+                minute,
+                second,
+                millisecond
+            ).getTime();
+
+            return Number.isFinite(arrayTimestamp)
+                ? arrayTimestamp
+                : 0;
+        }
+
+        const text = String(rawValue).trim();
+
+        if (/^\d{10,13}$/.test(text)) {
+            const numericTimestamp = Number(text);
+
+            return text.length === 10
+                ? numericTimestamp * 1000
+                : numericTimestamp;
+        }
+
+        // 시간대가 명시된 ISO 문자열은 브라우저 기본 파서를 사용합니다.
+        if (/(Z|[+-]\d{2}:?\d{2})$/i.test(text)) {
+            const timezoneTimestamp = Date.parse(text);
+
+            if (!Number.isNaN(timezoneTimestamp)) {
+                return timezoneTimestamp;
+            }
+        }
+
+        // Safari에서도 확실히 처리되도록 날짜 구성 요소를 직접 파싱합니다.
+        const dateMatch = text.match(
+            /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})(?:[T\s]+(\d{1,2})(?::(\d{1,2}))?(?::(\d{1,2}))?(?:\.(\d{1,3}))?)?/
+        );
+
+        if (dateMatch) {
+            const millisecondText = String(dateMatch[7] || '0')
+                .padEnd(3, '0')
+                .slice(0, 3);
+
+            const parsedTimestamp = new Date(
+                Number(dateMatch[1]),
+                Number(dateMatch[2]) - 1,
+                Number(dateMatch[3]),
+                Number(dateMatch[4] || 0),
+                Number(dateMatch[5] || 0),
+                Number(dateMatch[6] || 0),
+                Number(millisecondText)
+            ).getTime();
+
+            if (Number.isFinite(parsedTimestamp)) {
+                return parsedTimestamp;
+            }
+        }
+
+        const fallbackTimestamp = Date.parse(text.replace(' ', 'T'));
+
+        return Number.isNaN(fallbackTimestamp)
+            ? 0
+            : fallbackTimestamp;
+    }
+
+    function sortCareHeroDataByNewest(data) {
+        return data
+            .map(function(item, originalIndex) {
+                return {
+                    item: item,
+                    originalIndex: originalIndex,
+                    createdAtTime: getCareHeroCreatedAtTime(item),
+                    seq: Number(item && item.seq ? item.seq : 0),
+                };
+            })
+            .sort(function(a, b) {
+                if (a.createdAtTime !== b.createdAtTime) {
+                    return b.createdAtTime - a.createdAtTime;
+                }
+
+                if (a.seq !== b.seq) {
+                    return b.seq - a.seq;
+                }
+
+                return a.originalIndex - b.originalIndex;
+            })
+            .map(function(entry) {
+                return entry.item;
+            });
+    }
+
+    function destroyCareHeroSwiper() {
+        if (
+            care_hero_content &&
+            typeof care_hero_content.destroy === 'function' &&
+            !care_hero_content.destroyed
+        ) {
+            care_hero_content.destroy(true, true);
+        }
+
+        care_hero_content = null;
+        careHeroMode = null;
+    }
+
+    function bindCareHeroProgress() {
+        if (!care_hero_content) {
+            return;
+        }
+
+        const $pagination = $('#care_hero .swiper-pagination');
+        const arrayHeroId = $pagination.children(
+            '.swiper_width.swiper-pagination-bullet'
+        );
+
+        let remainNum = 0;
+        let prevNum = 0;
+        let reverseCheck = false;
+
+        care_hero_content.on('slideChange', function(e) {
+            remainNum =
+                typeof e.realIndex === 'number'
+                    ? e.realIndex
+                    : e.activeIndex;
+
+            if (remainNum < 0) {
+                remainNum = 0;
+            }
+
+            if (remainNum >= arrayHeroId.length) {
+                remainNum = arrayHeroId.length - 1;
+            }
+
+            if (remainNum !== prevNum) {
+                if (
+                    $pagination
+                        .children(':eq(' + remainNum + ')')
+                        .hasClass('on')
+                ) {
+                    reverseCheck = false;
+                } else {
+                    reverseCheck = true;
+                }
+
+                for (let i = 0; i < arrayHeroId.length; i++) {
+                    const $bullet = $pagination.children(':eq(' + i + ')');
+
+                    if (i < remainNum) {
+                        if (reverseCheck) {
+                            $bullet.addClass('on');
+                        } else {
+                            $bullet.removeClass('on');
+                        }
+                    }
+
+                    if (i >= remainNum) {
+                        if (reverseCheck) {
+                            $bullet.removeClass('on');
+                        } else {
+                            $bullet.addClass('on');
+                        }
+                    }
+                }
+            } else {
+                const $currentBullet = $pagination.children(
+                    ':eq(' + remainNum + ')'
+                );
+
+                if (reverseCheck) {
+                    $currentBullet.addClass('on');
+                } else {
+                    $currentBullet.removeClass('on');
+                }
+            }
+
+            prevNum = remainNum;
+        });
+    }
+
+    function bindCareHeroControls() {
+        $('#swiper-button-toggle')
+            .off('click.careHero')
+            .on('click.careHero', function() {
+                if (
+                    !care_hero_content ||
+                    !care_hero_content.autoplay
+                ) {
+                    return;
+                }
+
+                if ($(this).hasClass('off')) {
+                    $(this).removeClass('off');
+                    care_hero_content.autoplay.start();
+                } else {
+                    $(this).addClass('off');
+                    care_hero_content.autoplay.stop();
+                }
+            });
+    }
+
+    function updateCareHeroPaginationWidth() {
+        const heroCount = careHeroData.length;
+
+        if (heroCount <= 0) {
+            return;
+        }
+
+        $('#care_hero .swiper_width').css(
+            'width',
+            'calc((100% / ' + heroCount + ') - 20px)'
+        );
+    }
+
+    function updateCareHeroAfterImageLoad() {
+        const $heroImages = $('#swiper-hero img.hero_img');
+
+        $heroImages
+            .off('.careHeroImage')
+            .each(function() {
+                const image = this;
+
+                if (image.complete) {
+                    if (
+                        care_hero_content &&
+                        typeof care_hero_content.update === 'function'
+                    ) {
+                        care_hero_content.update();
+                    }
+
+                    return;
+                }
+
+                $(image).one(
+                    'load.careHeroImage error.careHeroImage',
+                    function() {
+                        if (
+                            care_hero_content &&
+                            typeof care_hero_content.update === 'function'
+                        ) {
+                            care_hero_content.update();
+                        }
+                    }
+                );
+            });
+    }
+
+    function care_hero_slide(initialIndex = 0) {
+        const container = document.querySelector(
+            '#care_renew_list .care_hero_content'
+        );
+
+        if (
+            !container ||
+            !container.querySelector('.swiper-slide')
+        ) {
+            return null;
+        }
+
+        const slideCount = container.querySelectorAll(
+            '.swiper-slide'
+        ).length;
+
+        const mode = getCareHeroMode();
+        const isDesktop = mode === 'desktop';
+        const safeInitialIndex = Math.max(
+            0,
+            Math.min(initialIndex, slideCount - 1)
+        );
+
+        destroyCareHeroSwiper();
+
+        careHeroMode = mode;
+
+        care_hero_content = new Swiper(container, {
+            initialSlide: safeInitialIndex,
+
+            // loop 복제 슬라이드 때문에 첫 아이템이 중복 노출되는 현상을 방지합니다.
             loop: false,
-            spaceBetween: 20,
-            grabCursor: true,
-            speed: 1000,
-            autoplay: {
-                delay: 4000,
+            rewind: slideCount > 1,
+
+            effect: isDesktop ? 'fade' : 'slide',
+            fadeEffect: {
+                crossFade: true,
             },
 
-            breakpoints: {
-                1140: {
-                    effect: "fade",
-                    loop: true,
-                    slidesPerView: 1,
-                    spaceBetween: 20,
-                    centeredSlides: false,
-                    observer: true,
-                    observeParents: true,
-                    grabCursor: false,
-                    touchRatio: 0,
-                },
-            },
+            slidesPerView: isDesktop ? 1 : 1.2,
+            centeredSlides: !isDesktop,
+            spaceBetween: 20,
+
+            // 모바일 터치 스와이프와 PC 마우스 드래그를 모두 허용합니다.
+            grabCursor: true,
+            allowTouchMove: true,
+            simulateTouch: true,
+            touchRatio: 1,
+
+            // 드래그 후 발생하는 click 이벤트는 Swiper와 별도 가드에서 이중 차단합니다.
+            preventClicks: true,
+            preventClicksPropagation: true,
+            slideToClickedSlide: false,
+
+            // 짧은 터치나 클릭이 슬라이드 이동으로 잘못 인식되는 것을 줄입니다.
+            threshold: 6,
+            touchAngle: 45,
+
+            speed: 1000,
+            watchOverflow: true,
+
+            autoplay: slideCount > 1
+                ? {
+                    delay: 4000,
+                    disableOnInteraction: false,
+                    waitForTransition: true,
+                }
+                : false,
+
             pagination: {
-                el: ".swiper-pagination",
+                el: container.querySelector('.swiper-pagination'),
                 type: 'bullets',
                 clickable: true,
                 dynamicBullets: false,
-                renderBullet: function (index, className) {
-                    return '<span class="swiper_width ' + className + '">' + "</span>";
+
+                renderBullet: function(index, className) {
+                    return (
+                        '<span class="swiper_width ' +
+                        className +
+                        '"></span>'
+                    );
                 },
             },
+
+            on: {
+                sliderMove: function() {
+                    careHeroPointerMoved = true;
+                    suppressCareHeroClick();
+                },
+                touchEnd: function() {
+                    if (careHeroPointerMoved) {
+                        suppressCareHeroClick();
+                    }
+                },
+            },
+        });
+
+        bindCareHeroDragGuard(container);
+        bindCareHeroControls();
+        bindCareHeroProgress();
+        updateCareHeroPaginationWidth();
+        updateCareHeroAfterImageLoad();
+
+        requestAnimationFrame(function() {
+            if (
+                care_hero_content &&
+                typeof care_hero_content.update === 'function'
+            ) {
+                care_hero_content.update();
+            }
         });
 
         return care_hero_content;
     }
 
-    function careHero(checkDisplay){
+    function initializeCareHeroSwiper(initialIndex = 0) {
+        if (
+            !careHeroRendered ||
+            !$('#care_hero').is(':visible')
+        ) {
+            return null;
+        }
 
-        // 치료후기 히어로 가져오기
+        return care_hero_slide(initialIndex);
+    }
+
+    function setCareHeroVisibility(shouldShow, animate = false) {
+        const $careHero = $('#care_hero');
+
+        careHeroShouldDisplay = shouldShow;
+        $careHero.stop(true, true);
+
+        if (!shouldShow) {
+            if (
+                care_hero_content &&
+                care_hero_content.autoplay
+            ) {
+                care_hero_content.autoplay.stop();
+            }
+
+            if (animate) {
+                $careHero.slideUp(250);
+            } else {
+                $careHero.hide();
+            }
+
+            return;
+        }
+
+        const afterShow = function() {
+            if (!careHeroRendered) {
+                return;
+            }
+
+            const nextMode = getCareHeroMode();
+
+            if (!care_hero_content) {
+                initializeCareHeroSwiper(0);
+                return;
+            }
+
+            if (nextMode !== careHeroMode) {
+                const currentIndex =
+                    typeof care_hero_content.realIndex === 'number'
+                        ? care_hero_content.realIndex
+                        : care_hero_content.activeIndex;
+
+                initializeCareHeroSwiper(currentIndex);
+                return;
+            }
+
+            if (
+                typeof care_hero_content.update === 'function'
+            ) {
+                care_hero_content.update();
+            }
+
+            if (
+                care_hero_content.autoplay &&
+                !$('#swiper-button-toggle').hasClass('off')
+            ) {
+                care_hero_content.autoplay.start();
+            }
+        };
+
+        if (animate && !$careHero.is(':visible')) {
+            $careHero.slideDown(250, afterShow);
+        } else {
+            $careHero.show();
+            afterShow();
+        }
+    }
+
+    function careHero(checkDisplay) {
+        const shouldDisplay = checkDisplay !== false;
+
+        careHeroShouldDisplay = shouldDisplay;
+
+        if (careHeroRendered) {
+            setCareHeroVisibility(shouldDisplay, false);
+
+            return Promise.resolve(careHeroData);
+        }
+
+        if (careHeroRequest) {
+            return careHeroRequest;
+        }
+
         let heroId = $('#swiper-hero');
         let dataURL = '<?=BACKEND_PAGE2?>/reviews/careReview/hero';
 
-        axios
+        careHeroRequest = axios
             .get(dataURL, {
                 headers: {
                     accept: 'application/json'
                 }
             })
-            .then((res) => {
-                let heroDataActive = res.data;
+            .then(async (res) => {
+                const responseHeroData = Array.isArray(res.data)
+                    ? res.data
+                    : [];
+
+                // createdAt을 직접 파싱하여 최신 데이터가 먼저 오도록 정렬합니다.
+                // 원본 응답 배열은 변경하지 않고 새 배열을 반환합니다.
+                let heroDataActive = sortCareHeroDataByNewest(
+                    responseHeroData
+                );
+
+                heroDataActive = await enrichCareHeroYoutubeData(
+                    heroDataActive
+                );
+
+                careHeroData = heroDataActive;
                 let insertHeroData = "";
 
-                for (let i = heroDataActive.length - 1; i >= 0; i--) {
+                // 이미 최신순으로 정렬했으므로 앞에서부터 출력합니다.
+                for (let i = 0; i < heroDataActive.length; i++) {
                     // 글자 나누기
                     let titleSplit = heroDataActive[i].subject.split(']');
 
@@ -294,17 +1112,22 @@ $care_is_logged_in = ($care_ss_id !== '');
                     // 히어로 문장 줄이기
                     let prewviewTitle = heroDataActive[i].description;
 
+                    // 관리자에서 contents에 저장한 #careVideo iframe의 YouTube ID
+                    const careYoutubeVideoId = String(
+                        heroDataActive[i].careYoutubeVideoId || ''
+                    ).trim();
+
                     // 랜더링
                     insertHeroData += "" +
                         "<div class=\"swiper-slide\">" +
-                        "   <div class=\"like_area\" onclick=\"InsertLike(" + heroDataActive[i].seq + ");\">" +
+                        "   <div class=\"like_area\" onclick=\"event.stopPropagation(); InsertLike(" + heroDataActive[i].seq + "); return false;\">" +
                         "       <span id=\"hero_like_num_" + heroDataActive[i].seq + "\" class=\"list_likes\">";
                     insertHeroData += heartProgress(drowstyle) + "<span class=\'like_text\'>" + heroDataActive[i].likes;
                     insertHeroData += "" +
                         "       </span></span>" +
                         "   </div>";
                     insertHeroData += "" +
-                        "   <img class=\"hero_img\" src=\"" + heroDataActive[i].heroUrl + "\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
+                        "   <img class=\"hero_img\" draggable=\"false\" src=\"" + heroDataActive[i].heroUrl + "\" onclick=\"return careHeroOpen(event, \'" + heroDataActive[i].seq + "\');\">";
                     insertHeroData += "" +
                         "   <div class=\"hero_data_mix_blend\"></div>";
                     // 비디오 모달기능 처리
@@ -312,8 +1135,8 @@ $care_is_logged_in = ($care_ss_id !== '');
 
                     let loginCheck = careIsLoggedIn;
                     insertHeroData += "" +
-                        "   <div class=\"hero_data\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">";
-                    if( heroDataActive[i].detailVideoUrl !== '' && maskWidth <= 1140){
+                        "   <div class=\"hero_data\" onclick=\"return careHeroOpen(event, \'" + heroDataActive[i].seq + "\');\">";
+                    if(careYoutubeVideoId !== '' && maskWidth <= 1140){
                         insertHeroData += "" +
                             "   <div class=\"hero_video\"></div>";
                     }
@@ -331,118 +1154,90 @@ $care_is_logged_in = ($care_ss_id !== '');
                         "                   <div class=\"icon_arrow\"></div>"+
                         "      </button>";
 
-                    if(heroDataActive[i].detailVideoUrl !== ''){
-                        // S -- 2023.07.26 temp
-                        let videoId;
-                        if(heroDataActive[i].seq === 298) { // 조O진 환자님
-                            videoId = "8MGEHg1zpk8";
-                        } else if(heroDataActive[i].seq === 316) { // 황O립 환자님
-                            videoId = "jISfFBRdqus";
-                        }
-
+                    if(careYoutubeVideoId !== ''){
                         insertHeroData += "" +
-                            "<button class=\"s_data_btn video\" onclick=\"event.stopPropagation(); youtubeVideoOpen('" + videoId + "'); addUrlParameter('open', '" + heroDataActive[i].seq + "')\">" +
+                            "<button type=\"button\" class=\"s_data_btn video\" onclick=\"return careHeroVideoOpen(event, '" + careYoutubeVideoId + "', '" + heroDataActive[i].seq + "');\">" +
                             "   <div class=\"icon_arrow\"></div>" +
                             "</button>";
                     }
                     insertHeroData += "" +
-                        "       <p class=\"data_notice\" onclick=\"care_modal_open(\'care_view\',\'" + heroDataActive[i].seq + "\');\">" +
+                        "       <p class=\"data_notice\">" +
                         "<span class=\"notice_hit\">조회수 " + Number(heroDataActive[i].ref).toLocaleString('ko-KR') + "</span>" +
                         "       </p>" +
                         "   </div>" +
                         "</div>";
                 }
 
-                if(checkDisplay){
-                    $('#care_hero').slideDown();
-                }else{
-                    $('#care_hero').slideUp();
-                }
-
                 heroId.html(insertHeroData);
 
-                care_hero_slide();
+                careHeroRendered = true;
 
-                let checkSplit = "";
-                if(heroDataActive.length){
-                    checkSplit = " / " + heroDataActive.length;
+                if (heroDataActive.length <= 0) {
+                    setCareHeroVisibility(false, false);
+                    return heroDataActive;
                 }
 
-                $('#care_hero .swiper_width').css('width','calc(100%' + checkSplit +' - 20px)');
+                // 최초 로딩 시에는 slideDown 애니메이션 없이 표시한 뒤 한 번만 초기화합니다.
+                setCareHeroVisibility(
+                    careHeroShouldDisplay,
+                    false
+                );
 
-                $("#swiper-button-toggle").click(function(){
-
-                    if($('#swiper-button-toggle').hasClass('off')){
-                        $('#swiper-button-toggle').removeClass('off');
-                        care_hero_content.autoplay.start();
-                    }else{
-                        $('#swiper-button-toggle').addClass('off');
-                        care_hero_content.autoplay.stop();
-                    }
-                });
-
-                // 프로그래스바 기능 추가
-                let arrayHeroId = $( ".swiper-pagination" ).children( ".swiper_width.swiper-pagination-bullet" );
-                let remainNum = 1;
-                let prevNum = 0;
-                let reverseCheck = false;
-
-                care_hero_content.on('slideChange', function (e) {
-
-                    remainNum = e.activeIndex - 1;
-
-                    if(remainNum >= arrayHeroId.length){
-                        remainNum = arrayHeroId.length - 1;
-                    }
-
-                    // 현재 슬라이드 상태 확인
-                    if(remainNum != prevNum){
-                        if($(".swiper-pagination" ).children(":eq(" + remainNum +")").hasClass('on')){
-                            reverseCheck = false;
-                        }else{
-                            reverseCheck = true;
-                        }
-
-                        // 스타일 변경
-                        for(let i = 0; i < arrayHeroId.length; i++){
-
-                            if(i < remainNum){
-
-                                if(reverseCheck){
-                                    $( ".swiper-pagination" ).children(":eq(" + i +")").addClass('on');
-                                }else{
-                                    $( ".swiper-pagination" ).children(":eq(" + i +")").removeClass('on');
-                                }
-
-                            }
-                            if(i >= remainNum){
-
-                                if(reverseCheck){
-                                    $( ".swiper-pagination" ).children(":eq(" + i +")").removeClass('on');
-                                }else{
-                                    $( ".swiper-pagination" ).children(":eq(" + i +")").addClass('on');
-                                }
-
-                            }
-                        }
-                    }else{
-                        if(reverseCheck){
-                            $( ".swiper-pagination" ).children(":eq(" + remainNum +")").addClass('on');
-                        }else{
-                            $( ".swiper-pagination" ).children(":eq(" + remainNum +")").removeClass('on');
-                        }
-                    }
-
-                    prevNum = remainNum;
-                });
-
-
+                return heroDataActive;
             })
             .catch((err) => {
                 console.log(err);
+                return [];
+            })
+            .finally(() => {
+                careHeroRequest = null;
             });
 
+        return careHeroRequest;
     }
+
+    $(window)
+        .off(
+            'resize.careHeroModule orientationchange.careHeroModule'
+        )
+        .on(
+            'resize.careHeroModule orientationchange.careHeroModule',
+            function() {
+                clearTimeout(careHeroResizeTimer);
+
+                careHeroResizeTimer = setTimeout(function() {
+                    if (
+                        !careHeroRendered ||
+                        !$('#care_hero').is(':visible')
+                    ) {
+                        return;
+                    }
+
+                    const nextMode = getCareHeroMode();
+
+                    if (
+                        care_hero_content &&
+                        nextMode === careHeroMode
+                    ) {
+                        if (
+                            typeof care_hero_content.update === 'function'
+                        ) {
+                            care_hero_content.update();
+                        }
+
+                        return;
+                    }
+
+                    const currentIndex =
+                        care_hero_content &&
+                        typeof care_hero_content.realIndex === 'number'
+                            ? care_hero_content.realIndex
+                            : 0;
+
+                    initializeCareHeroSwiper(currentIndex);
+                }, 200);
+            }
+        );
 
     function careList(num){
         // 필수 변환 인자
@@ -458,13 +1253,13 @@ $care_is_logged_in = ($care_ss_id !== '');
 
         document.form3.care_num.value = num;
 
-        // 히어로 숨김 처리
-        let maskWidth = window.document.body.clientWidth;
-        if(maskWidth <= 1140){
-            if(num > 1){
-                $('#care_hero').slideUp();
-            }else{
-                $('#care_hero').slideDown();
+        // 모바일에서 2페이지 이상이면 히어로를 숨기고,
+        // 1페이지로 돌아오면 기존 Swiper를 재사용합니다.
+        if (getCareHeroMode() === 'mobile') {
+            if (num > 1) {
+                setCareHeroVisibility(false, true);
+            } else if (careHeroRendered) {
+                setCareHeroVisibility(true, true);
             }
         }
 
@@ -1195,12 +1990,12 @@ $care_is_logged_in = ($care_ss_id !== '');
 
         document.form3.like_num.value = num;
 
-        // 히어로 숨김 처리
-        let maskWidth = window.document.body.clientWidth;
-        if(maskWidth <= 1140){
-            $('#care_hero').slideUp();
-        }else{
-            $('#care_hero').slideDown();
+        // 모바일 좋아요 목록에서는 히어로를 숨기고,
+        // 데스크톱에서는 기존 Swiper를 그대로 표시합니다.
+        if (getCareHeroMode() === 'mobile') {
+            setCareHeroVisibility(false, true);
+        } else if (careHeroRendered) {
+            setCareHeroVisibility(true, true);
         }
 
 
@@ -1642,43 +2437,95 @@ $care_is_logged_in = ($care_ss_id !== '');
     const videoIframe = document.querySelector("#youtubeVideo iframe");
 
     function youtubeVideoOpen(id) {
-        if ( youtubeVideo ) {
-            youtubeVideo.classList.add('active');
-            const iframe = document.createElement('iframe');
+        const youtubeId = extractYoutubeVideoId(id);
 
-            iframe.src = `https://www.youtube.com/embed/${id}`;
-            iframe.frameBorder = "0";
-            iframe.allowFullscreen = "";
+        if (!youtubeId) {
+            console.error(
+                '올바른 YouTube 영상 ID가 없습니다.',
+                id
+            );
 
-            videoContainer.appendChild(iframe);
-
-            document.body.classList.add('anti_scroll');
+            return false;
         }
 
-        if ( isGuest && videoContent ) {
+        if (!youtubeVideo || !videoContainer) {
+            console.error(
+                'YouTube 영상 모달 요소를 찾을 수 없습니다.'
+            );
+
+            return false;
+        }
+
+        // 이전 영상과 로그인 차단 레이어가 남지 않도록 먼저 정리합니다.
+        youtubeVideoClose();
+
+        const iframe = document.createElement('iframe');
+
+        iframe.src =
+            'https://www.youtube.com/embed/' +
+            encodeURIComponent(youtubeId) +
+            '?autoplay=1&rel=0';
+        iframe.frameBorder = '0';
+        iframe.allow =
+            'accelerometer; autoplay; clipboard-write; ' +
+            'encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.title = '치료후기 영상';
+
+        videoContainer.appendChild(iframe);
+        youtubeVideo.classList.add('active');
+        document.body.classList.add('anti_scroll');
+
+        if (isGuest && videoContent) {
             const div = document.createElement('div');
             div.classList.add('guestForbidden');
             div.onclick = function() {
-                if (confirm("후기 영상은 로그인 후 확인하실 수 있습니다.\n로그인 하시겠습니까?")) {
-                    window.location.href = 'https://yeshazi.com/10/02.php';
+                if (confirm(
+                    "후기 영상은 로그인 후 확인하실 수 있습니다.\n" +
+                    "로그인 하시겠습니까?"
+                )) {
+                    window.location.href = '/10/02.php';
                 }
-            }
+            };
+
             videoContent.appendChild(div);
         }
+
+        return true;
     }
 
     function youtubeVideoClose() {
-        if ( youtubeVideo ) {
-            youtubeVideo.classList.remove('active');
+        if (!youtubeVideo) {
+            return;
+        }
 
-            const videoIframe = document.querySelectorAll("#youtubeVideo iframe");
-            if ( videoIframe.length > 0 ) {
-                videoIframe.forEach((iframe) => {
-                    iframe.parentNode.removeChild(iframe);
-                });
+        youtubeVideo.classList.remove('active');
+
+        const mediaElements = youtubeVideo.querySelectorAll(
+            'iframe, video'
+        );
+
+        mediaElements.forEach(function(media) {
+            if (
+                media.tagName === 'VIDEO' &&
+                typeof media.pause === 'function'
+            ) {
+                media.pause();
+                media.removeAttribute('src');
+                media.load();
             }
 
-            document.body.classList.remove('anti_scroll');
-        }
+            media.remove();
+        });
+
+        const forbiddenElements = youtubeVideo.querySelectorAll(
+            '.guestForbidden'
+        );
+
+        forbiddenElements.forEach(function(element) {
+            element.remove();
+        });
+
+        document.body.classList.remove('anti_scroll');
     }
 </script>
