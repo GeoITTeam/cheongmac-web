@@ -397,6 +397,7 @@ $care_is_logged_in = ($care_ss_id !== '');
     // 드래그가 끝난 직후 발생하는 click으로 모달이 열리지 않도록 차단합니다.
     let careHeroPointerStartX = 0;
     let careHeroPointerStartY = 0;
+    let careHeroPointerActive = false;
     let careHeroPointerMoved = false;
     let careHeroSuppressClickUntil = 0;
 
@@ -451,14 +452,8 @@ $care_is_logged_in = ($care_ss_id !== '');
     }
 
     function careHeroOpen(event, seq) {
-        const swiperBlockedClick = Boolean(
-            care_hero_content &&
-            care_hero_content.allowClick === false
-        );
-
         if (
             careHeroPointerMoved ||
-            swiperBlockedClick ||
             Date.now() < careHeroSuppressClickUntil
         ) {
             if (event) {
@@ -474,7 +469,21 @@ $care_is_logged_in = ($care_ss_id !== '');
             event.stopPropagation();
         }
 
-        care_modal_open('care_view', seq);
+        const careSeq = Number(seq);
+
+        if (!Number.isFinite(careSeq) || careSeq <= 0) {
+            console.error(
+                '치료후기 번호가 올바르지 않습니다.',
+                seq
+            );
+
+            return false;
+        }
+
+        care_modal_open(
+            'care_view',
+            String(careSeq)
+        );
 
         return false;
     }
@@ -499,14 +508,8 @@ $care_is_logged_in = ($care_ss_id !== '');
     }
 
     function careHeroVideoOpen(event, videoId, seq) {
-        const swiperBlockedClick = Boolean(
-            care_hero_content &&
-            care_hero_content.allowClick === false
-        );
-
         if (
             careHeroPointerMoved ||
-            swiperBlockedClick ||
             Date.now() < careHeroSuppressClickUntil
         ) {
             if (event) {
@@ -540,6 +543,24 @@ $care_is_logged_in = ($care_ss_id !== '');
 
     function bindCareHeroDragGuard(container) {
         const $container = $(container);
+        const $document = $(document);
+
+        function finishCareHeroPointer() {
+            if (!careHeroPointerActive) {
+                return;
+            }
+
+            careHeroPointerActive = false;
+
+            if (careHeroPointerMoved) {
+                suppressCareHeroClick();
+            }
+
+            // mouseup/touchend 다음에 발생하는 click까지는 이동 여부를 유지합니다.
+            window.setTimeout(function() {
+                careHeroPointerMoved = false;
+            }, 0);
+        }
 
         $container
             .off('.careHeroDragGuard')
@@ -548,6 +569,7 @@ $care_is_logged_in = ($care_ss_id !== '');
                 function(event) {
                     const position = getCareHeroPointerPosition(event);
 
+                    careHeroPointerActive = true;
                     careHeroPointerStartX = position.x;
                     careHeroPointerStartY = position.y;
                     careHeroPointerMoved = false;
@@ -556,6 +578,14 @@ $care_is_logged_in = ($care_ss_id !== '');
             .on(
                 'mousemove.careHeroDragGuard touchmove.careHeroDragGuard',
                 function(event) {
+                    /*
+                     * 마우스 버튼이나 손가락을 누른 상태에서 이동한 경우만
+                     * 드래그로 판정합니다. 단순 hover 이동은 클릭을 차단하지 않습니다.
+                     */
+                    if (!careHeroPointerActive) {
+                        return;
+                    }
+
                     const position = getCareHeroPointerPosition(event);
                     const distanceX = Math.abs(
                         position.x - careHeroPointerStartX
@@ -574,15 +604,7 @@ $care_is_logged_in = ($care_ss_id !== '');
             )
             .on(
                 'mouseup.careHeroDragGuard touchend.careHeroDragGuard touchcancel.careHeroDragGuard',
-                function() {
-                    if (careHeroPointerMoved) {
-                        suppressCareHeroClick();
-                    }
-
-                    window.setTimeout(function() {
-                        careHeroPointerMoved = false;
-                    }, 0);
-                }
+                finishCareHeroPointer
             )
             .on(
                 'dragstart.careHeroDragGuard',
@@ -591,6 +613,17 @@ $care_is_logged_in = ($care_ss_id !== '');
                     event.preventDefault();
                     return false;
                 }
+            );
+
+        /*
+         * 드래그 도중 컨테이너 밖에서 버튼을 놓아도 상태가 남지 않도록
+         * document 단계에서도 종료 이벤트를 받습니다.
+         */
+        $document
+            .off('.careHeroDragGuardDocument')
+            .on(
+                'mouseup.careHeroDragGuardDocument touchend.careHeroDragGuardDocument touchcancel.careHeroDragGuardDocument',
+                finishCareHeroPointer
             );
     }
 
@@ -926,9 +959,10 @@ $care_is_logged_in = ($care_ss_id !== '');
             simulateTouch: true,
             touchRatio: 1,
 
-            // 드래그 후 발생하는 click 이벤트는 Swiper와 별도 가드에서 이중 차단합니다.
-            preventClicks: true,
-            preventClicksPropagation: true,
+            // 클릭 차단은 bindCareHeroDragGuard()에서 직접 처리합니다.
+            // Swiper가 실제 버튼/텍스트 클릭을 가로채지 않도록 합니다.
+            preventClicks: false,
+            preventClicksPropagation: false,
             slideToClickedSlide: false,
 
             // 짧은 터치나 클릭이 슬라이드 이동으로 잘못 인식되는 것을 줄입니다.
@@ -1173,15 +1207,17 @@ $care_is_logged_in = ($care_ss_id !== '');
                         "           </a>" +
                         "       </h2>" +
                         "       <h3 class=\"data_contents\">" + prewviewTitle +
-                        "      </h3>"+
-                        "       <button class=\"s_data_btn\">"+
-                        "                   <div class=\"icon_arrow\"></div>"+
-                        "      </button>";
+                        "      </h3>" +
+                        "       <button type=\"button\" class=\"s_data_btn\" onclick=\"return careHeroOpen(event, '" + heroDataActive[i].seq + "');\">" +
+                        "           <span class=\"icon_arrow\" aria-hidden=\"true\"></span>" +
+                        "           <span class=\"s_data_btn_text\">글 보기</span>" +
+                        "       </button>";
 
                     if(careYoutubeVideoId !== ''){
                         insertHeroData += "" +
                             "<button type=\"button\" class=\"s_data_btn video\" onclick=\"return careHeroVideoOpen(event, '" + careYoutubeVideoId + "', '" + heroDataActive[i].seq + "');\">" +
-                            "   <div class=\"icon_arrow\"></div>" +
+                            "   <span class=\"icon_arrow\" aria-hidden=\"true\"></span>" +
+                            "   <span class=\"s_data_btn_text\">영상 보기</span>" +
                             "</button>";
                     }
                     insertHeroData += "" +
