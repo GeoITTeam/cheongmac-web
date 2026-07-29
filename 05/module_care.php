@@ -479,6 +479,25 @@ $care_is_logged_in = ($care_ss_id !== '');
         return false;
     }
 
+    /**
+     * 치료후기 영상 로그인 여부를 확인합니다.
+     * 비회원이면 영상을 열지 않고 로그인 안내만 표시합니다.
+     */
+    function requireCareVideoLogin() {
+        if (careIsLoggedIn) {
+            return true;
+        }
+
+        if (window.confirm(
+            "후기 영상은 로그인 후 확인하실 수 있습니다.\n" +
+            "로그인 하시겠습니까?"
+        )) {
+            window.location.href = '/10/02.php';
+        }
+
+        return false;
+    }
+
     function careHeroVideoOpen(event, videoId, seq) {
         const swiperBlockedClick = Boolean(
             care_hero_content &&
@@ -501,6 +520,11 @@ $care_is_logged_in = ($care_ss_id !== '');
         if (event) {
             event.preventDefault();
             event.stopPropagation();
+        }
+
+        // 비회원은 영상 모달을 만들지 않고 로그인 안내만 표시합니다.
+        if (!requireCareVideoLogin()) {
+            return false;
         }
 
         if (!youtubeVideoOpen(videoId)) {
@@ -2430,13 +2454,15 @@ $care_is_logged_in = ($care_ss_id !== '');
 
 
 <script>
-    const isGuest = !careIsLoggedIn;
     const youtubeVideo = document.querySelector('#youtubeVideo');
-    const videoContent = document.querySelector('#youtubeVideo .content');
     const videoContainer = document.querySelector("#youtubeVideo .videoContainer");
-    const videoIframe = document.querySelector("#youtubeVideo iframe");
 
     function youtubeVideoOpen(id) {
+        // 함수가 직접 호출되더라도 비회원 재생을 차단합니다.
+        if (!requireCareVideoLogin()) {
+            return false;
+        }
+
         const youtubeId = extractYoutubeVideoId(id);
 
         if (!youtubeId) {
@@ -2475,21 +2501,6 @@ $care_is_logged_in = ($care_ss_id !== '');
         videoContainer.appendChild(iframe);
         youtubeVideo.classList.add('active');
         document.body.classList.add('anti_scroll');
-
-        if (isGuest && videoContent) {
-            const div = document.createElement('div');
-            div.classList.add('guestForbidden');
-            div.onclick = function() {
-                if (confirm(
-                    "후기 영상은 로그인 후 확인하실 수 있습니다.\n" +
-                    "로그인 하시겠습니까?"
-                )) {
-                    window.location.href = '/10/02.php';
-                }
-            };
-
-            videoContent.appendChild(div);
-        }
 
         return true;
     }
