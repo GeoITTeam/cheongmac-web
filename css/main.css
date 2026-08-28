@@ -597,13 +597,14 @@
     #fullpage .sct1 .main_popup_slide_container .swiper-slide-active .popup_list img { height: 80px; }
     #fullpage .sct1 .inner .pc_slogan { display: none; }
     #fullpage .sct1 .inner .m_slogan { position: relative; display: block; padding: 0 5.5%; color: #ffffff; opacity: 0; }
-    #fullpage .sct1.active .inner .m_slogan::before { content: ''; position: absolute; top: 110%; left: 0; width: 100%; height: 1px; background: #FFFFFF; opacity: 0; animation: borderBottomFadeIn .5s ease-in-out forwards; animation-delay: 3s; }
+    #fullpage .sct1.active .inner .m_slogan::before { content: ''; position: absolute; top: 110%; left: 0; width: 100%; height: 1px; background: #FFFFFF; opacity: 0; animation: borderBottomFadeIn .5s ease-in-out forwards; animation-delay: 2.6s; }
     #fullpage .sct1 .inner .m_slogan span { opacity: 0; }
     #fullpage .sct1.active .inner .m_slogan { opacity: 1; }
     #fullpage .sct1.active .inner .m_slogan span { animation: lightSpeedInLeft 1s ease-in-out forwards; }
-    #fullpage .sct1.active .inner .m_slogan span:nth-child(1) { animation-delay: 0.7s; }
-    #fullpage .sct1.active .inner .m_slogan span:nth-child(2) { animation-delay: 1.4s; }
-    #fullpage .sct1.active .inner .m_slogan span:nth-child(3) { animation-delay: 2.0s; }
+    #fullpage .sct1.active .inner .m_slogan span:nth-child(1) { animation-delay: 0.6s; }
+    #fullpage .sct1.active .inner .m_slogan span:nth-child(2) { animation-delay: 1.2s; }
+    #fullpage .sct1.active .inner .m_slogan span:nth-child(3) { animation-delay: 1.8s; }
+    #fullpage .sct1.active .inner .m_slogan span:nth-child(4) { animation-delay: 2.4s; }
     #fullpage .sct1 .inner .btn_list { flex-direction: column; align-items: flex-start; }
     #fullpage .sct1 .inner .btn_list button { padding: 0px 16px; height: 36px; font-size: 16px; }
     #fullpage .sct1 .inner .btn_list button i { padding-left: 20px; }
