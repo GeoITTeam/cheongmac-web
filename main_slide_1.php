@@ -77,7 +77,7 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
             },
             1: {
                 name: "mainPageEventPopup_2",
-                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/04.php?open=279&cate=1"
+                link: "/05/02.php?open=279&cate=1"
             },
         };
 
