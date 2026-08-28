@@ -67,7 +67,7 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
 
     <!-- S -- 2023.06.26 메인페이지 이벤트 팝업 추가 -->
     <ul id="mainPageEventPopup"></ul>
-
+<!---->
     <script>
         const customIsMobileCheck = /Mobi|Android/i.test(navigator.userAgent);
         const eventPopups = {
@@ -77,7 +77,7 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
             },
             1: {
                 name: "mainPageEventPopup_2",
-                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/04.php?open=279&cate=1"
+                link: "/05/02.php?open=279&cate=1"
             },
         };
 
