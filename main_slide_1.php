@@ -44,8 +44,8 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
     </div>
     <div class="outer">
         <div class="inner">
-            <div class="pc_slogan"><span>청맥병원은</span> <span><strong>대한정맥학회 치료 가이드라인의</strong></span> <span><strong>권고안을 준수</strong>합니다.</span></div>
-            <div class="m_slogan"><span>대한정맥학회 치료 가이드라인의</span> <span>권고안을</span> <span>준수합니다.</span></div>
+            <div class="pc_slogan"><span>청맥병원은</span> <span><strong>대한정맥학회 하지정맥류 수술 입원 적정성 기준 권고안을</strong></span> <span><strong> 준수</strong>합니다.</span></div>
+            <div class="m_slogan"><span>대한정맥학회 하지정맥류 수술 입원 적정성 기준 권고안을</span><br/><span>준수합니다.</span></div>
             <div class="main_title">
                 <h1><strong>청맥은</strong>
                     20년 이상 대학병원 경험을 갖춘
@@ -73,11 +73,11 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
         const eventPopups = {
             0: {
                 name: "mainPageEventPopup_1",
-                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/04.php?open=279&cate=1"
+                link: "/05/02.php?open=287&cate=1"
             },
             1: {
                 name: "mainPageEventPopup_2",
-                link: "/05/02.php?open=201&cate=1"
+                link: customIsMobileCheck ? "tel:051-804-1119" : "/05/04.php?open=279&cate=1"
             },
         };
 
