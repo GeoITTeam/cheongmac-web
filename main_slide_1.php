@@ -44,13 +44,13 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
     </div>
     <div class="outer">
         <div class="inner">
-            <div class="pc_slogan"><span>청맥병원은</span> <span><strong>대한정맥학회 하지정맥류 수술 입원 적정성 기준 권고안을</strong></span> <span><strong> 준수</strong>합니다.</span></div>
-            <div class="m_slogan"><span>대한정맥학회 하지정맥류 수술 입원 적정성 기준 권고안을</span><br/><span>준수합니다.</span></div>
+            <div class="pc_slogan"><span>20년 이상 대학병원 경험을 갖춘 </span> <span><strong>혈관 전문 의료진의 </strong></span> <span><strong>환자 중심 진료 제공</strong></span></div>
+            <div class="m_slogan"><span>20년 이상 대학병원 경험을 갖춘 </span> <span><strong>혈관 전문 의료진의<br/></strong></span><span><strong>환자 중심 진료 제공</strong></span></div>
             <div class="main_title">
                 <h1><strong>청맥은</strong>
-                    20년 이상 대학병원 경험을 갖춘
-                    혈관 전문 의료진과 함께
-                    환자 중심의 진료를 제공합니다.</h1>
+                    대한정맥학회·대한혈관외과학회의
+                    하지정맥류 진단·치료·입원
+                    적정성 권고안을 준수합니다.</h1>
                 <div class="btn_list">
                     <button id="doctorSchedule" class="video_play_btn">원장님 휴진안내<i class="xi-angle-right-min"></i></button>
                     <button onclick="location.href='<?=URL_MENU_03?>/02.php'">진료분야<i class="xi-angle-right-min"></i></button>
@@ -67,7 +67,7 @@ $showMainPopup = !isset($_COOKIE['main_popup']) || $_COOKIE['main_popup'] != 'cl
 
     <!-- S -- 2023.06.26 메인페이지 이벤트 팝업 추가 -->
     <ul id="mainPageEventPopup"></ul>
-<!---->
+
     <script>
         const customIsMobileCheck = /Mobi|Android/i.test(navigator.userAgent);
         const eventPopups = {
