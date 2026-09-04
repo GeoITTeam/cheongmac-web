@@ -69,6 +69,16 @@ include_once('../page_chk.php');
                                 </div>
                                 <div class="row">
                                     <h1 class="year">2026</h1>
+                                    <p class="career_list">9월 대한혈관학회 추계학술대회 발표
+                                        : 장골대퇴 협착·폐쇄성 정맥 병변에서 총대퇴정맥까지 연장한 정맥 스텐트 삽입술의 유효성 및 개통성</p>
+                                    <p class="career_list">대한투석혈관학회 우수 구연상 수상
+                                        : Rescue with hybrid method of Arm edema d/t central stent malposition</p>
+                                    <p class="career_list">8월 대한투석혈관학회 학술대회 발표
+                                        : 중심정맥 스텐트 폐색으로 인한 팔부종의 하이브리드 치료</p>
+                                    <p class="career_list">7월 Asian Venous Forum 발표
+                                        : 심부정맥혈전증의 치료 성적</p>
+                                    <p class="career_list">6월 부산외과학회 춘계학술대회 발표
+                                        : 새로운 비열치료 등장 - 누베나와 베나실 간 초기 임상 경험 비교</p>
                                     <p class="career_list">5월 AVEC 심포지엄 발표
                                         : 장골대퇴 협착·폐쇄성 정맥 병변에서 총대퇴정맥까지 연장한 정맥 스텐트 삽입술의 유효성 및 개통성</p>
                                     <p class="career_list">4월 대한정맥학회 춘계학술대회 발표
