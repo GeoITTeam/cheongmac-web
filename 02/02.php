@@ -69,6 +69,10 @@ include_once('../page_chk.php');
                                 </div>
                                 <div class="row">
                                     <h1 class="year">2026</h1>
+                                    <p class="career_list">11월 대한정맥학회 추계학술대회 발표
+                                        : 후경골정맥을 통한 심부정맥혈전증 치료
+                                        : 하지정맥류 분지 혈관에 대한 레이저 치료 - 한국의 결과 (국제심포지움)
+                                    </p>
                                     <p class="career_list">9월 대한혈관학회 추계학술대회 발표
                                         : 장골대퇴 협착·폐쇄성 정맥 병변에서 총대퇴정맥까지 연장한 정맥 스텐트 삽입술의 유효성 및 개통성</p>
                                     <p class="career_list">대한투석혈관학회 우수 구연상 수상
