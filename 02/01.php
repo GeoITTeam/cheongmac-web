@@ -413,7 +413,7 @@ include_once('../page_chk.php');
             career.push('원광대학병원 이식혈관외과 정교수');
             career.push('미국 펜실베니아 대학, 일본UOEH 교환 교수');
             career.push('의료분쟁위원회 비상근 위원');
-            career.push('대한혈관외과학회 상임이사');
+            career.push('대한혈관외과학회 부회장·상임이사');
             career.push('대한정맥학회 상임이사');
             say = '"환자들의 건강에 도움이 되는 사람이 되고 싶습니다."';
             hashtag.push('#혈관외과전문의');
